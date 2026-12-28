@@ -1,0 +1,247 @@
+{
+  "frame": "消化道異物大多會自行排出，內視鏡的時機取決於「卡在哪裡」與「是什麼」。\n• 位置：食道比胃急；食道完全阻塞最急。\n• 種類：電池、尖銳物、磁鐵、長或大的物體要積極取；運毒包不能用內視鏡取。\n• 工具：依形狀選器械，尖銳物要用 overtube 等保護裝置。",
+  "abbr": "ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜EGD esophagogastroduodenoscopy（食道胃十二指腸鏡）｜EoE eosinophilic esophagitis（嗜酸性食道炎）｜ESPGHAN European Society for Paediatric Gastroenterology, Hepatology and Nutrition（歐洲兒童胃腸肝臟及營養學會）｜MRI magnetic resonance imaging（磁振造影）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（7項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "EGD",
+            "esophagogastroduodenoscopy",
+            "食道胃十二指腸鏡"
+          ],
+          [
+            "EoE",
+            "eosinophilic esophagitis",
+            "嗜酸性食道炎"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "ESPGHAN",
+            "European Society for Paediatric Gastroenterology, Hepatology and Nutrition",
+            "歐洲兒童胃腸肝臟及營養學會"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "自然病程",
+      "points": [
+        {
+          "text": "ASGE 2011：吞入的異物約 80–90% 會自行排出，10–20% 需要內視鏡取出，需開刀者 ≤ 1%。"
+        },
+        {
+          "text": "無症狀、小且鈍的異物（電池與磁鐵除外）可觀察，不必內視鏡取出。"
+        },
+        {
+          "text": "ASGE 2011：長度 > 6 cm 或直徑 > 2.5 cm 的物體不易通過十二指腸或幽門，在胃內也應取出。"
+        }
+      ]
+    },
+    {
+      "h": "尖銳異物：保護套管取出實例",
+      "figs": [
+        {
+          "src": "img/fishbone_overtube2016.jpg",
+          "cap": "A–F 食道扁平魚骨以 overtube（保護套管）取出的連續胃鏡照片：觀察尖銳邊緣、夾持及進入套管的關係。不是直接裸露拖過上段食道。圖為實際病例操作示範，急迫性與氣道保護仍依病人狀態決定。Kim 2016，Figure 4，CC BY-NC 3.0，未修改。"
+        }
+      ]
+    },
+    {
+      "h": "時機：ESGE 2016",
+      "table": {
+        "head": [
+          "時機",
+          "情況"
+        ],
+        "rows": [
+          [
+            "Emergent（最好 2 小時內，最遲 6 小時）",
+            "食道完全阻塞（流口水、連液體都吞不下）\n食道內的電池\n食道內的尖銳物（例：魚刺、雞骨、牙籤）"
+          ],
+          [
+            "Urgent（24 小時內）",
+            "其他未完全阻塞的食道異物\n胃內的尖銳物、磁鐵、電池、長或大的物體"
+          ],
+          [
+            "Non-urgent（72 小時內）",
+            "胃內中等大小的鈍物"
+          ],
+          [
+            "不做內視鏡",
+            "運毒包（body packing）：觀察；破裂、不前進或阻塞時轉外科"
+          ]
+        ],
+        "note": "內視鏡的急迫性取決於症狀、異物種類、大小與位置。"
+      },
+      "points": [
+        {
+          "text": "運毒包是內視鏡取出的禁忌：夾破或套破會讓毒品外漏，可能致命。"
+        },
+        {
+          "text": "懷疑穿孔或其他需手術的併發症做 CT；不建議鋇劑攝影（吸入風險、影響內視鏡視野）。"
+        }
+      ]
+    },
+    {
+      "h": "器械選擇與保護",
+      "table": {
+        "head": [
+          "異物",
+          "常用器械"
+        ],
+        "rows": [
+          [
+            "扁平或細長（硬幣、縫衣針）",
+            "Grasping forceps（rat-tooth、alligator）"
+          ],
+          [
+            "長型（牙刷、湯匙）",
+            "Snare、取石籃"
+          ],
+          [
+            "多枚硬幣、小圓物",
+            "Retrieval net（如 Roth Net）"
+          ],
+          [
+            "食團（food bolus）",
+            "ESGE 2016：先輕推入胃；推不動再考慮取出（未指定器械）。有「不適合用 grasping forceps」的說法，但指引並未禁止"
+          ],
+          [
+            "尖銳物",
+            "Overtube 或保護帽，尖端朝後拉出"
+          ]
+        ],
+        "note": "器械對應依 ASGE 2011 器械表；ESGE 2016 只建議依異物種類與位置選合適器械。"
+      },
+      "points": [
+        {
+          "text": "Overtube 保護食道與咽部黏膜、方便反覆進出，也降低吸入風險；誤吸風險高時考慮氣管插管。"
+        },
+        {
+          "text": "成人食團卡在食道，取出後要找背後原因（如 EoE、狹窄、Schatzki ring），並切片。"
+        }
+      ]
+    },
+    {
+      "h": "小腸異物",
+      "points": [
+        {
+          "text": "異物超出胃鏡可及的範圍、又沒有穿孔、阻塞或膿瘍時，可考慮用 device-assisted enteroscopy 取出；先與外科討論。"
+        }
+      ]
+    },
+    {
+      "h": "2026 ESPGHAN：兒童異物重點",
+      "points": [
+        {
+          "text": "決策四要素：異物種類、位置、症狀、吞入後時間。時機分類：emergent（就診後 < 2 小時）、urgent（< 24 小時）、elective（> 24 小時），實務上從就診時起算。"
+        },
+        {
+          "text": "影像：頸、胸、腹正側位 X 光；側位可分辨食道與氣管、胃與遠端腸道。延遲發現或尖銳的食道異物，取出前考慮 CT，並安排外科支援。"
+        },
+        {
+          "text": "鈍物：食道異物造成阻塞或無法處理分泌物要 emergent 取出，其他可延至 12–24 小時內。胃內直徑 > 25 mm 或長 > 6 cm 者擇期取出（數值源自成人專家意見，需考慮孩子體型）；無症狀小硬幣可一個月後再照 X 光，仍在胃內再擇期取。"
+        },
+        {
+          "text": "食團阻塞：兒童常為 EoE 的首發表現。阻塞或明顯症狀者 emergent，症狀輕微者 24 小時內處理；可輕推入胃（遠端疑似狹窄時小心穿孔），或用 grasper、snare 分段取出。取出後在近端與遠端食道切片（避開卡住處）評估 EoE。"
+        },
+        {
+          "text": "Glucagon 未證實能解除食道阻塞，不建議使用。"
+        },
+        {
+          "text": "鈕扣電池：食道內是急症，不管禁食與否立即取出（最好吞入後 2 小時內），全身麻醉並插管；位在鎖骨以上交由耳鼻喉科以硬式鏡取出。滿 1 歲且吞入 < 12 小時者，送醫途中每 10 分鐘給 2 茶匙蜂蜜（或 sucralfate）。取出後若無穿孔可用 0.25% 醋酸沖洗；嚴重黏膜傷害者 24–48 小時內做 CT（MRI 有殘留金屬之顧慮）。"
+        },
+        {
+          "text": "胃內電池：有症狀或合併磁鐵要 urgent 內視鏡；吞入未目擊或已 > 12 小時、< 5 歲且電池 ≥ 20 mm 者考慮內視鏡檢查食道；其餘無症狀者門診追蹤，7–14 天內重照 X 光，未排出再取。"
+        },
+        {
+          "text": "磁鐵：單顆可當一般鈍物；多顆強力磁鐵（或磁鐵＋其他金屬）可夾住腸壁造成壞死穿孔，在內視鏡可及範圍內要 emergent 取出；不確定是否只有一顆時依多顆處理。"
+        },
+        {
+          "text": "尖銳物：卡在食道或任何位置有症狀者 emergent 取出；在胃或十二指腸者取出門檻要很低，但可依大小、形狀、年齡個別評估。X 光陰性的尖銳物（魚刺、玻璃、木頭）若有症狀仍應內視鏡。"
+        },
+        {
+          "text": "兒童食道較細，overtube 常無法使用；可用透明 cap 或鐘形 hood 保護，盡量把尖端收進器械或靠近鏡頭，並保持送氣。氣道以氣管插管保護為原則。"
+        },
+        {
+          "text": "有毒異物（含鉛物品、毒品包）列為需個別評估：外漏或吸收風險高時通常取出，但要權衡取出風險。成人運毒包仍依 ESGE 2016 為內視鏡禁忌。超吸水聚合物水珠疑似吞入應 emergent 內視鏡。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "運毒包：觀察，破裂、不前進或阻塞時轉外科；不要用內視鏡取出，以免弄破。"
+    },
+    {
+      "text": "尖銳異物取出時要用 overtube 等保護裝置。"
+    },
+    {
+      "text": "胃內的長型異物（如 10 cm 牙刷）要在 24 小時內取出，但不屬於 2 小時內的 emergent。"
+    },
+    {
+      "text": "食團先輕推入胃；「不適合用 grasping forceps」的說法沒有指引依據，實務上常以 forceps、net 或 snare 分段取出。"
+    },
+    {
+      "text": "兒童鈍物食道異物若無阻塞症狀，可在 12–24 小時內處理，不一定要半夜 emergent；但電池、多顆磁鐵、食道尖銳物不論症狀都要積極取。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Removal of foreign bodies in the upper gastrointestinal tract in adults: ESGE Clinical Guideline",
+      "org": "Birk M, et al. Endoscopy 48:489–496",
+      "year": 2016,
+      "url": "https://doi.org/10.1055/s-0042-100456"
+    },
+    {
+      "title": "Management of ingested foreign bodies and food impactions (ASGE Standards of Practice Committee)",
+      "org": "Ikenberry SO, et al. Gastrointest Endosc 73:1085–1091",
+      "year": 2011,
+      "url": "https://doi.org/10.1016/j.gie.2010.11.010"
+    },
+    {
+      "title": "Oroesophageal Fish Bone Foreign Body（Figure 4）",
+      "org": "Kim HU. Clin Endosc 49:318–326",
+      "year": 2016,
+      "url": "https://doi.org/10.5946/ce.2016.087"
+    },
+    {
+      "title": "Foreign body ingestions in children and adolescents: A position paper of the European Society for Pediatric Gastroenterology, Hepatology, and Nutrition (ESPGHAN) endoscopy special interest group",
+      "org": "Ledder O, et al. J Pediatr Gastroenterol Nutr 83:539–554",
+      "year": 2026,
+      "url": "https://doi.org/10.1002/jpn3.70485"
+    }
+  ],
+  "remarks": [
+    "ESGE 2016 對食團只說推不動時考慮取出、未指定器械；ASGE 2011 把 rat-tooth／alligator forceps 列為一般取物器械；ESPGHAN 2026 寫明食團常需用 grasper 或 snare 分段取出。"
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "frame": "上消化道出血的處置順序：先復甦、再評估、再內視鏡。\n• 復甦：限制性輸血，不例行給 tranexamic acid。\n• 內視鏡（非靜脈曲張出血，NVUGIH）：復甦後 24 小時內；活動性出血用 epinephrine 加第二種方法，不單用注射（ESGE 2026 另可用 OTSC 單用）。疑似靜脈曲張出血則依 Baveno VII 在 12 小時內做。\n• 標準方法失敗：cap-mounted clip（OTSC）、止血粉，再不行轉血管栓塞或手術。\n• 慢性、瀰漫性的黏膜血管病灶（如 GAVE）傳統用 APC 燒灼、多次治療；2025 CAG 指引改為建議 EBL 優於 APC。\n• 非潰瘍性出血（腫瘤、Mallory-Weiss tear、Dieulafoy lesion）依 2025 CAG 指引分病因處理。",
+  "abbr": "UGIB upper gastrointestinal bleeding（上消化道出血）｜NVUGIH nonvariceal upper gastrointestinal hemorrhage（非靜脈曲張上消化道出血）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜PPI proton pump inhibitor（質子幫浦抑制劑）｜TXA tranexamic acid（傳明酸）｜OTSC over-the-scope clip（套帽式夾）｜TC-325 TC-325 / Hemospray（止血粉產品代號，非一般英文縮寫）｜APC argon plasma coagulation（氬電漿凝固術）｜GAVE gastric antral vascular ectasia（胃竇血管擴張症）｜PHG portal hypertensive gastropathy（門脈高壓性胃病變）｜CAG Canadian Association of Gastroenterology（加拿大胃腸科醫學會）｜JGES Japan Gastroenterological Endoscopy Society（日本消化器內視鏡學會）｜EBL endoscopic band ligation（內視鏡套紮術）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（15項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "UGIB",
+            "upper gastrointestinal bleeding",
+            "上消化道出血"
+          ],
+          [
+            "NVUGIH",
+            "nonvariceal upper gastrointestinal hemorrhage",
+            "非靜脈曲張上消化道出血"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "PPI",
+            "proton pump inhibitor",
+            "質子幫浦抑制劑"
+          ],
+          [
+            "TXA",
+            "tranexamic acid",
+            "傳明酸"
+          ],
+          [
+            "OTSC",
+            "over-the-scope clip",
+            "套帽式夾"
+          ],
+          [
+            "TC-325",
+            "TC-325 / Hemospray",
+            "止血粉產品代號，非一般英文縮寫"
+          ],
+          [
+            "APC",
+            "argon plasma coagulation",
+            "氬電漿凝固術"
+          ],
+          [
+            "GAVE",
+            "gastric antral vascular ectasia",
+            "胃竇血管擴張症"
+          ],
+          [
+            "PHG",
+            "portal hypertensive gastropathy",
+            "門脈高壓性胃病變"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "RFA",
+            "radiofrequency ablation",
+            "射頻消融"
+          ],
+          [
+            "CAG",
+            "Canadian Association of Gastroenterology",
+            "加拿大胃腸科醫學會"
+          ],
+          [
+            "JGES",
+            "Japan Gastroenterological Endoscopy Society",
+            "日本消化器內視鏡學會"
+          ],
+          [
+            "EBL",
+            "endoscopic band ligation",
+            "內視鏡套紮術"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "一般處置（ESGE 2021 NVUGIH；2026 更新）",
+      "points": [
+        {
+          "text": "UGIB 多數是非靜脈曲張出血（以消化性潰瘍最多）；靜脈曲張出血是少數。"
+        },
+        {
+          "text": "輸血採限制性策略：無心血管病者 Hb ≤ 7 g/dL 才輸，目標 7–9 g/dL；有心血管病者門檻較高（≤ 8 g/dL）。靜脈曲張出血（Baveno VII）目標 Hb 7–8 g/dL。"
+        },
+        {
+          "text": "NVUGIH：血行動力學復甦後 24 小時內做內視鏡。ESGE 2021 不建議 ≤ 12 小時的緊急內視鏡；ESGE 2026 改寫為：除非充分復甦後仍不穩定，否則不建議 ≤ 6 或 ≤ 12 小時的內視鏡。"
+        },
+        {
+          "text": "疑似靜脈曲張出血不同：Baveno VII 建議復甦後 12 小時內做內視鏡，不穩定者盡快安全地做。"
+        },
+        {
+          "text": "不建議常規使用 TXA。ESGE 2026：內視鏡前可考慮高劑量靜脈 PPI，但不能延誤內視鏡；止血後高劑量 PPI（如 80 mg bolus 後 8 mg/h 共 72 小時）。"
+        },
+        {
+          "text": "JGES 2025（第二版）：NVUGIH 的主因仍是消化性潰瘍；高齡化下 H. pylori 相關者減少、藥物（如 aspirin）相關者增加。止血前後都要穩定生命徵象並給制酸劑；多數建議的證據等級仍低。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "胃竇紅色血管斑與滲血 → GAVE；PHG 則以胃體、胃底為主。"
+        }
+      ]
+    },
+    {
+      "h": "消化性潰瘍出血：傳統內視鏡止血",
+      "table": {
+        "head": [
+          "潰瘍表現",
+          "ESGE 2021 建議"
+        ],
+        "rows": [
+          [
+            "活動性出血（Forrest Ia、Ib）",
+            "Epinephrine 注射＋第二種方法（接觸性熱凝或止血夾）"
+          ],
+          [
+            "可見血管（Forrest IIa）",
+            "熱凝、止血夾或硬化劑，可單用或合併 epinephrine"
+          ],
+          [
+            "標準方法失敗",
+            "考慮止血粉或 OTSC"
+          ],
+          [
+            "再出血",
+            "OTSC；再失敗轉血管栓塞，最後手術"
+          ]
+        ],
+        "note": "表格依 ESGE 2021。Forrest Ia 噴射性出血、Ib 滲血、IIa 可見血管、IIb 附著血塊。Epinephrine 不單獨使用；熱凝與止血夾效果相當。ESGE 2026 更新：FIa／FIb 可用 OTSC 單用作為合併療法以外的第一線；止血鉗 soft coagulation 可單用於 FIa、FIb、FIIa；止血粉不宜作第一線單一療法；FIIb 建議移除血塊後處理。"
+      },
+      "points": [
+        {
+          "text": "傳統止血的初次止血率可達 90% 以上，但再出血率可達 15%、死亡率可達 10%（教科書常引用的範圍，待查證）。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/forrest_lu2024_fig3.jpg",
+          "cap": "Forrest 分類實例（真實內視鏡）｜IA 噴射性出血（spurting）；IB 滲血（oozing）；IIA 可見血管（non-bleeding visible vessel，藍箭頭）；IIB 附著血塊（adherent clot）；IIC 平坦色素點（flat pigmented spot）；III 乾淨潰瘍底（clean base）。IA–IIA 屬高風險、需內視鏡止血；IIB 建議移除血塊後依底部處理；IIC、III 低風險，不需內視鏡止血。Lu MH, Chiang HC. Ther Adv Gastroenterol 2024;17:17562848241275318，Figure 3；原圖未修改，CC BY-NC 4.0。"
+        }
+      ]
+    },
+    {
+      "h": "新型止血器材",
+      "table": {
+        "head": [
+          "器材",
+          "原理與特性"
+        ],
+        "rows": [
+          [
+            "Doppler 內視鏡探頭",
+            "偵測潰瘍底部的動脈血流；RCT 顯示以血流引導止血可降低 30 天再出血（26.3% → 11.1%），預測力優於只看出血特徵。ESGE 2026 對常規使用未達共識"
+          ],
+          [
+            "OTSC",
+            "裝在內視鏡前端的大型鈦合金夾，抓取全層組織；可處理大而深的潰瘍，也可封閉穿孔與瘻管"
+          ],
+          [
+            "TC-325（Hemospray）",
+            "無機粉末接觸血液後形成機械屏障；初次止血率高，但粉末幾天內脫落，再出血率較高"
+          ],
+          [
+            "EndoClot-PHS",
+            "可吸收的多醣微粒，吸水後濃縮血小板與凝血因子、形成膠狀屏障而止血"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "2026 止血粉國際共識（15 位專家兩輪投票，11 條達共識）：止血粉對腫瘤出血有效；可作為非靜脈曲張出血的救援（salvage）治療；也可作為栓塞、手術等非內視鏡確定性治療前的過渡。不同止血粉之間的比較仍待試驗。"
+        }
+      ]
+    },
+    {
+      "h": "肝硬化病人的慢性出血：GAVE",
+      "points": [
+        {
+          "text": "GAVE：胃竇出現由幽門放射狀排列的紅色條紋（watermelon 型），或瀰漫性紅點與斑片（diffuse／honeycomb 型，肝硬化較常見）；常見慢性滲血、缺鐵與反覆輸血。"
+        },
+        {
+          "text": "GAVE 要和 PHG 區分：PHG 以胃底、胃體的馬賽克樣黏膜為主。"
+        },
+        {
+          "text": "GAVE 傳統首選內視鏡燒灼（APC），通常需多次治療；RFA、內視鏡結紮也可用（Baveno VII）。2025 CAG 指引（ASGE、ESGE 等背書）改為：建議 EBL 優於 APC；不建議以 RFA 取代 APC（皆為條件式建議、證據確定性極低）。無法做 EBL 時，APC 仍是合理選擇。"
+        },
+        {
+          "text": "瀰漫性滲血病灶不適合止血夾；組織黏膠用於胃靜脈曲張；止血粉只能暫時止血。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/gave_commons_before_after.webp",
+          "cap": "GAVE（gastric antral vascular ectasia，胃竇血管擴張症）watermelon 型｜上：由幽門向胃竇放射狀排列的紅色條紋；下：argon plasma coagulation（APC，氬氣電漿凝固術）治療後，條紋處呈白色凝固痕。本圖為 watermelon 型，未呈現 diffuse／honeycomb 型。Wikimedia Commons「Gastric antral vascular ectasia (before and after).png」，原上傳者 Samir（en.wikipedia），CC BY-SA 3.0；已修改：裁掉畫面邊緣的機器文字、重新上下拼接，並由 PNG 轉 WebP。",
+          "maxw": 380
+        }
+      ]
+    },
+    {
+      "h": "2025 CAG：非潰瘍性非靜脈曲張 UGIB 的內視鏡處置",
+      "table": {
+        "head": [
+          "病因",
+          "2025 CAG 建議（皆為條件式、證據確定性極低）"
+        ],
+        "rows": [
+          [
+            "惡性腫瘤出血",
+            "內視鏡止血優於不處理；活動性出血時，局部止血劑（topical hemostatic agent，多為 TC-325）優於傳統止血法；止血後接續腫瘤治療"
+          ],
+          [
+            "Mallory-Weiss tear，活動性出血（滲血或噴血）",
+            "EBL 或 through-the-scope clip，優於單用 epinephrine；兩者孰優無法判定"
+          ],
+          [
+            "Mallory-Weiss tear，未出血（可見血管、附著血塊、平坦色素點、乾淨底）",
+            "不建議內視鏡止血"
+          ],
+          [
+            "Dieulafoy lesion",
+            "機械法（EBL 或 through-the-scope clip）、接觸式熱凝或硬化劑注射，可合併 epinephrine；不建議單用 epinephrine；cap-mounted clip 無建議"
+          ],
+          [
+            "GAVE",
+            "EBL 優於 APC；不建議以 RFA 取代 APC"
+          ]
+        ],
+        "note": "Barkun AN, et al. Gastroenterology 2025;169:863–891。全部 19 條建議只針對成人；其中 2 條（腫瘤的傳統止血法互比、Dieulafoy 的 cap-mounted clip）因證據不足未下建議。"
+      }
+    },
+    {
+      "h": "2026 ESGE：消化性潰瘍出血其他新建議",
+      "points": [
+        {
+          "text": "不建議例行用膠囊內視鏡或可吞服的血液感測膠囊評估疑似上消化道出血。"
+        },
+        {
+          "text": "內視鏡前促胃排空：首選靜脈 erythromycin；無法取得時，嚴重或持續出血的病人可改用靜脈 metoclopramide。"
+        },
+        {
+          "text": "FIIa（未出血可見血管）：熱凝、機械法（through-the-scope clip 或 OTSC）或硬化劑注射，可單用或合併 epinephrine；OTSC 也可作為替代的單一療法。"
+        },
+        {
+          "text": "所有內視鏡方法（含止血粉、OTSC）都失敗：考慮經導管血管栓塞，無法栓塞或栓塞失敗才手術。高風險者可考慮預防性栓塞，例如初診時血行動力不穩、十二指腸後壁潰瘍、潰瘍 > 2 cm，或內視鏡止血是否持久沒有把握。"
+        },
+        {
+          "text": "止血後 potassium-competitive acid blocker 是否可取代 PPI：未達共識。"
+        },
+        {
+          "text": "止血後：需持續抗凝者，依血栓風險盡早恢復抗凝劑；有缺鐵或貧血者出院前開始補鐵；止血確實者 24 小時內開始經口進食。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "NVUGIH：危急病人要先復甦，再於 24 小時內做內視鏡；不常規做 ≤ 12 小時的內視鏡（ESGE 2026：充分復甦後仍不穩定者例外）。疑似靜脈曲張出血則是 12 小時內。"
+    },
+    {
+      "text": "TXA 不例行給予。"
+    },
+    {
+      "text": "Epinephrine 注射不能單獨使用，要合併第二種止血方法。"
+    },
+    {
+      "text": "Doppler 對再出血的預測優於傳統出血特徵。"
+    },
+    {
+      "text": "OTSC 不只是大一點的止血夾，它抓全層組織，可以封閉穿孔。"
+    },
+    {
+      "text": "TC-325 初次止血好，但再出血率不低。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Endoscopic diagnosis and management of nonvariceal upper gastrointestinal hemorrhage (NVUGIH): ESGE Guideline – Update 2021",
+      "org": "Gralnek IM, et al. Endoscopy 53:300–332",
+      "year": 2021,
+      "url": "https://doi.org/10.1055/a-1369-5274"
+    },
+    {
+      "title": "Endoscopic diagnosis and management of peptic ulcer bleeding: ESGE Guideline – Update 2026",
+      "org": "Gralnek IM, et al. Endoscopy 58:899–924",
+      "year": 2026,
+      "url": "https://doi.org/10.1055/a-2863-8314"
+    },
+    {
+      "title": "Doppler endoscopic probe monitoring of blood flow improves risk stratification and outcomes of patients with severe nonvariceal upper GI hemorrhage",
+      "org": "Jensen DM, et al. Gastroenterology 152:1310–1318",
+      "year": 2017,
+      "url": "https://doi.org/10.1053/j.gastro.2017.01.042"
+    },
+    {
+      "title": "Baveno VII – Renewing consensus in portal hypertension",
+      "org": "de Franchis R, et al. J Hepatol 76:959–974",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.jhep.2021.12.022"
+    },
+    {
+      "title": "Canadian Association of Gastroenterology Clinical Practice Guideline for the Endoscopic Management of Nonvariceal Nonpeptic Ulcer Upper Gastrointestinal Bleeding",
+      "org": "Barkun AN, et al. Gastroenterology 169:863–891",
+      "year": 2025,
+      "url": "https://doi.org/10.1053/j.gastro.2025.04.041"
+    },
+    {
+      "title": "Guidelines for endoscopic management of nonvariceal upper gastrointestinal bleeding (second edition)",
+      "org": "Fujishiro M, et al. Dig Endosc 37:447–469",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/den.15019"
+    },
+    {
+      "title": "International Consensus Statements on the Use of Topical Endoscopic Hemostatic Powders in the Treatment of Acute Gastrointestinal Bleeding",
+      "org": "Hussein M, et al. J Clin Gastroenterol 60:777–787",
+      "year": 2026,
+      "url": "https://doi.org/10.1097/MCG.0000000000002410"
+    }
+  ],
+  "remarks": [
+    "ESGE 2026 更新（Gralnek, Endoscopy 2026;58:899–924）：除非充分復甦後仍不穩定，否則不建議 ≤ 6 或 ≤ 12 小時的內視鏡；重點是先復甦。",
+    "ESGE 2021 的輸血閾值與 TXA 建議未能逐字核對；JGES 2025 第二版只核對到摘要。",
+    "EndoClot 的作用機轉依製造商說明；TC-325 再出血率各研究差異大。"
+  ]
+}

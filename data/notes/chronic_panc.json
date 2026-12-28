@@ -1,0 +1,261 @@
+{
+  "frame": "痛性慢性胰臟炎的內視鏡治療，目標是解除主胰管阻塞、降低管內壓以緩解疼痛。\n• 先決定由誰做：無手術禁忌者先做外科評估；不宜手術或偏好低侵入者，預期能清除胰管時才走內視鏡。\n• 再依阻塞原因選工具：結石看大小、位置、是否顯影；狹窄用塑膠支架；合併膽管狹窄用 FCSEMS。",
+  "abbr": "CP chronic pancreatitis（慢性胰臟炎）｜MPD main pancreatic duct（主胰管）｜ESWL extracorporeal shock wave lithotripsy（體外震波碎石術）｜EHL electrohydraulic lithotripsy（水電擊碎石術）｜ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜FCSEMS fully covered self-expandable metal stent（全覆膜自膨式金屬支架）｜BBS benign biliary stricture（良性膽管狹窄）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（10項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "CP",
+            "chronic pancreatitis",
+            "慢性胰臟炎"
+          ],
+          [
+            "MPD",
+            "main pancreatic duct",
+            "主胰管"
+          ],
+          [
+            "ESWL",
+            "extracorporeal shock wave lithotripsy",
+            "體外震波碎石術"
+          ],
+          [
+            "EHL",
+            "electrohydraulic lithotripsy",
+            "水電擊碎石術"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "FCSEMS",
+            "fully covered self-expandable metal stent",
+            "全覆膜自膨式金屬支架"
+          ],
+          [
+            "BBS",
+            "benign biliary stricture",
+            "良性膽管狹窄"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：另一條管道：慢性胰臟炎與主胰管",
+      "points": [
+        {
+          "text": "膽管取石不等於胰管取石。這篇先判斷疼痛與阻塞、是否先外科評估，再選胰管結石／狹窄的內視鏡策略。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/gb_drain.html",
+          "text": "上一站：另一個引流目標：膽囊"
+        },
+        {
+          "href": "notes/ampullary.html",
+          "text": "下一站：乳頭本身的病灶：壺腹腫瘤"
+        }
+      ]
+    },
+    {
+      "h": "ASGE 2024：慢性胰臟炎治療流程圖",
+      "figs": [
+        {
+          "src": "img/chronic_panc_asge2024_algorithm.webp",
+          "cap": "依 ASGE 2024 Table 1／Recommendations 1–6 整理的中文教學流程圖（AI 輔助重繪、經原文核對；非 ASGE 原圖，非病例影像）。先評估外科或內視鏡，再將主胰管阻塞分為結石、狹窄或兩者並存；膽管狹窄、假性囊腫與疼痛處理另列。點圖可放大。",
+          "maxw": 900
+        }
+      ],
+      "points": [
+        {
+          "text": "閱讀順序：疼痛性慢性胰臟炎合併主胰管阻塞 → 多專科與外科評估 → 若選內視鏡，判斷結石、狹窄或兩者並存。結石上游若有狹窄，可能阻礙胰管鏡進入，需一起規劃治療。"
+        },
+        {
+          "text": "圖中的「若選 ESWL」只適用於實際接受體外震波碎石者；充分碎石後仍未自行排出才接 ERCP。>10 mm 是可考慮 ESWL 的情境，不是強制只能 ESWL。"
+        },
+        {
+          "text": "ASGE 2024 為本篇主要決策架構；ESGE 2018 的差異見查證註記。胰管狹窄初始用塑膠支架，不能與合併良性膽管狹窄偏好全覆膜金屬支架混用；主要建議為條件式、證據品質極低至中等，仍需依個案與院內專業決定。"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://doi.org/10.1016/j.gie.2024.05.016",
+          "text": "ASGE 2024 指引原文：Table 1（p586）及 Recommendations 1–6"
+        }
+      ]
+    },
+    {
+      "h": "先外科評估，還是先內視鏡",
+      "points": [
+        {
+          "text": "ASGE 2024：痛性 CP 合併 MPD 阻塞，無手術禁忌者在開始內視鏡治療前先做外科評估。"
+        },
+        {
+          "text": "有手術禁忌或病人偏好低侵入治療時，若預期能完整清除胰管，ASGE 2024 建議以內視鏡為初始治療。"
+        },
+        {
+          "text": "解除阻塞性結石的效益：降低胰管內壓、緩解腹痛、延後或避免手術。改善胰臟內、外分泌功能不列為其效益。"
+        },
+        {
+          "text": "無症狀的 CP 不是 ERCP 適應症；ERCP 適應症的完整整理見膽管結石。"
+        }
+      ]
+    },
+    {
+      "h": "胰管結石：依大小、位置、顯影決定（ASGE 2024）",
+      "table": {
+        "head": [
+          "結石",
+          "建議處置"
+        ],
+        "rows": [
+          [
+            "Radiopaque > 5 mm，位於胰頭／頸／體",
+            "ERCP ± pancreatoscopy，或單獨 ESWL（兩者皆可）"
+          ],
+          [
+            "ESWL 已充分碎石（碎片 < 2–3 mm），但沒有自行排出",
+            "ERCP ± pancreatoscopy 清除"
+          ],
+          [
+            "Radiopaque < 5 mm、任何 radiolucent 結石，或不能做 ESWL",
+            "ERCP ± pancreatoscopy"
+          ]
+        ],
+        "note": "ESGE 2018 版的寫法較偏 ESWL：radiopaque > 5 mm 的頭／體部結石建議 ESWL，ERCP 用於 radiolucent 或 < 5 mm 者。ASGE 2024 則把 pancreatoscopy 與 ESWL 並列，選擇看各院經驗與設備；> 10 mm 的 radiopaque 結石可優先考慮 ESWL。"
+      },
+      "points": [
+        {
+          "text": "大於 5 mm 的 MPD 結石，可用的碎石方式是 pancreatoscopy 導引下 laser lithotripsy／EHL 與 ESWL；膽管支架、經皮引流不處理胰管結石。"
+        }
+      ]
+    },
+    {
+      "h": "胰管狹窄與 pancreas divisum",
+      "points": [
+        {
+          "text": "主胰管狹窄造成上游胰管高壓，是 CP 疼痛的原因之一。"
+        },
+        {
+          "text": "ASGE 2024 初始治療：放單支塑膠支架，口徑選能安全放入的最大號，必要時逐次加粗。"
+        },
+        {
+          "text": "狹窄持續或頑固時，ESGE 2018 建議經多專科討論後考慮手術或多支並排塑膠支架；這類病人用多支塑膠支架可能較單支好（待查證）。"
+        },
+        {
+          "text": "ASGE 2024 不建議常規用 FCSEMS 治療頑固性胰管狹窄（延遲性不良事件、療效存疑）。胰管支架都需定期更換或移除，不能永久留置。"
+        },
+        {
+          "text": "Pancreas divisum 合併反覆胰臟炎時，內視鏡治療是 minor papilla sphincterotomy，通常加放胰管支架。"
+        }
+      ]
+    },
+    {
+      "h": "合併症：膽管狹窄",
+      "points": [
+        {
+          "text": "CP 造成有症狀的 BBS：ASGE 2024 建議 FCSEMS 優於多支塑膠支架；ESGE 2018 建議暫時放置多支並排塑膠支架或 FCSEMS。兩者都是「暫時」留置。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "良性膽管狹窄：MPS多支塑膠支架 vs FCSEMS覆膜金屬完整比較與隨機試驗"
+        }
+      ]
+    },
+    {
+      "h": "影像診斷",
+      "points": [
+        {
+          "text": "CT 上沿胰管分布的粗大鈣化，合併胰臟萎縮或胰管擴張，是慢性鈣化性胰臟炎的典型表現；臨床常伴上腹痛與脂肪痢（外分泌不足）。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "CT 見沿胰管走向的粗大鈣化及實質萎縮 → 慢性鈣化性胰臟炎。"
+        },
+        {
+          "text": "胰管攝影看管徑、狹窄與上游擴張；是否適合支架仍依阻塞位置與症狀評估。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "ASGE 2024 對 radiopaque > 5 mm 頭／頸／體部結石建議 ERCP ± pancreatoscopy 或 ESWL 擇一；ESGE 2018 的寫法則較偏向 ESWL。"
+    },
+    {
+      "text": "胰管金屬支架不能永久留置，ASGE 2024 也不建議常規用於頑固狹窄。"
+    },
+    {
+      "text": "解除胰管阻塞可緩解疼痛，不能改善胰臟內外分泌功能。"
+    },
+    {
+      "text": "Pancreas divisum 要處理的是副乳頭（minor papilla），不是主胰管擴張或主胰管支架。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "American Society for Gastrointestinal Endoscopy guideline on the role of endoscopy in the management of chronic pancreatitis: summary and recommendations",
+      "org": "Sheth SG, et al. Gastrointest Endosc 100:584–594",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.gie.2024.05.016"
+    },
+    {
+      "title": "Endoscopic treatment of chronic pancreatitis: ESGE Guideline – Updated August 2018",
+      "org": "Dumonceau JM, et al. Endoscopy 51:179–193",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0822-0832"
+    },
+    {
+      "title": "Endoscopic management of common bile duct stones: ESGE guideline",
+      "org": "Manes G, et al. Endoscopy 51:472–491",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0862-0346"
+    }
+  ],
+  "remarks": [
+    "胰管狹窄支架：ASGE 2024 建議初始用單支最大口徑塑膠支架；ESGE 2018 在單支治療 1 年後仍狹窄時才考慮多支。兩者是初始與頑固的差別。",
+    "內視鏡治療不能改善內外分泌功能：ASGE 2024 與 ESGE 2018 摘要未直接討論。",
+    "Pancreas divisum 的處置依教科書，未核對指引原文。"
+  ]
+}

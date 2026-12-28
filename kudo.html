@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Kudo Pit Pattern</title>
+<style>
+/* Same tokens as the main page; one reading column with figures at full column width. */
+:root{
+  --page:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+  --grid:#e1e0d9; --base:#c3c2b7; --ring:rgba(11,11,11,.10);
+  --accent:#2a78d6; --chip:#eef3fb; --chip-ink:#1c5cab; --warn-bg:#fff4dc; --warn-ink:#7a4d00;
+  --mucosa:#e9a7a0; --mucosa-line:#b8574c; --lesion:#2a78d6;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --page:#0d0d0d; --surface:#1a1a19; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --chip:#1d2a3c; --chip-ink:#9ec5f4; --warn-bg:#3a2c0c; --warn-ink:#fab219;
+  --mucosa:#6b3a35; --mucosa-line:#e08a7f; --lesion:#86b6ef; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --page:#0d0d0d; --surface:#1a1a19; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --chip:#1d2a3c; --chip-ink:#9ec5f4; --warn-bg:#3a2c0c; --warn-ink:#fab219;
+  --mucosa:#6b3a35; --mucosa-line:#e08a7f; --lesion:#86b6ef; color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.75 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  padding:env(safe-area-inset-top,0px) 16px env(safe-area-inset-bottom,0px)}
+main{max-width:760px;margin:0 auto;padding-block:20px 48px}
+a{color:var(--accent)}
+.back{font-size:14px}
+h1{font-size:26px;line-height:1.3;margin:12px 0 4px;text-wrap:balance}
+.lead{color:var(--ink2);margin:0 0 20px}
+h2{font-size:19px;margin:34px 0 8px;padding-top:14px;border-top:1px solid var(--grid);text-wrap:balance}
+h3{font-size:16px;margin:22px 0 6px}
+p,li{max-width:68ch}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+.cite{font-size:12px;color:var(--muted)}
+figure{margin:16px 0;background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:12px}
+figure img{display:block;max-width:100%;height:auto;border-radius:6px;background:#fff}
+figcaption{font-size:13px;color:var(--ink2);margin-top:8px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--grid);padding:7px 8px;text-align:left;vertical-align:top}
+th{color:var(--ink2);font-weight:600;font-size:13px}
+td.code{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:8px;padding:8px 12px;font-size:14px}
+.qid{display:inline-block;font-size:12px;padding:0 7px;border-radius:999px;background:var(--chip);color:var(--chip-ink);font-weight:600}
+.shapes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.shapes div{min-width:0;text-align:center}
+.shapes svg{width:100%;height:auto;display:block}
+.shapes b{display:block;font-size:14px}
+.shapes span{display:block;font-size:12px;color:var(--ink2);line-height:1.4}
+.grp{font-size:13px;color:var(--ink2);margin:14px 0 6px;font-weight:600}
+.grp:first-child{margin-top:0}
+.mucosa{fill:var(--mucosa);stroke:var(--mucosa-line);stroke-width:1.5}
+.les{fill:var(--lesion);fill-opacity:.85}
+@media (max-width:520px){.shapes{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}}
+</style>
+<style>
+.c1{border-left:4px solid var(--base)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tiles div{min-width:0;text-align:center}
+.tiles svg{width:100%;height:auto;display:block;border-radius:8px;background:var(--mucosa)}
+.tiles b{display:block;font-size:14px;margin-top:4px}
+.tiles span{display:block;font-size:12px;color:var(--ink2);line-height:1.4}
+.pit{fill:var(--page);stroke:var(--mucosa-line);stroke-width:1.2}
+.pitl{fill:none;stroke:var(--page);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.ves{fill:none;stroke:var(--mucosa-line);stroke-width:2;stroke-linecap:round}
+@media (max-width:520px){.tiles{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="index.html#themes">← 回筆記</a>
+<h1>Kudo Pit Pattern</h1>
+<details class="abbreviation-glossary" style="margin:1em 0"><summary style="cursor:pointer;font-weight:700">本頁縮寫原文與中文（7項）</summary><div style="overflow-x:auto"><table><thead><tr><th>縮寫</th><th>英文原文</th><th>中文／語境</th></tr></thead><tbody><tr><td>ESD</td><td>endoscopic submucosal dissection</td><td>內視鏡黏膜下剝離術</td></tr><tr><td>IEE</td><td>image-enhanced endoscopy</td><td>影像強化內視鏡</td></tr><tr><td>JNET</td><td>Japan NBI Expert Team classification</td><td>日本窄頻影像專家團隊分類</td></tr><tr><td>NBI</td><td>narrow-band imaging</td><td>窄頻影像</td></tr><tr><td>NICE</td><td>NBI International Colorectal Endoscopic classification</td><td>窄頻影像大腸內視鏡國際分類</td></tr><tr><td>SSL</td><td>sessile serrated lesion</td><td>無蒂鋸齒狀病變</td></tr><tr><td>UC</td><td>ulcerative colitis</td><td>潰瘍性結腸炎</td></tr></tbody></table></div></details>
+<p class="lead">工藤進英（Shin-ei Kudo）提出的大腸腺管開口（pit）分類。在放大內視鏡下配合染色觀察黏膜表面的 pit 形狀，用來預測病理與侵犯深度。</p>
+
+<h2>一句話記住</h2>
+<p><b>I、II 不是腫瘤；III、IV 是腺瘤；V 要小心癌</b>。V 再分 Vi（不規則，多可內視鏡切除）與 Vn（無結構，深層侵犯，開刀）。</p>
+
+<h2>七型示意</h2>
+<figure>
+<div class="tiles">
+<div><svg viewBox="0 0 100 100" role="img" aria-label="Type I 圓形 pit"><circle class="pit" cx="10" cy="10" r="5"/><circle class="pit" cx="30" cy="10" r="5"/><circle class="pit" cx="50" cy="10" r="5"/><circle class="pit" cx="70" cy="10" r="5"/><circle class="pit" cx="90" cy="10" r="5"/><circle class="pit" cx="20" cy="30" r="5"/><circle class="pit" cx="40" cy="30" r="5"/><circle class="pit" cx="60" cy="30" r="5"/><circle class="pit" cx="80" cy="30" r="5"/><circle class="pit" cx="10" cy="50" r="5"/><circle class="pit" cx="30" cy="50" r="5"/><circle class="pit" cx="50" cy="50" r="5"/><circle class="pit" cx="70" cy="50" r="5"/><circle class="pit" cx="90" cy="50" r="5"/><circle class="pit" cx="20" cy="70" r="5"/><circle class="pit" cx="40" cy="70" r="5"/><circle class="pit" cx="60" cy="70" r="5"/><circle class="pit" cx="80" cy="70" r="5"/><circle class="pit" cx="10" cy="90" r="5"/><circle class="pit" cx="30" cy="90" r="5"/><circle class="pit" cx="50" cy="90" r="5"/><circle class="pit" cx="70" cy="90" r="5"/><circle class="pit" cx="90" cy="90" r="5"/></svg><b>Type I</b><span>圓形，正常大小</span></div>
+<div><svg viewBox="0 0 100 100" role="img" aria-label="Type II 星芒狀 pit"><polygon class="pit" points="11.0,4.0 12.6,8.7 17.7,8.8 13.7,11.9 15.1,16.7 11.0,13.8 6.9,16.7 8.3,11.9 4.3,8.8 9.4,8.7"/><polygon class="pit" points="33.0,4.0 34.6,8.7 39.7,8.8 35.7,11.9 37.1,16.7 33.0,13.8 28.9,16.7 30.3,11.9 26.3,8.8 31.4,8.7"/><polygon class="pit" points="55.0,4.0 56.6,8.7 61.7,8.8 57.7,11.9 59.1,16.7 55.0,13.8 50.9,16.7 52.3,11.9 48.3,8.8 53.4,8.7"/><polygon class="pit" points="77.0,4.0 78.6,8.7 83.7,8.8 79.7,11.9 81.1,16.7 77.0,13.8 72.9,16.7 74.3,11.9 70.3,8.8 75.4,8.7"/><polygon class="pit" points="99.0,4.0 100.6,8.7 105.7,8.8 101.7,11.9 103.1,16.7 99.0,13.8 94.9,16.7 96.3,11.9 92.3,8.8 97.4,8.7"/><polygon class="pit" points="22.0,26.0 23.6,30.7 28.7,30.8 24.7,33.9 26.1,38.7 22.0,35.8 17.9,38.7 19.3,33.9 15.3,30.8 20.4,30.7"/><polygon class="pit" points="44.0,26.0 45.6,30.7 50.7,30.8 46.7,33.9 48.1,38.7 44.0,35.8 39.9,38.7 41.3,33.9 37.3,30.8 42.4,30.7"/><polygon class="pit" points="66.0,26.0 67.6,30.7 72.7,30.8 68.7,33.9 70.1,38.7 66.0,35.8 61.9,38.7 63.3,33.9 59.3,30.8 64.4,30.7"/><polygon class="pit" points="88.0,26.0 89.6,30.7 94.7,30.8 90.7,33.9 92.1,38.7 88.0,35.8 83.9,38.7 85.3,33.9 81.3,30.8 86.4,30.7"/><polygon class="pit" points="11.0,48.0 12.6,52.7 17.7,52.8 13.7,55.9 15.1,60.7 11.0,57.8 6.9,60.7 8.3,55.9 4.3,52.8 9.4,52.7"/><polygon class="pit" points="33.0,48.0 34.6,52.7 39.7,52.8 35.7,55.9 37.1,60.7 33.0,57.8 28.9,60.7 30.3,55.9 26.3,52.8 31.4,52.7"/><polygon class="pit" points="55.0,48.0 56.6,52.7 61.7,52.8 57.7,55.9 59.1,60.7 55.0,57.8 50.9,60.7 52.3,55.9 48.3,52.8 53.4,52.7"/><polygon class="pit" points="77.0,48.0 78.6,52.7 83.7,52.8 79.7,55.9 81.1,60.7 77.0,57.8 72.9,60.7 74.3,55.9 70.3,52.8 75.4,52.7"/><polygon class="pit" points="99.0,48.0 100.6,52.7 105.7,52.8 101.7,55.9 103.1,60.7 99.0,57.8 94.9,60.7 96.3,55.9 92.3,52.8 97.4,52.7"/><polygon class="pit" points="22.0,70.0 23.6,74.7 28.7,74.8 24.7,77.9 26.1,82.7 22.0,79.8 17.9,82.7 19.3,77.9 15.3,74.8 20.4,74.7"/><polygon class="pit" points="44.0,70.0 45.6,74.7 50.7,74.8 46.7,77.9 48.1,82.7 44.0,79.8 39.9,82.7 41.3,77.9 37.3,74.8 42.4,74.7"/><polygon class="pit" points="66.0,70.0 67.6,74.7 72.7,74.8 68.7,77.9 70.1,82.7 66.0,79.8 61.9,82.7 63.3,77.9 59.3,74.8 64.4,74.7"/><polygon class="pit" points="88.0,70.0 89.6,74.7 94.7,74.8 90.7,77.9 92.1,82.7 88.0,79.8 83.9,82.7 85.3,77.9 81.3,74.8 86.4,74.7"/><polygon class="pit" points="11.0,92.0 12.6,96.7 17.7,96.8 13.7,99.9 15.1,104.7 11.0,101.8 6.9,104.7 8.3,99.9 4.3,96.8 9.4,96.7"/><polygon class="pit" points="33.0,92.0 34.6,96.7 39.7,96.8 35.7,99.9 37.1,104.7 33.0,101.8 28.9,104.7 30.3,99.9 26.3,96.8 31.4,96.7"/><polygon class="pit" points="55.0,92.0 56.6,96.7 61.7,96.8 57.7,99.9 59.1,104.7 55.0,101.8 50.9,104.7 52.3,99.9 48.3,96.8 53.4,96.7"/><polygon class="pit" points="77.0,92.0 78.6,96.7 83.7,96.8 79.7,99.9 81.1,104.7 77.0,101.8 72.9,104.7 74.3,99.9 70.3,96.8 75.4,96.7"/><polygon class="pit" points="99.0,92.0 100.6,96.7 105.7,96.8 101.7,99.9 103.1,104.7 99.0,101.8 94.9,104.7 96.3,99.9 92.3,96.8 97.4,96.7"/></svg><b>Type II</b><span>星芒狀、乳突狀</span></div>
+<div><svg viewBox="0 0 100 100" role="img" aria-label="Type IIIS 小型管狀 pit"><circle class="pit" cx="5" cy="5" r="2.6"/><circle class="pit" cx="16" cy="5" r="2.6"/><circle class="pit" cx="27" cy="5" r="2.6"/><circle class="pit" cx="38" cy="5" r="2.6"/><circle class="pit" cx="49" cy="5" r="2.6"/><circle class="pit" cx="60" cy="5" r="2.6"/><circle class="pit" cx="71" cy="5" r="2.6"/><circle class="pit" cx="82" cy="5" r="2.6"/><circle class="pit" cx="93" cy="5" r="2.6"/><circle class="pit" cx="10" cy="16" r="2.6"/><circle class="pit" cx="21" cy="16" r="2.6"/><circle class="pit" cx="32" cy="16" r="2.6"/><circle class="pit" cx="43" cy="16" r="2.6"/><circle class="pit" cx="54" cy="16" r="2.6"/><circle class="pit" cx="65" cy="16" r="2.6"/><circle class="pit" cx="76" cy="16" r="2.6"/><circle class="pit" cx="87" cy="16" r="2.6"/><circle class="pit" cx="98" cy="16" r="2.6"/><circle class="pit" cx="5" cy="27" r="2.6"/><circle class="pit" cx="16" cy="27" r="2.6"/><circle class="pit" cx="27" cy="27" r="2.6"/><circle class="pit" cx="38" cy="27" r="2.6"/><circle class="pit" cx="49" cy="27" r="2.6"/><circle class="pit" cx="60" cy="27" r="2.6"/><circle class="pit" cx="71" cy="27" r="2.6"/><circle class="pit" cx="82" cy="27" r="2.6"/><circle class="pit" cx="93" cy="27" r="2.6"/><circle class="pit" cx="10" cy="38" r="2.6"/><circle class="pit" cx="21" cy="38" r="2.6"/><circle class="pit" cx="32" cy="38" r="2.6"/><circle class="pit" cx="43" cy="38" r="2.6"/><circle class="pit" cx="54" cy="38" r="2.6"/><circle class="pit" cx="65" cy="38" r="2.6"/><circle class="pit" cx="76" cy="38" r="2.6"/><circle class="pit" cx="87" cy="38" r="2.6"/><circle class="pit" cx="98" cy="38" r="2.6"/><circle class="pit" cx="5" cy="49" r="2.6"/><circle class="pit" cx="16" cy="49" r="2.6"/><circle class="pit" cx="27" cy="49" r="2.6"/><circle class="pit" cx="38" cy="49" r="2.6"/><circle class="pit" cx="49" cy="49" r="2.6"/><circle class="pit" cx="60" cy="49" r="2.6"/><circle class="pit" cx="71" cy="49" r="2.6"/><circle class="pit" cx="82" cy="49" r="2.6"/><circle class="pit" cx="93" cy="49" r="2.6"/><circle class="pit" cx="10" cy="60" r="2.6"/><circle class="pit" cx="21" cy="60" r="2.6"/><circle class="pit" cx="32" cy="60" r="2.6"/><circle class="pit" cx="43" cy="60" r="2.6"/><circle class="pit" cx="54" cy="60" r="2.6"/><circle class="pit" cx="65" cy="60" r="2.6"/><circle class="pit" cx="76" cy="60" r="2.6"/><circle class="pit" cx="87" cy="60" r="2.6"/><circle class="pit" cx="98" cy="60" r="2.6"/><circle class="pit" cx="5" cy="71" r="2.6"/><circle class="pit" cx="16" cy="71" r="2.6"/><circle class="pit" cx="27" cy="71" r="2.6"/><circle class="pit" cx="38" cy="71" r="2.6"/><circle class="pit" cx="49" cy="71" r="2.6"/><circle class="pit" cx="60" cy="71" r="2.6"/><circle class="pit" cx="71" cy="71" r="2.6"/><circle class="pit" cx="82" cy="71" r="2.6"/><circle class="pit" cx="93" cy="71" r="2.6"/><circle class="pit" cx="10" cy="82" r="2.6"/><circle class="pit" cx="21" cy="82" r="2.6"/><circle class="pit" cx="32" cy="82" r="2.6"/><circle class="pit" cx="43" cy="82" r="2.6"/><circle class="pit" cx="54" cy="82" r="2.6"/><circle class="pit" cx="65" cy="82" r="2.6"/><circle class="pit" cx="76" cy="82" r="2.6"/><circle class="pit" cx="87" cy="82" r="2.6"/><circle class="pit" cx="98" cy="82" r="2.6"/><circle class="pit" cx="5" cy="93" r="2.6"/><circle class="pit" cx="16" cy="93" r="2.6"/><circle class="pit" cx="27" cy="93" r="2.6"/><circle class="pit" cx="38" cy="93" r="2.6"/><circle class="pit" cx="49" cy="93" r="2.6"/><circle class="pit" cx="60" cy="93" r="2.6"/><circle class="pit" cx="71" cy="93" r="2.6"/><circle class="pit" cx="82" cy="93" r="2.6"/><circle class="pit" cx="93" cy="93" r="2.6"/></svg><b>Type IIIS</b><span>小型管狀或圓形，比正常小</span></div>
+<div><svg viewBox="0 0 100 100" role="img" aria-label="Type IIIL 大型管狀 pit"><line class="pitl" x1="-6" y1="8" x2="16" y2="6.9"/><line class="pitl" x1="24" y1="8" x2="46" y2="5.9"/><line class="pitl" x1="54" y1="8" x2="76" y2="8.9"/><line class="pitl" x1="84" y1="8" x2="106" y2="5.4"/><line class="pitl" x1="8" y1="20" x2="30" y2="20.2"/><line class="pitl" x1="38" y1="20" x2="60" y2="19.2"/><line class="pitl" x1="68" y1="20" x2="90" y2="17.3"/><line class="pitl" x1="98" y1="20" x2="120" y2="20.0"/><line class="pitl" x1="-6" y1="32" x2="16" y2="29.2"/><line class="pitl" x1="24" y1="32" x2="46" y2="31.6"/><line class="pitl" x1="54" y1="32" x2="76" y2="29.4"/><line class="pitl" x1="84" y1="32" x2="106" y2="29.5"/><line class="pitl" x1="8" y1="44" x2="30" y2="43.5"/><line class="pitl" x1="38" y1="44" x2="60" y2="46.0"/><line class="pitl" x1="68" y1="44" x2="90" y2="41.7"/><line class="pitl" x1="98" y1="44" x2="120" y2="42.3"/><line class="pitl" x1="-6" y1="56" x2="16" y2="56.8"/><line class="pitl" x1="24" y1="56" x2="46" y2="58.7"/><line class="pitl" x1="54" y1="56" x2="76" y2="56.5"/><line class="pitl" x1="84" y1="56" x2="106" y2="55.4"/><line class="pitl" x1="8" y1="68" x2="30" y2="70.9"/><line class="pitl" x1="38" y1="68" x2="60" y2="65.3"/><line class="pitl" x1="68" y1="68" x2="90" y2="70.2"/><line class="pitl" x1="98" y1="68" x2="120" y2="66.7"/><line class="pitl" x1="-6" y1="80" x2="16" y2="77.9"/><line class="pitl" x1="24" y1="80" x2="46" y2="77.7"/><line class="pitl" x1="54" y1="80" x2="76" y2="78.9"/><line class="pitl" x1="84" y1="80" x2="106" y2="81.9"/><line class="pitl" x1="8" y1="92" x2="30" y2="90.1"/><line class="pitl" x1="38" y1="92" x2="60" y2="92.5"/><line class="pitl" x1="68" y1="92" x2="90" y2="92.8"/><line class="pitl" x1="98" y1="92" x2="120" y2="91.2"/></svg><b>Type IIIL</b><span>大型管狀、長條</span></div>
+<div><svg viewBox="0 0 100 100" role="img" aria-label="Type IV 樹枝狀或腦迴狀 pit"><path class="pitl" d="M-8 12 q8 -10 16 0 t16 0 M8 12 q4 10 -2 18 M24 12 q6 8 0 16"/><path class="pitl" d="M32 12 q8 -10 16 0 t16 0 M48 12 q4 10 -2 18 M64 12 q6 8 0 16"/><path class="pitl" d="M72 12 q8 -10 16 0 t16 0 M88 12 q4 10 -2 18 M104 12 q6 8 0 16"/><path class="pitl" d="M10 40 q8 -10 16 0 t16 0 M26 40 q4 10 -2 18 M42 40 q6 8 0 16"/><path class="pitl" d="M50 40 q8 -10 16 0 t16 0 M66 40 q4 10 -2 18 M82 40 q6 8 0 16"/><path class="pitl" d="M90 40 q8 -10 16 0 t16 0 M106 40 q4 10 -2 18 M122 40 q6 8 0 16"/><path class="pitl" d="M-8 68 q8 -10 16 0 t16 0 M8 68 q4 10 -2 18 M24 68 q6 8 0 16"/><path class="pitl" d="M32 68 q8 -10 16 0 t16 0 M48 68 q4 10 -2 18 M64 68 q6 8 0 16"/><path class="pitl" d="M72 68 q8 -10 16 0 t16 0 M88 68 q4 10 -2 18 M104 68 q6 8 0 16"/><path class="pitl" d="M10 96 q8 -10 16 0 t16 0 M26 96 q4 10 -2 18 M42 96 q6 8 0 16"/><path class="pitl" d="M50 96 q8 -10 16 0 t16 0 M66 96 q4 10 -2 18 M82 96 q6 8 0 16"/><path class="pitl" d="M90 96 q8 -10 16 0 t16 0 M106 96 q4 10 -2 18 M122 96 q6 8 0 16"/></svg><b>Type IV</b><span>樹枝狀、腦迴狀</span></div>
+<div><svg viewBox="0 0 100 100" role="img" aria-label="Type Vi 不規則 pit"><circle class="pit" cx="52.2" cy="9.5" r="2.4"/><circle class="pit" cx="63.9" cy="41.6" r="4.1"/><line class="pitl" x1="43.9" y1="30.4" x2="49.5" y2="23.2" style="stroke-width:3.7"/><line class="pitl" x1="50.2" y1="81.0" x2="44.3" y2="94.5" style="stroke-width:2.4"/><circle class="pit" cx="40.8" cy="70.6" r="3.7"/><line class="pitl" x1="7.5" y1="62.8" x2="9.5" y2="73.3" style="stroke-width:2.9"/><line class="pitl" x1="65.2" y1="56.3" x2="64.0" y2="65.8" style="stroke-width:4.8"/><circle class="pit" cx="45.7" cy="62.4" r="4.7"/><line class="pitl" x1="60.9" y1="91.4" x2="54.9" y2="88.2" style="stroke-width:4.0"/><circle class="pit" cx="6.0" cy="44.6" r="2.0"/><circle class="pit" cx="9.2" cy="71.6" r="2.6"/><circle class="pit" cx="38.4" cy="80.7" r="3.5"/><line class="pitl" x1="52.4" y1="81.7" x2="62.5" y2="75.5" style="stroke-width:3.2"/><line class="pitl" x1="35.6" y1="81.8" x2="25.8" y2="72.7" style="stroke-width:2.7"/><line class="pitl" x1="24.5" y1="46.7" x2="17.9" y2="32.8" style="stroke-width:3.3"/><line class="pitl" x1="36.5" y1="53.8" x2="41.8" y2="54.3" style="stroke-width:3.9"/><line class="pitl" x1="63.5" y1="8.8" x2="71.3" y2="19.2" style="stroke-width:4.4"/><circle class="pit" cx="38.5" cy="39.1" r="4.4"/><circle class="pit" cx="9.5" cy="9.9" r="2.2"/><circle class="pit" cx="33.9" cy="8.6" r="2.2"/><circle class="pit" cx="12.9" cy="36.0" r="5.4"/><circle class="pit" cx="58.0" cy="17.1" r="3.1"/><line class="pitl" x1="36.0" y1="14.8" x2="49.9" y2="13.9" style="stroke-width:3.5"/><circle class="pit" cx="11.6" cy="13.0" r="2.7"/><circle class="pit" cx="76.9" cy="18.2" r="5.8"/><line class="pitl" x1="50.5" y1="16.9" x2="37.2" y2="17.7" style="stroke-width:4.9"/></svg><b>Type Vi</b><span>大小、排列不規則</span></div>
+<div><svg viewBox="0 0 100 100" role="img" aria-label="Type Vn 無結構 pit"><line class="pitl" x1="74.7" y1="62.2" x2="71.9" y2="60.6" style="stroke-width:2;stroke-opacity:.6"/><line class="pitl" x1="22.5" y1="67.9" x2="22.9" y2="71.2" style="stroke-width:2;stroke-opacity:.6"/><line class="pitl" x1="34.7" y1="26.7" x2="38.5" y2="32.5" style="stroke-width:2;stroke-opacity:.6"/><line class="pitl" x1="73.9" y1="70.5" x2="77.8" y2="73.3" style="stroke-width:2;stroke-opacity:.6"/><line class="pitl" x1="27.0" y1="48.8" x2="25.3" y2="43.2" style="stroke-width:2;stroke-opacity:.6"/></svg><b>Type Vn</b><span>pit 消失、無結構</span></div>
+<div><svg viewBox="0 0 100 100" role="img" aria-label="Type II-O 開口擴大 pit"><circle class="pit" cx="12" cy="12" r="8"/><circle class="pit" cx="36" cy="12" r="8"/><circle class="pit" cx="60" cy="12" r="8"/><circle class="pit" cx="84" cy="12" r="8"/><circle class="pit" cx="24" cy="36" r="8"/><circle class="pit" cx="48" cy="36" r="8"/><circle class="pit" cx="72" cy="36" r="8"/><circle class="pit" cx="96" cy="36" r="8"/><circle class="pit" cx="12" cy="60" r="8"/><circle class="pit" cx="36" cy="60" r="8"/><circle class="pit" cx="60" cy="60" r="8"/><circle class="pit" cx="84" cy="60" r="8"/><circle class="pit" cx="24" cy="84" r="8"/><circle class="pit" cx="48" cy="84" r="8"/><circle class="pit" cx="72" cy="84" r="8"/><circle class="pit" cx="96" cy="84" r="8"/></svg><b>Type II-O</b><span>開口擴大的圓形（SSL）</span></div>
+</div>
+<figcaption>示意圖，非真實影像。粉底為黏膜，淺色為 pit 開口。II-O 是後來為 sessile serrated lesion 增補的亞型，不在原始七型內。</figcaption>
+</figure>
+
+<h2>真實影像：七型對照</h2>
+<figure>
+<img src="img/kudo_maeda2017_fig1.jpg" alt="Kudo pit pattern 七型的放大內視鏡真實影像拼圖：I、II 為非腫瘤；IIIL、IIIS、IV 為腺瘤；VI、VN 為癌" loading="lazy">
+<figcaption>放大染色內視鏡下的七型真實影像。第一列 I、II 為非腫瘤；第二列 IIIL、IIIS、IV 為腺瘤；第三列 VI、VN 為癌。對照上面的示意圖：IIIL 是拉長的管狀 pit，IIIS 是比正常更小的圓形 pit，IV 是樹枝狀／腦迴狀。原圖未包含 II-O。點圖可放大。<br>
+出處：Maeda Y, et al. <i>Oncol Lett</i> 2017;14(3):2735, Figure 1（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5588448/" target="_blank" rel="noopener">PMC5588448</a>）。CC BY-NC-ND 授權，原圖未經修改，非商業教學用途。</figcaption>
+</figure>
+
+<h2>分型與對應處置</h2>
+<div class="tw"><table>
+<thead><tr><th>分型</th><th>形狀</th><th>大致病理</th><th>處置方向</th></tr></thead>
+<tbody>
+<tr><td class="code">I</td><td>規則圓形</td><td>正常黏膜</td><td>不需處理</td></tr>
+<tr><td class="code">II</td><td>星芒狀、乳突狀</td><td>增生性息肉</td><td>觀察（右側大病灶需排除 SSL）</td></tr>
+<tr><td class="code">II-O</td><td>開口擴大的圓形</td><td>SSL</td><td>切除</td></tr>
+<tr><td class="code">IIIS</td><td>小型管狀、圓形</td><td>腺瘤，常見於凹陷型（IIc）病灶，可含癌</td><td>內視鏡切除，注意凹陷</td></tr>
+<tr><td class="code">IIIL</td><td>大型管狀</td><td>管狀腺瘤</td><td>內視鏡切除</td></tr>
+<tr><td class="code">IV</td><td>樹枝狀、腦迴狀</td><td>絨毛狀或管狀絨毛腺瘤</td><td>內視鏡切除</td></tr>
+<tr><td class="code">Vi</td><td>大小、形狀、排列不規則</td><td>黏膜內癌至淺層黏膜下侵犯</td><td>多數可內視鏡 en bloc 切除；高度不規則者要考慮較深侵犯</td></tr>
+<tr><td class="code">Vn</td><td>pit 消失、無結構</td><td>深層黏膜下侵犯癌</td><td>外科手術</td></tr>
+</tbody></table></div>
+
+<h2>染劑怎麼選</h2>
+<ul>
+  <li><b>Indigo carmine</b>：對比染色，積在凹處勾出 pit 輪廓。足以判斷 I 到 IV。</li>
+  <li><b>Crystal violet</b>：吸收性染色，直接染上皮細胞。要細看 V 型（區分 Vi、Vn）時使用。</li>
+</ul>
+
+<h2>和 NBI 分類的關係</h2>
+<p>Kudo 看的是表面 pit 結構，需要染色與放大；NICE、JNET 看的是 NBI 下的血管與表面圖案。三者大致對應：Kudo I–II ≈ NICE 1／JNET 1；IIIL–IV ≈ NICE 2／JNET 2A；Vi ≈ JNET 2B；Vn ≈ NICE 3／JNET 3。JNET 2B 是灰色地帶，常建議再加做放大染色（看 Kudo）來判斷深度。詳見 <a href="nice.html">NICE 與 JNET 分類</a>。</p>
+
+
+<h2>容易搞混的地方</h2>
+<ul>
+  <li><b>Vn 表示深層侵犯</b>，應開刀，不適合內視鏡治療。</li>
+  <li>UC 合併 dysplasia：放大內視鏡見 Vn pit pattern，不適合 ESD。</li>
+  <li>Vi 不等於要開刀：多數仍可內視鏡 en bloc 切除，高度不規則才要考慮較深侵犯。</li>
+  <li>放大白光的診斷效力不等於 IEE；規則的 pit pattern 也不應懷疑 T1b 以上。</li>
+  <li>JNET 3 依原始流程不需常規再加放大染色；染劑可用 indigo carmine 或 crystal violet。</li>
+</ul>
+<p class="note">口訣：看到 Vn 就是開刀；Vi 多半還能用內視鏡切，但要 en bloc。</p>
+
+<h2>參考資料</h2>
+<ol class="cite">
+  <li>Kudo S, et al. Diagnosis of colorectal tumorous lesions by magnifying endoscopy. <i>Gastrointest Endosc</i> 1996;44(1):8–14. <a href="https://doi.org/10.1016/S0016-5107(96)70222-5" target="_blank" rel="noopener">doi:10.1016/S0016-5107(96)70222-5</a></li>
+  <li>Kimura T, et al. A novel pit pattern identifies the precursor of colorectal cancer derived from sessile serrated adenoma. <i>Am J Gastroenterol</i> 2012;107(3):460–9. <a href="https://doi.org/10.1038/ajg.2011.457" target="_blank" rel="noopener">doi:10.1038/ajg.2011.457</a></li>
+  <li>Maeda Y, et al. The concept of “semi-clean colon” using the pit pattern classification system… <i>Oncol Lett</i> 2017;14(3):2735. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5588448/" target="_blank" rel="noopener">PMC5588448</a>（七型真實影像來源，CC BY-NC-ND）</li>
+</ol>
+<p><a class="back" href="index.html#themes">← 回筆記</a></p>
+</main>
+<script src="lightbox.js"></script>
+</body>
+</html>

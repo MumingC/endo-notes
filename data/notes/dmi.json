@@ -1,0 +1,182 @@
+{
+  "frame": "Deep mural injury（DMI，深層腸壁損傷）是切除後的腸壁傷害；Sydney classification 評估 muscularis propria（MP，固有肌層）是否完整及有無穿孔。\n• 原為大腸 endoscopic mucosal resection（EMR，內視鏡黏膜切除術）後的分類，不是癌的侵犯深度分期。\n• 記憶：0 正常、I 肌層露出但完整、II 看不清是否受傷、III 肌層受傷、IV／V 已穿孔。\n• ESGE 2024：II 建議夾閉、III 強烈建議夾閉、IV／V 立即關閉；V 還要處理污染與外科需求。",
+  "abbr": "DMI deep mural injury（深層腸壁損傷）｜MP muscularis propria（固有肌層）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜TTS through-the-scope clip（經內視鏡工作通道夾）｜OTSC over-the-scope clip（套帽式夾）｜CT computed tomography（電腦斷層）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（8項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "DMI",
+            "deep mural injury",
+            "深層腸壁損傷"
+          ],
+          [
+            "MP",
+            "muscularis propria",
+            "固有肌層"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "TTS",
+            "through-the-scope clip",
+            "經內視鏡工作通道夾"
+          ],
+          [
+            "OTSC",
+            "over-the-scope clip",
+            "套帽式夾"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "SEL",
+            "subepithelial lesion",
+            "上皮下病灶"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "Sydney 分型：切完要看什麼？",
+      "table": {
+        "head": [
+          "分型",
+          "切除面／標本所見",
+          "處置重點（ESGE 2024）"
+        ],
+        "rows": [
+          [
+            "0",
+            "正常黏膜下層；注射染劑後呈均勻藍色纖維網",
+            "無 DMI 所需的夾閉"
+          ],
+          [
+            "I",
+            "MP 露出，仍完整，無機械性損傷",
+            "不需因 Type I 常規夾閉"
+          ],
+          [
+            "II",
+            "局部黏膜下層平面消失，常有纖維化，無法排除 MP 損傷",
+            "建議夾閉，降低延遲穿孔風險"
+          ],
+          [
+            "III",
+            "MP 已受傷；傷口或切下標本可見 target sign（靶徵）",
+            "強烈建議關閉受傷區，預防延遲穿孔"
+          ],
+          [
+            "IV",
+            "肌層全厚度缺損、有洞，未見污染",
+            "立即內視鏡關閉並評估穿孔後處置"
+          ],
+          [
+            "V",
+            "全厚度缺損、有洞，合併污染",
+            "立即處理缺損與污染，及早外科評估；不能只夾完即結束"
+          ]
+        ]
+      },
+      "figs": [
+        {
+          "src": "img/dmi_kerrison2025_fig7.webp",
+          "cap": "Sydney DMI 六型原始病例圖：A=0，B=I，C=II，D=II 夾閉後，E=III，F=III 夾閉後，G=IV，H=V。0 是藍色完整黏膜下層；I 是完整肌層露出；II 平面不清；III 肌層已受傷；IV／V 有孔洞，V 合併污染。Kerrison & Burgess 2025，Figure 7，CC BY 4.0；僅轉 WebP，未裁切。"
+        }
+      ]
+    },
+    {
+      "h": "Target sign（靶徵）：III 與 IV 的差別",
+      "points": [
+        {
+          "text": "檢查切除面，也看標本底面。灰白色被切到的 MP 與周圍染藍黏膜下層形成同心圓對比，可呈現 specimen target sign（標本靶徵）；傷口也可見 defect target sign（缺損靶徵）。"
+        },
+        {
+          "text": "Type III 是肌層損傷，尚不等於已有明顯全層孔洞；Type IV／V 才是全層穿孔。III 若不處理仍可能延遲穿孔，不能因「沒看到洞」而只觀察。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/dmi_kerrison2025_fig6.webp",
+          "cap": "Type III 實例與處置：A 原病灶，B EMR，C／D 肌層部分切除造成 defect target sign，E／F 局部夾閉後。對照藍色黏膜下層與白色肌纖維；此圖強調肌層損傷及關閉，不是有孔洞才需要處理。Kerrison & Burgess 2025，Figure 6，CC BY 4.0；僅轉 WebP，未裁切。"
+        }
+      ]
+    },
+    {
+      "h": "處置順序與關閉後評估",
+      "points": [
+        {
+          "text": "切除後沖洗、看清整個傷口與可疑肌層區，依 Sydney 分型判斷，必要時同時檢查標本。ESGE 2024 建議發現立即或延遲穿孔風險時夾閉。"
+        },
+        {
+          "text": "關閉方式依缺損大小、位置、組織狀況及操作者能力選擇：TTS clip、OTSC 或縫合。治療 DMI 的關閉與為減少右側大腸延遲出血所做的預防性關閉，是不同目的。"
+        },
+        {
+          "text": "疑似或確認穿孔時，需同步評估病人狀態、污染及關閉是否成功；採 CO₂ 充氣並減少氣體外漏。術後可疑症狀應迅速以 CT 評估；住院、禁食、抗生素與外科合作依臨床情況安排。關閉失敗、持續滲漏、腹膜炎或病況惡化時，須外科評估，不能只依分型決定出院。"
+        }
+      ]
+    },
+    {
+      "h": "早期研究與現行建議：Type II 不要只記「可觀察」",
+      "points": [
+        {
+          "text": "Burgess 2017 原始研究：III–V 儘可能夾閉，I／II 由操作者判斷。ESGE 2024 進一步明確建議 Type II 夾閉，以降低延遲穿孔。因此「III–V 要關閉」正確，但不代表 II 都不需處理。"
+        },
+        {
+          "text": "這是大腸 EMR 傷口分類；SEL 或其他器官切除借用時，應註明外推限制。不可與胃炎切片的 Sydney protocol、癌症侵犯深度分期混淆。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "III＝MP injury／target sign；IV＝穿孔未見污染；V＝穿孔合併污染。不是 III–V 都代表同樣嚴重程度。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deep mural injury and perforation after colonic EMR: a new classification and analysis of risk factors",
+      "org": "Burgess NG, et al. Gut 66:1779–1789",
+      "year": 2017,
+      "url": "https://doi.org/10.1136/gutjnl-2015-309848"
+    },
+    {
+      "title": "Colorectal polypectomy and EMR: ESGE Guideline – Update 2024（§7.4.1、Figures 8–9）",
+      "org": "ESGE",
+      "year": 2024,
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2024_a-2304-3219.pdf"
+    },
+    {
+      "title": "Diagnosis and management of iatrogenic endoscopic perforations – Update 2020",
+      "org": "ESGE",
+      "year": 2020,
+      "url": "https://doi.org/10.1055/a-1222-3191"
+    },
+    {
+      "title": "Updates in the endoscopic management of colorectal polyps（Figures 6–7：DMI 實圖）",
+      "org": "Kerrison C, Burgess NG. Indian J Gastroenterol",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s12664-025-01838-9"
+    }
+  ]
+}

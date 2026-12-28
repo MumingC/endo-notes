@@ -1,0 +1,384 @@
+{
+  "frame": "Barrett's esophagus 依「有沒有分化不良、有沒有可見病灶」分層處理。\n• 無分化不良（NDBE）：定期監測，間隔依長度決定。\n• 有分化不良：先由專家病理確認；可見病灶先內視鏡切除，平坦黏膜再燒灼（EET）。\n• 已是腺癌：依切除後病理判斷是否治癒，決定追蹤或追加治療。",
+  "abbr": "BE Barrett's esophagus（巴瑞特食道）｜NDBE nondysplastic Barrett's esophagus（無異生的巴瑞特食道）｜LGD low-grade dysplasia（低度異生）｜HGD high-grade dysplasia（高度異生）｜IMC intramucosal carcinoma（黏膜內癌）｜EAC esophageal adenocarcinoma（食道腺癌）｜EET endoscopic eradication therapy（內視鏡根除治療）｜ER endoscopic resection（內視鏡切除術）｜RFA radiofrequency ablation（射頻消融）｜EGJ esophagogastric junction（食道胃交界）｜LVI lymphovascular invasion（淋巴管／血管侵犯）｜PPI proton pump inhibitor（質子幫浦抑制劑）｜AGA American Gastroenterological Association（美國胃腸病學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（25項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "BE",
+            "Barrett's esophagus",
+            "巴瑞特食道"
+          ],
+          [
+            "NDBE",
+            "nondysplastic Barrett's esophagus",
+            "無異生的巴瑞特食道"
+          ],
+          [
+            "LGD",
+            "low-grade dysplasia",
+            "低度異生"
+          ],
+          [
+            "HGD",
+            "high-grade dysplasia",
+            "高度異生"
+          ],
+          [
+            "IMC",
+            "intramucosal carcinoma",
+            "黏膜內癌"
+          ],
+          [
+            "EAC",
+            "esophageal adenocarcinoma",
+            "食道腺癌"
+          ],
+          [
+            "EET",
+            "endoscopic eradication therapy",
+            "內視鏡根除治療"
+          ],
+          [
+            "ER",
+            "endoscopic resection",
+            "內視鏡切除術"
+          ],
+          [
+            "RFA",
+            "radiofrequency ablation",
+            "射頻消融"
+          ],
+          [
+            "EGJ",
+            "esophagogastric junction",
+            "食道胃交界"
+          ],
+          [
+            "LVI",
+            "lymphovascular invasion",
+            "淋巴管／血管侵犯"
+          ],
+          [
+            "PPI",
+            "proton pump inhibitor",
+            "質子幫浦抑制劑"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "GERD",
+            "gastroesophageal reflux disease",
+            "胃食道逆流疾病"
+          ],
+          [
+            "NBI",
+            "narrow-band imaging",
+            "窄頻影像"
+          ],
+          [
+            "R0",
+            "R0 resection / microscopically margin-negative resection",
+            "此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫"
+          ],
+          [
+            "GI",
+            "gastrointestinal",
+            "胃腸道"
+          ],
+          [
+            "SCJ",
+            "squamocolumnar junction",
+            "鱗狀柱狀上皮交界"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸病學會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "危險因子與診斷",
+      "points": [
+        {
+          "text": "危險因子（ACG 2022）：男性、> 50 歲、白人、抽菸、肥胖、BE 或 EAC 家族史，加上慢性 GERD。Hiatal hernia 也常被列為危險因子，但不在 ACG 2022 的清單內。"
+        },
+        {
+          "text": "H. pylori 不是 BE 的危險因子。"
+        },
+        {
+          "text": "診斷 BE 要在食道管狀段切片證實腸上皮化生，柱狀上皮長度 ≥ 1 cm；以 Prague C（全周段）／M（最大長度）描述。"
+        },
+        {
+          "text": "切片證實的 BE 在 Lyon 2.0 是 GERD 的確診證據；內視鏡外觀像 BE 但沒切片證實者不算。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "Barrett 背景上若有可見的白光結節或 NBI 不規則區，先切除取得標本分期。"
+        },
+        {
+          "text": "隆起、凹陷、潰瘍或顏色改變都要 targeted biopsy；腺癌的確診須病理。"
+        },
+        {
+          "text": "先以胃皺襞近端定出胃食道交界，再看柱狀上皮往上延伸多少並記錄 Prague C／M；確診仍需切片證實腸上皮化生。"
+        }
+      ]
+    },
+    {
+      "h": "監測怎麼做",
+      "points": [
+        {
+          "text": "監測時用白光加 chromoendoscopy（含 virtual chromoendoscopy），再加 Seattle protocol 切片，優於只用白光加 Seattle（ASGE 2019、ACG 2022）。"
+        },
+        {
+          "text": "Seattle protocol：先切所有可見病灶，再從 EGJ 往上到 SCJ，每 ≤ 2 cm 做四象限切片；確認 LGD 者監測時改為每 1 cm（ACG 2022）。"
+        },
+        {
+          "text": "舌狀（tongue）BE 每公分至少切 1 片（ACG 2022）；Prague C 與 M 的差段就是舌狀段。"
+        },
+        {
+          "text": "Lugol 碘染色用於鱗狀上皮病灶；BE 用 acetic acid 或 virtual chromoendoscopy。"
+        },
+        {
+          "text": "BE 合併 HGD／IMC 或結節時，不建議常規用 EUS 區分黏膜或黏膜下侵犯（ASGE 2019）；EUS 準確度有限，以 ER 取得病理來分期。"
+        }
+      ]
+    },
+    {
+      "h": "監測間隔與建議：ACG 2022／ESGE 2023／AGA 2025 對照",
+      "table": {
+        "head": [
+          "狀況",
+          "ACG 2022",
+          "ESGE 2023",
+          "AGA 2025（建議編號，強度／確定性）"
+        ],
+        "rows": [
+          [
+            "柱狀上皮 < 1 cm／不規則 Z-line",
+            "不診斷 BE（定義須 ≥ 1 cm）",
+            "不切片、不監測",
+            "即使有腸化生、無腫瘤性變化也不監測（建議 2，條件式／極低）"
+          ],
+          [
+            "NDBE：要不要監測",
+            "依長度定期監測",
+            "依長度定期監測",
+            "建議內視鏡監測，相對於不監測（建議 1，條件式／低）"
+          ],
+          [
+            "NDBE，< 3 cm",
+            "每 5 年",
+            "1–3 cm：每 5 年",
+            "進展風險較低者（如 < 3 cm）可延長到每 5 年"
+          ],
+          [
+            "NDBE，≥ 3 cm",
+            "每 3 年",
+            "3–10 cm：每 3 年；≥ 10 cm 轉專家中心",
+            "多數專家建議每 3 年做一次高品質內視鏡"
+          ],
+          [
+            "Indefinite for dysplasia",
+            "—",
+            "—",
+            "6 個月內在高劑量抑酸下由專家重做內視鏡；經專家病理確認後每年追蹤直到等級改變，不做 EET"
+          ],
+          [
+            "確認 LGD",
+            "建議 EET；選擇不治療者 6 個月一次共兩次，之後每年",
+            "建議 EET（燒灼）",
+            "選擇監測者：持續高劑量抑酸，第一年每 6 個月、之後每年；轉介有 EET 經驗的高量能中心"
+          ],
+          [
+            "監測時的影像",
+            "見上節「監測怎麼做」",
+            "—",
+            "高解析白光＋chromoendoscopy（虛擬或染色皆可）優於只用白光（建議 3，強建議／中）"
+          ],
+          [
+            "輔助檢測",
+            "—",
+            "—",
+            "Wide-area transepithelial sampling、p53 免疫染色、TissueCypher：皆不做建議（建議 4–6，知識缺口）"
+          ],
+          [
+            "化學預防",
+            "—",
+            "—",
+            "每天 PPI 優於不用（建議 7，條件式／低）；預防進展到 HGD／EAC，PPI 優於抗逆流手術（建議 8，條件式／低）"
+          ]
+        ],
+        "note": "三份指引的 NDBE 間隔一致：< 3 cm 每 5 年、≥ 3 cm 每 3 年。ASGE 2019 對 NDBE 也是「要監測」、間隔 3–5 年。持續服用 PPI 不能取代監測。知識缺口＝證據不足，不支持也不反對。"
+      },
+      "points": [
+        {
+          "text": "何時停止監測：AGA 2025 依年齡與共病決定。"
+        },
+        {
+          "text": "結構化切片流程：先切所有可見病灶，再做四象限隨機切片；無分化不良病史每 2 cm、曾有分化不良每 1 cm。Chromoendoscopy 導引的切片是加項，不能取代結構化切片。"
+        },
+        {
+          "text": "分化不良或早期癌須由專家病理醫師確認。Indefinite 或 LGD 在 6 個月內於高劑量抑酸下重做內視鏡，主要是排除已經存在的 HGD／EAC。BE 腫瘤性病灶（含 LGD、indefinite for dysplasia）應轉介有 EET 經驗的高量能中心。"
+        },
+        {
+          "text": "化學預防是監測之外的加項，不能取代監測；AGA 2025 建議 7 同時提醒戒菸，過重或肥胖者減重。"
+        }
+      ]
+    },
+    {
+      "h": "分化不良與內視鏡治療",
+      "points": [
+        {
+          "text": "任何程度的分化不良都要由第二位 GI 專家病理醫師確認；LGD 的判讀一致性特別低（ACG 2022）。"
+        },
+        {
+          "text": "確認的 LGD：ACG 2022 建議 EET，監測為可接受的替代；ESGE 2023 對兩次內視鏡均確認者建議燒灼。LGD 每年進展為癌約 0.7%，NDBE 約 0.05–0.2%。"
+        },
+        {
+          "text": "HGD 或 IMC：EET 優於食道切除（ACG 2022）。"
+        },
+        {
+          "text": "有可見病灶（結節、隆起）時，先做 ER（EMR 或 ESD），兼具治療與病理分期；之後再以 RFA 等燒灼剩餘的 Barrett 黏膜。"
+        },
+        {
+          "text": "內視鏡切除只適用於淋巴結轉移風險極低的病灶；已有淋巴結轉移者不適合。"
+        },
+        {
+          "text": "BE 背景上出現明顯隆起、表面不規則的腫塊，要懷疑已是腺癌，以切片或 ER 取得病理。"
+        }
+      ]
+    },
+    {
+      "h": "腺癌切除後怎麼辦",
+      "links": [
+        {
+          "href": "notes/eso_early.html",
+          "text": "已移到早期食道癌筆記：「Barrett 腺癌切除後怎麼辦（ESGE 2023）」"
+        }
+      ],
+      "points": [
+        {
+          "text": "切除後依病理分三路：pT1a 分化好且無 LVI 為治癒；pT1b ≤ 500 µm 且無 LVI、非低分化為低風險，可內視鏡治療並密切追蹤；> 500 µm、LVI 陽性或低分化為高風險，需多專科討論追加治療。詳細對照表見早期食道癌筆記。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "NDBE 仍建議監測（3–5 年）；持續吃 PPI 不能取代監測。"
+    },
+    {
+      "text": "確認的 LGD 優先考慮 EET；不是一律只追蹤，也不需要食道切除；年轉癌率也不是可忽略的 < 0.1%。"
+    },
+    {
+      "text": "BE 有可見病灶時先做內視鏡切除，不是直接 RFA。"
+    },
+    {
+      "text": "H. pylori 不在 BE 危險因子之列。"
+    },
+    {
+      "text": "EUS 不常規用於 HGD／IMC 或結節的深度分期。"
+    },
+    {
+      "text": "pT1a 腺癌 R0、無 LVI 屬治癒切除，不需食道切除、化放療或輔助化療。"
+    },
+    {
+      "text": "已有淋巴結轉移的癌不能用內視鏡切除。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Diagnosis and Management of Barrett's Esophagus: An Updated ACG Guideline",
+      "org": "Shaheen NJ, et al. Am J Gastroenterol 117:559–587",
+      "year": 2022,
+      "url": "https://doi.org/10.14309/ajg.0000000000001680"
+    },
+    {
+      "title": "ASGE guideline on screening and surveillance of Barrett's esophagus",
+      "org": "Qumseya B, et al. Gastrointest Endosc 90:335–359",
+      "year": 2019,
+      "url": "https://doi.org/10.1016/j.gie.2019.05.012"
+    },
+    {
+      "title": "Diagnosis and management of Barrett esophagus: ESGE Guideline",
+      "org": "Weusten BLAM, et al. Endoscopy 55:1124–1146",
+      "year": 2023,
+      "url": "https://doi.org/10.1055/a-2176-2440"
+    },
+    {
+      "title": "Endoscopic submucosal dissection for superficial gastrointestinal lesions: ESGE Guideline – Update 2022",
+      "org": "Pimentel-Nunes P, et al. Endoscopy 54:591–622",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1811-7025"
+    },
+    {
+      "title": "Updates to the modern diagnosis of GERD: Lyon consensus 2.0",
+      "org": "Gyawali CP, et al. Gut 73:361–371",
+      "year": 2024,
+      "url": "https://doi.org/10.1136/gutjnl-2023-330616"
+    },
+    {
+      "title": "AGA Clinical Practice Guideline on Surveillance of Barrett's Esophagus",
+      "org": "Wani S, et al. Gastroenterology 169:1184–1231",
+      "year": 2025,
+      "url": "https://doi.org/10.1053/j.gastro.2025.09.012"
+    }
+  ],
+  "remarks": [
+    "Prague C4M5 的切片數約 13 處：全周段 0、2、4 cm 三層各 4 片，舌狀段再取 1 片；起始層面的取法會改變片數，指引沒有逐字給出此例。",
+    "「H. pylori 與 BE 呈負相關」「黏膜變化或許仍可逆」都待查證。"
+  ]
+}

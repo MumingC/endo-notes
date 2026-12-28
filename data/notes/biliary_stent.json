@@ -1,0 +1,547 @@
+{
+  "frame": "Self-expandable metal stent（SEMS，自膨式金屬支架）是釋放後可自行展開、支撐狹窄的金屬網狀支架。\n選膽道支架先問兩件事：狹窄是良性還是惡性、診斷與治療計畫確定了沒有。\n• 良性或診斷未明：放可取出的支架（多支塑膠支架或 FCSEMS），不放 uSEMS。\n• 惡性阻塞（遠端、肝門）另有專頁：遠端需要引流時放 SEMS；肝門依引流策略選塑膠或 uSEMS。",
+  "abbr": "ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜SEMS self-expandable metal stent（自膨式金屬支架）｜FCSEMS fully covered self-expandable metal stent（全覆膜自膨式金屬支架）｜uSEMS uncovered self-expandable metal stent（未覆膜自膨式金屬支架）｜EST endoscopic sphincterotomy（內視鏡括約肌切開術）｜PTBD percutaneous transhepatic biliary drainage（經皮穿肝膽道引流）｜EUS-HGS endoscopic ultrasound-guided hepaticogastrostomy（內視鏡超音波導引肝管胃吻合術）｜PTGBD percutaneous transhepatic gallbladder drainage（經皮穿肝膽囊引流）｜LDLT living donor liver transplantation（活體肝移植）｜CBD common bile duct（總膽管）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜PTCD percutaneous transhepatic cholangial drainage（經皮穿肝膽管引流）｜RCT randomized controlled trial（隨機對照試驗）｜MPS multiple plastic stents（多支塑膠支架）｜cSEMS covered self-expandable metal stent（覆膜自膨式金屬支架；全文須確認覆膜型式與產品）｜EUS-CDS endoscopic ultrasound-guided choledochoduodenostomy（內視鏡超音波導引膽總管十二指腸吻合術）｜PCSEMS partially covered self-expandable metal stent（部分覆膜自膨式金屬支架）｜EUS endoscopic ultrasound（內視鏡超音波）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（21項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "FCSEMS",
+            "fully covered self-expandable metal stent",
+            "全覆膜自膨式金屬支架"
+          ],
+          [
+            "uSEMS",
+            "uncovered self-expandable metal stent",
+            "未覆膜自膨式金屬支架"
+          ],
+          [
+            "EST",
+            "endoscopic sphincterotomy",
+            "內視鏡括約肌切開術"
+          ],
+          [
+            "PTBD",
+            "percutaneous transhepatic biliary drainage",
+            "經皮穿肝膽道引流"
+          ],
+          [
+            "EUS-HGS",
+            "endoscopic ultrasound-guided hepaticogastrostomy",
+            "內視鏡超音波導引肝管胃吻合術"
+          ],
+          [
+            "PTGBD",
+            "percutaneous transhepatic gallbladder drainage",
+            "經皮穿肝膽囊引流"
+          ],
+          [
+            "LDLT",
+            "living donor liver transplantation",
+            "活體肝移植"
+          ],
+          [
+            "CBD",
+            "common bile duct",
+            "總膽管"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "PTCD",
+            "percutaneous transhepatic cholangial drainage",
+            "經皮穿肝膽管引流"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "MPS",
+            "multiple plastic stents",
+            "多支塑膠支架"
+          ],
+          [
+            "cSEMS",
+            "covered self-expandable metal stent",
+            "覆膜自膨式金屬支架；全文須確認覆膜型式與產品"
+          ],
+          [
+            "EUS-CDS",
+            "endoscopic ultrasound-guided choledochoduodenostomy",
+            "內視鏡超音波導引膽總管十二指腸吻合術"
+          ],
+          [
+            "PCSEMS",
+            "partially covered self-expandable metal stent",
+            "部分覆膜自膨式金屬支架"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasound",
+            "內視鏡超音波"
+          ],
+          [
+            "PEP",
+            "post-ERCP pancreatitis",
+            "ERCP後胰臟炎"
+          ],
+          [
+            "WEO",
+            "World Endoscopy Organization",
+            "世界內視鏡組織"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：狹窄治療：支架種類與良性狹窄",
+      "points": [
+        {
+          "text": "這篇負責支架種類、覆膜、取出／更換、良性狹窄與病因未明時的選擇；不明狹窄的診斷取樣讀膽道狹窄診斷，遠端惡性阻塞與肝門阻塞各有一篇。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/stricture_dx.html",
+          "text": "上一站：治療分支B：狹窄定位與取樣"
+        },
+        {
+          "href": "notes/lt_stricture.html",
+          "text": "下一站：良性特殊病因：肝移植後狹窄"
+        }
+      ]
+    },
+    {
+      "h": "先看支架原文：SEMS、FCSEMS、uSEMS",
+      "table": {
+        "head": [
+          "名稱",
+          "英文全名",
+          "意思"
+        ],
+        "rows": [
+          [
+            "SEMS",
+            "Self-expandable metal stent",
+            "自膨式金屬支架；這個名稱本身不代表有無覆膜。"
+          ],
+          [
+            "FCSEMS",
+            "Fully covered self-expandable metal stent",
+            "全覆膜自膨式金屬支架。"
+          ],
+          [
+            "PCSEMS",
+            "Partially covered self-expandable metal stent",
+            "部分覆膜自膨式金屬支架。"
+          ],
+          [
+            "uSEMS／UCSEMS／USEMS",
+            "Uncovered self-expandable metal stent",
+            "未覆膜自膨式金屬支架，文獻縮寫寫法可不同。"
+          ],
+          [
+            "PS",
+            "Plastic stent",
+            "塑膠支架，不是SEMS。"
+          ]
+        ],
+        "note": "Self-expandable描述展開機制；covered／uncovered描述有無覆膜。支架可否取出、如何選擇及風險仍依下方病因與位置表。"
+      }
+    },
+    {
+      "h": "良性狹窄｜為什麼用多支塑膠或 FCSEMS：逐項比較",
+      "table": {
+        "head": [
+          "選項",
+          "撐得夠大",
+          "撐得夠久（6–12 個月）",
+          "最後能取出",
+          "主要風險",
+          "結論"
+        ],
+        "rows": [
+          [
+            "單支塑膠支架",
+            "否：10 Fr 約 3.3 mm，撐不開纖維疤痕",
+            "否：約 3 個月阻塞",
+            "可",
+            "阻塞、膽管炎",
+            "拔除後易復發，效果不足；不屬於 MPS"
+          ],
+          [
+            "Multiple plastic stents（MPS，多支塑膠支架）",
+            "可：多支並排，約每 3 個月更換時逐次增加支數；可依膽管口徑、吻合口及分支配置",
+            "可：定期更換，總療程約 12 個月",
+            "可",
+            "支架阻塞、移位、膽管炎，尤其忘記更換時",
+            "標準選項之一；ERCP 次數較多"
+          ],
+          [
+            "Fully covered self-expandable metal stent（FCSEMS，全覆膜自膨式金屬支架）",
+            "可：一支即 8–10 mm；但口徑大不表示任何位置都適合",
+            "可：留置 6–12 個月，仍是暫時性，要排移除",
+            "可：覆膜讓組織長不進去，可拉出",
+            "移位、膽管炎、膽囊炎、胰臟炎；可能蓋住分叉、分支或膽囊管開口",
+            "標準選項之一；合適病例 ERCP 次數較少，緩解率不劣於 MPS（不是遠優於）"
+          ],
+          [
+            "Uncovered SEMS（uSEMS，未覆膜自膨式金屬支架）",
+            "可",
+            "可",
+            "否：組織由網眼長入而嵌住",
+            "增生組織造成新阻塞，且無法移除",
+            "良性狹窄不用"
+          ],
+          [
+            "塑膠支架長期不換",
+            "—",
+            "否：會阻塞",
+            "—",
+            "阻塞、膽管炎",
+            "錯誤做法"
+          ]
+        ],
+        "note": "良性狹窄是纖維化疤痕：治療目標是撐到接近正常管徑、持續 6–12 個月讓疤痕重新塑形，再把支架取出。嵌入但取不出（uSEMS）在惡性阻塞可接受，在預期長期存活的良性病就是缺點。不能一概說良性狹窄用金屬支架比多支塑膠支架好：緩解率、再狹窄、ERCP 次數及不良事件要分開看，數字見下一節。"
+      },
+      "links": [
+        {
+          "href": "https://pubmed.ncbi.nlm.nih.gov/27002446/",
+          "text": "JAMA 2016隨機試驗：多病因良性膽管狹窄，覆膜金屬不劣於MPS"
+        },
+        {
+          "href": "https://pubmed.ncbi.nlm.nih.gov/33741314/",
+          "text": "Gastroenterology 2021隨機試驗：慢性胰臟炎相關膽管狹窄"
+        }
+      ],
+      "points": [
+        {
+          "text": "多支塑膠與覆膜金屬的比較，不等於「單支塑膠對任何金屬」。本節比較的是膽管狹窄，不能外推為主胰管狹窄的FCSEMS建議。"
+        },
+        {
+          "text": "MPS 是多支並排、按計畫更換／增加，不是單支塑膠支架；文獻的 cSEMS 是 covered SEMS 的寫法，須看實際產品是否全覆膜。"
+        }
+      ]
+    },
+    {
+      "h": "良性狹窄｜研究終點：緩解率與 ERCP 次數分開看",
+      "table": {
+        "head": [
+          "研究／適用族群",
+          "MPS",
+          "覆膜金屬"
+        ],
+        "rows": [
+          [
+            "Coté 2016：多病因良性膽管狹窄，最多12個月內治療的狹窄緩解",
+            "85.4%（41/48）",
+            "92.6%（50/54）；試驗結論為不劣性成立，不是證明遠優於。"
+          ],
+          [
+            "Coté 2016：達緩解所需平均ERCP次數",
+            "3.24次",
+            "2.14次。"
+          ],
+          [
+            "Ramchandani 2021：慢性胰臟炎相關膽管狹窄，24個月緩解狀態",
+            "77.1%（54/70）",
+            "75.8%（47/62）；FCSEMS達不劣性。"
+          ],
+          [
+            "Ramchandani 2021：平均ERCP次數",
+            "3.9次",
+            "2.6次。"
+          ]
+        ],
+        "note": "2016試驗排除膽管<6 mm及金屬支架會覆蓋膽囊管開口的完整膽囊病人；2021試驗限慢性胰臟炎相關病因。兩試驗族群、終點與追蹤時間不同，不能交叉比較百分比；不劣性檢定的P值也不是優效性證據。"
+      }
+    },
+    {
+      "h": "良性狹窄｜為什麼不同指引有時偏好金屬？先看病因與年份",
+      "table": {
+        "head": [
+          "指引情境",
+          "如何解讀"
+        ],
+        "rows": [
+          [
+            "ESGE 2018：一般良性膽道狹窄",
+            "暫時多支塑膠支架或FCSEMS均為選項；不支持未限定病因的「金屬遠優於」。"
+          ],
+          [
+            "肝移植後狹窄（ASGE 2023、ESGE 2026）",
+            "吻合處：MPS 或 FCSEMS（ESGE 2026 FCSEMS 限距肝門 > 2 cm；ASGE 2023 對肝外狹窄偏好覆膜金屬）。非吻合處（缺血性）：只用暫時 MPS、必要時氣球擴張，沒有金屬支架選項。細節、數據與指引原文查核見肝移植後膽道狹窄頁。"
+          ],
+          [
+            "ASGE 2024：慢性胰臟炎造成有症狀的良性膽管狹窄",
+            "建議偏好覆膜金屬，相較MPS可降低處置負擔；病因未明或有膽囊管阻塞風險時仍可能考慮MPS。這不是胰管狹窄用金屬的建議。"
+          ],
+          [
+            "ESGE 2026：膽囊切除後良性狹窄",
+            "優先暫時多支塑膠支架（可處理近肝門狹窄，長期追蹤效果穩定）；狹窄距肝門匯合處 > 2 cm，或病人無法配合反覆 ERCP 時，才考慮 FCSEMS（條件式建議、極低證據）。"
+          ],
+          [
+            "ESGE 2026：慢性胰臟炎膽管狹窄",
+            "建議 FCSEMS 暫時留置 6–12 個月（條件式、低證據）：與多支塑膠支架緩解率、不良事件相當，但 ERCP 次數較少；放置時避免蓋住膽囊管開口。"
+          ],
+          [
+            "ESGE 2026：原發性硬化性膽管炎（primary sclerosing cholangitis）高度狹窄",
+            "高度狹窄只做氣球擴張；擴張後放支架沒有額外好處，反而增加不良事件（主要是膽管炎）（條件式、低證據）。少數需放支架時用塑膠支架並在 1–2 週內取出。"
+          ]
+        ],
+        "note": "偏好某策略不等於所有病例的治癒率遠較高。此處列明各版指引的適用族群，不將不同年份與病因混成一條規則。ESGE 2026 已依全文（Lemmers 2026）核對建議強度；一般原則：多支塑膠支架每 3–4 個月更換、總療程 12 個月，FCSEMS 用 8–10 mm、留置 6–12 個月。"
+      },
+      "links": [
+        {
+          "href": "https://pubmed.ncbi.nlm.nih.gov/39115496/",
+          "text": "ASGE 2024：慢性胰臟炎指引"
+        },
+        {
+          "href": "https://pubmed.ncbi.nlm.nih.gov/42692059/",
+          "text": "ESGE 2026：膽道狹窄處理指引"
+        },
+        {
+          "href": "notes/lt_stricture.html",
+          "text": "肝移植後膽道狹窄：吻合處 vs 非吻合處、指引查核"
+        }
+      ],
+      "refs": [
+        {
+          "text": "ESGE 2026 主要建議總覽。上半（a）良性狹窄：膽囊切除後／肝移植吻合處距肝門 < 2 cm 用 MPS、> 2 cm 用 MPS 或 FCSEMS；慢性胰臟炎用 FCSEMS；PSC 只做氣球擴張、不放支架；病因未確認時避免無覆膜金屬支架（USEMS）。下半（b）惡性狹窄：遠端術前／新輔助／姑息皆以內視鏡放 10 mm SEMS；ERCP 失敗時依有無十二指腸狹窄選 EUS-HGS 或 EUS-CDS，再不行才 PTBD；肝門 Bismuth III–IV 引流 > 50–70% 有功能肝臟，策略未定或非專家中心用 MPS、病理確診且無法切除時專家中心可用 USEMS。注意：肝移植非吻合處狹窄不在此圖內，見下方表格。",
+          "link": {
+            "text": "看原圖：ESGE 2026，Fig. 1",
+            "href": "https://doi.org/10.1055/a-2921-6492"
+          }
+        }
+      ]
+    },
+    {
+      "h": "良性狹窄｜治療原則、膽漏與 ERCP 失敗",
+      "points": [
+        {
+          "text": "ESGE 2018（2017 年 10 月更新版）：良性膽道狹窄暫時放多支塑膠支架或 FCSEMS；慢性胰臟炎、膽囊切除後的狹窄同此原則。"
+        },
+        {
+          "text": "單支塑膠支架效果不足；塑膠支架約每 3 個月更換，以免阻塞與膽管炎，不可長期留置不換。"
+        },
+        {
+          "text": "ESGE 2018：膽管未完全切斷的膽漏（如膽囊管殘端漏），放塑膠支架（常合併 EST），讓膽汁流向十二指腸。"
+        },
+        {
+          "text": "ESGE 2026：良性狹窄 ERCP 失敗時，優先會合術（EUS 或經皮 rendezvous）保留原解剖，而不是經壁引流（條件式、低證據）。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/lt_stricture.html",
+          "text": "肝移植後膽道狹窄：吻合處／非吻合處、LDLT、inside stent"
+        }
+      ]
+    },
+    {
+      "h": "病因未明｜先放可取出的支架，同時取組織",
+      "points": [
+        {
+          "text": "病因未確定前不放 uSEMS（ESGE 2018）；先放可取出的支架（塑膠或 FCSEMS），同時取組織。"
+        },
+        {
+          "text": "ESGE 2026：病因未確定的肝外阻塞避免 uSEMS（條件式、低證據；手術病人中 5–10% 最後是良性，uSEMS 也會干擾後續影像與取樣）。"
+        },
+        {
+          "text": "病因確定後再依良性或惡性選支架：良性見本頁，遠端惡性見遠端惡性膽道阻塞，肝門見肝門阻塞；不明狹窄的取樣方法見膽道狹窄診斷。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/stricture_dx.html",
+          "text": "膽道狹窄診斷：定位與取樣"
+        },
+        {
+          "href": "notes/distal_mbo.html",
+          "text": "遠端惡性膽道阻塞"
+        }
+      ]
+    },
+    {
+      "h": "支架共通｜SEMS 的種類怎麼選",
+      "table": {
+        "head": [
+          "需求",
+          "選擇",
+          "理由"
+        ],
+        "rows": [
+          [
+            "膽囊炎風險高（支架跨過膽囊管）",
+            "uSEMS、partially covered 或多孔支架",
+            "網眼不完全擋住膽囊管開口（待查證）"
+          ],
+          [
+            "擔心位移",
+            "uSEMS、antimigration 設計，或 FCSEMS 內加 pigtail 塑膠支架錨定",
+            "uSEMS 網眼嵌入管壁，不易移位"
+          ],
+          [
+            "需要精準定位",
+            "Laser-cut 支架",
+            "展開時幾乎不縮短"
+          ]
+        ],
+        "note": "Covered 擋住 ingrowth 但較易位移；uncovered 不易位移但會 ingrowth、無法取出。"
+      }
+    },
+    {
+      "h": "支架共通｜SEMS 併發症與預防",
+      "points": [
+        {
+          "text": "胰臟癌膽道 SEMS 的併發症：膽囊炎、tumor ingrowth（長進網眼）、tumor overgrowth（長過支架兩端）、支架滑脫；疾病進展（如肝內轉移）也會造成再阻塞。"
+        },
+        {
+          "text": "Katanuma 團隊（Ishii 2023，回溯研究）：放 covered SEMS 前先做內視鏡膽囊支架，膽囊炎 4.2% vs 21.4%。"
+        },
+        {
+          "text": "Sang Hyub Lee 團隊 RCT（Paik 2021）：FCSEMS 內加一支 double-pigtail 塑膠支架錨定，6 個月位移 15% vs 40%，通暢期也較長。"
+        }
+      ]
+    },
+    {
+      "h": "支架共通｜放支架前要不要先切開乳頭（EST）",
+      "links": [
+        {
+          "href": "notes/pep.html",
+          "text": "PEP 預防：日本 2023 指引的 EST 建議"
+        }
+      ],
+      "points": [
+        {
+          "text": "ESGE 2020（弱建議）：為了放單支塑膠支架或 uncovered／partially covered SEMS，不建議常規先做 EST。WEO 2025（條件式、高證據）：惡性阻塞放膽道支架前，不建議常規先做括約肌切開，因為額外增加出血。"
+        },
+        {
+          "text": "日本 PEP 指引 2023 的方向不同：放金屬支架時加做 EST 可能降低 PEP（弱建議、低證據），10 Fr 塑膠支架也建議、7 Fr 不一定需要。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "膽囊切除術後的膽管攝影，重點是有無顯影劑外漏與主膽管連續性。"
+        },
+        {
+          "text": "狹窄合併上游擴張而診斷未明時，影像與取樣結果共同決定後續支架。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "SEMS 引起膽囊炎時做膽囊引流，不必先移除支架（一般處置原則）。"
+    },
+    {
+      "text": "放單支塑膠支架或 uncovered／partially covered SEMS 前，不建議常規 EST（ESGE 2020，weak）。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Endoscopic biliary stenting: indications, choice of stents, and results: ESGE Clinical Guideline – Updated October 2017",
+      "org": "Dumonceau JM, et al. Endoscopy 50:910–930",
+      "year": 2018,
+      "url": "https://doi.org/10.1055/a-0659-9864"
+    },
+    {
+      "title": "ERCP-related adverse events: ESGE Guideline",
+      "org": "Dumonceau JM, et al. Endoscopy 52:127–149",
+      "year": 2020,
+      "url": "https://doi.org/10.1055/a-1075-4080"
+    },
+    {
+      "title": "Prophylactic endoscopic gallbladder stent placement for cholecystitis after covered metal stent placement for distal biliary obstruction",
+      "org": "Ishii T, ..., Katanuma A. Gastrointest Endosc 98:36–42",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.gie.2023.01.009"
+    },
+    {
+      "title": "Efficacy of an internal anchoring plastic stent to prevent migration of a fully covered metal stent in malignant distal biliary strictures: a randomized controlled study",
+      "org": "Paik WH, ..., Lee SH. Endoscopy 53:578–585",
+      "year": 2021,
+      "url": "https://doi.org/10.1055/a-1256-0571"
+    },
+    {
+      "title": "Advances in endoscopic management of biliary complications after living donor liver transplantation: comprehensive review of the literature",
+      "org": "Shin M, Joh JW. World J Gastroenterol 22:6173–6191",
+      "year": 2016,
+      "url": "https://doi.org/10.3748/wjg.v22.i27.6173"
+    },
+    {
+      "title": "Effect of Covered Metallic Stents Compared With Plastic Stents on Benign Biliary Stricture Resolution: A Randomized Clinical Trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27002446/",
+      "year": 2016,
+      "org": "Coté et al. JAMA; DOI 10.1001/jama.2016.2619"
+    },
+    {
+      "title": "Fully Covered Self-Expanding Metal Stent vs Multiple Plastic Stents to Treat Benign Biliary Strictures Secondary to Chronic Pancreatitis: A Multicenter Randomized Trial",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33741314/",
+      "year": 2021,
+      "org": "Ramchandani et al. Gastroenterology"
+    },
+    {
+      "title": "ASGE guideline on management of post-liver transplant biliary strictures: summary and recommendations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36797162/",
+      "year": 2023,
+      "org": "Kohli et al. Gastrointest Endosc"
+    },
+    {
+      "title": "ASGE guideline on the role of endoscopy in the management of chronic pancreatitis: summary and recommendations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39115496/",
+      "year": 2024,
+      "org": "ASGE Standards of Practice Committee"
+    },
+    {
+      "title": "Biliary stricture management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline",
+      "org": "Lemmers A, et al. Endoscopy 58:1310–1344",
+      "year": 2026,
+      "url": "https://doi.org/10.1055/a-2921-6492"
+    }
+  ],
+  "remarks": [
+    "Covered 與 uncovered SEMS 的膽囊炎風險，文獻結果不一；「SEMS 膽囊炎不需先移除支架」無指引逐字支持。",
+    "ESGE 2026 對肝外惡性阻塞的術前引流強建議 10 mm SEMS；病因未確定時避免 uSEMS（FCSEMS 可用）；肝門阻塞引流策略未定時先放塑膠支架。",
+    "Laser-cut 支架定位精準屬支架結構特性，待查證。"
+  ]
+}

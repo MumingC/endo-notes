@@ -1,0 +1,298 @@
+{
+  "frame": "消化道感染與特殊發炎多半靠「部位＋型態＋病史線索」判斷，再以切片或檢驗確認。\n• 先看部位：食道、十二指腸、小腸、迴盲部、遠端大腸各有好發疾病。\n• 再看型態：潰瘍的方向與深度、偽膜、蟲體。\n• 最後抓病史線索：用藥、免疫狀態、紫斑、嗜伊紅血球。",
+  "abbr": "ITB intestinal tuberculosis（腸結核）｜AFB acid-fast bacilli（抗酸桿菌）｜HSP Henoch–Schönlein purpura（過敏性紫斑症，現稱IgA血管炎；本篇不是熱圈套切除）｜CMV cytomegalovirus（巨細胞病毒）｜HSV herpes simplex virus（單純疱疹病毒）｜HIV human immunodeficiency virus（人類免疫缺乏病毒）｜HHV-8 human herpesvirus 8（人類疱疹病毒第8型）｜NSAID nonsteroidal anti-inflammatory drug（非類固醇抗發炎藥）｜EoE eosinophilic esophagitis（嗜酸性食道炎）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（15項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ITB",
+            "intestinal tuberculosis",
+            "腸結核"
+          ],
+          [
+            "AFB",
+            "acid-fast bacilli",
+            "抗酸桿菌"
+          ],
+          [
+            "HSP",
+            "Henoch–Schönlein purpura",
+            "過敏性紫斑症，現稱IgA血管炎；本篇不是熱圈套切除"
+          ],
+          [
+            "CMV",
+            "cytomegalovirus",
+            "巨細胞病毒"
+          ],
+          [
+            "HSV",
+            "herpes simplex virus",
+            "單純疱疹病毒"
+          ],
+          [
+            "HIV",
+            "human immunodeficiency virus",
+            "人類免疫缺乏病毒"
+          ],
+          [
+            "HHV-8",
+            "human herpesvirus 8",
+            "人類疱疹病毒第8型"
+          ],
+          [
+            "NSAID",
+            "nonsteroidal anti-inflammatory drug",
+            "非類固醇抗發炎藥"
+          ],
+          [
+            "EoE",
+            "eosinophilic esophagitis",
+            "嗜酸性食道炎"
+          ],
+          [
+            "CD",
+            "Crohn's disease",
+            "克隆氏症"
+          ],
+          [
+            "IgA",
+            "immunoglobulin A",
+            "免疫球蛋白A"
+          ],
+          [
+            "PCR",
+            "polymerase chain reaction",
+            "聚合酶連鎖反應"
+          ],
+          [
+            "TB",
+            "tuberculosis",
+            "結核病"
+          ],
+          [
+            "AIDS",
+            "acquired immunodeficiency syndrome",
+            "後天免疫缺乏症候群"
+          ],
+          [
+            "CD34",
+            "cluster of differentiation 34",
+            "分化群34免疫標記"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "迴盲部潰瘍的鑑別",
+      "table": {
+        "head": [
+          "疾病",
+          "內視鏡特徵",
+          "確診線索"
+        ],
+        "rows": [
+          [
+            "ITB",
+            "橫向／環狀潰瘍、迴盲瓣張開（patulous）與變形、疤痕",
+            "TB 培養、PCR、乾酪性肉芽腫"
+          ],
+          [
+            "Intestinal Behçet",
+            "少數圓形深潰瘍（punched-out），邊界清楚",
+            "口腔潰瘍等全身表現"
+          ],
+          [
+            "Crohn's disease",
+            "縱向潰瘍、鵝卵石樣、跳躍分布",
+            "肛門病灶、非乾酪性肉芽腫"
+          ],
+          [
+            "Amebic colitis",
+            "盲腸、升結腸散在潰瘍，覆黃白色滲出物，潰瘍間黏膜正常",
+            "切片見滋養體、糞便或血清抗原"
+          ]
+        ],
+        "note": ""
+      },
+      "points": [
+        {
+          "text": "ITB 臨床表現多變、診斷不易；最常侵犯迴盲部，但任何腸段都可能受影響，須與 Crohn's disease 鑑別。"
+        },
+        {
+          "text": "ITB 切片 AFB 染色陽性率低；需合併組織培養、TB PCR 與病理肉芽腫判讀，必要時診斷性抗結核治療。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "黃白色斑塊附著於發炎黏膜 → 偽膜性大腸炎；仍需臨床與 C. difficile 檢測。"
+        },
+        {
+          "text": "阿米巴大腸炎好發於盲腸與右側大腸，常是散在潰瘍、上覆滲出物，潰瘍之間的黏膜相對正常。"
+        },
+        {
+          "text": "藥物性食道炎多在食道的生理性狹窄處形成局限潰瘍；要問服藥種類與配水方式，並排除其他病因。"
+        },
+        {
+          "text": "大而深的食道潰瘍要想到 CMV 食道炎；確診需合適部位切片及病理。"
+        }
+      ]
+    },
+    {
+      "h": "大腸感染：偽膜與阿米巴",
+      "table": {
+        "head": [
+          "",
+          "Pseudomembranous colitis",
+          "Amebic colitis"
+        ],
+        "rows": [
+          [
+            "病原",
+            "C. difficile",
+            "Entamoeba histolytica"
+          ],
+          [
+            "好發部位",
+            "直腸乙狀結腸最常見，可侵犯全大腸",
+            "盲腸、升結腸"
+          ],
+          [
+            "內視鏡",
+            "多發黃白色隆起斑塊（偽膜），可融合成片",
+            "散在潰瘍覆白黃色滲出物，潰瘍之間黏膜正常"
+          ],
+          [
+            "線索",
+            "抗生素使用、住院",
+            "旅遊、男男性行為、免疫低下"
+          ]
+        ],
+        "note": ""
+      }
+    },
+    {
+      "h": "小腸與十二指腸",
+      "points": [
+        {
+          "text": "Giardia：十二指腸黏膜與絨毛常正常，高倍下腸腔表面可見梨形或鐮刀形滋養體；慢性腹瀉、吸收不良、體重減輕。"
+        },
+        {
+          "text": "鉤蟲：小腸鏡可見吸附在黏膜上的細長紅色蟲體（吸血呈紅色）；周邊血嗜伊紅血球上升、缺鐵性貧血。"
+        },
+        {
+          "text": "NSAID 腸病變：小腸糜爛、潰瘍，以及特有的環狀薄膜狀狹窄（diaphragm-like stricture），長期服止痛藥的老人多見。"
+        },
+        {
+          "text": "HSP 腸道侵犯：常先有下肢可觸性紫斑；十二指腸第二部最常受侵犯，黏膜紅斑、糜爛、潰瘍與腸壁增厚；病理為白血球碎裂性血管炎，IgA 沉積。"
+        }
+      ]
+    },
+    {
+      "h": "食道",
+      "table": {
+        "head": [
+          "疾病",
+          "內視鏡特徵",
+          "線索"
+        ],
+        "rows": [
+          [
+            "Pill-induced esophagitis",
+            "中段食道（主動脈弓、左心房壓迫處）局部潰瘍，周圍正常",
+            "Doxycycline 等藥物，水量不足、睡前服藥"
+          ],
+          [
+            "CMV esophagitis",
+            "中遠段大而深、邊界清楚的潰瘍",
+            "免疫低下；切片取潰瘍基部"
+          ],
+          [
+            "HSV esophagitis",
+            "多發小水泡、火山口狀小潰瘍",
+            "切片取潰瘍邊緣"
+          ],
+          [
+            "Candida esophagitis",
+            "白色斑塊，可刮除",
+            "抗生素、類固醇、免疫低下"
+          ],
+          [
+            "EoE",
+            "環狀溝紋、縱向溝、白色滲出、水腫",
+            "吞嚥困難、食物卡住、過敏體質"
+          ]
+        ],
+        "note": ""
+      }
+    },
+    {
+      "h": "需要想到 HIV 的情境",
+      "points": [
+        {
+          "text": "消化道 Kaposi sarcoma：紫紅色斑塊或結節；病理為梭形細胞與裂隙狀血管，CD34 陽性，HHV-8 陽性可確診。是 AIDS 定義疾病，應詢問性接觸史並檢驗 HIV。"
+        },
+        {
+          "text": "CMV 食道炎、阿米巴大腸炎等伺機性或性傳染相關感染，也應評估免疫狀態與 HIV。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "ITB 切片抗酸染色敏感度低，陰性不能排除。"
+    },
+    {
+      "text": "迴盲瓣張開、變形想到腸結核；CD 的迴盲瓣多為狹窄。"
+    },
+    {
+      "text": "同樣是長期腹瀉：遠端大腸黃白偽膜 → pseudomembranous colitis；升結腸散在潰瘍 → amebic colitis。"
+    },
+    {
+      "text": "Giardia 感染時十二指腸外觀常正常，診斷要靠切片看滋養體；不是 celiac disease 的絨毛萎縮。"
+    },
+    {
+      "text": "嗜伊紅血球上升＋小腸紅色蟲體 → 鉤蟲；蟯蟲在盲腸與肛門周圍、蛔蟲較粗大白色。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ECCO Guidelines on Inflammatory Bowel Disease and Malignancies",
+      "org": "Gordon H, et al. J Crohns Colitis 17:827–854",
+      "year": 2023,
+      "url": "https://doi.org/10.1093/ecco-jcc/jjac187"
+    },
+    {
+      "title": "Small-bowel capsule endoscopy and device-assisted enteroscopy: ESGE Guideline – Update 2022",
+      "org": "Pennazio M, et al. Endoscopy 55:58–95",
+      "year": 2023,
+      "url": "https://doi.org/10.1055/a-1973-3796"
+    },
+    {
+      "title": "ACG Clinical Guidelines: Prevention, Diagnosis, and Treatment of Clostridioides difficile Infections",
+      "org": "Kelly CR, et al. Am J Gastroenterol 116:1124–1147",
+      "year": 2021,
+      "url": "https://doi.org/10.14309/ajg.0000000000001278"
+    }
+  ],
+  "remarks": [
+    "阿米巴大腸炎與偽膜性大腸炎臨床表現可以很像，部位與黏膜外觀是鑑別線索。",
+    "CD34 陽性梭形細胞病灶要想到 Kaposi sarcoma，並加做 HHV-8 染色。",
+    "Doxycycline／minocycline 等 tetracycline 類是藥物性食道炎的代表藥物。"
+  ]
+}

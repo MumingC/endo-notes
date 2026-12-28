@@ -1,0 +1,376 @@
+{
+  "frame": "胰臟癌的早期發現靠「選對人、用對工具」，診斷後要取得夠用的組織並妥善處理膽道阻塞。\n• 篩檢：只針對高風險個體（家族史、致病基因），工具是 EUS 與 MRI/MRCP。\n• 早期診斷：早期多無症狀，間接影像徵象與 EUS 的價值高。\n• 診斷後：EUS-FNB 檢體可做 NGS；liquid biopsy 為輔；新輔助治療前的膽道支架以金屬支架為主。",
+  "abbr": "PDAC pancreatic ductal adenocarcinoma（胰管腺癌）｜HRI high-risk individuals（高風險個體）｜FDR first-degree relative（一等親）｜CAPS International Cancer of the Pancreas Screening Consortium（國際胰臟癌篩檢聯盟）｜PJS Peutz-Jeghers syndrome（黑斑息肉症候群）｜FAMMM familial atypical multiple mole melanoma syndrome（家族性非典型多發痣黑色素瘤症候群）｜MPD main pancreatic duct（主胰管）｜CE-EUS contrast-enhanced endoscopic ultrasonography（對比增強內視鏡超音波）｜MDCT multidetector computed tomography（多偵測器電腦斷層）｜EUS-FNB endoscopic ultrasound-guided fine-needle biopsy（內視鏡超音波導引細針切片）｜NGS next-generation sequencing（次世代定序）｜CTC circulating tumor cell（循環腫瘤細胞）｜SEMS self-expandable metal stent（自膨式金屬支架）｜DM diabetes mellitus（糖尿病）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜AIP autoimmune pancreatitis（自體免疫性胰臟炎）｜CEH-EUS contrast-enhanced harmonic endoscopic ultrasonography（對比增強諧波內視鏡超音波）｜CT computed tomography（電腦斷層）｜EUS endoscopic ultrasonography（內視鏡超音波）｜EUS-FNA endoscopic ultrasound-guided fine-needle aspiration（內視鏡超音波導引細針抽吸）｜FNA fine-needle aspiration（細針抽吸）｜FNB fine-needle biopsy（細針切片）｜GPC1 glypican-1（磷脂醯肌醇蛋白聚醣1）｜IPMN intraductal papillary mucinous neoplasm（胰管內乳突黏液性腫瘤）｜MRCP magnetic resonance cholangiopancreatography（磁振膽胰管攝影）｜NET neuroendocrine tumor（神經內分泌腫瘤）｜MRI magnetic resonance imaging（磁振造影）｜NCCN National Comprehensive Cancer Network（美國國家癌症資訊網）｜ATM ATM serine/threonine kinase（ATM基因；涉及DNA損傷反應）｜BRCA1 BRCA1 DNA repair associated（BRCA1基因；涉及DNA修復）｜BRCA2 BRCA2 DNA repair associated（BRCA2基因；涉及DNA修復）｜PALB2 partner and localizer of BRCA2（BRCA2伴侶與定位蛋白基因）｜PRSS1 serine protease 1（絲胺酸蛋白酶1基因）｜STK11 serine/threonine kinase 11（絲胺酸／蘇胺酸激酶11基因）｜CDKN2A cyclin dependent kinase inhibitor 2A（細胞週期蛋白依賴性激酶抑制劑2A基因）｜KRAS KRAS proto-oncogene, GTPase（KRAS原癌基因；屬基因符號）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（36項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "PDAC",
+            "pancreatic ductal adenocarcinoma",
+            "胰管腺癌"
+          ],
+          [
+            "HRI",
+            "high-risk individuals",
+            "高風險個體"
+          ],
+          [
+            "FDR",
+            "first-degree relative",
+            "一等親"
+          ],
+          [
+            "CAPS",
+            "International Cancer of the Pancreas Screening Consortium",
+            "國際胰臟癌篩檢聯盟"
+          ],
+          [
+            "PJS",
+            "Peutz-Jeghers syndrome",
+            "黑斑息肉症候群"
+          ],
+          [
+            "FAMMM",
+            "familial atypical multiple mole melanoma syndrome",
+            "家族性非典型多發痣黑色素瘤症候群"
+          ],
+          [
+            "MPD",
+            "main pancreatic duct",
+            "主胰管"
+          ],
+          [
+            "CE-EUS",
+            "contrast-enhanced endoscopic ultrasonography",
+            "對比增強內視鏡超音波"
+          ],
+          [
+            "MDCT",
+            "multidetector computed tomography",
+            "多偵測器電腦斷層"
+          ],
+          [
+            "EUS-FNB",
+            "endoscopic ultrasound-guided fine-needle biopsy",
+            "內視鏡超音波導引細針切片"
+          ],
+          [
+            "NGS",
+            "next-generation sequencing",
+            "次世代定序"
+          ],
+          [
+            "CTC",
+            "circulating tumor cell",
+            "循環腫瘤細胞"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "DM",
+            "diabetes mellitus",
+            "糖尿病"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "AIP",
+            "autoimmune pancreatitis",
+            "自體免疫性胰臟炎"
+          ],
+          [
+            "CEH-EUS",
+            "contrast-enhanced harmonic endoscopic ultrasonography",
+            "對比增強諧波內視鏡超音波"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "EUS-FNA",
+            "endoscopic ultrasound-guided fine-needle aspiration",
+            "內視鏡超音波導引細針抽吸"
+          ],
+          [
+            "FNA",
+            "fine-needle aspiration",
+            "細針抽吸"
+          ],
+          [
+            "FNB",
+            "fine-needle biopsy",
+            "細針切片"
+          ],
+          [
+            "GPC1",
+            "glypican-1",
+            "磷脂醯肌醇蛋白聚醣1"
+          ],
+          [
+            "IPMN",
+            "intraductal papillary mucinous neoplasm",
+            "胰管內乳突黏液性腫瘤"
+          ],
+          [
+            "MRCP",
+            "magnetic resonance cholangiopancreatography",
+            "磁振膽胰管攝影"
+          ],
+          [
+            "NET",
+            "neuroendocrine tumor",
+            "神經內分泌腫瘤"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "NCCN",
+            "National Comprehensive Cancer Network",
+            "美國國家癌症資訊網"
+          ],
+          [
+            "ATM",
+            "ATM serine/threonine kinase",
+            "ATM基因；涉及DNA損傷反應"
+          ],
+          [
+            "BRCA1",
+            "BRCA1 DNA repair associated",
+            "BRCA1基因；涉及DNA修復"
+          ],
+          [
+            "BRCA2",
+            "BRCA2 DNA repair associated",
+            "BRCA2基因；涉及DNA修復"
+          ],
+          [
+            "PALB2",
+            "partner and localizer of BRCA2",
+            "BRCA2伴侶與定位蛋白基因"
+          ],
+          [
+            "PRSS1",
+            "serine protease 1",
+            "絲胺酸蛋白酶1基因"
+          ],
+          [
+            "STK11",
+            "serine/threonine kinase 11",
+            "絲胺酸／蘇胺酸激酶11基因"
+          ],
+          [
+            "CDKN2A",
+            "cyclin dependent kinase inhibitor 2A",
+            "細胞週期蛋白依賴性激酶抑制劑2A基因"
+          ],
+          [
+            "KRAS",
+            "KRAS proto-oncogene, GTPase",
+            "KRAS原癌基因；屬基因符號"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "誰要篩檢（CAPS 2020、ASGE 2022）",
+      "table": {
+        "head": [
+          "族群",
+          "是否篩檢",
+          "起始年齡（CAPS 2020）"
+        ],
+        "rows": [
+          [
+            "PJS（STK11）",
+            "不論家族史都篩",
+            "較早，約 30–40 歲（起始年齡未達共識）"
+          ],
+          [
+            "FAMMM（CDKN2A）",
+            "不論家族史都篩",
+            "40 歲"
+          ],
+          [
+            "BRCA2、ATM、PALB2 等",
+            "合併至少一位血親（一等親）罹病才篩",
+            "多數專家 50 歲（部分 45 歲）；起始年齡未達共識"
+          ],
+          [
+            "家族性（無已知基因）",
+            "至少一位一等親加一位二等親罹病即可篩，≥ 2 位一等親更符合",
+            "50 或 55 歲，或比最年輕罹病親屬早 10 年"
+          ],
+          [
+            "遺傳性胰臟炎（PRSS1 等）",
+            "多數建議篩（是否與如何篩未達共識）",
+            "多數專家 40 歲或首次胰臟炎後 20 年"
+          ],
+          [
+            "一般族群",
+            "不篩（終生風險約 1/64，太低）",
+            "—"
+          ]
+        ],
+        "note": "新診斷的胰臟癌病人建議做 germline 基因檢測（NCCN），找出帶因者以便家人接受篩檢；CAPS 對此未達共識。"
+      },
+      "points": [
+        {
+          "text": "篩檢有潛在身心危害（反覆檢查、偽陽性、過度手術），所以不做全族群篩檢；ASGE 2022 建議遺傳易感族群接受篩檢。"
+        },
+        {
+          "text": "新發糖尿病是高風險族群：≥ 50 歲新發 DM 者，3 年內約 0.4–0.8% 診斷胰臟癌；高風險個體出現新發 DM 應進一步檢查。"
+        }
+      ]
+    },
+    {
+      "h": "篩檢與早期診斷的工具",
+      "points": [
+        {
+          "text": "高風險個體篩檢的第一線工具是 EUS 與 MRI/MRCP；CT 有輻射，只用在不能做 MRI 或 EUS 者；腹部超音波不作第一線。"
+        },
+        {
+          "text": "EUS 與 MRI 不是等效：EUS 較能發現小的實質腫瘤，MRI/MRCP 較適合看囊腫與胰管。沒有異常者每年追蹤。"
+        },
+        {
+          "text": "CAPS 2020：EUS 可能比其他影像更能發現小的 PDAC（證據來自小型研究）。"
+        },
+        {
+          "text": "對 EUS 已發現的 ≤ 2 cm 病灶，CEH-EUS 診斷 ductal carcinoma 的 sensitivity 91.2%、specificity 94.4%，鑑別能力優於 MDCT（Kitano 2012）。"
+        },
+        {
+          "text": "早期（stage 0／I）PDAC 只有約 20% 有症狀（Kanno 2018）；主胰管擴張、局部脂肪變化等間接影像徵象是發現早期癌的線索。"
+        },
+        {
+          "text": "CE-EUS 下 PDAC 為低增強；NET 為高增強，AIP 與慢性胰臟炎多為等增強。"
+        }
+      ]
+    },
+    {
+      "h": "診斷後：組織檢體與 liquid biopsy",
+      "points": [
+        {
+          "text": "EUS-FNA/FNB 檢體做 NGS（Pan 2024）：PDAC 檢體足夠率 92.0%；end-cutting FNB 針有較高趨勢（97.1% vs FNA 89.1%，未達統計顯著）；潛在可用藥突變 14.5%。"
+        },
+        {
+          "text": "Liquid biopsy 是從體液取腫瘤訊息：胰液驗 KRAS、血液驗 CTC（術後復發）、驗 GPC1 陽性 exosome。石蠟組織驗 KRAS 是組織檢測。"
+        }
+      ]
+    },
+    {
+      "h": "膽道阻塞的支架",
+      "points": [
+        {
+          "text": "需要術前引流、或新輔助治療期間的膽道引流：SEMS 優於塑膠支架（再阻塞、膽管炎、延誤治療較少）；完整比較見遠端惡性膽道阻塞。"
+        },
+        {
+          "text": "胰臟癌膽道 SEMS 可能的併發症：tumor ingrowth、tumor overgrowth、支架滑脫、膽囊炎（支架蓋住膽囊管開口）。肝內轉移屬疾病進展，不是支架本身的併發症。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/distal_mbo.html",
+          "text": "遠端惡性膽道阻塞：術前引流、姑息支架、新輔助治療期間"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "BRCA1/2 帶因者要合併家族史才篩檢，起始約 50 歲；不看家族史、較早開始篩檢的是 PJS 與 CDKN2A。"
+    },
+    {
+      "text": "> 60 歲一般族群不篩檢。"
+    },
+    {
+      "text": "EUS 與 MRI/MRCP 是兩種主要篩檢工具，但診斷正確率不一樣；CT 與腹部超音波不是主要篩檢工具。"
+    },
+    {
+      "text": "IPMN 囊液 cytology 的惡性診斷率低。"
+    },
+    {
+      "text": "新輔助治療前，塑膠支架較易膽管炎，但支架位移兩者沒有差異。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Management of patients with increased risk for familial pancreatic cancer: updated recommendations from the International Cancer of the Pancreas Screening (CAPS) Consortium",
+      "org": "Goggins M, et al. Gut 69:7–17",
+      "year": 2020,
+      "url": "https://doi.org/10.1136/gutjnl-2019-319352"
+    },
+    {
+      "title": "ASGE guideline on screening for pancreatic cancer in individuals with genetic susceptibility: summary and recommendations",
+      "org": "Sawhney MS, et al. Gastrointest Endosc 95:817–826",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.gie.2021.12.001"
+    },
+    {
+      "title": "Multicenter study of early pancreatic cancer in Japan",
+      "org": "Kanno A, et al. Pancreatology 18:61–67",
+      "year": 2018,
+      "url": "https://doi.org/10.1016/j.pan.2017.11.007"
+    },
+    {
+      "title": "Characterization of small solid tumors in the pancreas: the value of contrast-enhanced harmonic endoscopic ultrasonography",
+      "org": "Kitano M, et al. Am J Gastroenterol 107:303–310",
+      "year": 2012,
+      "url": "https://doi.org/10.1038/ajg.2011.354"
+    },
+    {
+      "title": "Diagnostic yield of EUS-FNA-based cytology distinguishing malignant and benign IPMNs: a systematic review and meta-analysis",
+      "org": "Suzuki R, et al. Pancreatology 14:380–384",
+      "year": 2014,
+      "url": "https://doi.org/10.1016/j.pan.2014.07.006"
+    },
+    {
+      "title": "Adequacy of EUS-FNA and FNB for next-generation sequencing in pancreatic malignancies: systematic review and meta-analysis",
+      "org": "Pan Y, et al. Endosc Ultrasound 13:366–375",
+      "year": 2024,
+      "url": "https://doi.org/10.1097/eus.0000000000000097"
+    },
+    {
+      "title": "Glypican-1 identifies cancer exosomes and detects early pancreatic cancer",
+      "org": "Melo SA, et al. Nature 523:177–182",
+      "year": 2015,
+      "url": "https://doi.org/10.1038/nature14581"
+    },
+    {
+      "title": "Metal versus plastic stent for preoperative biliary drainage in pancreatic cancer undergoing neoadjuvant therapy: meta-analysis",
+      "org": "Lyu Y, et al. BMC Gastroenterol 23:235",
+      "year": 2023,
+      "url": "https://doi.org/10.1186/s12876-023-02874-5"
+    }
+  ],
+  "remarks": [
+    "Kanno 2018：早期 PDAC 只有 20% 有症狀；有症狀者以腹痛最常見。",
+    "SEMS 對塑膠支架的不良事件仍有爭議，見遠端惡性膽道阻塞。",
+    "新發 DM：CAPS 2020 引用 ≥ 50 歲新發 DM 者 3 年內 0.4–0.8% 診斷胰臟癌。",
+    "PRSS1 遺傳性胰臟炎的終生胰臟癌風險各研究差異大；CAPS 2020 對是否與如何篩檢仍有爭議。"
+  ]
+}

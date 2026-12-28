@@ -1,0 +1,386 @@
+{
+  "labels": {
+    "eso": "食道（GERD／Barrett／蠕動／早期癌）",
+    "stomach": "胃／十二指腸",
+    "motil": "胃輕癱／胃排空／功能性",
+    "varix": "靜脈曲張／門脈高壓",
+    "ugib": "消化道出血／潰瘍",
+    "antithromb": "抗血栓藥物與處置出血風險",
+    "sb": "小腸／膠囊／小腸鏡",
+    "ibd": "IBD／腸道發炎",
+    "colon": "大腸／息肉／篩檢／T1 CRC",
+    "esd": "ESD／EMR／切除後處置",
+    "iee": "影像增強／AI",
+    "ercp": "ERCP／膽道",
+    "panc": "胰臟",
+    "eus": "EUS／介入性 EUS",
+    "liver": "肝臟",
+    "peds": "兒科",
+    "general": "鎮靜／感染控制／營養／其他",
+    "net": "神經內分泌腫瘤（NET）"
+  },
+  "themes": [
+    [
+      "achalasia",
+      "Achalasia／POEM／HRM（Chicago v4.0）"
+    ],
+    [
+      "gerd_dx",
+      "GERD 診斷：Lyon 2.0／pH-impedance／LA 分級"
+    ],
+    [
+      "gerd_tx",
+      "GERD 內視鏡治療：ARMI／TIF／Stretta"
+    ],
+    [
+      "barrett",
+      "Barrett's esophagus"
+    ],
+    [
+      "eso_early",
+      "早期食道癌：IPCL／JES 分類／ESD 適應症／狹窄"
+    ],
+    [
+      "gastric_early",
+      "早期胃癌：診斷與治癒性切除"
+    ],
+    [
+      "atrophy_im",
+      "萎縮性胃炎／腸上皮化生／胃癌風險"
+    ],
+    [
+      "sel",
+      "上皮下病灶 SEL／GIST（AGA 2022、ESGE 2022）"
+    ],
+    [
+      "gastroparesis",
+      "胃輕癱／胃排空檢查／G-POEM（Rome 2025）"
+    ],
+    [
+      "bariatric",
+      "內視鏡減重：ESG／水球／DJBL"
+    ],
+    [
+      "nutrition",
+      "營養途徑：NG／NJ／PEG／PEJ"
+    ],
+    [
+      "varix",
+      "靜脈曲張／門脈高壓"
+    ],
+    [
+      "ugib",
+      "上消化道出血／潰瘍止血"
+    ],
+    [
+      "lgib",
+      "下消化道出血"
+    ],
+    [
+      "antithrombotic",
+      "抗血栓藥物停藥／處置出血風險分級"
+    ],
+    [
+      "sedation",
+      "鎮靜：分級／ASA／NPO／藥物"
+    ],
+    [
+      "reprocess",
+      "內視鏡清洗消毒／儲存／感染預防"
+    ],
+    [
+      "foreign",
+      "消化道異物"
+    ],
+    [
+      "capsule",
+      "膠囊內視鏡：適應症／滯留／品質"
+    ],
+    [
+      "enteroscopy",
+      "小腸鏡（BAE／DAE／spiral）與併發症"
+    ],
+    [
+      "sb_tumor",
+      "小腸腫瘤流行病學／淋巴瘤／PJS"
+    ],
+    [
+      "gi_net",
+      "消化道 NET 總整理：分級與各部位處置（ENETS 2023）"
+    ],
+    [
+      "sb_bleed",
+      "小腸出血"
+    ],
+    [
+      "ibd_endo",
+      "IBD 內視鏡：評分／監測／狹窄／dysplasia"
+    ],
+    [
+      "fmt",
+      "微菌叢植入 FMT／C. difficile"
+    ],
+    [
+      "crc_screen",
+      "大腸癌篩檢：FIT／台灣篩檢計畫"
+    ],
+    [
+      "adr_quality",
+      "大腸鏡品質：ADR／清腸／Boston"
+    ],
+    [
+      "colorectal_pathway",
+      "大腸息肉與早期癌：判讀→切除→病理→追蹤"
+    ],
+    [
+      "polyp_dx",
+      "息肉判讀：NICE／JNET／Kudo／LST／SSL"
+    ],
+    [
+      "polypectomy",
+      "息肉切除：CSP／EMR／復發"
+    ],
+    [
+      "t1crc",
+      "T1 CRC：高風險病理、追加手術（JSCCR）"
+    ],
+    [
+      "esd_general",
+      "ESD 技術／Third space／傷口關閉／PECS"
+    ],
+    [
+      "dmi",
+      "DMI 深層腸壁損傷：Sydney 分型／target sign／關閉"
+    ],
+    [
+      "iee_ai",
+      "影像增強 IEE／AI"
+    ],
+    [
+      "ercp_pathway",
+      "ERCP完整流程：適應症→插管→取石／引流→追蹤"
+    ],
+    [
+      "cbd_stone",
+      "膽管結石：困難結石／EPBD／EPLBD／碎石"
+    ],
+    [
+      "cannulation",
+      "插管與括約肌切開：困難插管／precut／TPS"
+    ],
+    [
+      "pep",
+      "ERCP 後胰臟炎（PEP）預防"
+    ],
+    [
+      "ampullary",
+      "壺腹腫瘤：評估與內視鏡乳頭切除（AGA 2026）"
+    ],
+    [
+      "ercp_cx",
+      "ERCP 不良事件與品質：穿孔、出血、品質指標"
+    ],
+    [
+      "hilar",
+      "惡性肝門狹窄／Bismuth-Corlette／膽管癌"
+    ],
+    [
+      "biliary_stent",
+      "膽道支架：種類、良性狹窄、病因未明"
+    ],
+    [
+      "distal_mbo",
+      "遠端惡性膽道阻塞：術前引流／姑息支架"
+    ],
+    [
+      "stricture_dx",
+      "膽道狹窄診斷：組織取得／cholangioscopy／PSC／IgG4"
+    ],
+    [
+      "lt_stricture",
+      "肝移植後膽道狹窄"
+    ],
+    [
+      "altered",
+      "術後解剖改變之 ERCP：B-II、Roux-en-Y、短版小腸鏡"
+    ],
+    [
+      "gb_drain",
+      "膽囊引流：ETGBD／EUS-GBD"
+    ],
+    [
+      "eus_bd",
+      "EUS 膽道引流（EUS-BD）：HGS／CDS／rendezvous"
+    ],
+    [
+      "eus_ge",
+      "胃出口阻塞：腸道支架與 EUS-GE"
+    ],
+    [
+      "panc_cyst",
+      "胰臟囊腫：IPMN／MCN／SCN、囊液分析"
+    ],
+    [
+      "pfc",
+      "胰臟液體積聚／WON／壞死清創"
+    ],
+    [
+      "panc_cancer",
+      "胰臟癌：高風險篩檢／早期診斷／liquid biopsy"
+    ],
+    [
+      "chronic_panc",
+      "慢性胰臟炎：胰管結石／狹窄／ESWL"
+    ],
+    [
+      "eus_ablation",
+      "EUS 導引消融：胰臟 RFA／酒精注射（pNET、囊腫）"
+    ],
+    [
+      "eus_ta",
+      "EUS-TA：FNA／FNB／ROSE／MOSE／tract seeding"
+    ],
+    [
+      "ce_eus",
+      "EUS 基礎與對比增強（CE-EUS）"
+    ],
+    [
+      "enteritis_dx",
+      "消化道感染／特殊發炎鑑別：結核、阿米巴、CMV、HSP、藥物"
+    ],
+    [
+      "peds",
+      "兒科內視鏡"
+    ],
+    [
+      "pathology",
+      "病理處理：固定液／脫鈣／輻射"
+    ]
+  ],
+  "topicThemes": {
+    "eso": [
+      "achalasia",
+      "gerd_dx",
+      "gerd_tx",
+      "barrett",
+      "eso_early"
+    ],
+    "stomach": [
+      "gastric_early",
+      "atrophy_im",
+      "sel",
+      "bariatric",
+      "gi_net",
+      "eus_ge"
+    ],
+    "motil": [
+      "gastroparesis"
+    ],
+    "varix": [
+      "varix"
+    ],
+    "ugib": [
+      "ugib",
+      "lgib"
+    ],
+    "antithromb": [
+      "antithrombotic"
+    ],
+    "sb": [
+      "capsule",
+      "enteroscopy",
+      "sb_tumor",
+      "sb_bleed",
+      "gi_net"
+    ],
+    "ibd": [
+      "ibd_endo",
+      "fmt",
+      "enteritis_dx"
+    ],
+    "colon": [
+      "colorectal_pathway",
+      "crc_screen",
+      "adr_quality",
+      "polyp_dx",
+      "polypectomy",
+      "t1crc",
+      "lgib",
+      "dmi",
+      "gi_net"
+    ],
+    "esd": [
+      "colorectal_pathway",
+      "esd_general",
+      "dmi",
+      "eso_early",
+      "gastric_early",
+      "polypectomy",
+      "t1crc"
+    ],
+    "iee": [
+      "iee_ai",
+      "polyp_dx",
+      "eso_early"
+    ],
+    "ercp": [
+      "ercp_pathway",
+      "pep",
+      "altered",
+      "cannulation",
+      "cbd_stone",
+      "stricture_dx",
+      "biliary_stent",
+      "lt_stricture",
+      "distal_mbo",
+      "hilar",
+      "eus_bd",
+      "gb_drain",
+      "chronic_panc",
+      "ampullary",
+      "ercp_cx"
+    ],
+    "panc": [
+      "panc_cyst",
+      "pfc",
+      "panc_cancer",
+      "distal_mbo",
+      "chronic_panc",
+      "eus_ablation",
+      "gi_net"
+    ],
+    "eus": [
+      "eus_ta",
+      "ce_eus",
+      "eus_bd",
+      "eus_ge",
+      "eus_ablation",
+      "gb_drain",
+      "panc_cyst",
+      "pfc"
+    ],
+    "liver": [
+      "varix",
+      "lt_stricture",
+      "hilar"
+    ],
+    "peds": [
+      "peds",
+      "nutrition"
+    ],
+    "general": [
+      "sedation",
+      "reprocess",
+      "nutrition",
+      "foreign",
+      "pathology"
+    ],
+    "net": [
+      "gi_net",
+      "sel",
+      "sb_tumor",
+      "eus_ablation",
+      "gastric_early"
+    ]
+  }
+}

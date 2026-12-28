@@ -1,0 +1,348 @@
+{
+  "frame": "胰臟液體積聚的處置看三件事：時間、內容物、症狀。\n• 時間（4 週為界）與有無壞死決定名稱（Revised Atlanta 2012）。\n• 只有症狀或感染才處理，並盡量等到 4 週、包膜形成後。\n• 處理採 step-up：抗生素 → 引流（內視鏡或經皮）→ 必要時清創；同時評估胰管是否斷裂。",
+  "abbr": "APFC acute peripancreatic fluid collection（急性胰周液體積聚）｜ANC acute necrotic collection（急性壞死性積聚）｜WON walled-off necrosis（包裹性壞死）｜LAMS lumen-apposing metal stent（管腔貼合型金屬支架）｜DPPS double-pigtail plastic stent（雙豬尾塑膠支架）｜DEN direct endoscopic necrosectomy（直接內視鏡壞死組織清除術）｜MPD main pancreatic duct（主胰管）｜DPDS disconnected pancreatic duct syndrome（胰管斷裂症候群）｜SIRS systemic inflammatory response syndrome（全身性發炎反應症候群）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（20項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "APFC",
+            "acute peripancreatic fluid collection",
+            "急性胰周液體積聚"
+          ],
+          [
+            "ANC",
+            "acute necrotic collection",
+            "急性壞死性積聚"
+          ],
+          [
+            "WON",
+            "walled-off necrosis",
+            "包裹性壞死"
+          ],
+          [
+            "LAMS",
+            "lumen-apposing metal stent",
+            "管腔貼合型金屬支架"
+          ],
+          [
+            "DPPS",
+            "double-pigtail plastic stent",
+            "雙豬尾塑膠支架"
+          ],
+          [
+            "DEN",
+            "direct endoscopic necrosectomy",
+            "直接內視鏡壞死組織清除術"
+          ],
+          [
+            "MPD",
+            "main pancreatic duct",
+            "主胰管"
+          ],
+          [
+            "DPDS",
+            "disconnected pancreatic duct syndrome",
+            "胰管斷裂症候群"
+          ],
+          [
+            "SIRS",
+            "systemic inflammatory response syndrome",
+            "全身性發炎反應症候群"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸學會"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "FNA",
+            "fine-needle aspiration",
+            "細針抽吸"
+          ],
+          [
+            "MRCP",
+            "magnetic resonance cholangiopancreatography",
+            "磁振膽胰管攝影"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "EUS-GE",
+            "endoscopic ultrasound-guided gastroenterostomy",
+            "內視鏡超音波導引胃腸吻合"
+          ],
+          [
+            "GOO",
+            "gastric outlet obstruction",
+            "胃出口阻塞"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "分類：時間與內容物（Revised Atlanta 2012）",
+      "table": {
+        "head": [
+          "",
+          "< 4 週",
+          "≥ 4 週（有包膜）"
+        ],
+        "rows": [
+          [
+            "無壞死（interstitial）",
+            "APFC",
+            "Pseudocyst"
+          ],
+          [
+            "有壞死（necrotizing）",
+            "ANC",
+            "WON"
+          ]
+        ],
+        "note": "顯影 CT 上胰臟實質或胰臟周圍不增強的區域＝壞死。4 週前的積液沒有成熟包膜，不適合 transmural 引流。"
+      },
+      "points": [
+        {
+          "text": "急性胰臟炎早期的發燒、SIRS 多來自發炎本身，不等於感染。ESGE 2018 強烈建議壞死性胰臟炎不給預防性抗生素。"
+        },
+        {
+          "text": "膽紅素輕度上升、沒有膽管炎時，先用 EUS（或 MRCP）確認有無膽管結石，再決定是否 ERCP。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "CT 看大型囊性積液與胃壁的關係；有症狀的假性囊腫結合病史選擇引流方式。"
+        },
+        {
+          "text": "超音波／MRI 見包膜積液內有碎屑與不均質內容物 → WON，不是單純假性囊腫。"
+        }
+      ]
+    },
+    {
+      "h": "何時要處理、何時要等",
+      "points": [
+        {
+          "text": "Pseudocyst 只有在有症狀（疼痛、感染、胃出口或膽管阻塞）時才引流；無症狀者不論大小，即使 > 6 cm，都不必引流。"
+        },
+        {
+          "text": "感染性壞死需要介入，但第一次介入盡量延到 4 週、WON 形成後（ESGE 2018）；清創要避開前 2 週（AGA 2020）。"
+        },
+        {
+          "text": "疑似感染性壞死，先給能穿透壞死組織的廣效抗生素（如 carbapenem、quinolone、metronidazole）。"
+        },
+        {
+          "text": "早期（< 2 週）的感染性積液，或病人太不穩定、無法接受內視鏡或手術時，用經皮引流（AGA 2020）。"
+        },
+        {
+          "text": "壞死性胰臟炎數週後持續腹痛、有包膜的壞死積液（WON），可用 EUS 導引經胃壁引流。"
+        }
+      ]
+    },
+    {
+      "h": "引流方式怎麼選",
+      "table": {
+        "head": [
+          "方式",
+          "適用條件"
+        ],
+        "rows": [
+          [
+            "Transmural（EUS 導引）",
+            "積液緊貼胃或十二指腸壁（間距 < 1 cm）、包膜成熟"
+          ],
+          [
+            "Transpapillary（ERCP 胰管支架）",
+            "積液與主胰管相通；適合較小的 pseudocyst，或間距 > 1 cm 無法經壁時"
+          ],
+          [
+            "經皮引流",
+            "早期、病人不穩定；或 WON 延伸到側腹溝、骨盆時作為輔助"
+          ]
+        ],
+        "note": "積液與主胰管不相通時，transpapillary 引流無效。"
+      },
+      "points": [
+        {
+          "text": "介入性 EUS 需要 linear echoendoscope 與專用配件，常需在透視下進行。"
+        },
+        {
+          "text": "Pseudocyst 的內視鏡 cystogastrostomy 與外科手術效果相當（RCT，Varadarajulu 2013），但住院較短（中位數 2 vs 6 天）、費用較低，是首選。"
+        },
+        {
+          "text": "其他介入性 EUS：ERCP 失敗的惡性膽道阻塞可做 EUS 膽道引流；惡性胃出口阻塞可做 EUS gastroenterostomy。"
+        }
+      ]
+    },
+    {
+      "h": "WON：支架選擇",
+      "points": [
+        {
+          "text": "AGA 2020 認為 WON 用 LAMS 優於塑膠支架；統合分析（Calo 2022，多為觀察性研究）中 LAMS 臨床改善較多，不良事件無顯著差異。"
+        },
+        {
+          "text": "唯一的 RCT（Bang 2019）：處置次數、住院天數、總費用無差異，LAMS 的支架相關不良事件較高（32.3% vs 6.9%）；改為 3 週拔除後差異消失。"
+        },
+        {
+          "text": "LAMS 內再放 coaxial DPPS：RCT（Vanek 2023）中總不良事件（20.7% vs 51.5%）與支架阻塞（14.7% vs 36.3%）都較少。"
+        },
+        {
+          "text": "LAMS 留置過久易出血、被組織埋入；ESGE 2018 建議 4 週內取出。"
+        }
+      ]
+    },
+    {
+      "h": "清創與胰管處理",
+      "points": [
+        {
+          "text": "Step-up：先引流，沒改善再清創。PANTER 試驗中，step-up 比直接開腹清創的重大併發症或死亡少（40% vs 69%）。"
+        },
+        {
+          "text": "DEN 不是 LAMS 引流後的常規；只用在引流後反應不佳的病人（AGA 2020）。"
+        },
+        {
+          "text": "ERCP 放胰管支架與否，看有無胰管破裂（disruption）；支架跨過破裂處（bridging）的預後較好（Telford 2002）。"
+        },
+        {
+          "text": "胰管完全斷開（DPDS）時，transmural 塑膠支架要長期留置；積液消失後不可不評估胰管就直接拔除（ESGE 2018）。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "4 週內、沒有包膜的積液，即使發燒或疼痛，也不立刻做 EUS transmural 引流；先抗生素，必要時經皮引流。"
+    },
+    {
+      "text": "無症狀 pseudocyst 不論大小都不引流；胰臟炎後 1 週的無症狀積液更不需引流。"
+    },
+    {
+      "text": "Transpapillary 引流需要積液與主胰管相通。"
+    },
+    {
+      "text": "DPDS 的 transmural 支架要長期留置；胰管支架是否跨過破裂處與預後有關。"
+    },
+    {
+      "text": "壞死性胰臟炎早期不給預防性抗生素，也不需急做 ERCP（除非膽管炎）；出現感染證據才給治療性抗生素。"
+    },
+    {
+      "text": "多處壞死不必全部引流；LAMS 引流後也不是一律清創。"
+    },
+    {
+      "text": "症狀性 pseudocyst（如造成膽道阻塞）首選 EUS 導引引流，不是觀察、FNA、經皮引流或外科手術。"
+    },
+    {
+      "text": "急性胰臟炎 1 週或 2–4 週內的液體積聚，不立即做經壁引流。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Classification of acute pancreatitis – 2012: revision of the Atlanta classification and definitions by international consensus",
+      "org": "Banks PA, et al. Gut 62:102–111",
+      "year": 2013,
+      "url": "https://doi.org/10.1136/gutjnl-2012-302779"
+    },
+    {
+      "title": "Endoscopic management of acute necrotizing pancreatitis: ESGE evidence-based multidisciplinary guidelines",
+      "org": "Arvanitakis M, et al. Endoscopy 50:524–546",
+      "year": 2018,
+      "url": "https://doi.org/10.1055/a-0588-5365"
+    },
+    {
+      "title": "AGA Clinical Practice Update: Management of Pancreatic Necrosis",
+      "org": "Baron TH, et al. Gastroenterology 158:67–75",
+      "year": 2020,
+      "url": "https://doi.org/10.1053/j.gastro.2019.07.064"
+    },
+    {
+      "title": "A step-up approach or open necrosectomy for necrotizing pancreatitis (PANTER)",
+      "org": "van Santvoort HC, et al. N Engl J Med 362:1491–1502",
+      "year": 2010,
+      "url": "https://doi.org/10.1056/NEJMoa0908821"
+    },
+    {
+      "title": "Equal efficacy of endoscopic and surgical cystogastrostomy for pancreatic pseudocyst drainage in a randomized trial",
+      "org": "Varadarajulu S, et al. Gastroenterology 145:583–590",
+      "year": 2013,
+      "url": "https://doi.org/10.1053/j.gastro.2013.05.046"
+    },
+    {
+      "title": "Non-superiority of lumen-apposing metal stents over plastic stents for drainage of walled-off necrosis in a randomised trial",
+      "org": "Bang JY, et al. Gut 68:1200–1209",
+      "year": 2019,
+      "url": "https://doi.org/10.1136/gutjnl-2017-315335"
+    },
+    {
+      "title": "Comparison of lumen-apposing metal stents versus double-pigtail plastic stents for infected necrotising pancreatitis",
+      "org": "Boxhoorn L, et al. Gut 72:66",
+      "year": 2023,
+      "url": "https://doi.org/10.1136/gutjnl-2021-325632"
+    },
+    {
+      "title": "EUS-guided transluminal drainage using LAMS with or without coaxial plastic stents for walled-off necrotizing pancreatitis: RCT",
+      "org": "Vanek P, et al. Gastrointest Endosc 97:1070–1080",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.gie.2022.12.026"
+    },
+    {
+      "title": "Comparative effectiveness of lumen-apposing metal stents and plastic stents for the treatment of pancreatic walled-off necrosis: a meta-analysis",
+      "org": "Calo NC, et al. J Can Assoc Gastroenterol 5:68–78",
+      "year": 2022,
+      "url": "https://doi.org/10.1093/jcag/gwab024"
+    },
+    {
+      "title": "Pancreatic stent placement for duct disruption",
+      "org": "Telford JJ, et al. Gastrointest Endosc 56:18–24",
+      "year": 2002,
+      "url": "https://doi.org/10.1067/mge.2002.125107"
+    }
+  ],
+  "remarks": [
+    "LAMS 對塑膠支架：Bang 2019 RCT 的處置次數、住院天數、總費用無差異，支架相關不良事件較高，改 3 週拔除後差異消失；觀察性研究與 AGA 2020 則偏向 LAMS。",
+    "未滿 4 週的感染性壞死，依 Revised Atlanta 嚴格說應稱感染性 ANC，不是 WON。",
+    "「間距 > 1 cm 改走 transpapillary」為經典選擇原則，現行指引未逐字寫出；多處壞死是否全部引流，未找到直接比較的條文。"
+  ]
+}

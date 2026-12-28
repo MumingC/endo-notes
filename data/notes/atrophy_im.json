@@ -1,0 +1,943 @@
+{
+  "frame": "Intestinal metaplasia（IM，腸上皮化生）是胃黏膜出現腸型上皮分化；gastric atrophy（胃萎縮）是原有胃腺體減少，兩者常並存但不是同義詞。\n• 本頁依一般胃鏡的看法排列：① 準備與完整觀察 → ② 白光看 H. pylori 狀態與萎縮範圍（Kimura–Takemoto）→ ③ NBI 看腸化生（EGGIM）→ ④ 找局部病灶 → ⑤ 決定切片 → ⑥ 報告、根除與追蹤。\n• Closed type／open type 是 Kimura–Takemoto 的「萎縮邊界」分類，不是 IM 的組織分型；根除幽門螺旋桿菌後仍依風險決定追蹤。",
+  "abbr": "IM intestinal metaplasia（腸上皮化生）｜IEE image-enhanced endoscopy（影像強化內視鏡）｜VCE virtual chromoendoscopy（虛擬染色內視鏡）｜NBI narrow-band imaging（窄頻影像）｜BLI blue laser imaging / blue light imaging（藍雷射／藍光影像；依設備光源命名）｜LBC light blue crest（淺藍色脊線）｜WOS white opaque substance（白色不透明物質）｜MTB marginal turbid band（邊緣混濁帶）｜EGGIM endoscopic grading of gastric intestinal metaplasia（胃腸上皮化生內視鏡分級）｜OLGA Operative Link for Gastritis Assessment（胃炎萎縮評估連結分期）｜OLGIM Operative Link on Gastric Intestinal Metaplasia Assessment（胃腸上皮化生評估連結分期）｜RAC regular arrangement of collecting venules（規則排列的集合小靜脈）｜MAPS III Management of epithelial precancerous conditions and early neoplasia of the stomach, guideline update III（胃上皮癌前狀態與早期腫瘤管理指引第三版）｜ACG American College of Gastroenterology（美國胃腸病學院）｜AGA American Gastroenterological Association（美國胃腸學會）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜NET neuroendocrine tumor（神經內分泌腫瘤）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（28項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "IM",
+            "intestinal metaplasia",
+            "腸上皮化生"
+          ],
+          [
+            "IEE",
+            "image-enhanced endoscopy",
+            "影像強化內視鏡"
+          ],
+          [
+            "VCE",
+            "virtual chromoendoscopy",
+            "虛擬染色內視鏡"
+          ],
+          [
+            "NBI",
+            "narrow-band imaging",
+            "窄頻影像"
+          ],
+          [
+            "BLI",
+            "blue laser imaging / blue light imaging",
+            "藍雷射／藍光影像；依設備光源命名"
+          ],
+          [
+            "LBC",
+            "light blue crest",
+            "淺藍色脊線"
+          ],
+          [
+            "WOS",
+            "white opaque substance",
+            "白色不透明物質"
+          ],
+          [
+            "MTB",
+            "marginal turbid band",
+            "邊緣混濁帶"
+          ],
+          [
+            "EGGIM",
+            "endoscopic grading of gastric intestinal metaplasia",
+            "胃腸上皮化生內視鏡分級"
+          ],
+          [
+            "OLGA",
+            "Operative Link for Gastritis Assessment",
+            "胃炎萎縮評估連結分期"
+          ],
+          [
+            "OLGIM",
+            "Operative Link on Gastric Intestinal Metaplasia Assessment",
+            "胃腸上皮化生評估連結分期"
+          ],
+          [
+            "RAC",
+            "regular arrangement of collecting venules",
+            "規則排列的集合小靜脈"
+          ],
+          [
+            "MAPS III",
+            "Management of epithelial precancerous conditions and early neoplasia of the stomach, guideline update III",
+            "胃上皮癌前狀態與早期腫瘤管理指引第三版"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "DL",
+            "demarcation line",
+            "分界線"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "MS",
+            "microsurface pattern",
+            "微表面型態"
+          ],
+          [
+            "MV",
+            "microvascular pattern",
+            "微血管型態"
+          ],
+          [
+            "TXI",
+            "texture and color enhancement imaging",
+            "紋理與色彩增強影像"
+          ],
+          [
+            "VS",
+            "vessel plus surface classification",
+            "血管加表面分類"
+          ],
+          [
+            "EHMSG",
+            "European Helicobacter and Microbiota Study Group",
+            "歐洲幽門螺旋桿菌與微生物群研究組"
+          ],
+          [
+            "ESP",
+            "European Society of Pathology",
+            "歐洲病理學會"
+          ],
+          [
+            "JGCA",
+            "Japanese Gastric Cancer Association",
+            "日本胃癌學會"
+          ],
+          [
+            "MAPS II",
+            "Management of epithelial precancerous conditions and lesions in the stomach, guideline update II",
+            "胃上皮癌前狀態與病變管理指引第二版"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸病學院"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸學會"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "NET",
+            "neuroendocrine tumor",
+            "神經內分泌腫瘤"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "一般胃鏡怎麼看：六步驟總覽",
+      "table": {
+        "head": [
+          "步驟",
+          "看什麼",
+          "工具",
+          "重點界值／動作"
+        ],
+        "rows": [
+          [
+            "1 準備與完整觀察",
+            "沖洗泡沫黏液、充氣展開皺襞；分區拍照",
+            "高品質內視鏡＋VCE（MAPS III 建議 8）",
+            "觀察 ≥ 7 分鐘；系統性拍照約 22 張"
+          ],
+          [
+            "2 白光看背景",
+            "H. pylori 狀態（RAC、瀰漫性發紅）；萎縮邊界",
+            "白光（京都分類、Kimura–Takemoto）",
+            "Kimura C3 以上＝廣泛萎縮"
+          ],
+          [
+            "3 NBI 看腸化生",
+            "偏藍白、紋路較粗的區域；放大見 LBC／WOS",
+            "NBI（EGGIM 五區）",
+            "EGGIM ≥ 5＝廣泛腸化生"
+          ],
+          [
+            "4 找局部病灶",
+            "局部發紅或褪色、輕微隆起或凹陷、表面不整",
+            "放大 NBI：DL＋VS 分類",
+            "有 DL 且血管或表面不規則 → 疑早期胃癌"
+          ],
+          [
+            "5 決定切片",
+            "可疑病灶標靶切；需分期時分區切",
+            "VCE 導引",
+            "病灶 2 片；分期：胃竇／胃角 2＋胃體 2，分兩瓶"
+          ],
+          [
+            "6 報告與追蹤",
+            "寫下 H. pylori、Kimura、EGGIM、病灶位置；根除",
+            "MAPS III 風險分層",
+            "高風險每 3 年高品質內視鏡"
+          ]
+        ],
+        "note": "一句話：白光看感染和萎縮，NBI 看腸化生，放大看可疑病灶，最後依風險決定切片和追蹤。各步驟細節見下方對應小節。"
+      }
+    },
+    {
+      "h": "先看這裡：本頁用到的指引、分類與評分",
+      "table": {
+        "head": [
+          "類型",
+          "名稱（來源，年份）",
+          "用途與易混點",
+          "本頁對應"
+        ],
+        "rows": [
+          [
+            "歐洲指引",
+            "MAPS III：Management of epithelial precancerous conditions and early neoplasia of the stomach（ESGE／EHMSG／ESP，2025）",
+            "如何高品質檢查、切片、風險分層、處理與追蹤；III 是第三版，不是病人第三期",
+            "步驟 1、5、6"
+          ],
+          [
+            "歐洲指引（前版）",
+            "MAPS II（ESGE／EHMSG／ESP 等，2019）",
+            "根除 H. pylori 可使萎縮部分回復；開始納入 EGGIM",
+            "步驟 6"
+          ],
+          [
+            "美國指引",
+            "ACG 胃癌前病變臨床指引（2025）",
+            "美國觀點的診斷與監測；修正腸化生是 point of no return 的說法",
+            "延伸：2025 ACG"
+          ],
+          [
+            "國際共識",
+            "台北全球共識：H. pylori 篩檢與根除以預防胃癌（2020）",
+            "根除可降低胃癌與異時性癌；出現腸化生後根除仍有益",
+            "步驟 6"
+          ],
+          [
+            "美國實務更新",
+            "AGA 胃息肉臨床實務更新（2026，本頁僅讀摘要）",
+            "胃息肉的處置",
+            "延伸：2026 AGA"
+          ],
+          [
+            "品質指標",
+            "ESGE 上消化道內視鏡品質指標（2025）",
+            "胃鏡品質：系統性拍照、觀察時間",
+            "步驟 6"
+          ],
+          [
+            "內視鏡萎縮分類",
+            "Kimura–Takemoto 分類（日本）",
+            "白光下萎縮邊界 C1–C3／O1–O3；不是腸化生的組織分型",
+            "步驟 2：Kimura–Takemoto"
+          ],
+          [
+            "內視鏡胃炎分類",
+            "京都胃炎分類（Kyoto classification，日本）",
+            "RAC 等白光所見判斷 H. pylori 狀態與胃癌風險",
+            "步驟 2：白光、看圖一到三"
+          ],
+          [
+            "影像評分",
+            "EGGIM：Endoscopic Grading of Gastric Intestinal Metaplasia（Pimentel-Nunes 2016 提出；Esposito 2019 驗證）",
+            "NBI 下五區各 0–2 分、合計 0–10；≥ 5 提示廣泛腸化生。是量表，不是指引，也不是病理確診",
+            "步驟 3：EGGIM"
+          ],
+          [
+            "病理切片與分期",
+            "Sydney protocol（切片位置）＋ OLGA／OLGIM（0–IV 期）",
+            "分區切片中萎縮／腸化生的程度與分布；OLGA／OLGIM 分期不可與 EGGIM 分數互換",
+            "步驟 5：切片"
+          ],
+          [
+            "放大內視鏡判讀",
+            "LBC（Uedo 2006）、WOS（Yao 2012）",
+            "腸化生的放大 NBI 線索；不能單獨確定癌或深度",
+            "步驟 3：放大細看"
+          ]
+        ],
+        "note": "記法：MAPS III 是主幹（怎麼查、怎麼分層、多久追）；Kimura–Takemoto 與京都分類是看圖（萎縮邊界、H. pylori 狀態）；EGGIM 是影像分數、OLGA／OLGIM 是病理分期，兩者對應但不能互換。"
+      },
+      "points": [
+        {
+          "text": "MAPS III 由 European Society of Gastrointestinal Endoscopy（ESGE，歐洲消化道內視鏡學會）、European Helicobacter and Microbiota Study Group（EHMSG，歐洲幽門螺旋桿菌與微生物群研究組）及 European Society of Pathology（ESP，歐洲病理學會）共同更新。"
+        },
+        {
+          "text": "EGGIM 的五區為胃竇小彎、胃竇大彎、胃角、胃體小彎、胃體大彎。每區無 IM 為0分、占該區黏膜≤30%為1分、>30%為2分。分數愈高表示範圍愈廣，不表示已經變癌；完整計分與範例見下方步驟 3。"
+        },
+        {
+          "text": "EGGIM 的出處：Pimentel-Nunes 2016 多中心前瞻研究首次提出（判斷廣泛腸化生 AUC 0.98）；Esposito 2019 外部驗證，以 EGGIM > 4（即 ≥ 5）判斷 OLGIM III／IV，敏感度 89%、特異度 95%。MAPS II（2019）起納入指引，MAPS III 沿用 ≥ 5 為廣泛病變。"
+        }
+      ]
+    },
+    {
+      "h": "先分清楚：胃萎縮、腸上皮化生與異生",
+      "table": {
+        "head": [
+          "名詞",
+          "實際意思",
+          "如何判定"
+        ],
+        "rows": [
+          [
+            "Gastric atrophy（胃萎縮）",
+            "原本應有的胃腺體減少／流失，可由纖維組織或化生腺體取代；不只是胃壁看起來薄",
+            "內視鏡估計範圍，切片評估腺體流失"
+          ],
+          [
+            "Intestinal metaplasia（IM，腸上皮化生）",
+            "胃上皮轉為腸型分化，典型可見 goblet cells（杯狀細胞）；屬癌前背景，並不等於癌",
+            "影像提示位置與範圍，組織病理確認"
+          ],
+          [
+            "Dysplasia（異生／上皮內瘤變）",
+            "出現腫瘤性的細胞與結構異型，和單純 IM 不同",
+            "需病理診斷，並針對可疑病灶評估處置"
+          ]
+        ],
+        "note": "萎縮可以沒有 IM；IM 也不能直接當成異生或胃癌。Kimura–Takemoto 評估萎縮分布，並不直接量出每一處 IM 的範圍。"
+      },
+      "points": [
+        {
+          "text": "Correa cascade（Correa 胃癌發生序列）描述幽門螺旋桿菌相關胃炎 → 萎縮 → IM → 異生 → 腺癌的典型路徑，主要用來理解腸型胃癌；不是每個 IM 病人都會進展成癌，也不是所有胃癌都必經這條路徑。"
+        },
+        {
+          "text": "IM 的 complete type（完全型）／incomplete type（不完全型）是組織學分型：完全型較像成熟小腸上皮，常見吸收細胞、刷狀緣與杯狀細胞；不完全型呈不完整的腸型分化，保留黏液細胞且缺乏完整吸收細胞刷狀緣。不完全型是風險評估因素之一，但不能從 closed／open type 推定，也不能僅憑一般胃鏡影像判定。"
+        }
+      ]
+    },
+    {
+      "h": "步驟 1｜準備與完整觀察",
+      "points": [
+        {
+          "text": "先把胃看清楚：沖掉泡沫與黏液、充氣讓皺襞展開，再依固定順序分區觀察與拍照；沒看清楚的區域無法評估萎縮、IM 或小病灶。"
+        },
+        {
+          "text": "MAPS III 建議 8：癌前病變的篩檢、診斷與追蹤都用高品質內視鏡，包括 virtual chromoendoscopy（VCE，虛擬染色內視鏡，例如 NBI、BLI）。"
+        },
+        {
+          "text": "高品質胃鏡：ESGE 上消化道 performance measures（2025 更新）要求從插入到退出至少 7 分鐘；Yao 的 systematic screening protocol 以約 22 張分區照片完整記錄胃內。"
+        }
+      ]
+    },
+    {
+      "h": "步驟 2｜白光看背景：萎縮與 H. pylori 狀態",
+      "points": [
+        {
+          "text": "萎縮性胃炎的白光表現：黏膜變薄、顏色變蒼白、皺褶變平或消失，黏膜下血管變得透見（vascular visibility 增加）。"
+        },
+        {
+          "text": "萎縮與慢性 H. pylori 感染有關；萎縮範圍愈大，日後胃癌累積發生率愈高。"
+        },
+        {
+          "text": "Regular arrangement of collecting venules（RAC，規則排列的集合小靜脈）：在胃體、尤其小彎觀察到均勻細小紅點，靠近時呈規則海星狀小血管；支持 Helicobacter pylori（H. pylori，幽門螺旋桿菌）陰性的黏膜表現。RAC 是微小集合靜脈的規則排列，不是萎縮後透見的粗大黏膜下血管。"
+        },
+        {
+          "text": "RAC 存在不等於證明「終生從未感染」；RAC 不清楚或消失也不能單獨診斷目前或過去感染。須合併發紅、萎縮、除菌史與適當 H. pylori 檢測；原筆記將影像徵象寫成絕對診斷，這裡予以修正。"
+        },
+        {
+          "text": "傳統篩檢順序：先在白光下看黏膜型態與顏色，有疑慮再用 NBI／BLI 或放大。MAPS III 則建議篩檢時就用 VCE。"
+        },
+        {
+          "text": "VCE（NBI、BLI）與染色內視鏡（indigo carmine、acetic acid）都能提高早期胃癌的診斷率。"
+        }
+      ]
+    },
+    {
+      "h": "步驟 2｜看圖一：RAC 的紅點與海星狀小靜脈",
+      "figs": [
+        {
+          "src": "img/rac_bmj2021_fig1.jpg",
+          "cap": "RAC 實例：A、C 是白光，B、D 是 NBI；A、B 中距離觀察，C、D 靠近觀察，均未使用光學放大。先看 C 的細小紅點與海星狀分支，是否形態相近、分布均勻。原病例為 H. pylori naïve 病人。來源：BMJ Open Gastroenterology 2021，Figure 1，CC BY-NC 4.0，原圖未修改。"
+        }
+      ],
+      "points": [
+        {
+          "text": "「規則」是關鍵：看整片胃體黏膜的小靜脈排列，不是只找一條血管，也不是把白色反光點當成 RAC。白光可辨認，NBI 可作對照。"
+        }
+      ]
+    },
+    {
+      "h": "步驟 2｜看圖二：活動性胃炎線索與 RAC 對比",
+      "figs": [
+        {
+          "src": "img/kyoto_toyoshima2020_fig2.jpg",
+          "cap": "Kyoto 胃炎徵象：A 腸上皮化生、B 地圖狀發紅、C 腫大皺褶、D 結節狀黏膜、E 瀰漫性發紅、F 輕度放大下的 RAC。對照 D 的鵝皮狀結節與 F 的細小血管網，兩者不是同一種「點」。Toyoshima et al. 2020，Figure 2，CC BY-NC 4.0，原圖未修改。"
+        }
+      ],
+      "points": [
+        {
+          "text": "腫大皺褶、結節與瀰漫性發紅支持 H. pylori 相關活動性胃炎；萎縮、腸化生或地圖狀發紅則可在除菌後仍存在。影像用於提高懷疑及風險分層，不能取代感染檢測。"
+        }
+      ]
+    },
+    {
+      "h": "步驟 2｜看圖三：萎縮邊界、腸化生與發紅的白光對照",
+      "figs": [
+        {
+          "src": "img/gastritis_kitagawa2023_fig1.jpg",
+          "cap": "白光與 texture and color enhancement imaging（TXI，紋理與色彩增強成像）成對對照：a／b RAC；c／d 萎縮邊界；e／f 腸上皮化生；g／h 地圖狀發紅；i／j 瀰漫性發紅。每對前者是白光、後者是 TXI；不要把 TXI 強化後的顏色當成白光原貌。Kitagawa et al. 2023，Figure 1，CC BY-NC-ND 4.0，完整原圖未裁切。"
+        }
+      ],
+      "table": {
+        "head": [
+          "先看白光格",
+          "觀察重點"
+        ],
+        "rows": [
+          [
+            "a",
+            "RAC：細小點狀靜脈規則分布"
+          ],
+          [
+            "c",
+            "Atrophic border（萎縮邊界）：比較兩側黏膜色澤與表面高度的轉換"
+          ],
+          [
+            "e",
+            "Intestinal metaplasia（腸上皮化生）：偏白、略隆起的斑塊；需合併其他影像與病理判斷"
+          ],
+          [
+            "g",
+            "Map-like redness（地圖狀發紅）：萎縮背景上的片狀發紅，常見於除菌後"
+          ],
+          [
+            "i",
+            "Diffuse redness（瀰漫性發紅）：胃體黏膜廣泛均勻發紅，提示活動性胃炎的可能"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "步驟 2｜萎縮範圍：Kimura–Takemoto 分類（closed／open type）",
+      "table": {
+        "head": [
+          "分型／圖格",
+          "萎縮範圍或邊界",
+          "記憶"
+        ],
+        "rows": [
+          [
+            "C1／A",
+            "萎縮局限胃竇",
+            "尚未進入胃體"
+          ],
+          [
+            "C2／B",
+            "沿小彎進入胃體下部",
+            "Closed type（閉鎖型）"
+          ],
+          [
+            "C3／C",
+            "小彎側胃體上部，未越過賁門",
+            "仍是 C 型；範圍更大"
+          ],
+          [
+            "O1／D",
+            "萎縮分布越出小彎側；胃體邊界在小彎與前壁之間",
+            "Open type（開放型）開始"
+          ],
+          [
+            "O2／E",
+            "胃體萎縮邊界在前壁",
+            "向大彎擴展"
+          ],
+          [
+            "O3／F",
+            "邊界在前壁與大彎之間，萎縮廣泛",
+            "最廣泛"
+          ]
+        ],
+        "note": "MAPS III（2025）：Kimura C3 以上或 EGGIM ≥ 5 屬廣泛病變，建議每 3 年追蹤。Closed／open 分的是萎縮範圍，不能直接當成 IM 的分型或病理確診。"
+      },
+      "figs": [
+        {
+          "src": "img/kimura_takemoto_toyoshima2020_fig1.jpg",
+          "cap": "Kimura–Takemoto 六型實際胃鏡：A=C1、B=C2、C=C3、D=O1、E=O2、F=O3。黑色虛線標出萎縮邊界，小胃圖的藍色是萎縮範圍。先確認邊界，再看其位置及範圍；不是以整張影像紅不紅來分級。Toyoshima et al. 2020，Figure 1，CC BY-NC 4.0，原圖未修改。"
+        }
+      ],
+      "points": [
+        {
+          "text": "先找 atrophic border（萎縮邊界）：比較黏膜色澤、表面高度、皺褶與血管透見度的轉換，分出萎縮側與較保留的胃體黏膜。這是正常胃腺體分布改變形成的範圍界線，不要混同早期胃癌放大影像的 demarcation line（DL，病灶分界線）。"
+        },
+        {
+          "text": "Closed type（C 型，閉鎖型；C1–C3）：萎縮主要從胃竇沿小彎向上擴展；在胃體，萎縮邊界仍落在小彎側，較保留的大彎側胃體黏膜仍存在。Closed 描述這種邊界分布，不是幽門關閉，也不是腸化生被包住。C1 只在胃竇，C2 到胃體下部，C3 到胃體上部。"
+        },
+        {
+          "text": "Open type（O 型，開放型；O1–O3）：萎縮分布越出小彎側，邊界移向胃體前／後壁，再朝大彎擴展；原本小彎側的「閉鎖」分布打開，所以叫 open。O1 邊界在小彎與前壁之間，O2 到前壁，O3 向大彎靠近，較保留的胃體黏膜範圍愈來愈少。不是賁門打開，也不是病灶潰破。"
+        },
+        {
+          "text": "看圖順序：先看每格左下或右下的小胃圖，藍色代表萎縮範圍，再找胃鏡中的黑色虛線。A–C 是 closed，D–F 是 open；比較 C／D 的分布轉變，再看 E／F 如何向大彎擴展。要靠多部位觀察追蹤整條邊界，不能只憑一張局部特寫或紅白斑塊數量定 C／O。"
+        },
+        {
+          "text": "萎縮範圍通常依 C1 → C2 → C3 → O1 → O2 → O3 增廣，但 closed 不等於低風險：C3 已可屬需追蹤的廣泛萎縮。IM 應另以影像與分區切片評估，不能把 O 型直接當成 IM 的病理分期。"
+        }
+      ]
+    },
+    {
+      "h": "步驟 3｜NBI 看腸化生：EGGIM 五區各給 0–2 分",
+      "points": [
+        {
+          "text": "計分示例（教學假設，依上列五區順序）：2＋1＋0＋2＋0＝5分，提示廣泛 IM；這不是癌的診斷或深度分期，也不把5分理解成「第五期」。MAPS III 將這類廣泛變化納入追蹤風險分層。"
+        },
+        {
+          "text": "NBI 診斷 IM 優於白光：多中心研究中 IM 敏感度 87% vs 53%（Pimentel-Nunes 2016）。MAPS 指引建議用 VCE 評估萎縮與 IM。"
+        },
+        {
+          "text": "放大 NBI 下的 light blue crest（上皮表面藍白色細線）診斷 IM 準確度約 91%（Uedo 2006）；marginal turbid band 也是 IM 的徵象。"
+        },
+        {
+          "text": "NBI 與放大內視鏡可在 IM 背景中找出可能合併 dysplasia 的區域，作為導引切片的依據；最終仍需病理確認。"
+        }
+      ],
+      "table": {
+        "head": [
+          "每一區的 IM 範圍",
+          "該區分數",
+          "判讀重點"
+        ],
+        "rows": [
+          [
+            "未見 IM",
+            "0",
+            "不是指沒有感染或全胃沒有癌"
+          ],
+          [
+            "有 IM，≤該區黏膜30%",
+            "1",
+            "含30%這個界值"
+          ],
+          [
+            "有 IM，>該區黏膜30%",
+            "2",
+            "分的是範圍，不是癌細胞異型程度"
+          ]
+        ],
+        "note": "五區：胃竇小彎、胃竇大彎、胃角、胃體小彎、胃體大彎；各自評估後相加，總分0–10。需用清晰的影像強化內視鏡評估全胃，不能只靠一張局部特寫。"
+      },
+      "refs": [
+        {
+          "text": "看哪裡：腸化生在 NBI 下呈偏藍白、表面紋路較粗的區域（可見 LBC 等線索）。五區依序為胃竇小彎、胃竇大彎、胃角、胃體小彎、胃體大彎；五區分數相加即 EGGIM（0–10），≥ 5 為廣泛腸化生。"
+        }
+      ]
+    },
+    {
+      "h": "步驟 3｜放大細看腸化生：LBC 細線與 WOS 遮蔽",
+      "table": {
+        "head": [
+          "名詞",
+          "在放大 NBI 看什麼",
+          "代表什麼／不能推出什麼"
+        ],
+        "rows": [
+          [
+            "Light blue crest（LBC，淺藍色脊線）",
+            "上皮表面脊緣出現細薄藍白色線條，不是血管",
+            "提示 intestinal metaplasia（IM，腸上皮化生）；可能與腸型上皮刷狀緣的光學反射有關。不是癌的專屬徵象，沒有 LBC 也不能排除 IM"
+          ],
+          [
+            "White opaque substance（WOS，白色不透明物質）",
+            "表面出現白色不透明區，遮住下方微血管；看其形狀與排列是否規則",
+            "與上皮內脂滴累積有關，可見於 IM、腺瘤及部分胃癌；不是黏液、潰瘍白苔、膿或一般反光的同義詞，也不是脂肪瘤"
+          ],
+          [
+            "WOS 遮住 MV 時怎麼辦？",
+            "在清晰影像下，轉而看可見的 WOS／MS 輪廓、分布、排列及 DL",
+            "規則或不規則形態可提供鑑別線索，但「有 WOS」本身不能診斷癌；不能把被遮住的血管硬判成規則或不規則"
+          ]
+        ],
+        "note": "LBC／WOS 是影像徵象，不是另一套侵犯深度分類；光學表現型線索也不等同已確定病理組織型。"
+      },
+      "points": [
+        {
+          "text": "Light blue crest（LBC，淺藍色脊線）是沿上皮脊緣的藍白細線，提示 intestinal metaplasia（IM，腸上皮化生）；white opaque substance（WOS，白色不透明物質）是上皮內脂滴相關的白色遮蔽，可見於 IM，也可見於胃上皮性腫瘤。兩者不是癌或侵犯深度的同義詞。"
+        },
+        {
+          "text": "若在背景 IM 中發現分界清楚、表面或血管不規則的局灶，應另以 vessels plus surface classification（VS classification，血管加表面分類）及目標切片評估；不能只因 LBC／WOS 存在就診斷癌。這就是下一步「找局部病灶」。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "LBC 實例（Muto 2016，Figure 7；胃體腸上皮化生）：白光與一般 NBI 外觀未必明顯；放大後見絨毛狀表面，沿上皮表面脊緣有藍白色細線（light blue crest）。請看線條所在的表面邊緣，不是把藍色血管或反光點當作 LBC。",
+          "link": {
+            "text": "看原圖：Muto 2016",
+            "href": "https://doi.org/10.1111/den.12638"
+          }
+        },
+        {
+          "text": "WOS 實例（Muto 2016，Figure 11；胃竇病灶）：放大 NBI 下，分界線內的白色不透明物質遮蔽微血管，但微表面排列不規則；切除後病理為分化良好黏膜內腺癌。此例藉「DL＋不規則 MS」符合光學診斷，不是單憑有白色就診斷癌，也不是所有 WOS 都有本例的病理結果。",
+          "link": {
+            "text": "看原圖：Muto 2016",
+            "href": "https://doi.org/10.1111/den.12638"
+          }
+        }
+      ]
+    },
+    {
+      "h": "步驟 4｜找局部病灶：別漏掉早期胃癌",
+      "points": [
+        {
+          "text": "白光先找和周圍不一樣的局部變化：局部發紅或褪色、輕微隆起或凹陷、表面不整、皺襞中斷或變細。萎縮與腸化生背景上的早期胃癌常很平坦，要靠逐區比較。"
+        },
+        {
+          "text": "有可疑處就用放大 NBI：先找 demarcation line（DL，分界線），再看分界線內的微血管（MV）與微表面（MS）是否不規則；有 DL 且 MV 或 MS 不規則即符合早期胃癌（VS classification）。"
+        },
+        {
+          "text": "背景有腸化生時，LBC／WOS 本身不代表癌；要找的是分界清楚、表面或血管不規則的局灶（見上一節）。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/gastric_early.html",
+          "text": "VS／MESDA-G 定義與 DL 實例：早期胃癌筆記"
+        }
+      ]
+    },
+    {
+      "h": "步驟 5｜決定切片：MAPS III 切片規則與 OLGA／OLGIM 分期",
+      "points": [
+        {
+          "text": "可疑腫瘤病灶（MAPS III 建議 9、13）：用 VCE 導引，先描述並拍照記錄病灶，再標靶切 2 片。"
+        },
+        {
+          "text": "要診斷與分期萎縮／IM（MAPS III 建議 10）：用 VCE 導引切片；內視鏡上看不到可疑癌前變化時，改做隨機切片。也就是「沒看到」不代表可以不切。"
+        },
+        {
+          "text": "VCE 經驗不足者加做隨機切片可找到更多腸化生；有 VCE 經驗者可考慮只做標靶切片（MAPS III 討論）。"
+        },
+        {
+          "text": "追蹤時的例外（MAPS III 建議 37）：基線已是 OLGA／OLGIM 高期，追蹤內視鏡沒看到表淺病灶時，不需再做隨機切片。"
+        },
+        {
+          "text": "病理報告應包括（MAPS III 建議 17）：異生有無與分級、腺癌有無與分型、萎縮與 IM 的有無和嚴重度、IM 完全型／不完全型、有無 H. pylori。"
+        },
+        {
+          "text": "分期切片的位置（MAPS III 建議 16）：胃竇／胃角 2 塊、胃體 2 塊，VCE 導引，分裝兩瓶並清楚標示；胃角加切一塊為選擇性。胃角與胃竇歸同一瓶，不與胃體同瓶。"
+        },
+        {
+          "text": "OLGA 依萎縮、OLGIM 依 IM 的程度與分布（胃竇區 × 胃體區）分 stage 0–IV。Stage III／IV（胃竇與胃體都有重度變化）胃癌風險明顯較高。"
+        }
+      ],
+      "table": {
+        "head": [
+          "",
+          "OLGA",
+          "OLGIM",
+          "EGGIM"
+        ],
+        "rows": [
+          [
+            "依據",
+            "病理切片",
+            "病理切片",
+            "內視鏡（NBI），不用切片"
+          ],
+          [
+            "評估什麼",
+            "萎縮",
+            "腸上皮化生",
+            "腸上皮化生"
+          ],
+          [
+            "取樣或觀察",
+            "Sydney 切片：胃竇（含胃角）一瓶、胃體一瓶",
+            "同左",
+            "五區：胃竇小彎、胃竇大彎、胃角、胃體小彎、胃體大彎"
+          ],
+          [
+            "計分",
+            "胃竇、胃體各依程度給 0–3 分，再用對照表換算",
+            "同左",
+            "每區 0／1／2 分（無、≤ 30%、> 30%）"
+          ],
+          [
+            "結果",
+            "Stage 0–IV",
+            "Stage 0–IV",
+            "0–10 分"
+          ],
+          [
+            "高風險",
+            "Stage III／IV",
+            "Stage III／IV",
+            "≥ 5 分"
+          ]
+        ],
+        "note": "OLGA 與 OLGIM 是同一套分期架構，分別看萎縮與腸化生；萎縮的病理判讀一致性較差，所以有以腸化生為主的 OLGIM。EGGIM 是用內視鏡預估 OLGIM：EGGIM ≥ 5 對應 OLGIM III／IV（Esposito 2019：敏感度 89%、特異度 95%）。三者分數不能互換，例如不能說 EGGIM 3 分等於 OLGIM III 期。"
+      }
+    },
+    {
+      "h": "步驟 6｜報告、根除與追蹤（MAPS III 2025）",
+      "table": {
+        "head": [
+          "情況",
+          "追蹤"
+        ],
+        "rows": [
+          [
+            "Kimura C3 以上、EGGIM ≥ 5，或 OLGA／OLGIM III／IV",
+            "每 3 年高品質內視鏡（不論是否已根除）"
+          ],
+          [
+            "輕中度萎縮或 IM 只在胃竇，沒有其他危險因子",
+            "不需追蹤"
+          ],
+          [
+            "IM 只在單一部位，但有胃癌家族史、incomplete IM 或 H. pylori 持續感染",
+            "MAPS III：不屬於「不需追蹤」組；MAPS II：可考慮 3 年後追蹤"
+          ]
+        ],
+        "note": "需要密集追蹤的是 III／IV 期，不是 0–II 期。"
+      },
+      "points": [
+        {
+          "text": "報告寫下：H. pylori 狀態、Kimura–Takemoto 分型、EGGIM 分數、可疑病灶的位置與照片；切片後再加上 OLGA／OLGIM 分期。MAPS III 建議 15：可用 Kimura–Takemoto 或 EGGIM 做內視鏡分期與風險分層。"
+        },
+        {
+          "text": "有萎縮或 IM 的人都建議根除 H. pylori（MAPS III）。MAPS II：根除可治癒非萎縮性胃炎、可能讓萎縮部分回復，並降低胃癌風險。"
+        },
+        {
+          "text": "Correa 理論傳統上把 IM 視為 point of no return；Taipei 全球共識（2020）指出，早期胃癌內視鏡切除後根除仍能降低異時性癌，呼籲重新檢視此假說。"
+        },
+        {
+          "text": "根除後風險不會歸零：進展期萎縮或 IM 者，根除後仍要定期內視鏡追蹤（Taipei 共識、MAPS III）。"
+        }
+      ]
+    },
+    {
+      "h": "延伸：2025 ACG 胃癌前病變（含萎縮、IM、異生、上皮性息肉）重點",
+      "table": {
+        "head": [
+          "情境",
+          "ACG 2025 建議",
+          "與 MAPS III 比較"
+        ],
+        "rows": [
+          [
+            "檢查方式",
+            "有癌前病變或高風險者，以高畫質白光加虛擬 IEE 檢查並系統性切片（條件式建議）",
+            "同方向；MAPS III 更明確要求以 VCE 篩檢"
+          ],
+          [
+            "切片",
+            "updated Sydney 五處（胃竇大小彎、胃角、胃體大小彎）各 1–2 片，胃竇＋胃角一瓶、胃體一瓶，可疑處另瓶標靶切片；病理要報部位、嚴重度、範圍與 complete／incomplete 分型",
+            "一致；ACG 指出 OLGA／OLGIM 在美國並不常規使用"
+          ],
+          [
+            "需監測（約每 3 年）",
+            "IM 延伸至胃體、incomplete 型、一等親胃癌家族史、來自高發生率地區移民或高風險族裔；胃竇／胃角或胃體重度 IM 或萎縮；OLGA／OLGIM III／IV",
+            "MAPS III 以 Kimura C3+、EGGIM ≥ 5、OLGA／OLGIM III／IV 為每 3 年"
+          ],
+          [
+            "可縮短為 2 年",
+            "OLGA／OLGIM III／IV 合併上述其他危險因子時可考慮",
+            "MAPS III：廣泛變化合併一等親家族史可 1–2 年"
+          ],
+          [
+            "不需例行監測",
+            "只在胃竇、complete 型 IM，且無其他危險因子",
+            "MAPS III：輕中度、僅限胃竇不需追蹤"
+          ],
+          [
+            "H. pylori",
+            "所有癌前病變者都要檢測、治療並確認根除；根除是監測的輔助，不能取代監測",
+            "一致"
+          ]
+        ],
+        "note": "American College of Gastroenterology 2025 年第一版本主題指引（見來源）；間隔多屬條件式建議，需個別化。"
+      },
+      "points": [
+        {
+          "text": "白光萎縮四徵象：黏膜蒼白、皺襞消失、黏膜下小靜脈透見、萎縮與正常黏膜的交界；其中皺襞消失敏感度最高（約 67%），其次是血管透見（約 48%）。"
+        },
+        {
+          "text": "「Point of no return」被修正：ACG 2025 引用多國前瞻世代，指出根除後萎縮（尤其基線較輕者）可部分回復，甚至部分低度異生也可能改善；但因切片抽樣誤差與病理判讀差異，結論仍有限。"
+        },
+        {
+          "text": "看不見病灶的異生（non-visible dysplasia）：由有經驗的醫師在具 EMR／ESD 能力的中心做第二次高品質內視鏡（高畫質白光加 IEE、標靶加 Sydney 切片）；不確定或低度異生者在根除與停用非類固醇消炎藥等降發炎措施後 6–12 個月內（根除確認後至少 1 個月）再看。確認仍看不到病灶時：高度異生每 3–6 個月、不確定／低度每 6–12 個月監測；連續 2 年無異生可回到一般間隔。所有疑異生切片都要給腸胃專科病理醫師複閱。"
+        },
+        {
+          "text": "看得到的異生：能切就做內視鏡切除（兼診斷與治療；切片低度異生者約四分之一切除後升級）。> 10 mm、高度異生或凹陷型病灶較可能藏癌，應以 ESD 切除；切除後異時性病灶風險高，監測至少 10 年。"
+        },
+        {
+          "text": "ACG 對上皮性息肉：非典型 fundic gland polyp 者都要切片或切除，並對周邊平坦黏膜做 Sydney 切片；fundic gland polyp 只有 > 10 mm 或潰瘍才建議切除；hyperplastic polyp > 10 mm 宜切除（> 5 mm 是否都切無法給建議）；腺瘤不論大小都應切除。年輕人 > 50 顆 fundic gland polyp 又未用 proton pump inhibitor，要懷疑 familial adenomatous polyposis 等息肉症候群並安排基因評估與大腸鏡。"
+        },
+        {
+          "text": "ACG 對美國高風險族群的胃鏡篩檢：證據不足、不做建議；一般風險族群不建議例行篩檢。"
+        }
+      ]
+    },
+    {
+      "h": "延伸：2026 AGA 胃息肉臨床實務更新（摘要）",
+      "points": [
+        {
+          "text": "胃息肉類型：fundic gland polyp、hyperplastic polyp、hamartomatous polyp、腺瘤（含 pyloric gland adenoma、oxyntic gland adenoma）與胃 NET；同一人可多種並存，不同類型的背景黏膜（H. pylori 胃炎、自體免疫性胃炎、IM）也不同。"
+        },
+        {
+          "text": "檢查：用高畫質白光加 VCE 完整檢視並拍照記錄息肉與周邊黏膜；周邊疑 IM 或萎縮處依既有流程標靶切片。腺瘤或 hyperplastic polyp 病人都要檢測並治療 H. pylori；因正當理由使用 proton pump inhibitor、出現 fundic gland 相關息肉者不需停藥。"
+        },
+        {
+          "text": "切除：可用切片鉗、圈套、黏膜切除或 ESD；多發大小不一時，盡量切除最大者，較小者切片或切除。"
+        },
+        {
+          "text": "監測：依息肉病理與周邊黏膜決定。含異生息肉已完整切除——低度異生 1 年、高度異生 6 個月後追蹤；只做切片或切除不完全——高度異生 3 個月內、低度異生 6 個月內再看。周邊黏膜證實 IM 和／或萎縮性胃炎者也要納入內視鏡監測。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "萎縮時黏膜下血管變得更明顯；不是變得較不明顯。"
+    },
+    {
+      "text": "OLGA／OLGIM III／IV 風險較高、要每 3 年追蹤；不是 I／II 期風險較高或要追得較密。"
+    },
+    {
+      "text": "RAC 是支持 H. pylori 陰性的影像徵象；缺乏 RAC 不能單獨證明感染，也不能單靠 RAC 決定個人胃癌風險。萎縮時透見的粗大血管，不是正常 RAC。"
+    },
+    {
+      "text": "胃角切片與胃竇放同一瓶；不是與胃體同瓶。"
+    },
+    {
+      "text": "現行共識以 IEE 導引切片評估 IM 範圍；不是一律依 Sydney protocol 隨機切片。"
+    },
+    {
+      "text": "已根除 H. pylori 的廣泛萎縮／IM 仍要定期追蹤；不是根除後就不需要胃鏡。"
+    },
+    {
+      "text": "萎縮背景的胃癌多由平坦或凹陷的黏膜病灶發生；不是多由瘜肉發展而來。"
+    },
+    {
+      "text": "IM 的診斷與 dysplasia 範圍要病理確認；不是只靠內視鏡、也不是一律要做 ESD。"
+    },
+    {
+      "text": "非賁門胃癌的主要危險因子是 H. pylori；肥胖與胃食道逆流是賁門（近端）癌的危險因子。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Management of epithelial precancerous conditions and early neoplasia of the stomach (MAPS III): ESGE, EHMSG and ESP Guideline update 2025",
+      "org": "Dinis-Ribeiro M, et al. Endoscopy 57:504–554",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2529-5025"
+    },
+    {
+      "title": "Management of epithelial precancerous conditions and lesions in the stomach (MAPS II): ESGE, EHMSG, ESP, and SPED guideline update 2019",
+      "org": "Pimentel-Nunes P, et al. Endoscopy 51:365–388",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0859-1883"
+    },
+    {
+      "title": "Screening and eradication of Helicobacter pylori for gastric cancer prevention: the Taipei global consensus",
+      "org": "Liou JM, et al. Gut 69:2093–2112",
+      "year": 2020,
+      "url": "https://doi.org/10.1136/gutjnl-2020-322368"
+    },
+    {
+      "title": "A new method of diagnosing gastric intestinal metaplasia: narrow-band imaging with magnifying endoscopy",
+      "org": "Uedo N, et al. Endoscopy 38:819–824",
+      "year": 2006,
+      "url": "https://doi.org/10.1055/s-2006-944632"
+    },
+    {
+      "title": "A multicenter prospective study of the real-time use of narrow-band imaging in the diagnosis of premalignant gastric conditions and lesions (EGGIM)",
+      "org": "Pimentel-Nunes P, et al. Endoscopy 48:723–730",
+      "year": 2016,
+      "url": "https://doi.org/10.1055/s-0042-108435"
+    },
+    {
+      "title": "Characteristic endoscopic and magnified endoscopic findings in the normal stomach without Helicobacter pylori infection (RAC)",
+      "org": "Yagi K, et al. J Gastroenterol Hepatol 17:39–45",
+      "year": 2002,
+      "url": "https://doi.org/10.1046/j.1440-1746.2002.02665.x"
+    },
+    {
+      "title": "Performance measures for upper gastrointestinal endoscopy: ESGE Quality Improvement Initiative – Update 2025",
+      "org": "Areia M, et al. Endoscopy 57:1268–1297",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2674-4912"
+    },
+    {
+      "title": "Assessment of H. pylori status by examination of gastric mucosal patterns: diagnostic accuracy of white-light endoscopy and NBI（RAC Figure 1）",
+      "org": "Glover B, Teare J, Patel N. BMJ Open Gastroenterology 8:e000608",
+      "year": 2021,
+      "url": "https://doi.org/10.1136/bmjgast-2021-000608"
+    },
+    {
+      "title": "Endoscopic diagnosis of H. pylori gastritis using white light imaging and TXI（Figure 1）",
+      "org": "Kitagawa Y, et al. Endosc Int Open 11:E136–E141",
+      "year": 2023,
+      "url": "https://doi.org/10.1055/a-2005-7486"
+    },
+    {
+      "title": "Endoscopic Kyoto classification of H. pylori infection and gastric cancer risk diagnosis（Figures 1–2）",
+      "org": "Toyoshima O, Nishizawa T, Koike K. World J Gastroenterol 26:466–477",
+      "year": 2020,
+      "url": "https://doi.org/10.3748/wjg.v26.i5.466"
+    },
+    {
+      "title": "Magnifying endoscopy simple diagnostic algorithm for early gastric cancer (MESDA-G)（已核對全文 Figures 7、11：LBC／WOS）",
+      "org": "Muto M, et al. Dig Endosc 28:379–393",
+      "year": 2016,
+      "url": "https://doi.org/10.1111/den.12638"
+    },
+    {
+      "title": "Nature of white opaque substance in gastric epithelial neoplasia as visualized by magnifying endoscopy with narrow-band imaging（本輪僅核對書目／摘要）",
+      "org": "Yao K, et al. Dig Endosc 24:419–425",
+      "year": 2012,
+      "url": "https://doi.org/10.1111/j.1443-1661.2012.01314.x"
+    },
+    {
+      "title": "ACG Clinical Guideline: Diagnosis and Management of Gastric Premalignant Conditions",
+      "org": "Morgan DR, et al. Am J Gastroenterol 120:709–737",
+      "year": 2025,
+      "url": "https://doi.org/10.14309/ajg.0000000000003350"
+    },
+    {
+      "title": "AGA Clinical Practice Update on Management of Gastric Polyps: Expert Review（僅讀摘要與 BPA 條文）",
+      "org": "Buchner AM, et al. Clin Gastroenterol Hepatol 24:893–905",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.cgh.2026.01.007"
+    },
+    {
+      "title": "Endoscopic grading of gastric intestinal metaplasia (EGGIM): a multicenter validation study",
+      "org": "Esposito G, et al. Endoscopy 51:515–521",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0808-3186"
+    }
+  ],
+  "remarks": [
+    "MAPS II、MAPS III 與 Taipei 共識都認為根除 H. pylori 仍能降低胃癌風險。",
+    "MAPS III 仍要求胃竇與胃體分瓶的系統性切片；ACG 2025 同樣建議 updated Sydney 五處兩瓶加標靶切片。",
+    "Closed／open type 指 Kimura–Takemoto 萎縮邊界分布，不是 IM 的組織分型。MAPS III 高風險者建議每 3 年追蹤。",
+    "沒有萎縮的胃仍要注意褪色區，可能是未分化型癌。"
+  ]
+}

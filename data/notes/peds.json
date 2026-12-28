@@ -1,0 +1,291 @@
+{
+  "frame": "兒童內視鏡的重點不在技術，而在兒童特有的判斷。\n• 診斷：兒童 GERD 用哪種檢查、VEO-IBD 要追查免疫與單基因病因。\n• 安全：哪些心臟病童屬 IE 高風險、鎮靜藥物各配什麼解藥、什麼情況要麻醉科插管。",
+  "abbr": "GERD gastroesophageal reflux disease（胃食道逆流疾病）｜MII-pH multichannel intraluminal impedance-pH monitoring（多通道管腔內阻抗酸鹼監測）｜LA Los Angeles classification（洛杉磯食道炎分級）｜VEO-IBD very early onset inflammatory bowel disease（極早發性發炎性腸道疾病）｜NASPGHAN North American Society for Pediatric Gastroenterology, Hepatology and Nutrition（北美兒童胃腸肝臟及營養學會）｜IE infective endocarditis（感染性心內膜炎）｜TOF tetralogy of Fallot（法洛氏四合症）｜TCPC total cavopulmonary connection（全腔靜脈肺動脈連接術）｜ASD atrial septal defect（心房中隔缺損）｜ASA American Society of Anesthesiologists（美國麻醉醫學會；ASA分級為其身體狀況分級）｜EoE eosinophilic esophagitis（嗜酸性食道炎）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（19項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "GERD",
+            "gastroesophageal reflux disease",
+            "胃食道逆流疾病"
+          ],
+          [
+            "MII-pH",
+            "multichannel intraluminal impedance-pH monitoring",
+            "多通道管腔內阻抗酸鹼監測"
+          ],
+          [
+            "LA",
+            "Los Angeles classification",
+            "洛杉磯食道炎分級"
+          ],
+          [
+            "VEO-IBD",
+            "very early onset inflammatory bowel disease",
+            "極早發性發炎性腸道疾病"
+          ],
+          [
+            "NASPGHAN",
+            "North American Society for Pediatric Gastroenterology, Hepatology and Nutrition",
+            "北美兒童胃腸肝臟及營養學會"
+          ],
+          [
+            "IE",
+            "infective endocarditis",
+            "感染性心內膜炎"
+          ],
+          [
+            "TOF",
+            "tetralogy of Fallot",
+            "法洛氏四合症"
+          ],
+          [
+            "TCPC",
+            "total cavopulmonary connection",
+            "全腔靜脈肺動脈連接術"
+          ],
+          [
+            "ASD",
+            "atrial septal defect",
+            "心房中隔缺損"
+          ],
+          [
+            "ASA",
+            "American Society of Anesthesiologists",
+            "美國麻醉醫學會；ASA分級為其身體狀況分級"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "AHA",
+            "American Heart Association",
+            "美國心臟協會"
+          ],
+          [
+            "CTLA4",
+            "cytotoxic T-lymphocyte associated protein 4",
+            "細胞毒性T淋巴球相關蛋白4基因"
+          ],
+          [
+            "XIAP",
+            "X-linked inhibitor of apoptosis",
+            "X染色體連鎖凋亡抑制蛋白"
+          ],
+          [
+            "LRBA",
+            "lipopolysaccharide responsive beige-like anchor protein",
+            "脂多醣反應性beige樣錨定蛋白"
+          ],
+          [
+            "IL10",
+            "interleukin 10",
+            "介白素10"
+          ],
+          [
+            "IL10R",
+            "interleukin 10 receptor",
+            "介白素10受體"
+          ],
+          [
+            "EoE",
+            "eosinophilic esophagitis",
+            "嗜酸性食道炎"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "兒童 GERD 的檢查",
+      "points": [
+        {
+          "text": "24 小時 MII-pH 可同時偵測酸與非酸逆流，區分純液體與液氣混合逆流；DeMeester score 可由 pH 資料算出（兒科指引較常用 reflux index）。"
+        },
+        {
+          "text": "高解析食道壓力檢查不能診斷 GERD；鋇劑攝影敏感度低，正常也不能排除 GERD。"
+        },
+        {
+          "text": "胃鏡可判讀糜爛性食道炎並做 LA 分級；健保給付療程為 LA C 12 個月（待查證現行規定）。"
+        }
+      ]
+    },
+    {
+      "h": "VEO-IBD（NASPGHAN 2020）",
+      "points": [
+        {
+          "text": "定義：6 歲以前發病的 IBD；其中 2 歲前發病稱 infantile-onset IBD。病變常較廣泛、較嚴重。"
+        },
+        {
+          "text": "診斷時同時做胃鏡與大腸鏡。"
+        },
+        {
+          "text": "單基因病因多與原發性免疫缺失有關（如 IL10／IL10R、XIAP、LRBA、CTLA4）；所有 VEO-IBD 都應做免疫功能評估，不以有無感染史決定。"
+        },
+        {
+          "text": "可考慮全外顯子定序等基因檢測，找出單基因疾病；找到後可能改變治療（如造血幹細胞移植）。"
+        }
+      ]
+    },
+    {
+      "h": "IE 高風險族群（AHA 2021）",
+      "table": {
+        "head": [
+          "屬於高風險",
+          "不屬於高風險"
+        ],
+        "rows": [
+          [
+            "人工瓣膜或以人工材料修補瓣膜",
+            "完全矯正、沒有殘餘缺損，且術後已超過 6 個月的先天性心臟病（如已完全矯正的 ASD）"
+          ],
+          [
+            "曾經得過 IE",
+            "—"
+          ],
+          [
+            "未矯正的發紺型先天性心臟病，包括姑息性分流與導管（如以 extracardiac conduit 完成的 TCPC）",
+            "—"
+          ],
+          [
+            "以人工材料矯正後 6 個月內",
+            "—"
+          ],
+          [
+            "矯正後在人工補片或裝置旁仍有殘餘缺損（如有 residual shunt 的 TOF）",
+            "—"
+          ],
+          [
+            "心臟移植後合併瓣膜病變",
+            "—"
+          ]
+        ],
+        "note": "AHA 2021 沿用 2007 的高風險分類。即使是高風險族群，AHA 2021 與 ASGE 都不建議單純為了胃腸內視鏡給預防性抗生素。"
+      }
+    },
+    {
+      "h": "兒童鎮靜與氣道",
+      "table": {
+        "head": [
+          "鎮靜藥",
+          "拮抗劑",
+          "重點"
+        ],
+        "rows": [
+          [
+            "Midazolam（benzodiazepine）",
+            "Flumazenil",
+            "使用單位要備有拮抗劑"
+          ],
+          [
+            "Opioid（fentanyl 等）",
+            "Naloxone",
+            "使用單位要備有拮抗劑"
+          ],
+          [
+            "Ketamine",
+            "沒有",
+            "保留呼吸道反射；注意喉痙攣、分泌物"
+          ],
+          [
+            "Propofol",
+            "沒有",
+            "易造成快速呼吸中止，宜由熟悉兒童插管者使用"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "ASA I–II 的病童可考慮不插管的鎮靜；但有困難插管可能時，仍要照會麻醉科評估。"
+        },
+        {
+          "text": "上段食道狹窄擴張若可能壓迫氣管，建議插管進行。"
+        }
+      ]
+    },
+    {
+      "h": "2026 ASGE：EoE 內視鏡共識第 2 部（評估、監測與兒童）",
+      "points": [
+        {
+          "text": "ASGE 以 modified Delphi（國際成人與兒科專家、兩輪投票、≥ 80% 同意才採納）產出 28 條共識，補充先前第 1 部（診斷、內視鏡分級、擴張）。"
+        },
+        {
+          "text": "兒童專屬條文：何時懷疑 EoE 並安排胃鏡、兒童內視鏡嚴重度如何分級、兒童何時及如何做食道擴張。"
+        },
+        {
+          "text": "各年齡共通：診斷性胃鏡應在停藥（off treatment）狀態下做；判斷疾病活性要同時看症狀、內視鏡表現與組織學；監測間隔依治療方式而定，並規範監測時的切片方式，也討論較不侵入的監測工具。"
+        },
+        {
+          "text": "本筆記僅依摘要整理；各條文的具體數字（切片數、間隔）未取得全文，不在此列出。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "Ketamine 沒有拮抗劑；naloxone 是 opioid 的拮抗劑。"
+    },
+    {
+      "text": "已完全矯正、無殘餘缺損的 ASD（術後超過 6 個月）不是 IE 高風險。"
+    },
+    {
+      "text": "VEO-IBD 一律做免疫評估；沒有嚴重感染史不能省略。"
+    },
+    {
+      "text": "鋇劑攝影正常不能排除兒童 GERD。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NASPGHAN position paper on the evaluation and management for patients with very early-onset inflammatory bowel disease",
+      "org": "Kelsen JR, et al. J Pediatr Gastroenterol Nutr 70:389–403",
+      "year": 2020,
+      "url": "https://doi.org/10.1097/MPG.0000000000002567"
+    },
+    {
+      "title": "Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association",
+      "org": "Wilson WR, et al. Circulation 143:e963–e978",
+      "year": 2021,
+      "url": "https://doi.org/10.1161/CIR.0000000000000969"
+    },
+    {
+      "title": "Guidelines for monitoring and management of pediatric patients before, during, and after sedation for diagnostic and therapeutic procedures (AAP/AAPD)",
+      "org": "Coté CJ, Wilson S. Pediatrics 143:e20191000",
+      "year": 2019,
+      "url": "https://doi.org/10.1542/peds.2019-1000"
+    },
+    {
+      "title": "Pediatric gastroesophageal reflux clinical practice guidelines: joint recommendations of NASPGHAN and ESPGHAN",
+      "org": "Rosen R, et al. J Pediatr Gastroenterol Nutr 66:516–554",
+      "year": 2018,
+      "url": "https://doi.org/10.1097/MPG.0000000000001889"
+    },
+    {
+      "title": "American Society for Gastrointestinal Endoscopy consensus recommendations on the endoscopic management of eosinophilic esophagitis—part 2: disease assessment, monitoring, and pediatric considerations",
+      "org": "Dellon ES, et al. Gastrointest Endosc 103:396–417",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.gie.2025.10.032"
+    }
+  ],
+  "remarks": [
+    "LA C 健保給付 12 個月待查證現行規定。",
+    "各國對非麻醉科使用 propofol 的規定不同。",
+    "AHA 分類寫的是姑息性分流與導管；Fontan／TCPC 是否含人工導管依術式而定。"
+  ]
+}

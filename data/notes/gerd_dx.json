@@ -1,0 +1,405 @@
+{
+  "frame": "GERD 要靠客觀證據確診，症狀和 PPI 是否有效都不夠。\n• 從未被證實（unproven）→ 停藥檢查，確認或排除 GERD。\n• 已證實（proven）但吃藥仍有症狀 → 在 PPI 下做 pH-impedance，看是否為 refractory GERD。",
+  "abbr": "GERD gastroesophageal reflux disease（胃食道逆流疾病）｜PPI proton pump inhibitor（質子幫浦抑制劑）｜LA Los Angeles classification（洛杉磯食道炎分級）｜AET acid exposure time（酸暴露時間）｜MII-pH multichannel intraluminal impedance-pH monitoring（多通道管腔內阻抗酸鹼監測）｜HRM high-resolution manometry（高解析度壓力檢查；本站主要指食道）｜EGJ esophagogastric junction（食道胃交界）｜MNBI mean nocturnal baseline impedance（夜間平均基礎阻抗）｜SI symptom index（症狀指數）｜SAP symptom association probability（症狀關聯機率）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（18項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "GERD",
+            "gastroesophageal reflux disease",
+            "胃食道逆流疾病"
+          ],
+          [
+            "PPI",
+            "proton pump inhibitor",
+            "質子幫浦抑制劑"
+          ],
+          [
+            "LA",
+            "Los Angeles classification",
+            "洛杉磯食道炎分級"
+          ],
+          [
+            "AET",
+            "acid exposure time",
+            "酸暴露時間"
+          ],
+          [
+            "MII-pH",
+            "multichannel intraluminal impedance-pH monitoring",
+            "多通道管腔內阻抗酸鹼監測"
+          ],
+          [
+            "HRM",
+            "high-resolution manometry",
+            "高解析度壓力檢查；本站主要指食道"
+          ],
+          [
+            "EGJ",
+            "esophagogastric junction",
+            "食道胃交界"
+          ],
+          [
+            "MNBI",
+            "mean nocturnal baseline impedance",
+            "夜間平均基礎阻抗"
+          ],
+          [
+            "SI",
+            "symptom index",
+            "症狀指數"
+          ],
+          [
+            "SAP",
+            "symptom association probability",
+            "症狀關聯機率"
+          ],
+          [
+            "ARMI",
+            "anti-reflux mucosal intervention",
+            "抗逆流黏膜介入治療"
+          ],
+          [
+            "EoE",
+            "eosinophilic esophagitis",
+            "嗜酸性食道炎"
+          ],
+          [
+            "IEM",
+            "ineffective esophageal motility",
+            "無效食道蠕動"
+          ],
+          [
+            "NERD",
+            "non-erosive reflux disease",
+            "非糜爛性逆流疾病"
+          ],
+          [
+            "TIF",
+            "transoral incisionless fundoplication",
+            "經口無切口胃底摺疊術"
+          ],
+          [
+            "SCJ",
+            "squamocolumnar junction",
+            "鱗狀柱狀上皮交界"
+          ],
+          [
+            "PSPW",
+            "post-reflux swallow-induced peristaltic wave",
+            "逆流後吞嚥誘發蠕動波"
+          ],
+          [
+            "AFS",
+            "American Foregut Society",
+            "美國前腸學會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "症狀：哪些先吃藥，哪些先檢查",
+      "points": [
+        {
+          "text": "典型症狀（火燒心、食道性胸痛、逆流 regurgitation）沒有警訊時，可先經驗性給 PPI。但 PPI 有效不等於確診，安慰劑效應約 10–25%。"
+        },
+        {
+          "text": "非典型症狀先檢查（up-front testing），不要再加藥試：慢性咳嗽、喘鳴（wheezing）與逆流關聯低；沙啞、喉嚨異物感、噁心、腹痛更低。"
+        },
+        {
+          "text": "以下情況也要先取得客觀證據：PPI 無效、準備長期用藥、準備做手術或內視鏡等侵入性治療。"
+        },
+        {
+          "text": "高達七成有症狀的人內視鏡正常，所以內視鏡正常不能排除 GERD。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/lyon2_fig1_symptoms.png",
+          "cap": "Lyon 2.0 Figure 1：依症狀類型決定先試藥或先檢查。典型症狀可先經驗性 PPI；非典型症狀 GERD 可能性較低，檢查是為了確認或排除逆流。Gyawali CP, et al. Gut 2024;73:361–371（Lyon Consensus 2.0），CC BY-NC 4.0。點圖可放大。"
+        }
+      ]
+    },
+    {
+      "h": "Lyon 2.0：主證據",
+      "table": {
+        "head": [
+          "檢查（停藥下）",
+          "確診",
+          "排除"
+        ],
+        "rows": [
+          [
+            "內視鏡",
+            "LA B、C、D 食道炎\n切片證實的 Barrett's\n消化性狹窄",
+            "不能排除"
+          ],
+          [
+            "24 h pH／pH-impedance",
+            "AET > 6%",
+            "AET < 4%"
+          ],
+          [
+            "96 h wireless pH",
+            "≥ 2 天 AET > 6%",
+            "每天 AET < 4%，且症狀關聯陰性"
+          ]
+        ],
+        "note": "介於中間的（LA A、AET 4–6%、wireless 其他組合）都算灰色地帶，要靠下表的輔助證據判斷。"
+      },
+      "points": [
+        {
+          "text": "主證據優先：停藥 AET > 6%、內視鏡正常，就是非糜爛性 GERD（NERD）。症狀關聯陰性不能推翻這個結論。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/lyon2_fig3_criteria.png",
+          "cap": "Lyon 2.0 Figure 3：停藥（unproven）與吃藥下（proven）各自的確診、灰色地帶、輔助與排除證據。Gyawali CP, et al. Gut 2024;73:361–371（Lyon Consensus 2.0），CC BY-NC 4.0。點圖可放大。"
+        }
+      ]
+    },
+    {
+      "h": "Lyon 2.0：輔助證據（只在灰色地帶時用）",
+      "table": {
+        "head": [
+          "指標",
+          "支持 GERD",
+          "反對 GERD"
+        ],
+        "rows": [
+          [
+            "逆流次數／天",
+            "> 80",
+            "< 40"
+          ],
+          [
+            "MNBI",
+            "< 1500 Ω",
+            "> 2500 Ω"
+          ],
+          [
+            "內視鏡",
+            "hiatus hernia",
+            "—"
+          ],
+          [
+            "HRM",
+            "EGJ 結構異常（疝氣）、低蠕動（IEM）",
+            "—"
+          ]
+        ],
+        "note": "輔助證據單獨不能確診。逆流 40–80 次、MNBI 1500–2500 Ω 不下結論。"
+      },
+      "points": [
+        {
+          "text": "Lyon 1.0 → 2.0 主要變動：LA B 升為確診證據；新增 wireless pH 與 PPI 下檢查的閾值；PSPW（逆流後吞嚥誘發蠕動波）移出輔助證據；不建議為診斷 GERD 常規切片。"
+        },
+        {
+          "text": "HRM 不能診斷 GERD，主要用來排除 achalasia；看到疝氣或低蠕動只能當支持證據。"
+        },
+        {
+          "text": "內視鏡可描述胃食道交界：American Foregut Society（AFS）分類依疝氣與裂孔大小分 Grade 1–4，並另外註記 flap valve 是否存在。"
+        },
+        {
+          "text": "內視鏡下的 mucosal impedance：健康黏膜細胞連接緊密，阻抗較高。Lyon 2.0 認為仍在研究階段，不列入診斷標準。"
+        }
+      ]
+    },
+    {
+      "h": "檢查怎麼選、要不要停藥",
+      "points": [
+        {
+          "text": "Unproven GERD 做內視鏡前，停 PPI 2–4 週；太早做會低估食道炎。"
+        },
+        {
+          "text": "內視鏡沒有確診證據時，停藥做 reflux monitoring。首選 96 小時 wireless pH，可在同一次內視鏡放置，膠囊放在鱗柱狀交界（SCJ）上方 6 cm。沒有 wireless 時，用導管式 pH 或 pH-impedance。"
+        },
+        {
+          "text": "停藥下改選 pH-impedance 的情況：合併大量噯氣、懷疑 rumination、評估肺部症狀。因為它測得到非酸逆流、逆流次數與氣體，wireless 只測 pH。"
+        },
+        {
+          "text": "Proven GERD（LA B 以上、切片證實 Barrett's、狹窄、先前 pH 檢查異常）吃足藥仍有症狀 → 在 PPI 下做 pH-impedance。"
+        },
+        {
+          "text": "PPI 下 AET > 4% 合併逆流 > 80 次／天，代表 actionable refractory GERD，可考慮升級治療（如抗逆流手術）。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/lyon2_fig2_strategy.png",
+          "cap": "Lyon 2.0 Figure 2：先問是否已有 GERD 證據。沒有 → 停藥檢查；已證實但仍有症狀 → 在 PPI 下做 pH-impedance。Gyawali CP, et al. Gut 2024;73:361–371（Lyon Consensus 2.0），CC BY-NC 4.0。點圖可放大。"
+        }
+      ]
+    },
+    {
+      "h": "判讀結果",
+      "table": {
+        "head": [
+          "停藥 AET",
+          "症狀關聯（SI > 50% 或 SAP > 95% 為陽性）",
+          "診斷"
+        ],
+        "rows": [
+          [
+            "> 6%",
+            "不論",
+            "GERD（內視鏡正常時為 NERD）"
+          ],
+          [
+            "< 4%",
+            "陽性",
+            "Reflux hypersensitivity（Rome IV）"
+          ],
+          [
+            "< 4%",
+            "陰性",
+            "Functional heartburn（Rome IV）"
+          ]
+        ],
+        "note": "GERD 和功能性疾病可以同時存在：停藥 AET 異常證實 GERD，吃藥把逆流壓下來後症狀仍在、且與逆流無關，就是 GERD 合併 functional heartburn。"
+      },
+      "points": [
+        {
+          "text": "停藥 AET 正常＋症狀關聯陰性＋高劑量 PPI 無效：典型症狀診斷 functional heartburn；慢性咳嗽則轉向肺部等其他原因評估。"
+        },
+        {
+          "text": "軟體自動算出的 AET 已相當準確；需要人工判讀的是逆流事件與 supragastric belching 的辨認。"
+        }
+      ]
+    },
+    {
+      "h": "pH-impedance 圖形辨認",
+      "table": {
+        "head": [
+          "事件",
+          "阻抗變化",
+          "pH"
+        ],
+        "rows": [
+          [
+            "液體逆流",
+            "由下往上（逆向）下降",
+            "酸逆流時 pH 下降"
+          ],
+          [
+            "Supragastric belching",
+            "由上往下快速升高，隨即由下往上回到基線（空氣沒進胃）",
+            "不變"
+          ],
+          [
+            "Laryngopharyngeal reflux",
+            "逆流延伸到咽部通道",
+            "咽部 pH 下降"
+          ]
+        ],
+        "note": "是否算一次逆流，依 Wingate consensus：要有逆向的阻抗下降；只有 pH 變化、沒有逆向阻抗下降者不算。"
+      }
+    },
+    {
+      "h": "抗逆流手術與內視鏡治療",
+      "points": [
+        {
+          "text": "手術前一定要有客觀 GERD 證據：HRM 看到疝氣，不能直接決定手術，要先完成 pH-impedance。"
+        },
+        {
+          "text": "HRM 在術前用來排除 achalasia、評估蠕動功能，作為選擇術式的參考。"
+        },
+        {
+          "text": "手術後症狀復發，第一步是內視鏡和／或鋇劑攝影，看包覆是否鬆脫或疝氣復發（待查證）。"
+        },
+        {
+          "text": "內視鏡抗逆流治療（如 ARMI、TIF、Stretta）的長期證據仍不足；效果要用客觀檢查追蹤，不能只看症狀。肥胖者減重很重要。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "HRM 食道蠕動障礙的判讀流程見 Chicago Classification v4.0。它用於評估 EGJ 流出阻塞與蠕動障礙，不能單獨確診 GERD。",
+          "link": {
+            "text": "看原圖：Chicago v4.0（Yadlapati 2021）",
+            "href": "https://doi.org/10.1111/nmo.14058"
+          }
+        }
+      ]
+    },
+    {
+      "h": "兒童與其他",
+      "points": [
+        {
+          "text": "兒童：24 小時 pH-impedance 可同時測酸與非酸逆流、區分液體與混合氣液逆流，並可算 DeMeester score；HRM 不能診斷 GERD；鋇劑攝影正常不能排除 GERD。"
+        },
+        {
+          "text": "有吞嚥困難或內視鏡懷疑 EoE（嗜酸性食道炎）時要切片；沒有這些情況時，不需為診斷 GERD 常規切片。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "LA A 不是確診證據；LA B 在 Lyon 2.0 是（Lyon 1.0 時不是）。"
+    },
+    {
+      "text": "內視鏡正常時，確診門檻是停藥 AET > 6%，不是 > 12%。"
+    },
+    {
+      "text": "逆流 > 80 次只是輔助證據，單獨不能確診。"
+    },
+    {
+      "text": "Unproven GERD 做內視鏡前要停 PPI；只有 proven GERD 才在 PPI 下做 pH-impedance。非典型症狀、手術後復發都不在「吃藥下檢查」的名單。"
+    },
+    {
+      "text": "Wireless pH 看每天的總 AET；平躺時沒有逆流，不代表沒有 GERD。"
+    },
+    {
+      "text": "鋇劑攝影正常不能排除 GERD。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Updates to the modern diagnosis of GERD: Lyon consensus 2.0",
+      "org": "Gyawali CP, et al. Gut 73:361–371",
+      "year": 2024,
+      "url": "https://doi.org/10.1136/gutjnl-2023-330616"
+    },
+    {
+      "title": "Modern diagnosis of GERD: the Lyon Consensus",
+      "org": "Gyawali CP, et al. Gut 67:1351–1362",
+      "year": 2018,
+      "url": "https://doi.org/10.1136/gutjnl-2017-314722"
+    },
+    {
+      "title": "Functional esophageal disorders (Rome IV)",
+      "org": "Aziz Q, et al. Gastroenterology 150:1368–1379",
+      "year": 2016,
+      "url": "https://doi.org/10.1053/j.gastro.2016.02.012"
+    },
+    {
+      "title": "Esophageal motility disorders on high-resolution manometry: Chicago Classification version 4.0",
+      "org": "Yadlapati R, et al. Neurogastroenterol Motil 33:e14058",
+      "year": 2021,
+      "url": "https://doi.org/10.1111/nmo.14058"
+    },
+    {
+      "title": "Development and Validation of a Mucosal Impedance Contour Analysis System to Distinguish Esophageal Disorders",
+      "org": "Patel DA, et al. Gastroenterology 156:1617–1626.e1",
+      "year": 2019,
+      "url": "https://doi.org/10.1053/j.gastro.2019.01.253"
+    }
+  ],
+  "remarks": [
+    "PSPW 在 Lyon 1.0 列為輔助證據，Lyon 2.0 已移除。",
+    "Lyon 2.0 沒有討論抗逆流手術後的評估。",
+    "黏膜阻抗：Lyon 2.0 指出前兩代裝置目前都沒有在用，研發中的 cap 裝置只評估短段黏膜。",
+    "LA C 健保給付內容待查證現行規定。"
+  ]
+}

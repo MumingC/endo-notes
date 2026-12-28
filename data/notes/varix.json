@@ -1,0 +1,282 @@
+{
+  "frame": "靜脈曲張出血的處置，依「出血位置」與「止血是否成功」分層：\n• 食道靜脈曲張：血管收縮劑＋EVL 是標準；EIS 已多被 EVL 取代。\n• 胃靜脈曲張（GOV2、IGV1）：組織黏膠注射；EUS 導引 coil＋黏膠是較新的做法，角色仍待研究。\n• 止血失敗：食道支架或氣球壓迫只是過渡，之後要有明確治療（如 TIPS）。\n• 沒有肝病的胃靜脈曲張，要想到脾靜脈阻塞造成的左側門脈高壓，先找病因並取得組織診斷。",
+  "abbr": "EVL endoscopic variceal ligation（內視鏡靜脈曲張結紮術）｜EIS endoscopic injection sclerotherapy（內視鏡注射硬化治療）｜GOV gastroesophageal varices（胃食道靜脈曲張）｜IGV isolated gastric varices（孤立性胃靜脈曲張）｜TIPS transjugular intrahepatic portosystemic shunt（經頸靜脈肝內門體分流術）｜SEMS self-expandable metal stent（自膨式金屬支架）｜EUS-FNB endoscopic ultrasound-guided fine-needle biopsy（內視鏡超音波導引細針切片）｜AIP autoimmune pancreatitis（自體免疫性胰臟炎）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（16項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "EVL",
+            "endoscopic variceal ligation",
+            "內視鏡靜脈曲張結紮術"
+          ],
+          [
+            "EIS",
+            "endoscopic injection sclerotherapy",
+            "內視鏡注射硬化治療"
+          ],
+          [
+            "GOV",
+            "gastroesophageal varices",
+            "胃食道靜脈曲張"
+          ],
+          [
+            "IGV",
+            "isolated gastric varices",
+            "孤立性胃靜脈曲張"
+          ],
+          [
+            "TIPS",
+            "transjugular intrahepatic portosystemic shunt",
+            "經頸靜脈肝內門體分流術"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "EUS-FNB",
+            "endoscopic ultrasound-guided fine-needle biopsy",
+            "內視鏡超音波導引細針切片"
+          ],
+          [
+            "AIP",
+            "autoimmune pancreatitis",
+            "自體免疫性胰臟炎"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "SEL",
+            "subepithelial lesion",
+            "上皮下病灶"
+          ],
+          [
+            "TC-325",
+            "TC-325 / Hemospray",
+            "止血粉產品代號，非一般英文縮寫"
+          ],
+          [
+            "IgG4",
+            "immunoglobulin G4",
+            "免疫球蛋白G4"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "EVL 與 EIS",
+      "table": {
+        "head": [
+          "",
+          "EVL",
+          "EIS"
+        ],
+        "rows": [
+          [
+            "初次止血",
+            "與 EIS 相近",
+            "與 EVL 相近"
+          ],
+          [
+            "再出血、死亡（Laine 1995 統合分析）",
+            "較低",
+            "較高"
+          ],
+          [
+            "主要併發症",
+            "結紮處潰瘍（可出血）",
+            "潰瘍、狹窄、縱膈腔炎、菌血症等，整體較多"
+          ]
+        ],
+        "note": "「初次止血相近」待查證；Laine 1995 摘要只報告再出血、死亡與狹窄。Baveno VII（2022）：急性食道靜脈曲張出血首選 EVL；疑似靜脈曲張出血應盡早給血管收縮劑（terlipressin、somatostatin、octreotide），持續 2–5 天；復甦後 12 小時內做內視鏡；輸血目標 Hb 7–8 g/dL。"
+      },
+      "points": [
+        {
+          "text": "EIS 大多已被 EVL 取代；兩者都要合併血管收縮劑。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "胃底上皮下隆起，EUS 見多個管狀、圓形無回音結構 → 靜脈曲張，別誤當實質 SEL。"
+        },
+        {
+          "text": "沒有肝病的孤立性胃靜脈曲張，要想到脾靜脈阻塞，並看胰臟影像。"
+        }
+      ]
+    },
+    {
+      "h": "困難止血與新工具",
+      "points": [
+        {
+          "text": "Baveno VII：止血失敗時，氣球壓迫或 SEMS（如 SX-Ella Danis）作為過渡，之後仍需明確治療（如 PTFE-covered TIPS）；SEMS 效果相當且較安全。"
+        },
+        {
+          "text": "止血粉（TC-325）曾用於急性靜脈曲張出血（Ibrahim 2019 RCT），但 Baveno VII 不建議作為第一線治療。"
+        },
+        {
+          "text": "食道靜脈曲張：組織黏膠並未優於 EVL；黏膠主要用於 GOV2 與 IGV1 出血。"
+        },
+        {
+          "text": "EUS 導引 coil＋黏膠：單中心回溯研究（Bhat 2016）閉塞率 93%、有症狀的肺栓塞約 1%，作者認為可能減少黏膠栓塞；Baveno VII 仍列為待研究。 ESGE 2026 技術回顧改為：在有經驗的中心，EUS 導引治療胃靜脈曲張是直接內視鏡注射之外的有效替代方法（證據仍以小型研究為主）。"
+        }
+      ]
+    },
+    {
+      "h": "胃靜脈曲張的 EUS 判讀",
+      "points": [
+        {
+          "text": "胃底的黏膜下隆起，EUS 看到多個圓形或管狀、無回音（anechoic）的結構，就是曲張的血管，不是囊腫；Doppler 可確認血流。"
+        },
+        {
+          "text": "這種病灶不能當黏膜下腫瘤做 ESD 切除，也不適合單用 epinephrine 注射。"
+        }
+      ]
+    },
+    {
+      "h": "沒有肝病的胃靜脈曲張：左側門脈高壓",
+      "points": [
+        {
+          "text": "沒有慢性肝病而出現孤立性胃底靜脈曲張，要懷疑胰臟病灶（胰臟炎、腫瘤）造成脾靜脈阻塞，即左側（sinistral）門脈高壓。"
+        },
+        {
+          "text": "出血的胃靜脈曲張以組織黏膠（Histacryl＋Lipiodol）注射止血。"
+        },
+        {
+          "text": "胰臟病灶要先取得組織（EUS-FNB）再決定化療或類固醇；血清 IgG4 升高支持 AIP，但胰臟癌也可能升高，不能單靠它決定治療。"
+        }
+      ]
+    },
+    {
+      "h": "自然病程（歷史數據）",
+      "points": [
+        {
+          "text": "早期靜脈曲張出血的「三分之一法則」：約 1/3 死於該次出血，1/3 在一年內再出血死亡，只有約 1/3 存活超過一年；當時以血管收縮劑與 Sengstaken-Blakemore tube 為主要治療。"
+        }
+      ]
+    },
+    {
+      "h": "2026 ESGE：EUS 在肝病與門脈高壓的角色",
+      "points": [
+        {
+          "text": "EUS 導引治療胃靜脈曲張（如 coil 合併黏膠）：在具相關經驗的中心，可作為直接內視鏡注射黏膠的替代。"
+        },
+        {
+          "text": "EUS shear wave elastography、contrast-enhanced EUS：可作為輔助工具。EUS 導引肝切片、EUS 導引門脈壓力梯度測量：在選擇性病人與專家中心作為互補方法。"
+        },
+        {
+          "text": "EUS 導引門靜脈採血（液態切片）仍屬研究階段。整體證據受限於研究規模小、技術與結果定義不一。"
+        }
+      ]
+    },
+    {
+      "h": "2026 ASGE：肝硬化食道與胃靜脈曲張指引（只取得書目）",
+      "points": [
+        {
+          "text": "ASGE 2026 指引涵蓋：代償期進展性慢性肝病的靜脈曲張篩檢、臨床顯著門脈高壓的處置、上消化道出血時的抗生素、血管收縮劑、疑似靜脈曲張出血的內視鏡時機、是否預防性插管、初次內視鏡治療失敗的處置，以及高風險胃靜脈曲張的最佳治療。PubMed 無摘要、全文無法取得，具體建議未核對；本頁以 Baveno VII 為準。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "EVL 與 EIS 的初次止血率相近；EVL 的優勢在併發症較少、再出血與死亡較低。"
+    },
+    {
+      "text": "食道支架與氣球壓迫只能過渡，不是最終治療。"
+    },
+    {
+      "text": "EUS 下多個無回音的管狀結構是靜脈曲張，不是 simple cysts，也不是 lobulated hypoechoic 腫瘤。"
+    },
+    {
+      "text": "沒有病理診斷，不能直接會診腫瘤科化療。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Baveno VII – Renewing consensus in portal hypertension",
+      "org": "de Franchis R, et al. J Hepatol 76:959–974",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.jhep.2021.12.022"
+    },
+    {
+      "title": "Endoscopic ligation compared with sclerotherapy for treatment of esophageal variceal bleeding: a meta-analysis",
+      "org": "Laine L, Cook D. Ann Intern Med 123:280–287",
+      "year": 1995,
+      "url": "https://doi.org/10.7326/0003-4819-123-4-199508150-00007"
+    },
+    {
+      "title": "Early application of haemostatic powder added to standard management for oesophagogastric variceal bleeding: a randomised trial",
+      "org": "Ibrahim M, et al. Gut 68:844–853",
+      "year": 2019,
+      "url": "https://doi.org/10.1136/gutjnl-2017-314653"
+    },
+    {
+      "title": "EUS-guided treatment of gastric fundal varices with combined injection of coils and cyanoacrylate glue",
+      "org": "Bhat YM, et al. Gastrointest Endosc 83:1164–1172",
+      "year": 2016,
+      "url": "https://doi.org/10.1016/j.gie.2015.09.040"
+    },
+    {
+      "title": "The course of patients after variceal hemorrhage",
+      "org": "Graham DY, Smith JL. Gastroenterology 80:800–809",
+      "year": 1981,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6970703/"
+    },
+    {
+      "title": "American Society for Gastrointestinal Endoscopy guideline on management of esophageal and gastric varices in patients with cirrhosis",
+      "org": "Marya NB, et al. Gastrointest Endosc (online ahead of print)",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.gie.2026.07.026"
+    },
+    {
+      "title": "Endoscopic ultrasound in hepatology: A European Society of Gastrointestinal Endoscopy (ESGE) Technical and Technology Review",
+      "org": "Fabbri C, et al. Endoscopy (online ahead of print)",
+      "year": 2026,
+      "url": "https://doi.org/10.1055/a-2964-7886"
+    }
+  ],
+  "remarks": [
+    "Laine 1995 統合分析：EVL 再出血率較 EIS 低（OR 0.52），初次止血率相近。",
+    "「三分之一法則」是歷史數據；Graham 1981 原文為 6 週死亡率 42%、約 1/3 在 6 週內再出血。"
+  ]
+}

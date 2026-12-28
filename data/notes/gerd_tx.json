@@ -1,0 +1,385 @@
+{
+  "frame": "內視鏡抗逆流治療只給「已客觀證實、PPI 依賴或難治、解剖條件合適」的 GERD，而且長期證據仍有限。\n• 術前三件事：客觀 GERD 證據、HRM 排除 achalasia 與 absent contractility、評估 hiatal hernia 長度與 Hill grade。\n• 依解剖選術式：小疝氣可考慮 TIF 或 ARMI；大疝氣以外科手術或疝氣修補＋TIF（cTIF）為主。\n• 療效要用客觀檢查追蹤；肥胖者先減重。",
+  "abbr": "GERD gastroesophageal reflux disease（胃食道逆流疾病）｜PPI proton pump inhibitor（質子幫浦抑制劑）｜EGJ esophagogastric junction（食道胃交界）｜ARMI anti-reflux mucosal intervention（抗逆流黏膜介入治療）｜ARMS anti-reflux mucosectomy（抗逆流黏膜切除）｜ARMA anti-reflux mucosal ablation（抗逆流黏膜消融）｜PECC peroral endoscopic cardial constriction（經口內視鏡賁門縮窄術）｜TIF transoral incisionless fundoplication（經口無切口胃底摺疊術）｜cTIF combined hiatal hernia repair and transoral incisionless fundoplication（合併腹腔鏡疝氣修補與經口無切口胃底摺疊術）｜HRM high-resolution manometry（高解析度壓力檢查；本站主要指食道）｜AET acid exposure time（酸暴露時間）｜EE erosive esophagitis（糜爛性食道炎）｜NERD non-erosive reflux disease（非糜爛性逆流疾病）｜LA Los Angeles classification（洛杉磯食道炎分級）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（23項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "GERD",
+            "gastroesophageal reflux disease",
+            "胃食道逆流疾病"
+          ],
+          [
+            "PPI",
+            "proton pump inhibitor",
+            "質子幫浦抑制劑"
+          ],
+          [
+            "EGJ",
+            "esophagogastric junction",
+            "食道胃交界"
+          ],
+          [
+            "ARMI",
+            "anti-reflux mucosal intervention",
+            "抗逆流黏膜介入治療"
+          ],
+          [
+            "ARMS",
+            "anti-reflux mucosectomy",
+            "抗逆流黏膜切除"
+          ],
+          [
+            "ARMA",
+            "anti-reflux mucosal ablation",
+            "抗逆流黏膜消融"
+          ],
+          [
+            "PECC",
+            "peroral endoscopic cardial constriction",
+            "經口內視鏡賁門縮窄術"
+          ],
+          [
+            "TIF",
+            "transoral incisionless fundoplication",
+            "經口無切口胃底摺疊術"
+          ],
+          [
+            "cTIF",
+            "combined hiatal hernia repair and transoral incisionless fundoplication",
+            "合併腹腔鏡疝氣修補與經口無切口胃底摺疊術"
+          ],
+          [
+            "HRM",
+            "high-resolution manometry",
+            "高解析度壓力檢查；本站主要指食道"
+          ],
+          [
+            "AET",
+            "acid exposure time",
+            "酸暴露時間"
+          ],
+          [
+            "EE",
+            "erosive esophagitis",
+            "糜爛性食道炎"
+          ],
+          [
+            "NERD",
+            "non-erosive reflux disease",
+            "非糜爛性逆流疾病"
+          ],
+          [
+            "LA",
+            "Los Angeles classification",
+            "洛杉磯食道炎分級"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸學會"
+          ],
+          [
+            "EoE",
+            "eosinophilic esophagitis",
+            "嗜酸性食道炎"
+          ],
+          [
+            "LES",
+            "lower esophageal sphincter",
+            "下食道括約肌"
+          ],
+          [
+            "PD",
+            "pneumatic dilation",
+            "氣囊擴張術"
+          ],
+          [
+            "POEM",
+            "peroral endoscopic myotomy",
+            "經口內視鏡肌切開術"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "GEJ",
+            "gastroesophageal junction",
+            "胃食道交界，與EGJ指同一交界"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "術式分類",
+      "table": {
+        "head": [
+          "術式",
+          "機轉",
+          "EGJ 形狀重建"
+        ],
+        "rows": [
+          [
+            "ARMI：ARMS、ARMA、黏膜套紮（PECC）",
+            "切除、燒灼或套紮賁門周圍黏膜，以結痂收縮使 EGJ 變緊",
+            "是（ARMS、ARMA）"
+          ],
+          [
+            "TIF",
+            "經口以 fastener 折疊胃底，重建部分包覆的 flap valve（ACG 2022：約 180–270°）",
+            "是"
+          ],
+          [
+            "Stretta",
+            "射頻能量作用於 EGJ 肌層",
+            "否"
+          ]
+        ],
+        "note": "黏膜下注射（mucosal injection）不屬於 ARMI。ARMS 始於 2014 年，ARMA 於 2020 年提出，兩者都由 Inoue 發展。"
+      },
+      "points": [
+        {
+          "text": "ACG 2022 指出多數內視鏡抗逆流器材因安全或療效問題已下市，仍廣泛使用的是 Stretta 與 TIF；ARMI 則以觀察性研究與小型 RCT 為主。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "胃內反轉看賁門：胃底皺襞環繞包住鏡身，是 Nissen fundoplication 術後的樣子。"
+        }
+      ]
+    },
+    {
+      "h": "病人選擇｜Indications：有適應症者",
+      "points": [
+        {
+          "text": "ARMI：客觀證實的 GERD，且屬 PPI 依賴或 PPI 難治；EE 與 NERD 均可。EE 病人不想長期服 PPI 時，仍須確認解剖與安全條件合適。"
+        },
+        {
+          "text": "TIF：不想接受外科手術、仍有惱人逆流或火燒心，且符合下節的解剖與食道炎條件者；ACG 2022 為條件式建議。"
+        }
+      ]
+    },
+    {
+      "h": "病人選擇｜Non-indications：缺乏 ARMI 適應症",
+      "points": [
+        {
+          "text": "Functional heartburn、reflux hypersensitivity：沒有病理性逆流，不是 ARMI 的適應症。不能把「仍有症狀」直接等同於需要抗逆流介入。"
+        }
+      ]
+    },
+    {
+      "h": "病人選擇｜Anatomical selection：解剖條件與術式選擇",
+      "table": {
+        "head": [
+          "術式",
+          "解剖／內視鏡條件"
+        ],
+        "rows": [
+          [
+            "ARMI",
+            "Hiatal hernia > 2–3 cm 不適合；仍須依術式與研究條件選擇。"
+          ],
+          [
+            "ARMS／ARMA 的 Hill grade",
+            "Hill grade 本身不是 ARMS 的禁忌（待查證）；ARMA 研究多排除 Hill IV。"
+          ],
+          [
+            "單獨 TIF",
+            "ACG 2022：無 LA C／D 食道炎、疝氣 ≤ 2 cm。ASGE 2025：疝氣 ≤ 2 cm 且 Hill 1–2 可評估 TIF。"
+          ],
+          [
+            "cTIF（疝氣修補＋TIF）",
+            "ASGE 2025：疝氣 > 2 cm 且 Hill 3–4，經多專科討論評估。"
+          ]
+        ],
+        "note": "不要混用各術式的門檻：ARMI 的 2–3 cm 與 TIF／cTIF 的 2 cm 分界不同。Hill grade 與疝氣大小要一起看。"
+      }
+    },
+    {
+      "h": "病人選擇｜Exclusions & precautions：不適合或需先評估",
+      "points": [
+        {
+          "text": "ARMI 不適合的情況：achalasia 等原發性食道動力疾病、食道靜脈曲張、EoE、食道狹窄、先前食道胃手術，或無法接受內視鏡治療。"
+        },
+        {
+          "text": "凝血功能異常會增加術後出血風險，屬安全性評估與處置問題，應與「沒有治療適應症」分開理解。"
+        }
+      ]
+    },
+    {
+      "h": "術前評估",
+      "points": [
+        {
+          "text": "任何侵入性抗逆流治療前，都要有客觀 GERD 證據（endoscopy 或 pH 監測），並以 HRM 排除 achalasia 與 absent contractility（ACG 2022、AGA 2022）。"
+        },
+        {
+          "text": "Endoscopy 要記錄 hiatal hernia 長度與 Hill grade，作為選擇術式的依據。"
+        },
+        {
+          "text": "不需要先試 baclofen 失敗才能做；ACG 2022 甚至不建議在沒有客觀 GERD 證據時使用 baclofen。"
+        },
+        {
+          "text": "PPI 無效的逆流症狀，在任何侵入性治療前先做 pH 監測與 HRM；未取得客觀證據就安排胃底摺疊或 ARMA 不恰當。"
+        }
+      ]
+    },
+    {
+      "h": "實證與指引立場",
+      "table": {
+        "head": [
+          "術式",
+          "主要證據",
+          "指引立場"
+        ],
+        "rows": [
+          [
+            "TIF",
+            "RESPECT（2015）：消除惱人逆流 67% 對 45%（sham＋omeprazole）；AET 下降",
+            "ACG 2022 條件式建議；AGA 2022 認為審慎選擇病人時有效"
+          ],
+          [
+            "Stretta",
+            "Sham 對照試驗症狀改善但 AET 沒下降；RCT 統合分析無顯著差異",
+            "ACG 2022：證據不一致，不建議用來取代藥物或手術"
+          ],
+          [
+            "ARMI",
+            "多為單臂研究與小型 RCT，缺乏 sham 對照大型試驗",
+            "歐美主要指引未建議常規使用"
+          ]
+        ],
+        "note": "RESPECT 收錄疝氣 ≤ 2 cm、服 PPI 仍有惱人逆流者；兩組 GERD 總症狀分數下降相近。"
+      },
+      "points": [
+        {
+          "text": "內視鏡治療後主觀症狀改善不能預測客觀數據，療效要用 pH 監測等客觀檢查追蹤。"
+        },
+        {
+          "text": "肥胖會增加 GERD 風險，ACG 2022 強烈建議過重與肥胖者減重；難治型 GERD 先做生活調整、減重與 PPI 最佳化，再考慮侵入性治療。"
+        },
+        {
+          "text": "ARMI 的長期療效證據仍不足，不能取代外科抗逆流手術；術後需長期追蹤。"
+        },
+        {
+          "text": "Stretta 是 GERD 治療，不能解除 achalasia 的 LES 阻塞；achalasia 的內視鏡治療是 botox、PD、POEM。"
+        },
+        {
+          "text": "Stretta 研究多排除 > 2 cm 的疝氣與 LA C／D 食道炎，不適用於大型裂孔疝氣。"
+        }
+      ]
+    },
+    {
+      "h": "ARMI 併發症",
+      "points": [
+        {
+          "text": "ARMI 最常見的併發症是狹窄或吞嚥困難（ARMS 平均約 15%、ARMA 約 9%），多數以內視鏡氣球擴張即可緩解。"
+        },
+        {
+          "text": "ARMS 狹窄風險與切除範圍有關：切除整圈、切到食道黏膜時較高，保留小彎側黏膜可降低。其他併發症有出血、穿孔（少見）。"
+        }
+      ]
+    },
+    {
+      "h": "抗逆流手術後的內視鏡外觀",
+      "points": [
+        {
+          "text": "腹腔鏡 Nissen 術後在 retroflex 觀察下，可見胃底皺襞環繞內視鏡形成的包覆（wrap）。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "Mucosal injection 不屬於 ARMI；ARMI 是黏膜切除、燒灼或套紮。"
+    },
+    {
+      "text": "Stretta 不屬於 EGJ 形狀重建；TIF、ARMS、ARMA 才是。"
+    },
+    {
+      "text": "ARMI 可用於 NERD；不能用於 functional heartburn 或 reflux hypersensitivity。"
+    },
+    {
+      "text": "Hill grade III 不是 ARMI 的禁忌；疝氣大小才是主要限制。"
+    },
+    {
+      "text": "術前 HRM、pH 監測、確認疝氣都需要；只有 baclofen 試驗不是前提。"
+    },
+    {
+      "text": "Stretta 在 sham 對照試驗沒有降低 AET，也沒有被主要指引推薦。"
+    },
+    {
+      "text": "大型疝氣（> 2 cm 且 Hill 3–4）可經多專科討論做 cTIF；單做 Stretta 不行。"
+    },
+    {
+      "text": "ARMI 術後吞嚥困難的處置是氣球擴張，不是 botox 或 Heller myotomy。"
+    },
+    {
+      "text": "歐美指引沒有建議 PPI 無效就提早做 ARMS／ARMA；要先客觀確認 GERD。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease",
+      "org": "Katz PO, et al. Am J Gastroenterol 117:27–56",
+      "year": 2022,
+      "url": "https://doi.org/10.14309/ajg.0000000000001538"
+    },
+    {
+      "title": "American Society for Gastrointestinal Endoscopy guideline on the diagnosis and management of GERD: summary and recommendations",
+      "org": "Desai M, et al.（ASGE Standards of Practice Committee）. Gastrointest Endosc 101:267–284（2024 線上發表）",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.gie.2024.10.008"
+    },
+    {
+      "title": "AGA Clinical Practice Update on the Personalized Approach to the Evaluation and Management of GERD: Expert Review",
+      "org": "Yadlapati R, et al. Clin Gastroenterol Hepatol 20:984–994",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.cgh.2022.01.025"
+    },
+    {
+      "title": "Efficacy of transoral fundoplication vs omeprazole for treatment of regurgitation in a randomized controlled trial (RESPECT)",
+      "org": "Hunter JG, et al. Gastroenterology 148:324–333",
+      "year": 2015,
+      "url": "https://doi.org/10.1053/j.gastro.2014.10.009"
+    },
+    {
+      "title": "Application status of endoscopic anti-reflux mucosal interventions in the treatment of gastroesophageal reflux disease",
+      "org": "Zhang ZH, et al. World J Gastrointest Surg 17:111815",
+      "year": 2025,
+      "url": "https://doi.org/10.4240/wjgs.v17.i11.111815"
+    }
+  ],
+  "remarks": [
+    "TIF：RESPECT 主要結果為消除惱人逆流 67% 對 45%（P = .023）。cTIF 已列入 ASGE 2025 建議（疝氣 > 2 cm 且 Hill 3–4，經多專科討論）；GIE 摘要版另寫「cTIF 或外科手術」。",
+    "ARMI 已有前瞻性世代研究、統合分析與 ARMS 對 Stretta 的隨機試驗，缺的是 sham 對照的大型 RCT。",
+    "ARMI 回顧明列的禁忌包含大於 2–3 cm 的疝氣與食道靜脈曲張；凝血異常與哺乳期未在禁忌中提及。"
+  ]
+}

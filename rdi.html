@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>RDI 紅色雙色成像</title>
+<style>
+/* Same tokens as the main page; one reading column with figures at full column width. */
+:root{
+  --page:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+  --grid:#e1e0d9; --base:#c3c2b7; --ring:rgba(11,11,11,.10);
+  --accent:#2a78d6; --chip:#eef3fb; --chip-ink:#1c5cab; --warn-bg:#fff4dc; --warn-ink:#7a4d00;
+  --green:#2f9e44; --amber:#e8a400; --red:#d6352a;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --page:#0d0d0d; --surface:#1a1a19; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --chip:#1d2a3c; --chip-ink:#9ec5f4; --warn-bg:#3a2c0c; --warn-ink:#fab219;
+  --green:#51cf66; --amber:#fcc419; --red:#ff6b5e; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --page:#0d0d0d; --surface:#1a1a19; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --chip:#1d2a3c; --chip-ink:#9ec5f4; --warn-bg:#3a2c0c; --warn-ink:#fab219;
+  --green:#51cf66; --amber:#fcc419; --red:#ff6b5e; color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.75 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  padding:env(safe-area-inset-top,0px) 16px env(safe-area-inset-bottom,0px)}
+main{max-width:760px;margin:0 auto;padding-block:20px 48px}
+a{color:var(--accent)}
+.back{font-size:14px}
+h1{font-size:26px;line-height:1.3;margin:12px 0 4px;text-wrap:balance}
+.lead{color:var(--ink2);margin:0 0 20px}
+h2{font-size:19px;margin:34px 0 8px;padding-top:14px;border-top:1px solid var(--grid);text-wrap:balance}
+p,li{max-width:68ch}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+.cite{font-size:12px;color:var(--muted)}
+figure{margin:16px 0;background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:12px}
+figure img{display:block;max-width:100%;height:auto;border-radius:6px;background:#fff}
+figcaption{font-size:13px;color:var(--ink2);margin-top:8px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair div{min-width:0}
+.pair b{display:block;font-size:13px;margin-bottom:4px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--grid);padding:7px 8px;text-align:left;vertical-align:top}
+th{color:var(--ink2);font-weight:600;font-size:13px}
+.band{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:8px;padding:8px 12px;font-size:14px}
+.qid{display:inline-block;font-size:12px;padding:0 7px;border-radius:999px;background:var(--chip);color:var(--chip-ink);font-weight:600}
+svg text{fill:var(--ink2);font-size:11px}
+@media (max-width:520px){.pair{grid-template-columns:1fr}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="index.html#themes">← 回筆記</a>
+<h1>RDI 紅色雙色成像</h1>
+<details class="abbreviation-glossary" style="margin:1em 0"><summary style="cursor:pointer;font-weight:700">本頁縮寫原文與中文（7項）</summary><div style="overflow-x:auto"><table><thead><tr><th>縮寫</th><th>英文原文</th><th>中文／語境</th></tr></thead><tbody><tr><td>ESD</td><td>endoscopic submucosal dissection</td><td>內視鏡黏膜下剝離術</td></tr><tr><td>IEE</td><td>image-enhanced endoscopy</td><td>影像強化內視鏡</td></tr><tr><td>NBI</td><td>narrow-band imaging</td><td>窄頻影像</td></tr><tr><td>POEM</td><td>peroral endoscopic myotomy</td><td>經口內視鏡肌切開術</td></tr><tr><td>RCT</td><td>randomized controlled trial</td><td>隨機對照試驗</td></tr><tr><td>RDI</td><td>red dichromatic imaging</td><td>紅色雙色影像</td></tr><tr><td>WLI</td><td>white-light imaging</td><td>白光影像</td></tr></tbody></table></div></details>
+<p class="lead">Red Dichromatic Imaging。Olympus EVIS X1 系統內建的光學影像強化（IEE）模式，用來看清楚出血點與較深層的粗血管。</p>
+
+<h2>一句話記住</h2>
+<p>RDI 把照明換成<b>綠、琥珀、紅</b>三種較長波長的光。血紅素會強烈吸收琥珀光、幾乎不吸收紅光，兩者反射回來的差異就把「血多」和「血少」的地方分開，所以出血點和深層血管會浮現出來。</p>
+
+<h2>原理</h2>
+<figure>
+<svg viewBox="0 0 520 110" role="img" aria-label="RDI 三個照明波段在 500 到 660 nm 之間的位置">
+  <line x1="20" y1="70" x2="500" y2="70" stroke="currentColor" stroke-opacity=".35"/>
+  <!-- scale: 500 nm -> x=20, 660 nm -> x=500 (3 px per nm) -->
+  <rect x="80" y="30" width="90" height="40" fill="var(--green)" fill-opacity=".85"/>
+  <rect x="305" y="30" width="45" height="40" fill="var(--amber)" fill-opacity=".9"/>
+  <rect x="380" y="30" width="60" height="40" fill="var(--red)" fill-opacity=".85"/>
+  <text x="125" y="22" text-anchor="middle">綠 520–550</text>
+  <text x="327" y="22" text-anchor="middle">琥珀 595–610</text>
+  <text x="410" y="22" text-anchor="middle">紅 620–640</text>
+  <g>
+    <text x="20" y="86" text-anchor="middle">500</text><text x="170" y="86" text-anchor="middle">550</text>
+    <text x="320" y="86" text-anchor="middle">600</text><text x="470" y="86" text-anchor="middle">650 nm</text>
+  </g>
+  <text x="327" y="104" text-anchor="middle">血紅素強吸收</text>
+  <text x="410" y="104" text-anchor="middle">幾乎不吸收</text>
+</svg>
+<figcaption>三個照明波段的位置（依 Uraoka &amp; Igarashi 2022 的波長範圍，按比例繪製）。RDI 模式下只點亮這三顆 LED，不用藍光；NBI 則是藍光加綠光。</figcaption>
+</figure>
+<ul>
+  <li><b>深層粗血管</b>：琥珀光被血管裡的血吸收而變暗，紅光照常反射，兩者對比讓較深的血管顯現。較長波長散射少、穿透較深，這是它和 NBI（看表層微血管）不同的地方。</li>
+  <li><b>出血點</b>：血紅素濃度很高的出血點吸收更多琥珀光，畫面呈<b>橘色</b>；周邊較稀的血呈<b>黃色</b>，比白光下一片鮮紅好分辨。</li>
+  <li><b>透視效果</b>：血層薄的地方兩種光都能穿透再反射，可以「看穿」薄薄的積血看到底下組織；對膽汁與殘便也較不受干擾。</li>
+  <li><b>配合 indigo carmine</b>：注射 indigo carmine 的黏膜下層呈深藍、肌層呈淡黃，接近互補色，有助辨認 ESD 剝離層。</li>
+</ul>
+<p class="cite">以上原理整理自 Uraoka T, Igarashi M. Ther Adv Gastroenterol 2022（第二作者為 Olympus 員工）。</p>
+
+<h3>三種模式</h3>
+<div class="tw"><table>
+<thead><tr><th>模式</th><th>強調什麼</th><th>作者建議用途</th></tr></thead>
+<tbody>
+<tr><td>Mode 1</td><td>三波長依序對應藍、綠、紅通道</td><td>止血</td></tr>
+<tr><td>Mode 2</td><td>加強深層血管對比</td><td>食道靜脈曲張</td></tr>
+<tr><td>Mode 3</td><td>同時強調深層粗血管與較細的黏膜血管</td><td>潰瘍性結腸炎</td></tr>
+</tbody></table></div>
+
+<h2>影像長什麼樣</h2>
+<ul>
+  <li>同一視野下，白光整片鮮紅時，RDI 會讓積血變得較透明、呈黃色調。</li>
+  <li>出血模型中，高濃度的出血點偏橘，周邊低濃度的血偏黃。</li>
+</ul>
+<p>想看更多真實病例影像（深層血管、出血模型、止血過程），可以開啟 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9445450/" target="_blank" rel="noopener">Uraoka &amp; Igarashi 2022 綜述</a>的圖 4 到圖 7（開放取用，CC BY-NC 4.0）。</p>
+
+<h2>臨床用途與證據</h2>
+<ul>
+  <li><b>ESD、POEM 術中止血</b>：較快找到出血點、減少電燒次數；有一項多中心 RCT（Fujimoto 2019）與數個小型研究。</li>
+  <li><b>食道靜脈曲張</b>：判斷曲張血管深度、提高硬化劑注射成功率；Furuichi 系列研究。</li>
+  <li><b>潰瘍性結腸炎</b>：RDI 評分與內視鏡、組織學分級相關，可把同一 Mayo 分數的病人再分層（Naganuma 2017）。</li>
+  <li><b>急性消化道出血</b>（胃潰瘍、十二指腸、憩室出血）：目前多為病例報告。</li>
+</ul>
+<p class="note">證據強度有限：多數研究使用原型機、規模小或為病例報告，綜述作者也呼籲前瞻性研究。</p>
+
+<h2>容易搞混的地方</h2>
+<ul>
+  <li>RDI <b>不是</b>色素內視鏡（chromoendoscopy），也<b>不使用藍光</b>；用的是綠、琥珀、紅三種光。</li>
+  <li>RDI 強化的是<b>深層</b>血管，不是淺層血管；看表層微血管用 NBI。</li>
+  <li>出血點呈<b>橘色</b>、周邊血灘呈<b>黃色</b>，不要記反。</li>
+  <li>可協助找出血點與 ESD，也可評估潰瘍性結腸炎的發炎程度；用於嗜酸性食道炎只有小型前導研究。</li>
+</ul>
+
+<h2>參考資料</h2>
+<ol class="cite">
+  <li>Uraoka T, Igarashi M. Development and clinical usefulness of a unique red dichromatic imaging technology in gastrointestinal endoscopy: a narrative review. <i>Ther Adv Gastroenterol</i> 2022;15:17562848221118302. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9445450/" target="_blank" rel="noopener">PMC9445450</a></li>
+  <li>Red dichromatic imaging for acute hemorrhagic rectal ulcer (case report). <i>World J Gastrointest Endosc</i> 2021;13(7):233. <a href="https://doi.org/10.4253/wjge.v13.i7.233" target="_blank" rel="noopener">doi:10.4253/wjge.v13.i7.233</a></li>
+</ol>
+<p><a class="back" href="index.html#themes">← 回筆記</a></p>
+</main>
+<script src="lightbox.js"></script>
+</body>
+</html>

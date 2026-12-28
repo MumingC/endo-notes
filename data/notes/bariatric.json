@@ -1,0 +1,235 @@
+{
+  "frame": "內視鏡減重（EBMT）是生活型態治療的「加法」，不是生活型態失敗後人人都做。\n• 先看誰適合：ASGE–ESGE 2024 以 BMI 為門檻。\n• 再看做什麼：多數術式作用在胃（縮小胃容積或佔據空間），每個術式大致對應一種外科手術；效果以 ESG 最大。",
+  "abbr": "EBMT endoscopic bariatric and metabolic therapy（內視鏡減重與代謝治療）｜ESG endoscopic sleeve gastroplasty（內視鏡袖狀胃成形術）｜IGB intragastric balloon（胃內水球）｜TBWL total body weight loss（總體重下降）｜POSE primary obesity surgery endoluminal（原發性管腔內肥胖手術）｜TORe transoral outlet reduction（經口胃出口縮小術）｜RYGB Roux-en-Y gastric bypass（盧氏Y型胃繞道術）｜DJBL duodenal-jejunal bypass liner（十二指腸空腸繞道襯套）｜GERD gastroesophageal reflux disease（胃食道逆流疾病）｜BMI body mass index（身體質量指數）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（12項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "EBMT",
+            "endoscopic bariatric and metabolic therapy",
+            "內視鏡減重與代謝治療"
+          ],
+          [
+            "ESG",
+            "endoscopic sleeve gastroplasty",
+            "內視鏡袖狀胃成形術"
+          ],
+          [
+            "IGB",
+            "intragastric balloon",
+            "胃內水球"
+          ],
+          [
+            "TBWL",
+            "total body weight loss",
+            "總體重下降"
+          ],
+          [
+            "POSE",
+            "primary obesity surgery endoluminal",
+            "原發性管腔內肥胖手術"
+          ],
+          [
+            "TORe",
+            "transoral outlet reduction",
+            "經口胃出口縮小術"
+          ],
+          [
+            "RYGB",
+            "Roux-en-Y gastric bypass",
+            "盧氏Y型胃繞道術"
+          ],
+          [
+            "DJBL",
+            "duodenal-jejunal bypass liner",
+            "十二指腸空腸繞道襯套"
+          ],
+          [
+            "GERD",
+            "gastroesophageal reflux disease",
+            "胃食道逆流疾病"
+          ],
+          [
+            "BMI",
+            "body mass index",
+            "身體質量指數"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "誰適合：ASGE–ESGE 2024",
+      "points": [
+        {
+          "text": "建議 EBMT 合併生活型態調整，用於 BMI ≥ 30 kg/m²，或 BMI 27.0–29.9 kg/m² 且至少有一項肥胖相關共病者；IGB 與胃重塑術（如 ESG）都在建議內。"
+        },
+        {
+          "text": "術後仍要持續飲食調整與規律運動；EBMT 是生活型態治療的輔助。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "水球分單球、雙球與多球系統。"
+        },
+        {
+          "text": "看示意圖時分清楚佔位、摺疊縫合與繞道；ESG 的概念對應胃摺疊。"
+        }
+      ]
+    },
+    {
+      "h": "術式分類與外科對應",
+      "table": {
+        "head": [
+          "作用位置",
+          "內視鏡術式",
+          "對應／模仿的外科概念"
+        ],
+        "rows": [
+          [
+            "胃：縮小容積",
+            "ESG、POSE",
+            "ESG ↔ laparoscopic gastric plication（胃摺疊，不切除胃）"
+          ],
+          [
+            "胃：佔據空間",
+            "胃內水球（IGB）",
+            "—"
+          ],
+          [
+            "胃：其他",
+            "Aspiration therapy、胃內 botox 注射",
+            "—"
+          ],
+          [
+            "RYGB 術後",
+            "TORe（縮小胃空腸吻合口）",
+            "修正 RYGB"
+          ],
+          [
+            "小腸",
+            "DJBL",
+            "模仿 RYGB 的十二指腸–近端空腸旁路"
+          ]
+        ],
+        "note": "目前臨床較普遍的是作用在胃的術式。"
+      }
+    },
+    {
+      "h": "ESG",
+      "points": [
+        {
+          "text": "原理：用內視鏡縫合器沿大彎做全層摺疊縫合，縮小胃容積；不切除胃、不需腹部切口。"
+        },
+        {
+          "text": "效果（Hedjoudje 2020 統合分析）：TBWL 6 個月 15.1%、12 個月 16.5%、18–24 個月 17.2%；嚴重不良事件約 2.2%。"
+        },
+        {
+          "text": "與外科減重比：減重較少，但併發症少、恢復快；法國 SOFFCOMM 2025 立場聲明認為新發 GERD 可忽略，比袖狀胃切除少。"
+        },
+        {
+          "text": "比較各種內視鏡減重：12 個月 TBWL 以 ESG 最高，優於胃內水球與胃內 botox 注射。"
+        },
+        {
+          "text": "2025 全球 ESG 標準化 Delphi（6 位各做過 ≥ 300 例的專家）：共 27 項關鍵步驟（6 項認知、21 項技術）；共識最高的技術要點是從胃角（incisura）開始縫、至少 6 道縫線、避開胃底。"
+        }
+      ]
+    },
+    {
+      "h": "胃內水球與 DJBL",
+      "points": [
+        {
+          "text": "胃內水球靠佔據胃內空間增加飽足感，是暫時性治療，依產品放置數月後取出。國內常用的是單顆球形水球，如生理食鹽水填充的 Orbera（待查證）。"
+        },
+        {
+          "text": "DJBL：最受關注的嚴重不良事件是肝膿瘍（可能致命）；其他還有上消化道出血、裝置阻塞、急性胰臟炎。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "ESG 的對象是 BMI ≥ 30（或 27–29.9 合併共病）；不是所有過重者（台灣過重定義為 24 ≤ BMI < 27）都適用。"
+    },
+    {
+      "text": "生活型態調整失敗不等於就該做 EBMT，仍要符合 BMI 與共病條件，並與生活型態治療一起做。"
+    },
+    {
+      "text": "ESG 是縫合摺疊、不切除胃、不開腹；常見誤解是把它當成內視鏡版的袖狀胃切除（切除胃）。"
+    },
+    {
+      "text": "概念配對：ESG 對應胃摺疊術；胃內水球不對應垂直胃束帶，抽吸治療不對應十二指腸轉位。"
+    },
+    {
+      "text": "DJBL 最受關注的嚴重不良事件是肝膿瘍，不是 GERD 或食道穿孔。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ASGE–ESGE guideline on primary endoscopic bariatric and metabolic therapies for adults with obesity",
+      "org": "Jirapinyo P, et al. Endoscopy 56:437–456（同步刊於 Gastrointest Endosc 99:867–885）",
+      "year": 2024,
+      "url": "https://doi.org/10.1055/a-2292-2494"
+    },
+    {
+      "title": "Efficacy and safety of endoscopic sleeve gastroplasty: a systematic review and meta-analysis",
+      "org": "Hedjoudje A, et al. Clin Gastroenterol Hepatol 18:1043–1053",
+      "year": 2020,
+      "url": "https://doi.org/10.1016/j.cgh.2019.08.022"
+    },
+    {
+      "title": "Position statement and guidelines about endoscopic sleeve gastroplasty (ESG)",
+      "org": "Baratte C, et al. J Visc Surg 162:71–78",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.jviscsurg.2024.12.003"
+    },
+    {
+      "title": "Safety and effectiveness of an endoscopically placed duodenal-jejunal bypass device (EndoBarrier): outcomes in 114 patients",
+      "org": "Forner PM, et al. Obes Surg 27:3306–3313",
+      "year": 2017,
+      "url": "https://doi.org/10.1007/s11695-017-2939-4"
+    },
+    {
+      "title": "Safety and efficacy of the endoscopic duodenal-jejunal bypass liner prototype in severe or morbidly obese subjects implanted for up to 3 years",
+      "org": "Quezada N, et al. Surg Endosc 32:260–267",
+      "year": 2018,
+      "url": "https://doi.org/10.1007/s00464-017-5672-0"
+    },
+    {
+      "title": "Establishing standards of practice for endoscopic sleeve gastroplasty: a global expert consensus using a modified Delphi method",
+      "org": "Jirapinyo P, et al. Gastrointest Endosc 102:285–289",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.gie.2025.03.642"
+    }
+  ],
+  "remarks": [
+    "ESG 第 1 個月 TBWL 約 8.8% 不在 Hedjoudje 2020 摘要中；6、12、18–24 個月數字已核對摘要。",
+    "各器材的 12 個月 TBWL 依研究而異，未逐一核對。",
+    "肝膿瘍是可能致命的嚴重不良事件（Forner 2017、Quezada 2017）；「限制臨床推廣」待查證。"
+  ]
+}

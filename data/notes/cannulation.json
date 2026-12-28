@@ -1,0 +1,307 @@
+{
+  "frame": "困難插管先確認符合定義，再依「導絲是否已進胰管」與乳頭外觀選擇輔助技術。\n• 導絲反覆誤入胰管：PGW（double guidewire）或 TPS，之後放預防性胰管支架；小乳頭優先考慮 TPS。\n• 導絲進不了胰管、乳頭隆起：needle-knife precut，ESGE 首選 NKF。",
+  "abbr": "ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜PEP post-endoscopic retrograde cholangiopancreatography pancreatitis（內視鏡逆行性膽胰管攝影後胰臟炎）｜PGW pancreatic guidewire-assisted cannulation（胰管導線輔助插管）｜TPS transpancreatic sphincterotomy（經胰管括約肌切開術）｜NKP needle-knife precut papillotomy（針刀乳頭預切開術）｜NKF needle-knife fistulotomy（針刀瘻管切開術）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜WEO World Endoscopy Organization（世界內視鏡組織）｜NSAID nonsteroidal anti-inflammatory drug（非類固醇抗發炎藥）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（13項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "PEP",
+            "post-endoscopic retrograde cholangiopancreatography pancreatitis",
+            "內視鏡逆行性膽胰管攝影後胰臟炎"
+          ],
+          [
+            "PGW",
+            "pancreatic guidewire-assisted cannulation",
+            "胰管導線輔助插管"
+          ],
+          [
+            "TPS",
+            "transpancreatic sphincterotomy",
+            "經胰管括約肌切開術"
+          ],
+          [
+            "NKP",
+            "needle-knife precut papillotomy",
+            "針刀乳頭預切開術"
+          ],
+          [
+            "NKF",
+            "needle-knife fistulotomy",
+            "針刀瘻管切開術"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "WEO",
+            "World Endoscopy Organization",
+            "世界內視鏡組織"
+          ],
+          [
+            "NSAID",
+            "nonsteroidal anti-inflammatory drug",
+            "非類固醇抗發炎藥"
+          ],
+          [
+            "EPBD",
+            "endoscopic papillary balloon dilation",
+            "內視鏡乳頭球囊擴張術"
+          ],
+          [
+            "EPLBD",
+            "endoscopic papillary large balloon dilation",
+            "內視鏡乳頭大球囊擴張術"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：進入膽管：插管與括約肌切開",
+      "points": [
+        {
+          "text": "先分「到不了乳頭」與「到了但插不進膽管」；這篇處理後者。PGW／TPS／針刀是進入通道的技術，不是碎石方法。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/altered.html",
+          "text": "上一站：到達乳頭：術後解剖改變"
+        },
+        {
+          "href": "notes/cbd_stone.html",
+          "text": "下一站：治療分支A：膽管結石"
+        }
+      ]
+    },
+    {
+      "h": "定義與標準插管",
+      "points": [
+        {
+          "text": "ESGE 2016 定義 difficult biliary cannulation，符合任一項即成立：接觸乳頭 > 5 次、看到乳頭後嘗試 > 5 分鐘、非預期胰管插管或顯影 > 1 次（5-5-1）。"
+        },
+        {
+          "text": "標準插管用 guidewire-assisted，PEP 比 contrast-assisted（先打顯影劑）低；配 standard catheter 或 sphincterotome 都算（ESGE 2016 強建議）。"
+        },
+        {
+          "text": "膽管插管方向朝乳頭開口的 11 點鐘附近（約 10–12 點），沿膽管軸線由下往上進入；胰管方向較偏 1 點鐘、較垂直。"
+        },
+        {
+          "text": "右肝內膽管攝影：ERCP 採俯臥姿時右側後方膽管位置較高，顯影劑不易流入。可把病人頭低約 20 度，並把導管選擇性插入右肝管再注射。"
+        }
+      ]
+    },
+    {
+      "h": "困難插管的輔助技術",
+      "figs": [
+        {
+          "src": "img/cannulation_wjge2025_fig5.jpg",
+          "cap": "困難插管技術側面示意（綠色上方為膽管、下方為胰管；藍線為導線，橘線為切開方向）。對照本節表格：A＝PGW（double guidewire，一條導線留胰管、另一條找膽管）；B＝沿胰管支架插膽管；C＝在胰管支架上做預切開；D＝NKP（從乳頭開口往上切）；E＝pull type precut（拉式預切開）；F＝TPS（沿胰管導線切開膽胰管間隔膜）；G＝NKF（從開口上方隆起處切入，不經開口）。Ismail A, et al. Strategies for achieving successful cannulation in endoscopic retrograde cholangiopancreatography: a technical overview. World J Gastrointest Endosc 2025;17:107810（PMC12264815），Figure 5，CC BY-NC 4.0，完整原圖未修改。"
+        },
+        {
+          "src": "img/cannulation_wjge2025_fig6.jpg",
+          "cap": "NKF（needle-knife fistulotomy）步驟正面示意：A 在乳頭開口上方的隆起處（不碰下方紅色開口）以針刀切入；B 逐層切開黏膜；C 見到膽管開口（黃色）；D 由切口插入導管與導線進入膽管。原圖標題拼作 Percut fistulotomy。Ismail A, et al. Strategies for achieving successful cannulation in endoscopic retrograde cholangiopancreatography: a technical overview. World J Gastrointest Endosc 2025;17:107810（PMC12264815），Figure 6，CC BY-NC 4.0，完整原圖未修改。"
+        }
+      ],
+      "table": {
+        "head": [
+          "技術",
+          "適用情境",
+          "做法與重點"
+        ],
+        "rows": [
+          [
+            "PGW = pancreatic guidewire-assisted cannulation（胰管導線輔助插管；又稱 double guidewire technique，雙導線技術）",
+            "導絲反覆誤入胰管",
+            "留一條導絲在胰管，把乳頭撐直，再沿旁邊找膽管；之後試放預防性胰管支架"
+          ],
+          [
+            "TPS = transpancreatic sphincterotomy（經胰管括約肌切開術）",
+            "小乳頭，且導絲已在胰管",
+            "沿胰管導絲朝 11–12 點切開膽胰管間隔膜；術後放預防性胰管支架"
+          ],
+          [
+            "NKF = needle-knife fistulotomy（針刀瘻管切開術）",
+            "乳頭隆起（膽管末端擴張）",
+            "從乳頭開口上方的隆起處切入，不經過開口；ESGE 首選的 precut"
+          ],
+          [
+            "NKP = needle-knife precut papillotomy（針刀乳頭預切開術）",
+            "需從開口處切開",
+            "從乳頭開口往上（11 點方向）切開"
+          ]
+        ],
+        "note": "以上四種都是取得 biliary access（膽管通路）的方法；papillectomy（乳頭切除術）是乳頭腫瘤的切除，不是插管技術。Precut（預切開）宜由標準插管成功率 > 80% 的醫師執行（ESGE 2016）。標準插管失敗時，也可用 EUS 或經皮的 rendezvous（會師術：從管外把導線送過乳頭，再由十二指腸鏡接手）取得通路。"
+      },
+      "points": [
+        {
+          "text": "Facciorusso 2022 network meta-analysis（17 個 RCT）：困難插管成功率以 TPS 最高，優於持續標準插管、PGW、early needle-knife 與 pancreatic stent-assisted。"
+        },
+        {
+          "text": "同一分析中，TPS 與 early needle-knife 的 PEP 都比 PGW 低；TPS 並不會增加 PEP。"
+        },
+        {
+          "text": "NKF 的內視鏡特徵：原本的乳頭開口保持完整，另在開口上方的乳頭隆起處開出一個小瘻口進入膽管。"
+        },
+        {
+          "text": "TPS 後膽管開口常見三個位置；最常見的是切口頂端（待查證）。"
+        },
+        {
+          "text": "TPS 切口宜控制在 1 cm 內，以免增加出血（待查證）。"
+        }
+      ]
+    },
+    {
+      "h": "2025 WEO：膽管插管與括約肌切開重點",
+      "points": [
+        {
+          "text": "WEO 2025（GRADE，亞歐美專家）困難插管的操作定義：看到乳頭後嘗試 > 10 分鐘、或 > 5 次嘗試、或非預期胰管插管／顯影 ≥ 2 次。注意：時間門檻與 ESGE 2016 的 5-5-1（> 5 分鐘、> 1 次胰管）不同。"
+        },
+        {
+          "text": "首次插管用 guidewire-assisted（強建議、中等證據）：PEP 較低、成功率較高；與 ESGE 2016 一致。"
+        },
+        {
+          "text": "導絲反覆誤入胰管：先試 double guidewire（即 PGW）或 TPS，之後放預防性胰管支架（條件式、低證據）；兩者都失敗且導絲在胰管內，先放胰管支架，再在支架上做 precut（條件式、極低證據）。"
+        },
+        {
+          "text": "困難插管但沒有誤入胰管：用進階技術，例如 early precut／fistulotomy，或刻意插胰管後改用胰管導絲輔助法；指引討論提到 early precut 在 PEP 上可能有優勢（條件式、低證據）。"
+        },
+        {
+          "text": "插管失敗、病人穩定可等：轉高量中心，間隔至少 48 小時再做 ERCP（條件式、極低證據；文獻常見 2–6 天）。需緊急引流時，有專業可做經皮 rendezvous（條件式）或 EUS 導引 rendezvous（強建議、中等證據）。"
+        },
+        {
+          "text": "切口大小依適應症與經驗，不超過膽管十二指腸內隆起（intraduodenal bulge）的上緣；切太大增加穿孔與出血。電流選擇（blended／Endocut）與出血危險因子見 ERCP 不良事件。"
+        },
+        {
+          "text": "小球囊擴張（≤ 10 mm）只在不適合切開（如出血傾向）時取代括約肌切開；擴張時間與 PEP 的關係見膽管結石。大結石且膽管 ≥ 12 mm 時可小切開加大球囊擴張（EPLBD 安全界線同見膽管結石）。"
+        },
+        {
+          "text": "特殊解剖：乳頭旁憩室仍用標準插管與切開，徒手 precut 要小心出血與穿孔；Billroth II 可用前視鏡加 cap 或十二指腸鏡，膽管開口多在 5 點鐘方向（與原生乳頭的 11 點相反）。Roux-en-Y、十二指腸狹窄等到達問題見術後解剖。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/pep.html",
+          "text": "PEP 預防：NSAID、輸液、預防性胰管支架"
+        },
+        {
+          "href": "notes/ercp_cx.html",
+          "text": "括約肌切開後出血：電流與止血"
+        },
+        {
+          "href": "notes/cbd_stone.html",
+          "text": "小球囊 EPBD 與 EPLBD"
+        },
+        {
+          "href": "notes/altered.html",
+          "text": "術後解剖：到達乳頭或吻合口"
+        },
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "放膽道支架前要不要先切開乳頭（ESGE／WEO／日本）"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "TPS 後找膽管開口：先認出胰管導絲與切開方向，再看膽管開口位於切口的哪個位置。"
+        },
+        {
+          "text": "切口與原乳頭開口分離，是 needle-knife fistulotomy。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "ESGE 2016 的時間門檻是嘗試 > 5 分鐘；WEO 2025 用 > 10 分鐘、> 5 次、非預期胰管 ≥ 2 次。兩種定義都要認得。"
+    },
+    {
+      "text": "TPS 的 PEP 不比其他技術高；常見誤解是 TPS 切到胰管所以 PEP 較高。"
+    },
+    {
+      "text": "小乳頭適合 TPS，隆起的乳頭才適合 NKF；常見誤解是小乳頭適合 NKF。"
+    },
+    {
+      "text": "PEP 較高的是 contrast-assisted cannulation；guidewire-assisted 不論配 catheter 或 sphincterotome 都較低。"
+    },
+    {
+      "text": "Papillectomy 不是困難插管取得通路的方法。"
+    },
+    {
+      "text": "Billroth II 的膽管開口多在 5 點鐘方向（WEO 2025），不是原生乳頭的 11 點；鏡子從輸入袢反向接近乳頭。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Papillary cannulation and sphincterotomy techniques at ERCP: ESGE Clinical Guideline",
+      "org": "Testoni PA, et al. Endoscopy 48:657–683",
+      "year": 2016,
+      "url": "https://doi.org/10.1055/s-0042-108641"
+    },
+    {
+      "title": "Comparative efficacy of different methods for difficult biliary cannulation in ERCP: systematic review and network meta-analysis",
+      "org": "Facciorusso A, et al. Gastrointest Endosc 95:60–71",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.gie.2021.09.010"
+    },
+    {
+      "title": "ERCP-related adverse events: ESGE Guideline",
+      "org": "Dumonceau JM, et al. Endoscopy 52:127–149",
+      "year": 2020,
+      "url": "https://doi.org/10.1055/a-1075-4080"
+    },
+    {
+      "title": "Strategies for achieving successful cannulation in endoscopic retrograde cholangiopancreatography: a technical overview",
+      "org": "Ismail A, et al. World J Gastrointest Endosc 17:107810",
+      "year": 2025,
+      "url": "https://doi.org/10.4253/wjge.v17.i7.107810"
+    },
+    {
+      "title": "World Endoscopy Organization guidelines on endoscopic retrograde cholangiopancreatography biliary cannulation and sphincterotomy techniques",
+      "org": "Crinò SF, et al. Dig Endosc 37:1029–1053",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/den.15060"
+    }
+  ],
+  "remarks": [
+    "「插管嘗試 > 10 分鐘」在 ESGE 2014 是 PEP 風險因子；ESGE 2016 起用 5-5-1 定義 difficult cannulation，ESGE 2020 沿用；WEO 2025 採 > 10 分鐘。",
+    "插管鐘點方向來自標準 ERCP 技術教學，未在 ESGE 2016 原文核對。",
+    "Occlusion balloon cholangiography 常用來幫助肝內膽管充填。"
+  ]
+}

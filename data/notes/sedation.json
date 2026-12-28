@@ -1,0 +1,523 @@
+{
+  "frame": "鎮靜是一條連續光譜，深度由病人對刺激的反應來定義，不是由藥量來定義；越深，越可能失去呼吸道保護與自發呼吸。\n• 鎮靜前：ASA 體位分級、呼吸道、禁食時間。\n• 鎮靜中：專人監測、全程紀錄，依深度決定監測項目。\n• 藥物：midazolam 是中度鎮靜主力；benzodiazepine 沒有止痛作用，有拮抗劑 flumazenil。",
+  "abbr": "ASA American Society of Anesthesiologists（美國麻醉醫學會；ASA分級為其身體狀況分級）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜ACLS Advanced Cardiovascular Life Support（高級心臟救命術）｜DBE double-balloon enteroscopy（雙氣囊小腸鏡）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜ESGENA European Society of Gastroenterology and Endoscopy Nurses and Associates（歐洲消化內視鏡護理人員學會）｜GLP-1 RA glucagon-like peptide-1 receptor agonist（類升糖素胜肽-1受體促效劑）｜BMI body mass index（身體質量指數）｜EUS endoscopic ultrasound（內視鏡超音波）｜ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（12項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ASA",
+            "American Society of Anesthesiologists",
+            "美國麻醉醫學會；ASA分級為其身體狀況分級"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ACLS",
+            "Advanced Cardiovascular Life Support",
+            "高級心臟救命術"
+          ],
+          [
+            "DBE",
+            "double-balloon enteroscopy",
+            "雙氣囊小腸鏡"
+          ],
+          [
+            "MI",
+            "myocardial infarction",
+            "心肌梗塞；本篇不是超音波機械指數"
+          ],
+          [
+            "COPD",
+            "chronic obstructive pulmonary disease",
+            "慢性阻塞性肺病"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ESGENA",
+            "European Society of Gastroenterology and Endoscopy Nurses and Associates",
+            "歐洲消化內視鏡護理人員學會"
+          ],
+          [
+            "GLP-1 RA",
+            "glucagon-like peptide-1 receptor agonist",
+            "類升糖素胜肽-1受體促效劑"
+          ],
+          [
+            "BMI",
+            "body mass index",
+            "身體質量指數"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasound",
+            "內視鏡超音波"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "鎮靜深度（ASA continuum of depth of sedation）",
+      "table": {
+        "head": [
+          "深度",
+          "對刺激的反應",
+          "呼吸道／自發呼吸"
+        ],
+        "rows": [
+          [
+            "輕度（anxiolysis）",
+            "對口頭指令反應正常",
+            "不受影響"
+          ],
+          [
+            "中度（conscious sedation）",
+            "對口頭指令或輕觸有目的性反應",
+            "不需處置；呼吸足夠"
+          ],
+          [
+            "深度",
+            "反覆或疼痛刺激後才有目的性反應",
+            "可能需要處置；呼吸可能不足"
+          ],
+          [
+            "全身麻醉",
+            "疼痛刺激也叫不醒",
+            "常需處置；呼吸常不足"
+          ]
+        ],
+        "note": "心血管功能：輕、中、深度通常可維持，全身麻醉可能受影響。"
+      },
+      "points": [
+        {
+          "text": "鎮靜深度看病人反應，不看劑量；同樣劑量在不同人可能落在不同深度。"
+        },
+        {
+          "text": "深度鎮靜最主要的顧慮是喪失保護性呼吸道反射（及呼吸抑制）。"
+        }
+      ]
+    },
+    {
+      "h": "鎮靜前評估",
+      "table": {
+        "head": [
+          "ASA 分級",
+          "定義",
+          "例子"
+        ],
+        "rows": [
+          [
+            "I",
+            "健康",
+            "—"
+          ],
+          [
+            "II",
+            "輕微全身性疾病，無功能受限",
+            "控制良好的高血壓、糖尿病"
+          ],
+          [
+            "III",
+            "嚴重全身性疾病，有功能受限",
+            "控制不良的糖尿病、COPD"
+          ],
+          [
+            "IV",
+            "嚴重全身性疾病，持續威脅生命",
+            "近期 MI、嚴重心衰竭"
+          ],
+          [
+            "V",
+            "瀕死，不手術預期無法存活",
+            "—"
+          ],
+          [
+            "VI",
+            "腦死，等待器官捐贈",
+            "—"
+          ]
+        ],
+        "note": "ASA Physical Status Classification（2020 修訂）。"
+      },
+      "points": [
+        {
+          "text": "中度鎮靜前要評估：呼吸道、心肺功能、最後一次進食時間。"
+        },
+        {
+          "text": "ASA I–II 若合併睡眠呼吸中止、巨舌、短頸等困難呼吸道，仍應考慮在呼吸道保護下進行；ASA IV 宜照會麻醉科或重症醫師。"
+        }
+      ]
+    },
+    {
+      "h": "禁食時間（ASA 2017，健康者擇期處置）",
+      "table": {
+        "head": [
+          "攝取物",
+          "最少禁食"
+        ],
+        "rows": [
+          [
+            "清流質",
+            "2 小時"
+          ],
+          [
+            "母乳",
+            "4 小時"
+          ],
+          [
+            "嬰兒配方奶、非人乳、輕食",
+            "6 小時"
+          ],
+          [
+            "油炸、高脂或肉類餐",
+            "8 小時以上"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "人員與紀錄",
+      "points": [
+        {
+          "text": "ASA 2018 中度鎮靜指引：除了執行處置的醫師，要有一位專人全程監測病人；他只能協助簡單、可隨時中斷的事。"
+        },
+        {
+          "text": "負責鎮靜的人要即時填寫鎮靜紀錄並簽名，不能等處置結束後再補。"
+        },
+        {
+          "text": "國內作業規範：輕中度鎮靜由醫師親自執行，需有效 ACLS 證照並受鎮靜訓練，不可由同時協助內視鏡操作的醫護人員兼任（原文待查證）。"
+        },
+        {
+          "text": "非麻醉醫師執行鎮靜的場所，要有醫療護理紀錄、知情同意、足夠的設備，並保存生命徵象監測紀錄。"
+        }
+      ]
+    },
+    {
+      "h": "監測",
+      "points": [
+        {
+          "text": "ASGE 2018：鎮靜下內視鏡都要監測血壓、心跳、血氧，並觀察呼吸、意識與不適。"
+        },
+        {
+          "text": "心電圖用於有明顯心血管或肺部疾病、年長、預期時間長的處置（如小腸鏡）；深度鎮靜應考慮 capnography。血氧不能取代通氣監測。"
+        },
+        {
+          "text": "DBE 併發症（Mensink 2007，2362 次）：診斷性 0.8%、治療性 4.3%；胰臟炎約 0.3%。"
+        }
+      ]
+    },
+    {
+      "h": "藥物",
+      "points": [
+        {
+          "text": "中度鎮靜最常用 midazolam（常合併 opioid 如 fentanyl）；propofol 多用於深度鎮靜。"
+        },
+        {
+          "text": "Benzodiazepines：鎮靜、抗焦慮、順向性遺忘；沒有止痛效果；拮抗劑為 flumazenil。"
+        },
+        {
+          "text": "Opioid 的拮抗劑是 naloxone；ketamine 沒有專屬拮抗劑。"
+        }
+      ]
+    },
+    {
+      "h": "2026 ESGE／ESGENA：內視鏡鎮靜指引重點",
+      "points": [
+        {
+          "text": "高風險病人（ESGE 定義）：ASA III–IV、Mallampati III–IV、高齡、BMI ≥ 35 kg/m²，以及阻塞性睡眠呼吸中止、慢性心血管、腎臟、肝臟疾病等共病。術前評估要包含病史、理學檢查，並建議所有內視鏡使用安全檢核表。"
+        },
+        {
+          "text": "處置面高風險：息肉切除或腫瘤切除、超過 60 分鐘的長時間處置、大量靜脈瘤出血且胃內容物多、異物取出、治療性 EUS／ERCP、小腸鏡。每延長 1 小時，不良事件約增加 41%；propofol 加 opioid 或 benzodiazepine 也會增加不良事件。"
+        },
+        {
+          "text": "鎮靜人員：指引寫「dedicated healthcare professional」，未限定醫師；非麻醉醫師給 propofol 在低風險病人的重大不良事件極少，但麻醉學會對此仍有保留（歐洲麻醉學會曾撤回對 2015 版的支持）。"
+        },
+        {
+          "text": "藥物：中度鎮靜最常用的仍是 midazolam（歐洲多國仍以 midazolam＋opioid 為主）；propofol 第一線是指在人力與法規允許時。拮抗劑 flumazenil（benzodiazepine）、naloxone（opioid）不常規用來加速清醒。"
+        },
+        {
+          "text": "GLP-1 RA：統合分析顯示胃內殘留與中止檢查較多，但吸入率無顯著差異；術前要問噁心、嘔吐、逆流、腹脹等胃排空延遲症狀，再個別決定照常做或改期。"
+        },
+        {
+          "text": "出院：Aldrete 或修訂版麻醉後出院評分等系統都可用；midazolam 恢復比 propofol 慢，開車等建議應依藥物不同而有差異。"
+        }
+      ],
+      "table": {
+        "head": [
+          "#",
+          "建議（ESGE／ESGENA 2026）",
+          "強度／確定性"
+        ],
+        "rows": [
+          [
+            "1.1",
+            "鎮靜同意併入內視鏡知情同意",
+            "強／極低"
+          ],
+          [
+            "1.2",
+            "高風險病人：術前評估、專屬鎮靜方案、加強監測",
+            "強／極低"
+          ],
+          [
+            "1.2.1",
+            "使用 GLP-1 RA 者：鎮靜處理個別化，多專科討論後共享決策",
+            "條件式／極低"
+          ],
+          [
+            "1.3",
+            "術前評估、鎮靜方案與監測依處置複雜度（時間、侵入性）決定",
+            "強／極低"
+          ],
+          [
+            "2.1／2.2",
+            "診斷性大腸鏡、胃鏡可依病人與醫師意願不鎮靜；胃鏡不鎮靜時最好用 ultrathin 或經鼻內視鏡",
+            "條件式／極低"
+          ],
+          [
+            "2.3／3.1",
+            "鎮靜由受過給藥與監測訓練的專責醫療人員負責",
+            "強／極低"
+          ],
+          [
+            "2.4.1",
+            "Propofol 為第一線（視各國人力、制度、法規）；midazolam 亦建議，需止痛時合併 opioid",
+            "強／極低"
+          ],
+          [
+            "2.4.2",
+            "高齡、心血管或呼吸道共病者可考慮 remimazolam",
+            "條件式／低"
+          ],
+          [
+            "2.4.3",
+            "超短效鎮靜藥與其他鎮靜藥或止痛藥併用要小心",
+            "條件式／低"
+          ],
+          [
+            "2.4.4",
+            "深度鎮靜下胃鏡不常規噴 xylocaine 喉嚨麻醉噴劑",
+            "條件式／極低"
+          ],
+          [
+            "2.4.5",
+            "鎮靜下大腸鏡不常規給 antispasmodic",
+            "條件式／極低"
+          ],
+          [
+            "2.5",
+            "音樂、虛擬實境等非藥物方法可作為輔助",
+            "條件式／極低"
+          ],
+          [
+            "3.2.1",
+            "低血氧風險較高者用 capnography",
+            "條件式／極低"
+          ],
+          [
+            "3.2.2",
+            "propofol 鎮靜不常規用 bispectral index 監測",
+            "強（反對）／極低"
+          ],
+          [
+            "3.2.3",
+            "propofol 鎮靜不常規給 high-flow nasal cannula 氧氣",
+            "強（反對）／極低"
+          ],
+          [
+            "3.3",
+            "拮抗劑只用於非藥物處置無效的鎮靜不良事件",
+            "強／極低"
+          ],
+          [
+            "4.1.1／4.1.2",
+            "術後由受訓人員監測到生命徵象回到基準；恢復區要有生命徵象監測、氧氣及處理心肺事件的能力",
+            "強／極低"
+          ],
+          [
+            "4.2.1",
+            "用評分系統與標準化出院檢核表（記錄生命徵象、疼痛、精神運動表現）",
+            "條件式／極低"
+          ],
+          [
+            "4.2.2",
+            "執行內視鏡的醫師負整體醫療法律責任，可依標準授權受訓人員評估出院",
+            "條件式／極低"
+          ],
+          [
+            "4.2.3",
+            "出院給口頭及書面衛教與聯絡方式；鎮靜後出院要有人陪同",
+            "強／極低"
+          ],
+          [
+            "5.1.1",
+            "緊急內視鏡：血行動力學穩定者用中度鎮靜；合作者也可不鎮靜",
+            "強／極低"
+          ],
+          [
+            "5.1.2",
+            "吸入風險高、血行動力學不穩或重大共病：由麻醉專科醫師給鎮靜",
+            "強／低"
+          ],
+          [
+            "5.2",
+            "孕婦：會同麻醉科與產科，並尊重病人選擇",
+            "強／極低"
+          ],
+          [
+            "5.3",
+            "術前用過化痰劑、消泡劑（如 simethicone）不需因此暫停鎮靜",
+            "強／中"
+          ],
+          [
+            "6.1／6.2",
+            "結構化鎮靜與呼吸道處置訓練；建立含指標的品質改善計畫",
+            "強／極低"
+          ],
+          [
+            "6.3",
+            "合理使用鎮靜藥以減少環境衝擊",
+            "強（確定性見註）"
+          ]
+        ],
+        "note": "6.3 的證據確定性：開頭主要建議列為中等，內文寫極低，原文前後不一；5.1.2 內文為低。強（反對）＝強烈建議不常規使用。"
+      }
+    },
+    {
+      "h": "2026 ASGE：remimazolam 臨床實務更新",
+      "points": [
+        {
+          "text": "Remimazolam 是新型超短效 benzodiazepine，美國食品藥物管理局於 2020 年 7 月核准用於處置鎮靜。"
+        },
+        {
+          "text": "特點：起效快、作用時間短、代謝不依賴器官功能；定位是 midazolam 與 propofol 之外的替代選擇，尤其適合高風險族群。"
+        },
+        {
+          "text": "ASGE 2018 鎮靜指引只談 midazolam 與 propofol，未納入 remimazolam；本更新補上療效、安全、劑量與病人選擇（本筆記僅依摘要，未列劑量細節）。"
+        }
+      ]
+    },
+    {
+      "h": "兒童與經鼻內視鏡",
+      "points": [
+        {
+          "text": "兒童鎮靜：用 midazolam 要備 flumazenil；propofol 容易造成呼吸中止，宜由熟悉兒童插管的麻醉科醫師使用；可能困難插管者照會麻醉科。"
+        },
+        {
+          "text": "兒童上段食道狹窄擴張若可能壓迫氣管，建議插管進行。"
+        },
+        {
+          "text": "經鼻內視鏡的鼻腔前處置目的：局部麻醉與消腫（decongestion）；可用棉片、棉棒或噴灑。"
+        },
+        {
+          "text": "經鼻內視鏡仍經咽喉進食道，仍需咽喉麻醉；鼻腔狹窄或鼻中膈彎曲可能插入困難。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "中度鎮靜自發呼吸足夠；「很可能不足」是深度鎮靜到全身麻醉的特徵。"
+    },
+    {
+      "text": "深度鎮靜對反覆或疼痛刺激有反應，但自發呼吸可能不足。"
+    },
+    {
+      "text": "ASA III 是嚴重全身性疾病；「不手術就無法存活的瀕死病人」是 ASA V。"
+    },
+    {
+      "text": "中重度全身性疾病且功能受限是 ASA III，不是 ASA IV。"
+    },
+    {
+      "text": "禁食不是一律 8 小時；清流質 2 小時即可。"
+    },
+    {
+      "text": "Ketamine 不需要也沒有 naloxone 可拮抗；naloxone 是給 opioid 的。"
+    },
+    {
+      "text": "小腸鏡這類長時間處置，只有血氧與心電圖不夠，還要血壓與通氣觀察。"
+    },
+    {
+      "text": "經鼻內視鏡不要用高濃度含酒精的 Xylocaine 直接噴鼻腔，刺激大。"
+    },
+    {
+      "text": "ESGE 2026 把 propofol 列為第一線（視各國法規人力），但中度鎮靜最常用的仍是 midazolam。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guidelines for sedation and anesthesia in GI endoscopy (ASGE)",
+      "org": "Early DS, et al. Gastrointest Endosc 87:327–337",
+      "year": 2018,
+      "url": "https://doi.org/10.1016/j.gie.2017.07.018"
+    },
+    {
+      "title": "Practice Guidelines for Moderate Procedural Sedation and Analgesia 2018 (ASA)",
+      "org": "ASA Task Force. Anesthesiology 128:437–479",
+      "year": 2018,
+      "url": "https://doi.org/10.1097/ALN.0000000000002043"
+    },
+    {
+      "title": "Practice Guidelines for Preoperative Fasting (ASA)",
+      "org": "ASA Task Force. Anesthesiology 126:376–393",
+      "year": 2017,
+      "url": "https://doi.org/10.1097/ALN.0000000000001452"
+    },
+    {
+      "title": "ASA Physical Status Classification System",
+      "org": "American Society of Anesthesiologists（2020 修訂）",
+      "year": 2020,
+      "url": "https://www.asahq.org/standards-and-practice-parameters/statement-on-asa-physical-status-classification-system"
+    },
+    {
+      "title": "Statement on Continuum of Depth of Sedation",
+      "org": "American Society of Anesthesiologists（2019 修訂）",
+      "year": 2019,
+      "url": "https://www.asahq.org/standards-and-practice-parameters/statement-on-continuum-of-depth-of-sedation-definition-of-general-anesthesia-and-levels-of-sedationanalgesia"
+    },
+    {
+      "title": "Complications of double balloon enteroscopy: a multicenter survey",
+      "org": "Mensink PBF, et al. Endoscopy 39:613–615",
+      "year": 2007,
+      "url": "https://doi.org/10.1055/s-2007-966444"
+    },
+    {
+      "title": "Sedation for gastrointestinal endoscopy: European Society of Gastrointestinal Endoscopy (ESGE) and European Society of Gastroenterology and Endoscopy Nurses and Associates (ESGENA) Guideline",
+      "org": "Triantafyllou K, et al. Endoscopy 58:1142–1179",
+      "year": 2026,
+      "url": "https://doi.org/10.1055/a-2898-6540"
+    },
+    {
+      "title": "Role of remimazolam in gastrointestinal endoscopy: American Society for Gastrointestinal Endoscopy clinical practice update",
+      "org": "Ramai D, et al. Gastrointest Endosc（線上優先刊登）",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.gie.2026.08.019"
+    }
+  ],
+  "remarks": [
+    "「由醫師親自執行、需 ACLS 證照、不可兼任」應出自國內規範，未取得原文。ASA 2018 允許非醫師的專人監測，只要求不是執行處置的人；ESGE／ESGENA 2026 只要求受過訓練的專責醫療人員。",
+    "ESGE／ESGENA 2026 在人力、制度與法規許可下以 propofol 為第一線，同時建議 midazolam（需止痛時合併 opioid）。",
+    "經鼻內視鏡避免高濃度含酒精 Xylocaine 噴劑；小腸鏡避免在十二指腸充氣、不宜超過 2 小時以減少胰臟炎，都待查證。"
+  ]
+}

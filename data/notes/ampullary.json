@@ -1,0 +1,138 @@
+{
+  "frame": "壺腹腫瘤先問是不是已經是侵犯性癌，再決定能不能內視鏡乳頭切除（endoscopic papillectomy）。\n• 評估：側視十二指腸鏡切片（避開胰管開口、至少 6 塊）＋EUS 分期與管內延伸。\n• 可內視鏡切除：邊界清楚、< 4–5 cm、柔軟、管內延伸 ≤ 1 cm。\n• 侵犯超過黏膜的癌、遠處轉移、可手術者管內延伸 > 1 cm：不做內視鏡切除；可切除的壺腹癌做胰十二指腸切除。",
+  "abbr": "ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜EUS endoscopic ultrasonography（內視鏡超音波）｜NSAID nonsteroidal anti-inflammatory drug（非類固醇抗發炎藥）｜SEMS self-expandable metal stent（自膨式金屬支架）｜AGA American Gastroenterological Association（美國胃腸病學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（5項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "NSAID",
+            "nonsteroidal anti-inflammatory drug",
+            "非類固醇抗發炎藥"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸病學會"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：乳頭本身的病灶：壺腹腫瘤",
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/chronic_panc.html",
+          "text": "上一站：另一條管道：慢性胰臟炎與主胰管"
+        },
+        {
+          "href": "notes/ercp_cx.html",
+          "text": "下一站：術後：不良事件與品質指標"
+        }
+      ],
+      "points": [
+        {
+          "text": "乳頭本身長腫瘤時，問題不是插管或取石，而是「切片、分期、能否切除」。內視鏡乳頭切除（papillectomy）是腫瘤切除，不是困難插管取得膽管通路的方法。"
+        }
+      ]
+    },
+    {
+      "h": "1｜評估：切片與 EUS 分期",
+      "points": [
+        {
+          "text": "AGA 2026 clinical practice update（專家意見，無正式證據分級）：評估壺腹腺瘤用側視十二指腸鏡，切片避開胰管開口以減少胰臟炎；20–40% 腺瘤合併惡性，至少取 6 塊，潰瘍或硬的地方優先。"
+        },
+        {
+          "text": "EUS 用於分期與評估管內延伸，凡可能內視鏡切除者都應考慮；< 1 cm 且無可疑特徵者可免。"
+        }
+      ]
+    },
+    {
+      "h": "2｜能不能內視鏡切除：適應與禁忌",
+      "points": [
+        {
+          "text": "適合內視鏡乳頭切除（endoscopic papillectomy）的特徵：邊界清楚、< 4–5 cm、不易出血、探觸柔軟、管內延伸 ≤ 1 cm。"
+        },
+        {
+          "text": "絕對禁忌三項：遠處轉移、侵犯超過黏膜層的癌、可手術病人的管內延伸 > 1 cm（後者轉外科評估）。相對禁忌：> 5 cm、早期 T1 癌、追蹤順從性差。"
+        }
+      ]
+    },
+    {
+      "h": "3｜切除技術與術後胰臟炎預防",
+      "points": [
+        {
+          "text": "切除前不要先做膽管或胰管括約肌切開：電燒假影與出血會影響病理評估。可行時 en bloc snare 切除；黏膜下注射一般不需要，側向延伸到十二指腸壁時才有幫助。"
+        },
+        {
+          "text": "預防切除後胰臟炎：預防性胰管支架＋rectal NSAID＋大量乳酸林格氏液三者並用。出血用標準止血（腎上腺素、電凝、止血夾、氬氣電漿凝固、止血噴劑）。"
+        },
+        {
+          "text": "無法內視鏡切除且有黃疸或膽管炎：可放 SEMS 引流（可合併或不合併切開），由外科決定。"
+        }
+      ]
+    },
+    {
+      "h": "4｜追蹤",
+      "points": [
+        {
+          "text": "追蹤：3 個月第一次（側視鏡＋疤痕切片），無殘留則 6、12 個月，之後每年至少 5 年；> 3 cm 分片切除或切緣陽性者，每 2–3 個月追加熱燒灼並做管道攝影直到切片確認清除。高度分化不良、未完全切除或疑惡性要多專科討論。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "判讀順序：先看乳頭是否腫大、表面潰瘍或易出血，再看病理是腺瘤還是腺癌。黃疸或胰管擴張提示可能已有侵犯；AGA 2026 把侵犯超過黏膜層列為絕對禁忌，連早期 T1 癌也只是相對禁忌，所以可手術者走外科胰十二指腸切除。"
+        },
+        {
+          "text": "內視鏡乳頭切除（endoscopic papillectomy）以腺瘤為主要對象；切片可能漏掉深處的癌，影像或外觀懷疑侵犯時要再分期。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "壺腹腺瘤切除前不先做括約肌切開（AGA 2026）；且只要 > 1 cm 管內延伸、病人可開刀，就是內視鏡乳頭切除的禁忌。"
+    },
+    {
+      "text": "壺腹切片為腺癌、合併黃疸與胰管擴張、病人可手術：做胰十二指腸切除；不是內視鏡乳頭切除或局部外科壺腹切除。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AGA Clinical Practice Update on Management of Ampullary Neoplasms: Expert Review",
+      "org": "Barakat M, et al. Clin Gastroenterol Hepatol 24:2916–2924",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.cgh.2026.07.013"
+    }
+  ]
+}

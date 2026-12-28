@@ -1,0 +1,358 @@
+{
+  "frame": "小腸腫瘤先分「哪一種組織型」，再決定怎麼診斷、怎麼治療。\n• 流行病學：台灣以 GIST 最多；美國 NCDB／SEER 則是 NET 在 2000 年後超越腺癌。\n• 淋巴瘤：小腸以 DLBCL 最常見；follicular lymphoma 最惰性，內視鏡呈多發白色小顆粒。\n• 治療：GIST 與腺癌以手術為主；內視鏡適合良性病灶與 PJS 息肉。",
+  "abbr": "GIST gastrointestinal stromal tumor（胃腸道基質瘤）｜NET neuroendocrine tumor（神經內分泌腫瘤）｜NCDB National Cancer Database（美國國家癌症資料庫）｜SEER Surveillance, Epidemiology, and End Results（美國監測、流行病學與最終結果資料庫）｜DLBCL diffuse large B-cell lymphoma（瀰漫性大B細胞淋巴瘤）｜MALT mucosa-associated lymphoid tissue（黏膜相關淋巴組織）｜PJS Peutz-Jeghers syndrome（黑斑息肉症候群）｜DAE device-assisted enteroscopy（器械輔助式深部小腸鏡）｜SBE single-balloon enteroscopy（單氣囊小腸鏡）｜MRE magnetic resonance enterography（磁振小腸攝影）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜EATL enteropathy-associated T-cell lymphoma（腸病相關T細胞淋巴瘤）｜CT computed tomography（電腦斷層）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（15項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "GIST",
+            "gastrointestinal stromal tumor",
+            "胃腸道基質瘤"
+          ],
+          [
+            "NET",
+            "neuroendocrine tumor",
+            "神經內分泌腫瘤"
+          ],
+          [
+            "NCDB",
+            "National Cancer Database",
+            "美國國家癌症資料庫"
+          ],
+          [
+            "SEER",
+            "Surveillance, Epidemiology, and End Results",
+            "美國監測、流行病學與最終結果資料庫"
+          ],
+          [
+            "DLBCL",
+            "diffuse large B-cell lymphoma",
+            "瀰漫性大B細胞淋巴瘤"
+          ],
+          [
+            "MALT",
+            "mucosa-associated lymphoid tissue",
+            "黏膜相關淋巴組織"
+          ],
+          [
+            "PJS",
+            "Peutz-Jeghers syndrome",
+            "黑斑息肉症候群"
+          ],
+          [
+            "DAE",
+            "device-assisted enteroscopy",
+            "器械輔助式深部小腸鏡"
+          ],
+          [
+            "SBE",
+            "single-balloon enteroscopy",
+            "單氣囊小腸鏡"
+          ],
+          [
+            "MRE",
+            "magnetic resonance enterography",
+            "磁振小腸攝影"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "EATL",
+            "enteropathy-associated T-cell lymphoma",
+            "腸病相關T細胞淋巴瘤"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "Ki-67",
+            "Ki-67 proliferation marker",
+            "Ki-67增殖標記；命名代號，不硬造全名"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "流行病學與臨床表現",
+      "table": {
+        "head": [
+          "資料來源",
+          "最常見組織型",
+          "備註"
+        ],
+        "rows": [
+          [
+            "台灣（國健署癌登、國內醫學中心系列）",
+            "GIST",
+            "其次為腺癌或淋巴瘤（各系列順序不同）"
+          ],
+          [
+            "美國 NCDB（1985–2005）／SEER（1973–2004）",
+            "NET（carcinoid）",
+            "2000 年後超越腺癌；SEER 中 NET 發生率 1973–2004 年增加 4 倍以上"
+          ]
+        ],
+        "note": "東西方比例不同：東方 GIST 比例較高，西方 NET 比例較高。"
+      },
+      "points": [
+        {
+          "text": "臨床表現多為出血（含不明原因貧血）、腹痛與腸阻塞，症狀不具特異性，常延遲診斷。"
+        },
+        {
+          "text": "國內單中心手術系列（Lin 2013，n = 49）五年存活：GIST 79.1%、腺癌 46.9%、淋巴瘤 33.2%（p = 0.087）；GIST 數值最高。"
+        },
+        {
+          "text": "小腸腺癌在內視鏡下多呈黏膜面的潰瘍性腫塊或環狀狹窄，不是上皮下腫瘤型態；呈上皮下隆起的是 GIST、NET、脂肪瘤等。"
+        },
+        {
+          "text": "懷疑小腸腫瘤時先做 CT／MR enterography 等橫斷面影像；膠囊無法切片且有滯留風險，不是第一線。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "胃 MALT lymphoma 可呈疤痕或潰瘍樣，影像不具特異性，須切片。"
+        },
+        {
+          "text": "胃與小腸同時有多處病灶時，要把淋巴瘤（包括 Burkitt lymphoma）列入鑑別，須組織確認。"
+        },
+        {
+          "text": "膠囊與小腸鏡下成簇白色小顆粒／結節，先想 follicular lymphoma，須組織確認。"
+        }
+      ]
+    },
+    {
+      "h": "消化道淋巴瘤的亞型",
+      "table": {
+        "head": [
+          "亞型",
+          "特徵",
+          "內視鏡表現"
+        ],
+        "rows": [
+          [
+            "DLBCL",
+            "小腸原發淋巴瘤最常見；侵襲性",
+            "潰瘍性腫塊、壁增厚；CT 可見腸壁增厚合併管腔動脈瘤樣擴張"
+          ],
+          [
+            "Follicular lymphoma",
+            "進展最緩慢（indolent）；好發十二指腸第二部與空腸",
+            "多發白色小顆粒或小息肉"
+          ],
+          [
+            "MALT lymphoma",
+            "胃是最常見的發生部位；與 H. pylori 相關",
+            "表現多樣：糜爛、潰瘍、褪色、皺襞增厚，需切片確診"
+          ],
+          [
+            "Burkitt lymphoma",
+            "高度侵襲；Ki-67 近 100%；病理 starry-sky",
+            "多發腫塊或結節，中央可有凹陷或潰瘍；皺襞可增厚"
+          ],
+          [
+            "Mantle cell lymphoma",
+            "侵襲性",
+            "Multiple lymphomatous polyposis"
+          ]
+        ],
+        "note": "淋巴瘤的線索：多發、白色、顆粒或結節；腸壁厚但管腔不狹窄。"
+      },
+      "points": [
+        {
+          "text": "淋巴瘤侵犯小腸時，腸壁雖厚但管腔常保留甚至擴張（aneurysmal dilatation），較少造成阻塞；腺癌則傾向環狀狹窄。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/lymphoma_dlbcl_wjg2023.jpg",
+          "cap": "DLBCL（十二指腸，4 例）：A 為耳廓狀（auriculate）潰瘍堤；B–C 為隆起合併潰瘍的病灶（C 噴 indigo carmine）；D–E 為多發潰瘍；F–G 為不規則淺潰瘍。看點：侵襲性亞型＝潰瘍＋腫塊。來源：Iwamuro M, et al. World J Gastroenterol 2023;29:1852，Figure 4，CC BY-NC 4.0，未修改。"
+        },
+        {
+          "src": "img/lymphoma_fl_wjg2023.jpg",
+          "cap": "Follicular lymphoma（2 例）：A 為十二指腸降部多發白色小顆粒（典型）；B 為膠囊內視鏡所見空腸病灶；C 為另一例十二指腸病灶；D 為 NBI 放大觀察的白色沉積。看點：多發白色小顆粒＝follicular lymphoma。來源：Iwamuro M, et al. World J Gastroenterol 2023;29:1852，Figure 2，CC BY-NC 4.0，未修改。"
+        },
+        {
+          "src": "img/lymphoma_malt_diag2024.jpg",
+          "cap": "胃 MALT lymphoma（H. pylori 陰性族群）表淺型的四種外觀：(a) 似萎縮性胃炎；(b) 似血管擴張；(c) 似表淺性胃炎；(d) 似未分化型胃癌的褪色凹陷。看點：外觀多樣、不具特異性，須切片確診。來源：Watanabe M, et al. Diagnostics 2024;14:607，Figure 2，CC BY 4.0，未修改。"
+        },
+        {
+          "src": "img/lymphoma_burkitt_wjg2021.jpg",
+          "cap": "Burkitt lymphoma（胃十二指腸）：A 為胃體大小彎多發 2–3 cm 隆起、表面潰瘍的腫瘤；B 為十二指腸球部與第二部許多較小的腫瘤。看點：高度侵襲、多發隆起合併潰瘍。來源：Lin Y, et al. World J Gastroenterol 2021;27:7844，Figure 4，CC BY-NC 4.0；已修改：遮掉左上角的檢查日期，重標 A／B。"
+        },
+        {
+          "src": "img/lymphoma_mcl_wjg2023.jpg",
+          "cap": "Mantle cell lymphoma（十二指腸，3 例）：A 為表面糜爛的隆起；B 為典型 multiple lymphomatous polyposis（多發黏膜下腫瘤樣隆起、表面血管擴張）；C 為瀰漫密集的多發息肉狀病灶；D–K 為 C 例病理，cyclin D1 陽性是診斷關鍵。來源：Iwamuro M, et al. World J Gastroenterol 2023;29:1852，Figure 6，CC BY-NC 4.0，未修改。"
+        }
+      ]
+    },
+    {
+      "h": "小腸腫瘤的內視鏡治療",
+      "points": [
+        {
+          "text": "小腸管徑小、腸壁薄、位置深，內視鏡治療困難度與穿孔風險都較高。"
+        },
+        {
+          "text": "良性腫瘤（如息肉、脂肪瘤）有機會以內視鏡完整切除；大型脂肪瘤可用 endoscopic unroofing，讓脂肪自行排出。"
+        },
+        {
+          "text": "GIST 的標準治療是手術切除，必要時加 imatinib；小腸 GIST 不以內視鏡切除為主。"
+        },
+        {
+          "text": "以小腸鏡發現的出血病灶可同時切除並送病理，確立診斷（如 hamartoma、hemangioma）。"
+        }
+      ]
+    },
+    {
+      "h": "Peutz-Jeghers syndrome（PJS）",
+      "points": [
+        {
+          "text": "小腸息肉處理目的：預防併發症並減少息肉負擔（tumor burden）。兒童主要防腸套疊／阻塞，成人另需防惡性變。"
+        },
+        {
+          "text": "ESGE 2019 遺傳性息肉症指引：約 8 歲開始以膠囊或 MRE 監測小腸，> 15–20 mm 的息肉以 DAE 切除。"
+        },
+        {
+          "text": "PJ 息肉的蒂部含平滑肌束，靠近基底切除容易穿孔；應在蒂部中段切除，或先以 endoloop／clip 處理蒂部。"
+        },
+        {
+          "text": "病理：平滑肌由黏膜肌層呈樹枝狀（arborizing）伸入息肉，表面覆蓋大致正常的小腸上皮，屬 hamartoma。"
+        }
+      ]
+    },
+    {
+      "h": "看圖辨識重點",
+      "table": {
+        "head": [
+          "影像特徵",
+          "診斷"
+        ],
+        "rows": [
+          [
+            "環狀浸潤或潰瘍，腸壁增厚但管腔不窄、甚至擴張",
+            "Lymphoma"
+          ],
+          [
+            "成簇的白色小顆粒或結節",
+            "Follicular lymphoma"
+          ],
+          [
+            "紅色到暗紅色、柔軟的結節狀隆起",
+            "Hemangioma"
+          ],
+          [
+            "分葉狀帶蒂息肉；病理見樹枝狀平滑肌",
+            "PJ polyp（hamartoma）"
+          ],
+          [
+            "多發腫塊、中央凹陷或潰瘍，胃與小腸可同時受侵犯；生長快速",
+            "Burkitt lymphoma"
+          ]
+        ],
+        "note": "看圖先分「黏膜面病灶」或「上皮下／浸潤性病灶」，再配合病史。"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": "台灣最常見的小腸惡性腫瘤是 GIST；美國 NCDB／SEER 則以 NET 最常見。"
+    },
+    {
+      "text": "東方 GIST 比例較高、西方 NET 比例較高；不是反過來。"
+    },
+    {
+      "text": "小腸原發淋巴瘤最常見是 DLBCL，最惰性是 follicular；MALT lymphoma 最常發生在胃。"
+    },
+    {
+      "text": "PJ 息肉不應貼近基底切除，穿孔風險高。"
+    },
+    {
+      "text": "小腸 GIST 以手術為主；內視鏡切除不是主要治療。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Small bowel cancer in the United States: changes in epidemiology, treatment, and survival over the last 20 years",
+      "org": "Bilimoria KY, et al. Ann Surg 249:63–71",
+      "year": 2009,
+      "url": "https://doi.org/10.1097/SLA.0b013e31818e4641"
+    },
+    {
+      "title": "Primary small bowel malignancy: a 10-year clinical experience from Southern Taiwan",
+      "org": "Lin CY, et al. Hepatogastroenterology 60:756–758",
+      "year": 2013,
+      "url": "https://doi.org/10.5754/hge12893"
+    },
+    {
+      "title": "Characteristics and prognosis of small bowel tumors: a retrospective study",
+      "org": "Liu FC, et al. World J Clin Cases 12:6696–6704",
+      "year": 2024,
+      "url": "https://doi.org/10.12998/wjcc.v12.i34.6696"
+    },
+    {
+      "title": "Endoscopic management of polyposis syndromes: ESGE Guideline",
+      "org": "van Leerdam ME, et al. Endoscopy 51:877–895",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0965-0605"
+    },
+    {
+      "title": "Small-bowel capsule endoscopy and device-assisted enteroscopy for diagnosis and treatment of small-bowel disorders: ESGE Guideline – Update 2022",
+      "org": "Pennazio M, et al. Endoscopy 55:58–95",
+      "year": 2023,
+      "url": "https://doi.org/10.1055/a-1973-3796"
+    },
+    {
+      "title": "WHO Classification of Tumours: Digestive System Tumours, 5th ed.",
+      "org": "WHO Classification of Tumours Editorial Board. IARC, Lyon",
+      "year": 2019
+    },
+    {
+      "title": "Review of lymphoma in the duodenum: An update of diagnosis and management",
+      "org": "Iwamuro M, et al. World J Gastroenterol 29:1852–1862",
+      "year": 2023,
+      "url": "https://doi.org/10.3748/wjg.v29.i12.1852"
+    },
+    {
+      "title": "Endoscopic Features of Gastric Mucosa-Associated Lymphoid Tissue Lymphoma without Helicobacter pylori",
+      "org": "Watanabe M, et al. Diagnostics (Basel) 14:607",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/diagnostics14060607"
+    },
+    {
+      "title": "Clinical presentation of gastric Burkitt lymphoma presenting with paraplegia and acute pancreatitis: A case report",
+      "org": "Lin Y, et al. World J Gastroenterol 27:7844–7854",
+      "year": 2021,
+      "url": "https://doi.org/10.3748/wjg.v27.i45.7844"
+    }
+  ],
+  "remarks": [
+    "GIST 為台灣最常見小腸惡性腫瘤，有國內醫學中心系列支持（Lin 2013、Liu 2024），未核對國健署原表。",
+    "GIST 五年存活最好的資料只有國內單中心手術系列（n = 49、51），不是全國統計；美國 NCDB 中 NET 的預後也很好。",
+    "PJS 息肉切除閾值：ESGE 2019 遺傳性息肉症指引寫 > 15–20 mm。"
+  ]
+}

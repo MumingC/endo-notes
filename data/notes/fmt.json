@@ -1,0 +1,228 @@
+{
+  "frame": "FMT 的主戰場是反覆性 C. difficile 感染（rCDI），其他適應症仍在研究。\n• CDI 先停不需要的抗生素，用口服 vancomycin 或 fidaxomicin；猛暴型合併 toxic megacolon 可能需手術。\n• 反覆發作再考慮 FMT：大腸鏡途徑效果最好，下消化道途徑腸胃不適較少（嚴重不良反應則未必）。",
+  "abbr": "FMT fecal microbiota transplantation（糞便微生物群移植）｜CDI Clostridioides difficile infection（困難梭狀桿菌感染）｜rCDI recurrent Clostridioides difficile infection（復發性困難梭狀桿菌感染）｜FDA Food and Drug Administration（美國食品藥物管理局）｜IBD inflammatory bowel disease（發炎性腸道疾病）｜UC ulcerative colitis（潰瘍性結腸炎）｜CD Crohn's disease（克隆氏症）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（14項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "FMT",
+            "fecal microbiota transplantation",
+            "糞便微生物群移植"
+          ],
+          [
+            "CDI",
+            "Clostridioides difficile infection",
+            "困難梭狀桿菌感染"
+          ],
+          [
+            "rCDI",
+            "recurrent Clostridioides difficile infection",
+            "復發性困難梭狀桿菌感染"
+          ],
+          [
+            "FDA",
+            "Food and Drug Administration",
+            "美國食品藥物管理局"
+          ],
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "UC",
+            "ulcerative colitis",
+            "潰瘍性結腸炎"
+          ],
+          [
+            "CD",
+            "Crohn's disease",
+            "克隆氏症"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "CMV",
+            "cytomegalovirus",
+            "巨細胞病毒"
+          ],
+          [
+            "SHEA",
+            "Society for Healthcare Epidemiology of America",
+            "美國醫療流行病學學會"
+          ],
+          [
+            "IDSA",
+            "Infectious Diseases Society of America",
+            "美國感染症學會"
+          ],
+          [
+            "IBS",
+            "irritable bowel syndrome",
+            "大腸激躁症"
+          ],
+          [
+            "EBV",
+            "Epstein-Barr virus",
+            "艾普斯坦－巴爾病毒"
+          ],
+          [
+            "VRE",
+            "vancomycin-resistant enterococci",
+            "抗萬古黴素腸球菌"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "C. difficile 感染的診斷與治療",
+      "points": [
+        {
+          "text": "內視鏡：直腸乙狀結腸最常見多發黃白色隆起斑塊（偽膜），可融合成片；臨床常有近期抗生素使用、發燒、白血球上升。"
+        },
+        {
+          "text": "第一步：停用不必要的抗生素。"
+        },
+        {
+          "text": "非猛暴型：口服 fidaxomicin 或口服 vancomycin（IDSA／SHEA 2021 優先 fidaxomicin；ACG 2021 兩者皆可）。"
+        },
+        {
+          "text": "猛暴型：口服（或經鼻胃管）vancomycin 加靜脈 metronidazole；腸阻塞時加 vancomycin 灌腸。靜脈 vancomycin 不會分泌到腸腔，無效。"
+        },
+        {
+          "text": "Toxic megacolon、穿孔或內科治療失敗：外科處理（colectomy 或 diverting loop ileostomy）。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "黃白色斑塊附著於發炎黏膜 → 偽膜性大腸炎；仍需臨床與 C. difficile 檢測。"
+        }
+      ]
+    },
+    {
+      "h": "FMT 適應症與法規",
+      "points": [
+        {
+          "text": "台灣：衛福部 107 年 9 月「特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法」（特管辦法）納入 FMT，用於嚴重或反覆性困難梭菌感染。"
+        },
+        {
+          "text": "ACG 2021：第二次復發（即第三次發作）後建議 FMT；猛暴型 CDI 內科治療反應不佳、又不適合手術者也可考慮。"
+        },
+        {
+          "text": "美國 FDA：灌腸劑型 Rebyota（2022 年 11 月）與口服膠囊 Vowst（2023 年 4 月）都已核准用於預防 rCDI。"
+        }
+      ]
+    },
+    {
+      "h": "植入途徑與安全性",
+      "table": {
+        "head": [
+          "途徑",
+          "特點"
+        ],
+        "rows": [
+          [
+            "大腸鏡",
+            "rCDI 治癒率最高，同時可評估大腸"
+          ],
+          [
+            "膠囊",
+            "免侵入性，效果接近大腸鏡，但需吞大量膠囊"
+          ],
+          [
+            "灌腸",
+            "簡便，但留置時間短、常需重複"
+          ],
+          [
+            "鼻胃管／鼻十二指腸管、胃鏡",
+            "有嘔吐與吸入性肺炎風險，腸胃不適較多"
+          ]
+        ],
+        "note": "系統性回顧（Wang 2016）：與 FMT 有關的不良反應，上消化道 43.6%、下消化道 17.7%；嚴重不良反應反而下消化道較多（6.1% vs 2.0%）。"
+      },
+      "points": [
+        {
+          "text": "最常見的不良反應是腸胃道不適：腹部不適、腹瀉、腹脹、噁心、嘔吐，多為短暫輕微。發燒、感染、吸入性肺炎較少見。"
+        }
+      ]
+    },
+    {
+      "h": "FMT 在其他疾病的研究",
+      "points": [
+        {
+          "text": "已有研究探討 FMT 用於 IBS、自閉症、IBD，以及合併免疫檢查點抑制劑治療黑色素瘤；多數仍屬研究階段。"
+        },
+        {
+          "text": "IBD 中以 UC 的隨機對照試驗較多，已有藥廠進行 UC 口服微菌膠囊臨床試驗；CD 的證據較少。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "嚴重 CDI 用口服 vancomycin，不是靜脈 vancomycin。"
+    },
+    {
+      "text": "FDA 已核准灌腸與口服兩種微菌劑型。"
+    },
+    {
+      "text": "FMT 在 IBD 的證據以 UC 較多，CD 較少。"
+    },
+    {
+      "text": "rCDI 的 FMT 以大腸鏡途徑效果最佳，不是鼻胃管或灌腸。"
+    },
+    {
+      "text": "台灣特管辦法的 FMT 適應症是困難梭菌感染，不是 CMV、EBV 或 VRE。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ACG Clinical Guidelines: Prevention, Diagnosis, and Treatment of Clostridioides difficile Infections",
+      "org": "Kelly CR, et al. Am J Gastroenterol 116:1124–1147",
+      "year": 2021,
+      "url": "https://doi.org/10.14309/ajg.0000000000001278"
+    },
+    {
+      "title": "IDSA/SHEA 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults",
+      "org": "Johnson S, et al. Clin Infect Dis 73:e1029–e1044",
+      "year": 2021,
+      "url": "https://doi.org/10.1093/cid/ciab549"
+    },
+    {
+      "title": "Systematic review: adverse events of fecal microbiota transplantation",
+      "org": "Wang S, et al. PLoS One 11:e0161174",
+      "year": 2016,
+      "url": "https://doi.org/10.1371/journal.pone.0161174"
+    },
+    {
+      "title": "特定醫療技術檢查檢驗醫療儀器施行或使用管理辦法（107 年 9 月 6 日修正）",
+      "org": "衛生福利部",
+      "year": 2018
+    }
+  ],
+  "remarks": [
+    "FDA 於 2023 年 4 月核准口服 Vowst。",
+    "下消化道途徑一般不良反應較少，但嚴重不良反應比例反而較高（6.1% vs 2.0%，Wang 2016）。",
+    "ACG 2021 對大腸鏡與膠囊途徑都給 strong recommendation；Kao 2017 RCT 顯示膠囊不劣於大腸鏡。",
+    "特管辦法 FMT 條文未逐字核對。"
+  ]
+}

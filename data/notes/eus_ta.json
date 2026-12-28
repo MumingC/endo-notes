@@ -1,0 +1,509 @@
+{
+  "frame": "EUS-TA 要在「取到足夠組織」與「安全」之間取捨。\n• 術前：用 linear echoendoscope，處理抗栓藥與預防性抗生素。\n• 取樣：選針（FNA／FNB）、現場評估（ROSE／MOSE），並考慮檢體還要做什麼（病理、NGS）。\n• 依部位看風險與替代方案：胰臟腫瘤的 tract seeding、上皮下病灶、膽道狹窄。",
+  "abbr": "EUS-TA endoscopic ultrasound-guided tissue acquisition（內視鏡超音波導引組織採檢）｜FNA fine-needle aspiration（細針抽吸）｜FNB fine-needle biopsy（細針切片）｜ROSE rapid on-site evaluation（現場即時細胞學評估）｜MOSE macroscopic on-site evaluation（現場肉眼檢體評估）｜MVC macroscopic visible core（肉眼可見的組織核心）｜NTS needle tract seeding（針道播種）｜PDAC pancreatic ductal adenocarcinoma（胰管腺癌）｜NGS next-generation sequencing（次世代定序）｜SEL subepithelial lesion（上皮下病灶）｜MIAB mucosal incision-assisted biopsy（黏膜切開輔助切片）｜GIST gastrointestinal stromal tumor（胃腸道基質瘤）｜DOAC direct oral anticoagulant（直接口服抗凝血劑）｜DES drug-eluting stent（塗藥支架）｜HCC hepatocellular carcinoma（肝細胞癌）｜DOPS Direct Observation of Procedural Skills（操作技能直接觀察評估）｜TEESAT The EUS and ERCP Skills Assessment Tool（EUS 與 ERCP 技能評估工具）｜RCT randomized controlled trial（隨機對照試驗）｜GRADE Grading of Recommendations Assessment, Development and Evaluation（建議分級評估系統）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（33項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "EUS-TA",
+            "endoscopic ultrasound-guided tissue acquisition",
+            "內視鏡超音波導引組織採檢"
+          ],
+          [
+            "FNA",
+            "fine-needle aspiration",
+            "細針抽吸"
+          ],
+          [
+            "FNB",
+            "fine-needle biopsy",
+            "細針切片"
+          ],
+          [
+            "ROSE",
+            "rapid on-site evaluation",
+            "現場即時細胞學評估"
+          ],
+          [
+            "MOSE",
+            "macroscopic on-site evaluation",
+            "現場肉眼檢體評估"
+          ],
+          [
+            "MVC",
+            "macroscopic visible core",
+            "肉眼可見的組織核心"
+          ],
+          [
+            "NTS",
+            "needle tract seeding",
+            "針道播種"
+          ],
+          [
+            "PDAC",
+            "pancreatic ductal adenocarcinoma",
+            "胰管腺癌"
+          ],
+          [
+            "NGS",
+            "next-generation sequencing",
+            "次世代定序"
+          ],
+          [
+            "SEL",
+            "subepithelial lesion",
+            "上皮下病灶"
+          ],
+          [
+            "MIAB",
+            "mucosal incision-assisted biopsy",
+            "黏膜切開輔助切片"
+          ],
+          [
+            "GIST",
+            "gastrointestinal stromal tumor",
+            "胃腸道基質瘤"
+          ],
+          [
+            "DOAC",
+            "direct oral anticoagulant",
+            "直接口服抗凝血劑"
+          ],
+          [
+            "DES",
+            "drug-eluting stent",
+            "塗藥支架"
+          ],
+          [
+            "HCC",
+            "hepatocellular carcinoma",
+            "肝細胞癌"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "BSG",
+            "British Society of Gastroenterology",
+            "英國胃腸科醫學會"
+          ],
+          [
+            "CE-EUS",
+            "contrast-enhanced endoscopic ultrasonography",
+            "對比增強內視鏡超音波"
+          ],
+          [
+            "EGD",
+            "esophagogastroduodenoscopy",
+            "食道胃十二指腸鏡"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "EUS-FNA",
+            "endoscopic ultrasound-guided fine-needle aspiration",
+            "內視鏡超音波導引細針抽吸"
+          ],
+          [
+            "EUS-FNB",
+            "endoscopic ultrasound-guided fine-needle biopsy",
+            "內視鏡超音波導引細針切片"
+          ],
+          [
+            "INR",
+            "international normalized ratio",
+            "國際標準化比值"
+          ],
+          [
+            "AFP",
+            "alpha-fetoprotein",
+            "甲型胎兒蛋白"
+          ],
+          [
+            "HBsAg",
+            "hepatitis B surface antigen",
+            "B型肝炎表面抗原"
+          ],
+          [
+            "IgG4",
+            "immunoglobulin G4",
+            "免疫球蛋白G4"
+          ],
+          [
+            "DOPS",
+            "Direct Observation of Procedural Skills",
+            "操作技能直接觀察評估"
+          ],
+          [
+            "TEESAT",
+            "The EUS and ERCP Skills Assessment Tool",
+            "EUS 與 ERCP 技能評估工具"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "GRADE",
+            "Grading of Recommendations Assessment, Development and Evaluation",
+            "建議分級評估系統"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "術前準備：器械、一般用藥與抗生素",
+      "points": [
+        {
+          "text": "EUS-TA 用 linear echoendoscope：穿刺針沿掃描平面前進，整條針路即時可見。Radial 的掃描面與鏡身垂直，看不到針路，不適合穿刺。"
+        },
+        {
+          "text": "EUS 也用來找不明原因胰臟炎的病因，例如膽道 microlithiasis。"
+        },
+        {
+          "text": "檢查當天早上停口服降血糖藥（待查證）；這項屬一般用藥準備，與抗栓藥的出血風險分層不同。"
+        },
+        {
+          "text": "ESGE 2017：實質病灶與淋巴結取樣不給預防性抗生素；囊性病灶取樣建議給（fluoroquinolone 或 beta-lactam）。縱膈腔囊腫穿刺後可能縱膈炎，是最典型要給的情境。（舊版）。ESGE 2025 技術回顧改為：實質腫塊取樣與胰臟囊腫 EUS-FNA 都不建議預防性抗生素；2025 品質指標（全文）也刪除了囊性病灶給抗生素這一項，依據是胰臟囊腫 EUS-FNA 感染 < 1%；全文只談胰臟囊腫，未提縱膈腔囊腫。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/antithrombotic.html",
+          "text": "術前出血與抗栓用藥：EUS 風險分級、warfarin／INR、aspirin、DOAC 與近期冠狀動脈支架，統一見「抗栓藥與內視鏡」"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "肝腫瘤把 CE-EUS 增強型態與 FNB 組織一起看；AFP 正常不能排除 HCC。"
+        }
+      ]
+    },
+    {
+      "h": "針型與現場評估（ROSE／MOSE）",
+      "table": {
+        "head": [
+          "方式",
+          "怎麼做",
+          "重點"
+        ],
+        "rows": [
+          [
+            "ROSE",
+            "細胞病理師在檢查室染色判讀",
+            "FNA 時代可提高診斷率；用 FNB 時增益有限"
+          ],
+          [
+            "MOSE",
+            "內視鏡醫師肉眼看檢體",
+            "看白色／黃白色組織條（MVC），累積約 ≥ 4 mm 算足夠；紅色組織多為血塊，準確度低"
+          ]
+        ],
+        "note": "HO trial（Ogura 2024，胰臟病灶，fork-tip FNB 針）：ROSE 與 MOSE 的 sensitivity（97.1% vs 95.8%）與 accuracy（皆 95.3%）相當；MOSE 組穿刺次數較少。MOSE 組中，以紅色組織判斷的準確度只有 70%。"
+      },
+      "points": [
+        {
+          "text": "ESGE 2017：實質病灶與淋巴結取樣，25G 或 22G 針都可以，FNA 與 FNB 同等推薦；有無 ROSE 都可以。沒有 ROSE 時，FNA 建議 3–4 針、FNB 2–3 針。"
+        },
+        {
+          "text": "ESGE 2025 技術回顧（更新 2017 版）：胰臟實質病灶建議用 end-cutting FNB 針，優於 reverse-bevel FNB 或 FNA；有 ROSE 時 FNA 仍有角色。舊版「FNA 與 FNB 同等推薦」已改為偏好 end-cutting FNB。"
+        },
+        {
+          "text": "沒有 ROSE 時，FNA 的診斷效力比新一代 FNB 差；FNB 取得組織條，可做組織切片與免疫染色。"
+        },
+        {
+          "text": "PDAC 的 EUS 檢體做 NGS（Pan 2024 統合分析）：檢體足夠的比例 92.0%；end-cutting FNB 針較高（97.1% vs FNA 89.1%），但未達統計顯著；潛在可用藥的突變 14.5%。"
+        }
+      ]
+    },
+    {
+      "h": "2025 ESGE：EUS 品質指標（performance measures 更新）",
+      "points": [
+        {
+          "text": "ESGE 2025（Karstensen 2025，全文）：取代 2018 年 ERCP／EUS 合併版中的 EUS 部分。12 人工作小組以 Delphi（共識門檻 80%，4 輪投票）訂出 5 大領域、6 項關鍵品質指標；9 條草案中 3 條被刪除。因多屬倫理或缺乏比較研究，未做 GRADE 分級。每項指標以連續 50 例評估（舊版 100 例），方便小單位也能稽核。"
+        },
+        {
+          "text": "刪除舊版「囊性病灶穿刺給抗生素」：1 篇 RCT 與 2 篇統合分析顯示胰臟囊腫 EUS-FNA 後感染 < 1%，有無抗生素都一樣（囊腫完全抽乾時尤其不需要）；與 ESGE 2025 技術回顧（強建議反對常規給、中等證據）一致。這和 ASGE 2015、ESGE 2017 舊建議相反。"
+        },
+        {
+          "text": "不良事件與出血數據（全文）：EUS 組織採檢後不良事件，胰臟實質腫塊 2.1–3.4%、胰臟囊腫 2.7–5.5%、上消化道上皮下病灶 1.3–7.7%，下消化道病灶可達 20%。FNA 與 FNB 針不良事件相近（上皮下病灶 FNB 略高）；針徑、腫瘤大小位置、穿刺次數都不影響不良事件。採檢屬高出血風險：未用抗栓藥出血 0.8–0.9%（嚴重 0.2%），用 DOAC 約 4.5%、warfarin 約 2.8–2.9%，heparin 橋接更高，原則上採檢前停抗栓藥。"
+        },
+        {
+          "text": "其他併發症（全文）：胰臟炎在實質病灶約 0.7%、囊腫 0.9–3.0%；囊腫感染 0.4–0.9%。術前 EUS 採檢與胰臟癌針道播種的關係仍有爭議：兩篇回溯研究 0.9–3.4%（經胃取腺癌風險較高），另四篇未發現與腹膜轉移相關。"
+        },
+        {
+          "text": "提高取樣成功率的做法（全文所列）：胰臟實質腫塊與上皮下病灶用 end-cutting FNB 針；調整穿刺次數、fanning、wet suction／slow-pull、檢體處理；沒有 ROSE 時可用 MOSE。"
+        }
+      ],
+      "table": {
+        "head": [
+          "領域",
+          "關鍵指標",
+          "標準"
+        ],
+        "rows": [
+          [
+            "術前",
+            "知情同意（含鎮靜、可能傷害與替代檢查）",
+            "100%"
+          ],
+          [
+            "完整性",
+            "依適應症記錄解剖標誌並附影像",
+            "≥ 90%"
+          ],
+          [
+            "完整性（訓練）",
+            "受訓者接受結構化訓練與督導，最好用評估工具（如 DOPS、TEESAT）；每 5 例至少正式評估 1 例",
+            "≥ 20%"
+          ],
+          [
+            "病灶辨識",
+            "胰臟囊腫標準化描述：大小、位置、與血管關係、是否與胰管相通、胰管直徑、隔膜、中央疤痕、單／多房、壁結節（大小、顯影後血流）、合併腫塊、總膽管擴張",
+            "≥ 85%"
+          ],
+          [
+            "病灶處置",
+            "實質病灶 EUS-FNA/FNB 取得可診斷組織",
+            "最低 ≥ 85%；目標由舊版 90% 提高到 95%"
+          ],
+          [
+            "併發症",
+            "不良事件率",
+            "囊性病灶 < 5%；實質病灶 < 3%"
+          ]
+        ],
+        "note": "依 ESGE 2025 品質指標全文（Karstensen 2025，Endoscopy 58:91–101）。這是品質監測文件，不是臨床指引，沒有法律效力；ESGE 提供網路 app 匿名計算各指標。全文的指標細表（Table 1s）為圖片格式，除取樣成功率外，其他指標的「目標值」未能逐項核對，表中數字為摘要所列標準。"
+      }
+    },
+    {
+      "h": "Tract seeding 與哪些情況避免 EUS-TA",
+      "points": [
+        {
+          "text": "胰臟腫瘤 EUS-TA 後的 NTS 很少（日本全國調查 0.33%），PDAC 高於其他胰臟腫瘤（0.41% vs 0.07%）。"
+        },
+        {
+          "text": "PDAC 病人中，經胃取樣的 NTS 為 0.86%，經十二指腸為 0；97% 的 NTS 長在胃壁。胰頭手術會把十二指腸針路一起切掉，胃壁針路則留在體內。"
+        },
+        {
+          "text": "可能根治切除的肝門部膽道狹窄，不先做 EUS-TA。ESGE 2025 只在 ERCP 取樣結果不足，且無法根治切除或影像上有可及的管外病灶時，才建議 EUS-TA。"
+        }
+      ]
+    },
+    {
+      "h": "膽道狹窄的取樣（ESGE 2025）",
+      "table": {
+        "head": [
+          "狹窄位置",
+          "建議取樣"
+        ],
+        "rows": [
+          [
+            "遠端肝外，有黃疸、影像無胰臟腫塊",
+            "EUS-TA ＋ ERCP 取樣合併"
+          ],
+          [
+            "肝門部（perihilar）",
+            "ERCP brush cytology ＋ 透視導引切片；EUS-TA 為備案"
+          ],
+          [
+            "仍無法定論（indeterminate）",
+            "加做 cholangioscopy 導引切片"
+          ]
+        ],
+        "note": "腫瘤標記（如 CA19-9）不能單獨區分膽道狹窄的良惡性。"
+      },
+      "points": [
+        {
+          "text": "合併兩種以上取樣方式可提高惡性狹窄的診斷率；惡性遠端狹窄可用 EUS-FNA/FNB 取樣。刷取細胞學敏感度低，多刷幾次可提高陽性率（待查證）。"
+        }
+      ]
+    },
+    {
+      "h": "上皮下病灶（SEL）的組織診斷（ESGE 2022）",
+      "table": {
+        "head": [
+          "情境",
+          "ESGE 2022"
+        ],
+        "rows": [
+          [
+            "EUS 的角色",
+            "描述 SEL 特徵的最佳工具，但單靠 EUS 不能分辨所有種類"
+          ],
+          [
+            "何時取組織",
+            "疑似 GIST 且 > 20 mm、有高風險特徵，或需要手術／腫瘤治療"
+          ],
+          [
+            "≥ 20 mm 用什麼取",
+            "EUS-FNB 與 MIAB 同等推薦"
+          ],
+          [
+            "診斷明確的良性 SEL",
+            "無症狀的 leiomyoma、lipoma、異位胰臟、granular cell tumor、schwannoma、glomus tumor 不需追蹤"
+          ],
+          [
+            "胃 SEL < 20 mm、組織學不明且取樣失敗",
+            "可考慮內視鏡切除，免去不必要的追蹤（weak recommendation）"
+          ],
+          [
+            "無症狀、未確診的食道與胃 SEL",
+            "3–6 個月先做 EGD；之後 < 10 mm 每 2–3 年、10–20 mm 每 1–2 年；> 20 mm 未切除者 EGD＋EUS 於 6 個月、之後每 6–12 個月"
+          ]
+        ],
+        "note": "已病理證實的胃 GIST < 20 mm，可考慮切除取代追蹤，由多專科討論決定。"
+      },
+      "points": [
+        {
+          "text": "來自 muscularis propria 的 SEL 要取組織，鑑別 GIST 與 leiomyoma。EUS-FNB 的診斷率高於 EUS-FNA；submucosal tunnel biopsy 也高於 EUS-FNA（待查證）。"
+        },
+        {
+          "text": "MIAB、stacked digging biopsy 等鉗夾切片技術也能取得 SEL 病理。"
+        },
+        {
+          "text": "EUS 的惡性特徵（external growth、heterogeneous echotexture、irregular border）只能初步判斷，準確度約 6–7 成（待查證）。"
+        },
+        {
+          "text": "ESGE 2025 技術回顧：SEL ≥ 20 mm，EUS-FNB 與 MIAB 同等建議；< 20 mm 若有足夠經驗，MIAB 可作為首選。"
+        }
+      ]
+    },
+    {
+      "h": "看圖：肝腫瘤與胰臟腫塊",
+      "points": [
+        {
+          "text": "肝腫瘤：HCC 典型為動脈期高增強、之後廓清，確診看 FNB 組織。沒有病毒性肝炎或 AFP 正常，都不能排除 HCC。"
+        },
+        {
+          "text": "胰臟腫塊：先取得組織，再決定化療或類固醇；血清 IgG4 升高也可見於胰臟癌，不能單憑它當成 AIP。有活動性出血時，先止血再安排取樣。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "EUS-TA 要用 linear echoendoscope；radial 看不到完整的針道，不能用來穿刺。"
+    },
+    {
+      "text": "EUS-TA 屬高出血風險，但 aspirin 通常不必停。"
+    },
+    {
+      "text": "胰臟腫瘤的 NTS 風險經胃高於經十二指腸。"
+    },
+    {
+      "text": "MOSE 看白色組織條，不是紅色組織；MOSE 與 ROSE 準確度相當，MOSE 穿刺次數較少，不是 ROSE 較省時。"
+    },
+    {
+      "text": "預防性抗生素給在囊性病灶（尤其縱膈腔囊腫）穿刺；實質病灶 EUS-TA 與單純 EUS 檢查不給。"
+    },
+    {
+      "text": "胃 SEL < 2 cm 仍以 EUS 描述特徵並決定處置；不能因為「大多良性」就只做胃鏡追蹤。"
+    },
+    {
+      "text": "胰臟腫塊沒有病理診斷前不要先化療；懷疑 AIP 也要先切片排除癌症，再考慮類固醇。"
+    },
+    {
+      "text": "ESGE 2025 已不建議胰臟囊腫 EUS-FNA 常規給預防性抗生素（舊版 2017 建議給）；縱膈腔囊腫依 ESGE 2017 仍建議給。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Technical aspects of EUS-guided sampling in gastroenterology: ESGE Technical Guideline – March 2017",
+      "org": "Polkowski M, et al. Endoscopy 49:989–1006",
+      "year": 2017,
+      "url": "https://doi.org/10.1055/s-0043-119219"
+    },
+    {
+      "title": "Endoscopy in patients on antiplatelet or anticoagulant therapy: BSG and ESGE guideline update",
+      "org": "Veitch AM, et al. Gut 70:1611–1628",
+      "year": 2021,
+      "url": "https://doi.org/10.1136/gutjnl-2021-325184"
+    },
+    {
+      "title": "Endoscopic management of subepithelial lesions including neuroendocrine neoplasms: ESGE Guideline",
+      "org": "Deprez PH, et al. Endoscopy 54:412–429",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1751-5742"
+    },
+    {
+      "title": "Diagnostic work-up of bile duct strictures: ESGE Guideline",
+      "org": "Facciorusso A, et al. Endoscopy 57:166–185",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2481-7048"
+    },
+    {
+      "title": "Needle tract seeding after EUS-guided tissue acquisition of pancreatic tumors: nationwide survey in Japan",
+      "org": "Kitano M, et al. Dig Endosc 34:1442–1455",
+      "year": 2022,
+      "url": "https://doi.org/10.1111/den.14346"
+    },
+    {
+      "title": "Multicenter RCT of EUS-FNB using a fork-tip needle with macroscopic or rapid on-site evaluation for pancreatic lesions (HO trial)",
+      "org": "Ogura T, et al. Endosc Ultrasound 13:300–305",
+      "year": 2024,
+      "url": "https://doi.org/10.1097/eus.0000000000000087"
+    },
+    {
+      "title": "Adequacy of EUS-FNA and FNB for next-generation sequencing in pancreatic malignancies: systematic review and meta-analysis",
+      "org": "Pan Y, et al. Endosc Ultrasound 13:366–375",
+      "year": 2024,
+      "url": "https://doi.org/10.1097/eus.0000000000000097"
+    },
+    {
+      "title": "Endoscopic ultrasound-guided tissue sampling: European Society of Gastrointestinal Endoscopy (ESGE) Technical and Technology Review",
+      "org": "Facciorusso A, et al. Endoscopy 57:390–418",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2524-2596"
+    },
+    {
+      "title": "Performance measures for endoscopic ultrasound: a European Society of Gastrointestinal Endoscopy (ESGE) Quality Improvement Initiative – Update 2025",
+      "org": "Karstensen JG, et al. Endoscopy 58:91–101",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2716-7763"
+    }
+  ],
+  "remarks": [
+    "Warfarin 停藥後處置前確認 INR < 1.5（BSG/ESGE 2021）。",
+    "ESGE 2022 對無症狀、未確診的食道與胃 SEL：3–6 個月先做 EGD，之後 < 10 mm 每 2–3 年、10–20 mm 每 1–2 年以 EGD 追蹤；> 20 mm 未切除者 EGD＋EUS 於 6 個月、之後每 6–12 個月。",
+    "ESGE 2025 摘要層級的建議是 brushing 合併切片，未明寫刷取次數。",
+    "胰臟囊腫 EUS-FNA 感染 < 1%，ESGE 2025 不建議常規給抗生素；全文未提縱膈腔囊腫。"
+  ]
+}

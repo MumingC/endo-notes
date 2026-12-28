@@ -1,0 +1,393 @@
+{
+  "frame": "遠端惡性膽道阻塞：肝門以下的總膽管被胰臟癌、遠端膽管癌、壺腹癌或轉移淋巴結壓迫或侵犯。\n先問三件事：要不要現在引流、走哪條路、放什麼支架。\n• 可手術、可在 1–2 週內手術、沒有膽管炎：不常規術前引流。\n• 需要引流（膽管炎、劇癢、手術延後、新輔助化療前）或姑息：經 ERCP 放 10 mm SEMS。\n• 病因未確定：不放 uSEMS。\n• ERCP 失敗：EUS-BD 優於 PTBD；合併十二指腸狹窄選 EUS-HGS。",
+  "abbr": "ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜EUS endoscopic ultrasound（內視鏡超音波）｜RCT randomized controlled trial（隨機對照試驗）｜R0 R0 resection / microscopically margin-negative resection（此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫）｜LAMS lumen-apposing metal stent（管腔貼合金屬支架）｜EUS-BD endoscopic ultrasound-guided biliary drainage（內視鏡超音波導引膽道引流）｜CDS choledochoduodenostomy（膽管十二指腸吻合術）｜HGS hepaticogastrostomy（肝管胃吻合術）｜PTBD percutaneous transhepatic biliary drainage（經皮穿肝膽道引流）｜SEMS self-expandable metal stent（自膨式金屬支架）｜EUS-HGS endoscopic ultrasound-guided hepaticogastrostomy（內視鏡超音波導引肝管胃吻合術）｜OR odds ratio（勝算比）｜RR risk ratio（風險比）｜CI confidence interval（信賴區間）｜FCSEMS fully covered self-expandable metal stent（全覆膜自膨式金屬支架）｜uSEMS uncovered self-expandable metal stent（未覆膜自膨式金屬支架）｜EUS-CDS endoscopic ultrasound-guided choledochoduodenostomy（內視鏡超音波導引膽總管十二指腸吻合術）｜PCSEMS partially covered self-expandable metal stent（部分覆膜自膨式金屬支架）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（20項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasound",
+            "內視鏡超音波"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "R0",
+            "R0 resection / microscopically margin-negative resection",
+            "此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫"
+          ],
+          [
+            "LAMS",
+            "lumen-apposing metal stent",
+            "管腔貼合金屬支架"
+          ],
+          [
+            "EUS-BD",
+            "endoscopic ultrasound-guided biliary drainage",
+            "內視鏡超音波導引膽道引流"
+          ],
+          [
+            "CDS",
+            "choledochoduodenostomy",
+            "膽管十二指腸吻合術"
+          ],
+          [
+            "HGS",
+            "hepaticogastrostomy",
+            "肝管胃吻合術"
+          ],
+          [
+            "PTBD",
+            "percutaneous transhepatic biliary drainage",
+            "經皮穿肝膽道引流"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "EUS-HGS",
+            "endoscopic ultrasound-guided hepaticogastrostomy",
+            "內視鏡超音波導引肝管胃吻合術"
+          ],
+          [
+            "OR",
+            "odds ratio",
+            "勝算比"
+          ],
+          [
+            "RR",
+            "risk ratio",
+            "風險比"
+          ],
+          [
+            "CI",
+            "confidence interval",
+            "信賴區間"
+          ],
+          [
+            "FCSEMS",
+            "fully covered self-expandable metal stent",
+            "全覆膜自膨式金屬支架"
+          ],
+          [
+            "uSEMS",
+            "uncovered self-expandable metal stent",
+            "未覆膜自膨式金屬支架"
+          ],
+          [
+            "EUS-CDS",
+            "endoscopic ultrasound-guided choledochoduodenostomy",
+            "內視鏡超音波導引膽總管十二指腸吻合術"
+          ],
+          [
+            "PCSEMS",
+            "partially covered self-expandable metal stent",
+            "部分覆膜自膨式金屬支架"
+          ],
+          [
+            "EUS-GE",
+            "endoscopic ultrasound-guided gastroenterostomy",
+            "內視鏡超音波導引胃腸吻合"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：惡性阻塞：遠端",
+      "points": [
+        {
+          "text": "這篇負責遠端（肝門以下、壺腹以上）惡性膽道阻塞的引流時機、路徑與支架；支架種類與良性狹窄讀膽道支架，肝門惡性阻塞讀肝門阻塞，ERCP 失敗後的 EUS-BD 術式讀 EUS-BD。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/lt_stricture.html",
+          "text": "上一站：良性特殊病因：肝移植後狹窄"
+        },
+        {
+          "href": "notes/hilar.html",
+          "text": "下一站：惡性阻塞：肝門"
+        },
+        {
+          "href": "notes/panc_cancer.html",
+          "text": "胰臟癌：篩檢與診斷"
+        }
+      ]
+    },
+    {
+      "h": "術前引流與姑息支架（ESGE 2018、2026）",
+      "table": {
+        "head": [
+          "問題",
+          "建議",
+          "出處／強度"
+        ],
+        "rows": [
+          [
+            "要不要常規術前引流？",
+            "不常規；預計 1–2 週內直接手術者可不引流",
+            "ESGE 2018；ESGE 2026 條件式、低證據"
+          ],
+          [
+            "什麼時候才術前引流？",
+            "膽管炎、黃疸症狀嚴重（如劇癢）、手術延後（2026 寫明 > 2 週）、黃疸病人在新輔助化療前",
+            "ESGE 2018；ESGE 2026 條件式、低證據"
+          ],
+          [
+            "術前引流用什麼支架？",
+            "經內視鏡放 10 mm SEMS；不妨礙後續手術",
+            "ESGE 2018 強建議；ESGE 2026 強建議、中等證據"
+          ],
+          [
+            "姑息引流走哪條路？",
+            "內視鏡優於外科或經皮；首選 ERCP，EUS-BD 只在專家中心、總膽管 ≥ 12 mm 的選擇性病人作替代",
+            "ESGE 2026 強建議、中等證據（EUS-BD 條件式、低證據）"
+          ],
+          [
+            "姑息引流用什麼支架？",
+            "病因確定者放 SEMS；種類偏好部分覆膜（PCSEMS）",
+            "ESGE 2026 SEMS 強建議、高證據；PCSEMS 條件式、低證據"
+          ],
+          [
+            "病因還沒確定？",
+            "不放 uSEMS，先放可取出的支架（塑膠或 FCSEMS）並取組織；見膽道支架頁「病因未明」",
+            "ESGE 2018／2026"
+          ]
+        ],
+        "note": "SEMS 的代價：統合分析中術前 SEMS 通暢較久、再介入較少，但 ERCP 後胰臟炎較多（10.7% vs 4.7%）。"
+      },
+      "points": [
+        {
+          "text": "為什麼遠端惡性用 SEMS、不用塑膠支架：① 目標不同：良性狹窄要撐開疤痕再取出，惡性阻塞只要持續引流到手術或終身，不必取出，所以「嵌住取不出」不是缺點；多支塑膠支架是良性狹窄的擴張策略，惡性沒有逐次加支的理由。② 通暢期：10 mm SEMS 的管腔遠大於 10 Fr（約 3.3 mm）塑膠支架，塑膠支架約 3 個月就被膽泥、生物膜塞住，等手術或新輔助化療期間容易阻塞、膽管炎，反而延誤治療。③ 證據：DROP 試驗（van der Gaag 2010）用塑膠支架做常規術前引流，嚴重併發症 74% vs 直接手術 39%；同團隊改用 FCSEMS 的世代（Tol 2016）引流相關併發症 24% vs 塑膠 46%、支架阻塞／更換 6% vs 31%，手術併發症沒有增加。④ 不妨礙手術：胰十二指腸切除會把遠端膽管連同支架一起切除。"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://pubmed.ncbi.nlm.nih.gov/20071702/",
+          "text": "NEJM 2010 DROP 試驗：胰頭癌常規術前引流增加併發症"
+        },
+        {
+          "href": "https://pubmed.ncbi.nlm.nih.gov/26306760/",
+          "text": "Gut 2016：術前引流 FCSEMS vs 塑膠支架"
+        },
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "膽道支架：病因未明時先放可取出的支架"
+        }
+      ]
+    },
+    {
+      "h": "胰臟癌新輔助治療期間：SEMS vs 塑膠支架",
+      "table": {
+        "head": [
+          "結果",
+          "SEMS 相對塑膠支架",
+          "來源"
+        ],
+        "rows": [
+          [
+            "阻塞時間",
+            "fcSEMS 較晚（220 vs uSEMS 74、塑膠 76 天）；阻塞率三組相當",
+            "Gardner 2016"
+          ],
+          [
+            "再阻塞、再介入",
+            "SEMS 較少（Kumar 2023 RR 0.23；Tamura 2026 配對後 15.2% vs 56.1%）",
+            "Lyu 2023、Kumar 2023、Tamura 2026"
+          ],
+          [
+            "延誤新輔助治療",
+            "fcSEMS／SEMS 較少（Kumar 2023 RR 0.38）",
+            "Gardner 2016、Lyu 2023、Kumar 2023"
+          ],
+          [
+            "術前膽管炎",
+            "SEMS 較少（Kumar 2023 RR 0.37）",
+            "Lyu 2023、Kumar 2023"
+          ],
+          [
+            "支架位移",
+            "無差異（OR 0.52，95% CI 0.15–1.81，p = 0.31）；新研究也未顯示差異",
+            "Lyu 2023"
+          ],
+          [
+            "膽囊炎、胰臟炎",
+            "SEMS 數值較高但不顯著（RR 約 1.5）",
+            "Kumar 2023"
+          ],
+          [
+            "術後併發症、R0 切除",
+            "統合分析與日本全國資料：無差異；Tamura 2026 多中心配對（66 對）：SEMS 術後不良事件較少（18.2% vs 34.9%，p = 0.030）。R0 均相當",
+            "Lyu 2023、Kumar 2023、Nagai 2026、Tamura 2026"
+          ],
+          [
+            "費用",
+            "沒有一種明顯較優：SEMS 操作相關不良事件費用較高，塑膠支架阻塞住院費用較高",
+            "Gardner 2016"
+          ],
+          [
+            "長期存活",
+            "整體存活、無復發存活無差異（含新輔助治療次族群）",
+            "Nagai 2026（日本全國傾向分數配對）"
+          ]
+        ],
+        "note": "整體證據偏向 SEMS；Du 2022 統合分析也報告 SEMS 的支架相關併發症較少。ESGE 2026（全文）：病理確診的肝外惡性阻塞，新輔助治療期間建議 10 mm SEMS（強建議、中等證據）；所引 RCT 中 FCSEMS 支架失能 18.2% vs 塑膠 72.8%；另一 RCT 中 FCSEMS 與 uSEMS 結果相當，4 cm 長支架較常需再介入，6 cm 可能較好。但 ESGE 也引用統合分析：術前 SEMS 的 ERCP 後胰臟炎較多（10.7% vs 4.7%）。"
+      },
+      "points": [
+        {
+          "text": "金屬支架不是一律「嵌入、不移位」：未覆膜 SEMS（uSEMS）的網眼讓腫瘤或組織長入（ingrowth）而嵌住，很少移位，但阻塞多來自腫瘤長入、也難以移除；全覆膜 SEMS（FCSEMS）表面有膜，不會被組織長入固定，可移除，代價是會移位。術前引流多用 FCSEMS，因為手術時可取出並避免腫瘤長入。"
+        },
+        {
+          "text": "數據：Seo 研究（新輔助治療中）uSEMS 再阻塞多因腫瘤長入（16.7%），FCSEMS 多因移位（6.8%）；6 mm 細徑 FCSEMS 有報告移位 26.9%（10 mm 為 0%）。塑膠支架也會內外移位，所以統合分析中兩者移位率相近（Lyu 2023，p = 0.31）。"
+        }
+      ]
+    },
+    {
+      "h": "ERCP 失敗、合併十二指腸狹窄（ESGE 2026）",
+      "table": {
+        "head": [
+          "情境",
+          "ESGE 2026 建議（強度／證據）",
+          "補充"
+        ],
+        "rows": [
+          [
+            "ERCP 失敗或不可行的惡性狹窄",
+            "EUS-BD 優於 PTBD；EUS-BD 失敗或不可行才 PTBD（強建議、中等）",
+            "EUS-HGS 不是肝門第一線；這裡是 ERCP 失敗後的選擇"
+          ],
+          [
+            "遠端狹窄＋十二指腸狹窄（雙重阻塞）",
+            "EUS-BD 優於外科繞道或經皮；選 EUS-HGS，EUS-CDS 再阻塞風險約 5 倍（條件式、極低）",
+            "EUS-CDS 遇十二指腸狹窄易食物嵌塞、支架失能"
+          ],
+          [
+            "遠端狹窄、無十二指腸狹窄",
+            "EUS-HGS 或 EUS-CDS 皆可；用 LAMS 做 EUS-CDS 需總膽管明顯擴張（通常 > 15 mm）",
+            "—"
+          ]
+        ],
+        "note": "依 ESGE 2026 全文（Lemmers 2026）。ERCP 失敗率約 10–20%（專家中心目標 ≤ 5%）；隔 2 天以上由更有經驗者再試，成功率可達約 82%。EUS-BD 術式細節見 EUS-BD 頁。"
+      },
+      "links": [
+        {
+          "href": "notes/eus_bd.html",
+          "text": "EUS-BD（HGS／CDS）術式與比較"
+        },
+        {
+          "href": "notes/eus_ge.html",
+          "text": "胃出口阻塞：十二指腸那一半（腸道支架／EUS-GE）"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "可手術的遠端惡性阻塞需要引流時用 SEMS；常見誤解是塑膠支架比較不影響手術。"
+    },
+    {
+      "text": "新輔助治療期間兩者位移相當（Lyu 2023）。SEMS 是否較少支架相關不良事件仍有爭議（見查證註記）。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Endoscopic biliary stenting: indications, choice of stents, and results: ESGE Clinical Guideline – Updated October 2017",
+      "org": "Dumonceau JM, et al. Endoscopy 50:910–930",
+      "year": 2018,
+      "url": "https://doi.org/10.1055/a-0659-9864"
+    },
+    {
+      "title": "Biliary stricture management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline",
+      "org": "Lemmers A, et al. Endoscopy 58:1310–1344",
+      "year": 2026,
+      "url": "https://doi.org/10.1055/a-2921-6492"
+    },
+    {
+      "title": "Cost-effectiveness and clinical efficacy of biliary stents in patients undergoing neoadjuvant therapy for pancreatic adenocarcinoma in a randomized controlled trial",
+      "org": "Gardner TB, et al. Gastrointest Endosc 84:460–466",
+      "year": 2016,
+      "url": "https://doi.org/10.1016/j.gie.2016.02.047"
+    },
+    {
+      "title": "Comparison of metal versus plastic stent for preoperative biliary drainage in patients with pancreatic cancer undergoing neoadjuvant therapy: a meta-analysis",
+      "org": "Lyu Y, et al. BMC Gastroenterol 23:235",
+      "year": 2023,
+      "url": "https://doi.org/10.1186/s12876-023-02874-5"
+    },
+    {
+      "title": "Outcome of metal vs plastic stents for biliary obstruction in patients with pancreatic carcinoma undergoing neoadjuvant chemoradiotherapy: a systematic review and meta-analysis",
+      "org": "Kumar N, et al. J Hepatobiliary Pancreat Sci 30:419–428",
+      "year": 2023,
+      "url": "https://doi.org/10.1002/jhbp.1240"
+    },
+    {
+      "title": "Impact of stent type on surgical outcomes in pancreatic cancer patients undergoing preoperative biliary drainage",
+      "org": "Tamura T, et al. Dig Endosc 38:e70229",
+      "year": 2026,
+      "url": "https://doi.org/10.1111/den.70229"
+    },
+    {
+      "title": "Long-term outcomes of plastic versus metal stents for preoperative biliary drainage in pancreatic cancer: a nationwide propensity score-matched analysis",
+      "org": "Nagai K, et al. Gastrointest Endosc (online ahead of print)",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.gie.2026.05.032"
+    },
+    {
+      "title": "Biliary drainage during neoadjuvant chemotherapy in pancreatic cancer: evidence and practical recommendations",
+      "org": "Inoue T, et al. Cancers 18:467",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/cancers18030467"
+    },
+    {
+      "title": "Self-expandable metal vs. plastic stents for preoperative biliary drainage in patients receiving neoadjuvant chemotherapy",
+      "org": "Tamura T, et al. Clin Endosc 58:817–825",
+      "year": 2025,
+      "url": "https://doi.org/10.5946/ce.2025.045"
+    },
+    {
+      "title": "Preoperative biliary drainage for cancer of the head of the pancreas",
+      "org": "van der Gaag NA, et al. N Engl J Med 362:129–137",
+      "year": 2010,
+      "url": "https://doi.org/10.1056/NEJMoa0903230"
+    },
+    {
+      "title": "Metal or plastic stents for preoperative biliary drainage in resectable pancreatic cancer",
+      "org": "Tol JA, et al. Gut 65:1981–1987",
+      "year": 2016,
+      "url": "https://doi.org/10.1136/gutjnl-2014-308762"
+    }
+  ],
+  "remarks": [
+    "SEMS 對塑膠的不良事件：Lyu 2023（膽管炎、再阻塞、再介入較少）與 Du 2022（支架相關併發症 15% vs 44%）偏向 SEMS；但 ESGE 2026 引用的術前引流統合分析發現 SEMS 的 ERCP 後不良事件較多（胰臟炎 10.7% vs 4.7%）。",
+    "術後併發症：Lyu 2023、Kumar 2023 與 Nagai 2026 顯示相當；Tamura 2026 多中心配對研究顯示 SEMS 較少（18.2% vs 34.9%）。"
+  ]
+}

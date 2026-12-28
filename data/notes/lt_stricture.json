@@ -1,0 +1,325 @@
+{
+  "frame": "肝移植後膽道狹窄先分兩型，再決定內視鏡怎麼處理。\n• 吻合處狹窄（AS）最常見，多在術後一年內出現，對 ERCP 擴張＋多支塑膠支架反應好。\n• 非吻合處狹窄（NAS）與缺血（肝動脈問題、缺血再灌流損傷）有關，治療較困難。\n• 活體肝移植（LDLT）的膽道併發症比屍肝移植（DDLT）多，內視鏡成功率也較低。",
+  "abbr": "LT liver transplantation（肝移植）｜LDLT living donor liver transplantation（活體肝移植）｜DDLT deceased donor liver transplantation（亡者捐贈肝移植）｜AS anastomotic stricture（吻合處狹窄）｜NAS non-anastomotic stricture（非吻合處狹窄）｜PSC primary sclerosing cholangitis（原發性硬化性膽管炎）｜SEMS self-expandable metal stent（自膨式金屬支架）｜MPS multiple plastic stents（多支塑膠支架）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（11項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "LT",
+            "liver transplantation",
+            "肝移植"
+          ],
+          [
+            "LDLT",
+            "living donor liver transplantation",
+            "活體肝移植"
+          ],
+          [
+            "DDLT",
+            "deceased donor liver transplantation",
+            "亡者捐贈肝移植"
+          ],
+          [
+            "AS",
+            "anastomotic stricture",
+            "吻合處狹窄"
+          ],
+          [
+            "NAS",
+            "non-anastomotic stricture",
+            "非吻合處狹窄"
+          ],
+          [
+            "PSC",
+            "primary sclerosing cholangitis",
+            "原發性硬化性膽管炎"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "FCSEMS",
+            "fully covered self-expandable metal stent",
+            "全覆膜自膨式金屬支架"
+          ],
+          [
+            "MPS",
+            "multiple plastic stents",
+            "多支塑膠支架"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：良性特殊病因：肝移植後狹窄",
+      "points": [
+        {
+          "text": "先分吻合處／非吻合處，再讀治療；這是病因專篇，不把惡性阻塞的永久支架策略直接套入。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "上一站：狹窄治療：支架種類與良性狹窄"
+        },
+        {
+          "href": "notes/distal_mbo.html",
+          "text": "下一站：惡性阻塞：遠端"
+        }
+      ]
+    },
+    {
+      "h": "流行病學與位置",
+      "table": {
+        "head": [
+          "",
+          "吻合處狹窄（AS）",
+          "非吻合處狹窄（NAS）"
+        ],
+        "rows": [
+          [
+            "頻率",
+            "最常見",
+            "較少"
+          ],
+          [
+            "位置",
+            "膽管對膽管吻合處，單一短狹窄",
+            "吻合處上游、肝門或肝內，常多處"
+          ],
+          [
+            "主要機轉",
+            "手術技術、膽漏後癒合",
+            "缺血：肝動脈狹窄／栓塞、缺血再灌流損傷、PSC 復發"
+          ],
+          [
+            "內視鏡效果",
+            "好",
+            "較差，常需反覆處置"
+          ]
+        ],
+        "note": "膽漏與膽道狹窄是移植後最常見的膽道併發症；LDLT 的膽道併發症約 15–40%，高於 DDLT（Shin & Joh 2016）。"
+      },
+      "points": [
+        {
+          "text": "移植後膽道狹窄大多在術後一年內出現。"
+        },
+        {
+          "text": "狹窄危險因子：肝動脈狹窄或栓塞、膽漏、缺血再灌流損傷、PSC（原病復發）、手術技術因素。"
+        }
+      ]
+    },
+    {
+      "h": "肝移植後：狹窄與支架治療實圖",
+      "figs": [
+        {
+          "src": "img/lt_stricture2011.jpg",
+          "cap": "膽管攝影對照：A 箭頭為短而局限的吻合處狹窄；B 為向近端延伸的長段非吻合處狹窄。先找吻合點，再判斷狹窄數量、長度與上游擴張。Ryu & Lee 2011，Figure 1，CC BY-NC 3.0，未修改。"
+        },
+        {
+          "src": "img/lt_stents2011.jpg",
+          "cap": "同一病例的前後對照：A 吻合處狹窄，B 跨過狹窄放兩支塑膠支架，C 六個月追蹤改善。圖中的時程屬該病例，不應直接當成所有病人的換管間隔。Ryu & Lee 2011，Figure 2，CC BY-NC 3.0，未修改。"
+        }
+      ]
+    },
+    {
+      "h": "ERCP 治療",
+      "points": [
+        {
+          "text": "膽管對膽管重建者，ERCP 是首選初始治療：氣球擴張＋多支塑膠支架，逐次增加支架數目。"
+        },
+        {
+          "text": "塑膠支架約每 3 個月更換一次，避免阻塞與膽管炎。"
+        },
+        {
+          "text": "支架整支放在乳頭以上的 inside stent，保留括約肌、減少十二指腸膽道逆流，可延長通暢期。"
+        },
+        {
+          "text": "ESGE2018 §6.2的一般良性狹窄建議為暫時MPS或FCSEMS；但§6.2.2對移植後吻合處狹窄當時偏向暫時MPS、等待更多FCSEMS證據。未覆膜金屬長期結果差，不能視為良性狹窄的一般適應症。原文與頁碼見下節。ESGE 2026 更新：吻合處狹窄可用 MPS 或 FCSEMS（FCSEMS 限距肝門 > 2 cm）；非吻合處狹窄只建議暫時 MPS、必要時合併氣球擴張，沒有任何金屬支架選項。"
+        },
+        {
+          "text": "LDLT 後內視鏡治療的整體成功率約 58–75%，低於 DDLT。"
+        },
+        {
+          "text": "ESGE 2026 實務比較（吻合處）：FCSEMS 多用 10 mm、留置約 6 個月，ERCP 次數與費用較少，但會移位、長期再狹窄較多；多支塑膠支架每 3–4 個月加支、共約 1 年，長期再狹窄低。非吻合處狹窄長期成功率低，常只是等待再移植的橋接。"
+        },
+        {
+          "text": "版本補充：ASGE 2023對肝移植後肝外膽道狹窄偏好覆膜金屬作初始支架；上方塑膠支架策略保留既有來源語境，不代表目前所有病人只能先用塑膠。分支位置與解剖仍影響選擇。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "良性膽管狹窄：MPS多支塑膠支架 vs FCSEMS覆膜金屬完整比較與隨機試驗"
+        }
+      ]
+    },
+    {
+      "h": "指引查核：ESGE 2018 與 ESGE 2026 實際說了什麼？",
+      "links": [
+        {
+          "href": "https://www.esge.com/assets/downloads/pdfs/guidelines/2018_a_0659_9864.pdf#page=11",
+          "text": "ESGE官方全文：第920頁（PDF第11頁），一般良性狹窄／未覆膜金屬"
+        },
+        {
+          "href": "https://www.esge.com/assets/downloads/pdfs/guidelines/2018_a_0659_9864.pdf#page=12",
+          "text": "ESGE官方全文：第921頁（PDF第12頁），§6.2.2移植後吻合處狹窄"
+        },
+        {
+          "href": "https://doi.org/10.1055/a-0659-9864",
+          "text": "原文DOI：Endoscopy 2018;50:910–930（2017年10月更新版）"
+        },
+        {
+          "href": "https://pubmed.ncbi.nlm.nih.gov/42692059/",
+          "text": "ESGE 2026 膽道狹窄指引（PubMed）"
+        },
+        {
+          "href": "https://doi.org/10.1055/a-2921-6492",
+          "text": "ESGE 2026 原文 DOI：Endoscopy 2026;58:1310–1344"
+        }
+      ],
+      "table": {
+        "head": [
+          "查核位置",
+          "原文支持的結論",
+          "意義"
+        ],
+        "rows": [
+          [
+            "§6.2，第919–920頁（PDF10–11）",
+            "一般良性狹窄可暫時MPS或FCSEMS；選擇依病因、位置、管徑與經驗。正文指出單支塑膠或未覆膜SEMS因長期結果不佳已被放棄。",
+            "「未覆膜金屬適合NAS」的說法未獲此指南支持；不能把NAS解讀成未覆膜金屬的一般適應症。"
+          ],
+          [
+            "§6.2.2，第921頁（PDF12）",
+            "對移植後良性吻合處狹窄，2018版建議暫時MPS，等待更多FCSEMS證據；弱建議、中品質證據。",
+            "這是吻合處狹窄的特定段落，不是所有NAS的完整治療指引；亦與2023版ASGE對肝外狹窄偏好覆膜金屬的時間／族群不同。"
+          ],
+          [
+            "A的80%／一年再狹窄15%",
+            "兩版指南都沒有把這組數字訂為對錯標準。ESGE 2026 的數字依族群差很多：吻合處狹窄以 MPS 長期再狹窄僅 3–6%，FCSEMS 5 年再狹窄 36–51%；非吻合處狹窄緩解率只有 41–60%，長期（1–8 年）成功率降到 21%；活體肝移植狹窄可達 40%，內視鏡成功率較低。",
+            "「成功率 80%、一年再狹窄 15%」大致符合吻合處狹窄，但不符合非吻合處狹窄與活體肝移植。引用這組數字時要先說明族群。"
+          ],
+          [
+            "C的inside stent",
+            "ESGE 2026 提到經乳頭上方放置的 intraductal FCSEMS（可減少移位相關問題），但沒有討論塑膠 inside stent 與十二指腸膽道逆流。",
+            "相關文獻依據須分開看。"
+          ],
+          [
+            "ESGE 2026 §3.1.2（PDF 第 10 頁）",
+            "肝移植吻合處狹窄：MPS 或暫時 FCSEMS（狹窄距肝門 > 2 cm）皆可；條件式建議、低證據。",
+            "支持 B 的方向（多支塑膠支架有效），與 D 無關。"
+          ],
+          [
+            "ESGE 2026 §3.1.3（PDF 第 11 頁）",
+            "肝移植非吻合處狹窄：可內視鏡處理者暫時 MPS，必要時合併氣球擴張；條件式建議、極低證據。沒有任何金屬支架選項。",
+            "直接反駁 D：最新指引對 NAS 只建議塑膠支架加擴張，不是無覆膜金屬支架。B（擴張加 MPS）與此一致。"
+          ],
+          [
+            "ESGE 2026 §3.2 建議 5（PDF 第 14 頁）",
+            "病因未確認的肝外阻塞避免無覆膜金屬支架；理由是 USEMS 難以或無法取出，良性病人長期存活會增加再介入。",
+            "良性狹窄放取不出來的支架違反此原則，D 為錯誤敘述最明確。"
+          ]
+        ],
+        "note": "Multiple plastic stents（MPS，多支塑膠支架）；fully covered self-expandable metal stent（FCSEMS，全覆膜自膨式金屬支架）。Anastomotic stricture（AS，吻合處狹窄）與non-anastomotic stricture（NAS，非吻合處狹窄）不同；未覆膜金屬與可移除覆膜金屬亦不同。"
+      },
+      "points": [
+        {
+          "text": "原文短摘：第920頁提及“single plastic stent or uncovered SEMS”；第921頁的移植後吻合處建議附有“pending further evidence about FCSEMS”。這兩段要一起看，不能只靠摘要的一般良性狹窄建議推論所有移植後情境。"
+        },
+        {
+          "text": "ESGE 2026 原文短摘：§3.1.3 “temporary insertion of MPSs together with balloon dilation if needed”；§3.2 “USEMSs are difficult or impossible to remove”。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "ESGE 2026 Fig. 1a 良性膽道狹窄：肝移植吻合處狹窄與膽囊切除後狹窄同一欄，距肝門 < 2 cm 用 MPS、> 2 cm 用 MPS 或 FCSEMS；最下列「病因未確認避免 USEMS」。圖中沒有非吻合處狹窄（NAS），NAS 的建議（MPS＋必要時氣球擴張）見上表 §3.1.3；整張圖沒有任何情境建議在良性狹窄放無覆膜金屬支架。",
+          "link": {
+            "text": "看原圖：ESGE 2026，Fig. 1a",
+            "href": "https://doi.org/10.1055/a-2921-6492"
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "LDLT 的膽道狹窄比 DDLT 多；不是 DDLT 較多。"
+    },
+    {
+      "text": "移植後狹窄以吻合處為主；不是大多在非吻合處的肝內膽管。"
+    },
+    {
+      "text": "良性狹窄不用未包膜 SEMS（包括 NAS）；要放金屬支架只能用可移除的 FCSEMS。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Advances in endoscopic management of biliary complications after living donor liver transplantation: comprehensive review of the literature",
+      "org": "Shin M, Joh JW. World J Gastroenterol 22:6173–6191",
+      "year": 2016,
+      "url": "https://doi.org/10.3748/wjg.v22.i27.6173"
+    },
+    {
+      "title": "Endoscopic biliary stenting: indications, choice of stents, and results: ESGE Clinical Guideline – Updated October 2017",
+      "org": "Dumonceau JM, et al. Endoscopy 50:910–930",
+      "year": 2018,
+      "url": "https://doi.org/10.1055/a-0659-9864"
+    },
+    {
+      "title": "Biliary Strictures after Liver Transplantation（Figures 1–2）",
+      "org": "Ryu CH, Lee SK. Gut Liver 5:133–142",
+      "year": 2011,
+      "url": "https://doi.org/10.5009/gnl.2011.5.2.133"
+    },
+    {
+      "title": "ASGE guideline on management of post-liver transplant biliary strictures: summary and recommendations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36797162/",
+      "year": 2023,
+      "org": "Kohli et al. Gastrointest Endosc"
+    },
+    {
+      "title": "ESGE2018膽道支架指引全文（§6.2與§6.2.2，pp.919–921；已核對原文）",
+      "org": "Dumonceau JM, et al. Endoscopy 50:910–930",
+      "year": 2018,
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2018_a_0659_9864.pdf#page=11"
+    },
+    {
+      "title": "Biliary stricture management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline",
+      "org": "Lemmers A, et al. Endoscopy 58:1310–1344",
+      "year": 2026,
+      "url": "https://doi.org/10.1055/a-2921-6492"
+    }
+  ],
+  "remarks": [
+    "文獻上狹窄以吻合處為主，LDLT 的發生率高於 DDLT。",
+    "ESGE 2026 全文已核對：§3.1.2 吻合處 MPS 或 FCSEMS（> 2 cm）；§3.1.3 非吻合處 MPS＋必要時擴張；§3.2 避免無覆膜金屬支架。NAS 緩解 41–60%、長期 21%。",
+    "擴張＋多支支架的緩解率因 LDLT／DDLT 與研究而異（LDLT 約 58–75%）。"
+  ]
+}

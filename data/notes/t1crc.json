@@ -1,0 +1,934 @@
+{
+  "frame": "T1 colorectal cancer（CRC，大腸直腸癌）是癌進入submucosa（SM，黏膜下層），尚未侵犯muscularis propria（MP，固有肌層）。\n• 先理解壁層及有莖病灶的Haggitt，再讀切緣、深度、LVI、分化與budding。\n• 術後分治癒性、局部風險及高風險，依病理與個案決定再治療或追加手術，最後分流追蹤。",
+  "abbr": "CRC colorectal cancer（大腸直腸癌）｜SM submucosa（黏膜下層）｜LNM lymph node metastasis（淋巴結轉移）｜LVI lymphovascular invasion（淋巴管／血管侵犯）｜por poorly differentiated adenocarcinoma（低分化腺癌的病理代號）｜sig signet-ring cell carcinoma（印戒細胞癌的病理代號）｜muc mucinous carcinoma（黏液腺癌的病理代號）｜BD tumor budding grade（腫瘤出芽分級代號）｜JSCCR Japanese Society for Cancer of the Colon and Rectum（日本大腸直腸癌學會）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜EID endoscopic intermuscular dissection（內視鏡肌層間剝離術）｜EFTR endoscopic full-thickness resection（內視鏡全層切除術）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜TAMIS transanal minimally invasive surgery（經肛門微創手術）｜TME total mesorectal excision（全直腸繫膜切除術）｜NICE NBI International Colorectal Endoscopic classification（窄頻影像大腸內視鏡國際分類）｜JNET Japan NBI Expert Team classification（日本窄頻影像專家團隊分類）｜NBI narrow-band imaging（窄頻影像）｜M-NBI magnifying narrow-band imaging（放大窄頻影像）｜T1a T1a subclassification（本筆記日本大腸癌語境為SM侵犯<1000 µm；屬分期代號，器官間定義不同）｜T1b T1b subclassification（本筆記日本大腸癌語境為SM侵犯≥1000 µm；屬分期代號，器官間定義不同）｜R0 R0 resection / microscopically margin-negative resection（此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫）｜OR odds ratio（勝算比）｜MCE magnifying chromoendoscopy（放大染色內視鏡）｜HDWL high-definition white light（高解析白光）｜IEE image-enhanced endoscopy（影像強化內視鏡）｜Sm1–Sm3 submucosal invasion thirds (Kikuchi level sm1, sm2, sm3)（黏膜下層三等分的侵犯深度分級；需檢體含固有肌層才能判定）｜AGA American Gastroenterological Association（美國胃腸學會）｜MMR mismatch repair（DNA 錯配修復）｜dMMR deficient mismatch repair（錯配修復功能缺失）｜MSI microsatellite instability（微衛星不穩定性）｜MSI-H microsatellite instability-high（高度微衛星不穩定性）｜IHC immunohistochemistry（免疫組織化學染色）｜MLH1 mutL homolog 1（錯配修復基因之一（基因代號））｜MSH2 mutS homolog 2（錯配修復基因之一（基因代號））｜MSH6 mutS homolog 6（錯配修復基因之一（基因代號））｜PMS2 PMS1 homolog 2, mismatch repair system component（錯配修復基因之一（基因代號））｜BRAF B-Raf proto-oncogene, serine/threonine kinase（BRAF 致癌基因（基因代號））｜PLSD Prospective Lynch Syndrome Database（前瞻性 Lynch 症候群資料庫）｜ACG American College of Gastroenterology（美國胃腸科醫學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（55項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "CRC",
+            "colorectal cancer",
+            "大腸直腸癌"
+          ],
+          [
+            "SM",
+            "submucosa",
+            "黏膜下層"
+          ],
+          [
+            "LNM",
+            "lymph node metastasis",
+            "淋巴結轉移"
+          ],
+          [
+            "LVI",
+            "lymphovascular invasion",
+            "淋巴管／血管侵犯"
+          ],
+          [
+            "por",
+            "poorly differentiated adenocarcinoma",
+            "低分化腺癌的病理代號"
+          ],
+          [
+            "sig",
+            "signet-ring cell carcinoma",
+            "印戒細胞癌的病理代號"
+          ],
+          [
+            "muc",
+            "mucinous carcinoma",
+            "黏液腺癌的病理代號"
+          ],
+          [
+            "BD",
+            "tumor budding grade",
+            "腫瘤出芽分級代號"
+          ],
+          [
+            "JSCCR",
+            "Japanese Society for Cancer of the Colon and Rectum",
+            "日本大腸直腸癌學會"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "EID",
+            "endoscopic intermuscular dissection",
+            "內視鏡肌層間剝離術"
+          ],
+          [
+            "EFTR",
+            "endoscopic full-thickness resection",
+            "內視鏡全層切除術"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "TAMIS",
+            "transanal minimally invasive surgery",
+            "經肛門微創手術"
+          ],
+          [
+            "TME",
+            "total mesorectal excision",
+            "全直腸繫膜切除術"
+          ],
+          [
+            "NICE",
+            "NBI International Colorectal Endoscopic classification",
+            "窄頻影像大腸內視鏡國際分類"
+          ],
+          [
+            "JNET",
+            "Japan NBI Expert Team classification",
+            "日本窄頻影像專家團隊分類"
+          ],
+          [
+            "NBI",
+            "narrow-band imaging",
+            "窄頻影像"
+          ],
+          [
+            "M-NBI",
+            "magnifying narrow-band imaging",
+            "放大窄頻影像"
+          ],
+          [
+            "T1a",
+            "T1a subclassification",
+            "本筆記日本大腸癌語境為SM侵犯<1000 µm；屬分期代號，器官間定義不同"
+          ],
+          [
+            "T1b",
+            "T1b subclassification",
+            "本筆記日本大腸癌語境為SM侵犯≥1000 µm；屬分期代號，器官間定義不同"
+          ],
+          [
+            "R0",
+            "R0 resection / microscopically margin-negative resection",
+            "此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫"
+          ],
+          [
+            "OR",
+            "odds ratio",
+            "勝算比"
+          ],
+          [
+            "MCE",
+            "magnifying chromoendoscopy",
+            "放大染色內視鏡"
+          ],
+          [
+            "HDWL",
+            "high-definition white light",
+            "高解析白光"
+          ],
+          [
+            "IEE",
+            "image-enhanced endoscopy",
+            "影像強化內視鏡"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "CEA",
+            "carcinoembryonic antigen",
+            "癌胚抗原"
+          ],
+          [
+            "CSP",
+            "cold snare polypectomy",
+            "冷圈套息肉切除術"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "FTRD",
+            "full-thickness resection device",
+            "全層切除裝置"
+          ],
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "LST",
+            "laterally spreading tumor",
+            "側向生長型腫瘤"
+          ],
+          [
+            "MM",
+            "muscularis mucosae",
+            "黏膜肌層"
+          ],
+          [
+            "MP",
+            "muscularis propria",
+            "固有肌層"
+          ],
+          [
+            "SSL",
+            "sessile serrated lesion",
+            "無蒂鋸齒狀病變"
+          ],
+          [
+            "TSA",
+            "traditional serrated adenoma",
+            "傳統鋸齒狀腺瘤"
+          ],
+          [
+            "USMSTF",
+            "US Multi-Society Task Force on Colorectal Cancer",
+            "美國大腸癌多學會工作小組"
+          ],
+          [
+            "CI",
+            "confidence interval",
+            "信賴區間"
+          ],
+          [
+            "D2-40",
+            "D2-40 antibody clone",
+            "辨識podoplanin的抗體株代號，常標示淋巴管內皮；不硬造全名"
+          ],
+          [
+            "H&E",
+            "hematoxylin and eosin",
+            "蘇木精－伊紅染色"
+          ],
+          [
+            "Sm1–Sm3",
+            "submucosal invasion thirds (Kikuchi level sm1, sm2, sm3)",
+            "黏膜下層三等分的侵犯深度分級；需檢體含固有肌層才能判定"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸學會"
+          ],
+          [
+            "MMR",
+            "mismatch repair",
+            "DNA 錯配修復"
+          ],
+          [
+            "dMMR",
+            "deficient mismatch repair",
+            "錯配修復功能缺失"
+          ],
+          [
+            "MSI",
+            "microsatellite instability",
+            "微衛星不穩定性"
+          ],
+          [
+            "MSI-H",
+            "microsatellite instability-high",
+            "高度微衛星不穩定性"
+          ],
+          [
+            "IHC",
+            "immunohistochemistry",
+            "免疫組織化學染色"
+          ],
+          [
+            "MLH1",
+            "mutL homolog 1",
+            "錯配修復基因之一（基因代號）"
+          ],
+          [
+            "MSH2",
+            "mutS homolog 2",
+            "錯配修復基因之一（基因代號）"
+          ],
+          [
+            "MSH6",
+            "mutS homolog 6",
+            "錯配修復基因之一（基因代號）"
+          ],
+          [
+            "PMS2",
+            "PMS1 homolog 2, mismatch repair system component",
+            "錯配修復基因之一（基因代號）"
+          ],
+          [
+            "BRAF",
+            "B-Raf proto-oncogene, serine/threonine kinase",
+            "BRAF 致癌基因（基因代號）"
+          ],
+          [
+            "PLSD",
+            "Prospective Lynch Syndrome Database",
+            "前瞻性 Lynch 症候群資料庫"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "先讀這篇的順序",
+      "links": [
+        {
+          "href": "notes/colorectal_pathway.html",
+          "text": "總覽：大腸息肉與早期癌完整處置路線"
+        },
+        {
+          "href": "notes/polyp_dx.html",
+          "text": "① 判讀：Paris／LST、NICE／JNET／Kudo與病理類型"
+        },
+        {
+          "href": "notes/polypectomy.html",
+          "text": "② 切除：CSP／EMR／ESD、傷口與復發"
+        }
+      ],
+      "points": [
+        {
+          "text": "壁層與T分期 → Haggitt／SM量測 → 病理風險 → 追加治療 → 追蹤。切除前的光學判讀與術式細節請回總覽及分篇。"
+        }
+      ]
+    },
+    {
+      "h": "先理解壁層：Tis、T1、T2與Haggitt不是同一組數字",
+      "table": {
+        "head": [
+          "層次／分期",
+          "定義",
+          "如何理解"
+        ],
+        "rows": [
+          [
+            "Mucosa（黏膜）：上皮、固有層、muscularis mucosae（MM，黏膜肌層）",
+            "Tis：原位／黏膜內癌，尚未進入黏膜下層。",
+            "不要把MM和更深處的固有肌層混淆。"
+          ],
+          [
+            "Submucosa（SM，黏膜下層）",
+            "T1：癌穿過MM進入SM。",
+            "Haggitt 1–4可都屬T1；日本以侵犯深度µm再評估風險。"
+          ],
+          [
+            "Muscularis propria（MP，固有肌層）",
+            "T2：癌侵入MP。",
+            "Haggitt level 4仍限於SM，不是T4，也不表示已達MP。"
+          ],
+          [
+            "c／p前綴",
+            "clinical（c，臨床估計）；pathological（p，病理判定）。",
+            "cT1是切除前估計，pT1需標本證實；內視鏡分型不能直接取代術後病理。"
+          ]
+        ],
+        "note": ""
+      }
+    },
+    {
+      "h": "Haggitt level 1–4：有莖惡性息肉的病理位置分級",
+      "table": {
+        "head": [
+          "Level",
+          "癌細胞最深位置",
+          "記法"
+        ],
+        "rows": [
+          [
+            "0",
+            "限於黏膜，未達SM；非pT1。",
+            "僅作背景對照。"
+          ],
+          [
+            "1：Head",
+            "進入SM，但限於息肉頭部。",
+            "頭。"
+          ],
+          [
+            "2：Neck",
+            "到頭與莖交界頸部。",
+            "頸。"
+          ],
+          [
+            "3：Stalk",
+            "進入莖部，未達莖下方腸壁。",
+            "莖。"
+          ],
+          [
+            "4：Beyond stalk",
+            "進入莖下方腸壁SM，仍未侵犯MP。",
+            "莖下腸壁；不是T4。"
+          ]
+        ],
+        "note": "依最深的侵犯癌位置分級；不是依腺瘤外形或只看胃腸鏡照片。無莖病灶不以頭／頸／莖硬套，改用適當SM深度量法。"
+      },
+      "figs": [
+        {
+          "src": "img/haggitt_kim2020_fig2.jpg",
+          "cap": "有莖大腸惡性息肉的真實病理與SM深度量測｜Kim 2020 Figure 2完整原圖，© 2020 The Korean Society of Pathologists/The Korean Society for Cytopathology，CC BY-NC 4.0，未修改。A左上：在同一張病理切片標出Head／Neck／Stalk／Beyond stalk的位置，是位置教學，並非四個不同level病例；B右上：從頸部基準線向下量侵犯深度；C左下：無莖病灶MM不連續時的參考線；D右下：desmin染色輔助辨識MM。部位為大腸，未提供精確腸段。來源：DOI 10.4132/jptm.2019.09.28，Figure 2，點圖放大。"
+        }
+      ],
+      "points": [
+        {
+          "text": "Haggitt屬病理分類；要有方向良好、深部足夠的標本才能判讀。圈套切斷莖部後，若深部缺失或切緣不明，不能宣稱已排除更深侵犯。"
+        },
+        {
+          "text": "Level 1–3不是免手術保證；仍須合併LVI、切緣、分化及budding。Level 4增加風險；Haggitt位置與日本µm量測是兩套描述，不能相互直接換算。"
+        }
+      ]
+    },
+    {
+      "h": "JSCCR 2019：追加手術的病理條件",
+      "table": {
+        "head": [
+          "病理發現",
+          "處置"
+        ],
+        "rows": [
+          [
+            "Vertical margin 陽性",
+            "原則上追加腸切除＋淋巴結廓清"
+          ],
+          [
+            "SM 侵犯 ≥ 1000 µm",
+            "指引建議追加腸切除＋淋巴結廓清；需依個案權衡"
+          ],
+          [
+            "LVI 陽性：癌細胞進入淋巴管或血管內",
+            "指引建議追加腸切除＋淋巴結廓清；仍須依共病、手術風險與意願個別評估"
+          ],
+          [
+            "por／sig／muc 組織型",
+            "指引建議追加腸切除＋淋巴結廓清；需依個案權衡"
+          ],
+          [
+            "侵犯前緣 budding BD2／BD3",
+            "指引建議追加腸切除＋淋巴結廓清；需依個案權衡"
+          ],
+          [
+            "以上皆無（en bloc、margin 陰性）",
+            "追蹤（內視鏡＋CT、腫瘤標記）"
+          ]
+        ],
+        "note": "JSCCR 2019 指引的英文版 2020 年刊於 Int J Clin Oncol，所以「2019」或「2020 年 JSCCR」指同一份。閾值是 1000 µm，不是 2000 µm。 此為 2019 版；手術建議須與年齡、共病、手術風險及意願整合。"
+      },
+      "points": [
+        {
+          "text": "SM ≥ 1000 µm 的 LNM 率約 12.5%；約九成深層 SM 侵犯者其實沒有轉移，因此深度只是「考慮」手術的條件，要合併其他因子與病人狀況判斷。"
+        },
+        {
+          "text": "符合完整切除及低風險病理時，通常可不追加治療，依具名指引安排追蹤；CT陰性無法排除微小淋巴結轉移，也不能取代病理風險評估。見末節分流表。"
+        },
+        {
+          "text": "SM 深度的量法：無莖病灶從黏膜肌層起算；有莖（pedunculated, 0-Ip）病灶黏膜肌層無法辨識時，以頭部與莖部交界為基準線起算，侵犯只到頭部（head invasion）屬低風險。兩者都用 1000 µm 閾值，差別在量法。"
+        },
+        {
+          "text": "Haggitt用頭／頸／莖／莖下腸壁描述有莖惡性息肉的侵犯位置。Level 4較高風險；level 1–3仍須合併切緣、LVI、分化與budding判斷，不能單獨保證治癒。"
+        },
+        {
+          "text": "Perineural invasion 不在 JSCCR 2019 的追加手術條件內。"
+        }
+      ]
+    },
+    {
+      "h": "LVI 陽性是什麼？真實病理圖解",
+      "points": [
+        {
+          "text": "Lymphovascular invasion（LVI，淋巴管／血管侵犯）陽性：病理切片看到癌細胞位於淋巴管或血管的管腔內。Lymphatic invasion（淋巴管侵犯）與淋巴結轉移風險有關；venous invasion（靜脈侵犯）與遠端轉移風險有關。這是顯微鏡下的病理結果，不能直接從一般內視鏡外觀判定。"
+        },
+        {
+          "text": "LVI 陽性不等於已證實淋巴結或遠端轉移。深度看癌長多深；margin（切緣）看局部是否切乾淨；LVI 看癌細胞是否進入可能散播的管道。即使完整切除且切緣陰性，仍可能 LVI 陽性。"
+        },
+        {
+          "text": "JSCCR 2019 的適用情境是 pT1 大腸癌內視鏡切除後：LVI 陽性是追加腸切除＋淋巴結廓清的病理條件之一，因為內視鏡局部切除無法處理區域淋巴結。實際處置仍須合併其他病理、分期、年齡、共病、手術風險與病人意願。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/lvi_kim2020_fig3.jpg",
+          "cap": "大腸癌真實病理｜Kim 等 2020，Figure 3 完整原圖，由上而下 A／B／C。A、B 左欄為 hematoxylin and eosin（H&E，蘇木精－伊紅）染色，右欄為 D2-40 免疫組織化學染色；C 為靜脈侵犯。重點：確認癌細胞位於有內皮襯覆的管腔內，不能只看到白色空隙就判 LVI。未標明精確腸段；不是內視鏡照片。來源：Standardized Pathology Report for Colorectal Cancer, 2nd Edition，DOI 10.4132/jptm.2019.09.28，© 2020 The Korean Society of Pathologists/The Korean Society for Cytopathology，CC BY-NC 4.0；原圖未修改，點圖可放大。"
+        }
+      ],
+      "table": {
+        "head": [
+          "原圖位置",
+          "看哪裡／如何判讀"
+        ],
+        "rows": [
+          [
+            "A：最上排，收縮假象",
+            "Retraction artifact（組織收縮假象）：癌細胞團旁雖有白色空隙，但不是每個空隙都有淋巴管內皮襯覆；不能單憑空隙判為淋巴管侵犯。"
+          ],
+          [
+            "B：中間排，真正淋巴管侵犯",
+            "右欄 D2-40 勾出棕色淋巴管內皮，癌細胞團位於其包圍的管腔內；搭配左欄 H&E 形態判讀。D2-40 標示的是淋巴管內皮，不是癌細胞本身。"
+          ],
+          [
+            "C：最下方大圖，靜脈侵犯",
+            "深紫色癌細胞團位於血管腔，旁有紅血球。判定靜脈侵犯須辨認血管壁平滑肌或彈力層；有需要可輔以彈力纖維染色，不能只靠紅血球。"
+          ]
+        ],
+        "note": "圖中示例用於辨認形態；不同病例可能需要更深切片或特殊染色，由病理醫師整合判讀。"
+      }
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "直腸腫瘤做診斷性切除時，要能完整評估深度，並考量 en bloc 的需求。"
+        }
+      ]
+    },
+    {
+      "h": "哪個因子最強：LVI",
+      "points": [
+        {
+          "text": "多變項統合分析中，LVI 是預測 LNM 最強的獨立因子（Zwager 2022：OR 3.16；budding 2.83；poor differentiation 2.14）。"
+        },
+        {
+          "text": "同一分析中，深層 SM 侵犯在多變項模型不是獨立危險因子（OR 1.73，95% CI 0.96–3.12）；只有深度一項時，LNM 絕對風險約 2.6%。這是「過度手術」爭議的核心證據。"
+        }
+      ]
+    },
+    {
+      "h": "2025 AGA／2026 國際共識：T1 CRC 內視鏡切除與 ESD 病理報告",
+      "table": {
+        "head": [
+          "報告項目",
+          "2026 國際 ESD 病理共識（Gut，已讀全文）"
+        ],
+        "rows": [
+          [
+            "SM 侵犯深度",
+            "檢體含固有肌層才用 Sm1–Sm3；ESD 檢體通常沒有，改以 µm 報告、四捨五入到 100 µm。從黏膜肌層最深纖維量到最深侵犯點；黏膜肌層破壞時可由鄰近完整處重建虛擬基準線或由腫瘤表面量（可能高估）。"
+          ],
+          [
+            "器官閾值",
+            "依器官：食道黏膜內與 SM 交界相關約 200 µm、胃 500 µm、大腸 1000 µm；有莖大腸病灶仍保留 Haggitt 分級。深度不應單獨解讀，要放進綜合風險模型。"
+          ],
+          [
+            "SM 侵犯寬度",
+            "以 mm 報告最大橫向範圍（精確到 0.1 mm），僅作輔助指標待驗證；多灶或不連續侵犯分開描述。"
+          ],
+          [
+            "切緣",
+            "腫瘤直接碰到墨染面才算陽性；< 1 mm 的近切緣要配合其他風險因子謹慎解讀（> 2 mm 並非共通標準）。立即釘板、分色墨染、全部包埋、約 2–3 mm 平行切片。"
+          ],
+          [
+            "染色",
+            "H&E 為基本；LVI 不確定時選擇性加 D2-40、CD31／CD34 或彈性纖維染色（靜脈侵犯）；不建議常規做 desmin／caldesmon。"
+          ],
+          [
+            "Budding",
+            "依 International Tumour Budding Consensus Conference：20 倍視野計數並分級 BD1（0–4）、BD2（5–9）、BD3（≥ 10）；BD2–3 與低分化是淋巴結轉移關鍵預測因子。"
+          ],
+          [
+            "切緣陽性的處理",
+            "僅水平切緣為非侵襲性腫瘤陽性、其餘可治癒：內視鏡再治療或密切追蹤；侵襲癌的垂直切緣陽性：需分期與多專科討論追加治療。"
+          ]
+        ],
+        "note": "Khalaf K, et al. Gut 2026：15 國 42 位專家（28 位腸胃病理、14 位治療內視鏡醫師），五輪 modified Delphi，≥ 80% 同意為共識，7 個領域共 56 條。Perineural invasion 在此是「要報告、納入綜合評估」的項目；JSCCR 2019 的追加手術條件仍不含它。"
+      },
+      "points": [
+        {
+          "text": "AGA 2025 臨床實務更新（專家評論，非系統性分級指引，無建議強度）。定義：CRC 須穿過黏膜肌層侵犯到黏膜下層；只限於固有層者不應稱「癌」（避免 intramucosal／in situ adenocarcinoma 用語）。AGA 原文未指定替代名稱；美國實務上歸為 high-grade dysplasia（黏膜內無淋巴管，轉移風險近零），日本與 JNET Type 2B 仍稱 mucosal cancer（TNM 為 Tis）。「high-grade dysplasia」與「mucosal cancer」並列時指同一類，可內視鏡切除。T1 CRC（惡性息肉）＝有 SM 侵犯但未達固有肌層，與深度閾值無關；1000 µm 是 T1 內部的風險分界（< 1000 µm 為 T1a，≥ 1000 µm 為 T1b），侵犯到固有肌層才是 T2。"
+        },
+        {
+          "text": "切除前：光學診斷判讀 T1 癌的敏感度僅約 40–50%，診斷不明或高度懷疑時轉介高量中心；可刺青定位（盲腸、下段直腸除外，且不要刺在病灶下方）。疑深部侵犯（NICE type 3、凹陷）可切片並考慮手術，但切片易低估；技術可行時也可先內視鏡局部切除作診斷兼治療。"
+        },
+        {
+          "text": "切除方式：疑 T1 CRC 應整塊切除；分片切除會妨礙病理判讀且是局部復發獨立危險因子（美國 National Comprehensive Cancer Network 指引認為分片切除的 T1 病灶需追加手術）。ESD 整塊切除率較高，常是首選；疑深部 SM 侵犯且 < 2 cm 的特定病灶可考慮 EFTR。"
+        },
+        {
+          "text": "治癒性切除五條件（USMSTF、ESGE 與日本消化器內視鏡學會一致）：切緣陰性、SM < 1000 µm、無 LVI、分化良好至中度（G1／G2）、budding 低或無。"
+        },
+        {
+          "text": "各風險因子：(1) 深部 SM 單獨存在時淋巴結轉移絕對風險約 2.6%，> 95% 只因深度判高風險者沒有轉移；而 T1 CRC 手術 30 天死亡率 1.7%、8.3% 有需再介入的嚴重併發症。(2) 組織型不良 OR 2.14；世界衛生組織以最差分化計、日本以主要分化計。(3) LVI 是最強獨立預測因子（相對風險 5.2）。(4) Budding BD2／BD3 增加風險（OR 2.83）。(5) 垂直切緣陽性代表較深侵犯與轉移風險，水平切緣陽性主要代表局部復發。"
+        },
+        {
+          "text": "切緣定義不一：美國 USMSTF 與 JSCCR 以 SM 切緣見癌為陽性；ESGE 偏好垂直切緣 ≥ 1 mm，< 1 mm 但無腫瘤者若合併 budding 等不良因子需更嚴密追蹤或手術。多中心資料顯示 0.1–1 mm 且無 budding 時局部復發並未明顯增加。"
+        },
+        {
+          "text": "有莖病灶：AGA 寫有莖病灶的侵犯深度以 Haggitt 分級估計（level 3 為侵犯莖部任一處，level 4 為侵犯到莖下方腸壁 SM），無莖病灶則依 JSCCR 由黏膜肌層下緣量起。"
+        },
+        {
+          "text": "切除後追蹤：低風險（治癒性）復發合計約 0.7%，高風險約 7.0%；60% 復發在 36 個月內、96% 在 72 個月內。低風險者 1 年內做大腸鏡追蹤即可，不必常規追淋巴結或遠端轉移；直腸癌可更早、更頻繁追蹤。"
+        },
+        {
+          "text": "非治癒性：高風險 T1 CRC 標準仍是手術，但需個別化權衡手術風險（> 80% 被判高風險者術時無淋巴結轉移）。僅切緣陽性或無法評估、無其他危險因子：腸壁殘留癌 5–11%、淋巴結轉移 8–9%；ESGE 與 JSCCR 對僅水平切緣陽性者建議 3–6 個月內視鏡追蹤，美國 National Comprehensive Cancer Network 則建議手術。疤痕全層切除（EFTR 或直腸 TAMIS）是追加手術的替代選項，仍待長期資料。先內視鏡切除後再追加手術，長期結果與直接手術相近。"
+        },
+        {
+          "text": "舉例：報告寫 SM 800 µm、無 LVI／budding、切緣陰性，符合五項治癒條件，以 µm 報告與「墨染面無腫瘤」的切緣定義也正是 Gut 共識的要求；判讀依 JSCCR 1000 µm 閾值。"
+        }
+      ]
+    },
+    {
+      "h": "過度手術與分子診斷",
+      "points": [
+        {
+          "text": "依現行病理標準判為高風險而開刀的 T1 CRC，真正有 LNM 的只有約 10–20%（Zwager 2022 統合分析的 T1 CRC 整體 LNM 率為 11.2%），多數人其實是過度治療。"
+        },
+        {
+          "text": "分子標記（檢體可來自組織、血液、糞便）可望降低高風險 T1 的偽陽性、減少不必要手術，合併臨床病理資訊準確度更高；但仍在研究階段，尚未進入臨床常規。"
+        }
+      ]
+    },
+    {
+      "h": "MSI／MMR 與 Lynch syndrome：分子標記不是深度指標",
+      "table": {
+        "head": [
+          "概念",
+          "重點",
+          "常見說法"
+        ],
+        "rows": [
+          [
+            "MMR 基因",
+            "MLH1、MSH2、MSH6、PMS2 負責修復 DNA 複製時的配對錯誤；功能喪失稱為 dMMR。",
+            "(1)"
+          ],
+          [
+            "MSI-H",
+            "dMMR 使微衛星重複序列的長度改變。可用 MSI 檢測或 MMR 蛋白 IHC 判定，兩者是同一機轉的不同檢測方式。",
+            "(4)"
+          ],
+          [
+            "Lynch syndrome",
+            "MMR 基因的生殖細胞（germline）致病變異造成的顯性遺傳癌症症候群。四個基因的外顯率與好發癌別都不同，歐洲遺傳性腫瘤學會與 PLSD 稱之為「四種 Lynch syndromes」。",
+            "(1)(3)"
+          ],
+          [
+            "偶發性 dMMR",
+            "偶發性大腸癌也可以 dMMR，最常見機轉是 MLH1 啟動子高度甲基化（常合併 BRAF 突變）。所以 IHC 顯示 MLH1 缺失時，先做 BRAF 或 MLH1 甲基化檢測，再決定是否做生殖細胞基因檢測（ACG 2015）。",
+            "(2)"
+          ]
+        ],
+        "note": "ACG 2015：所有新診斷的大腸直腸癌都應評估是否 dMMR；原文指出 Lynch syndrome 的腫瘤幾乎不帶 BRAF 突變。"
+      },
+      "points": [
+        {
+          "text": "外顯率不同要記數字：PLSD（接受大腸鏡監測者）70 歲大腸直腸癌累積發生率，男／女分別為 MLH1 52%／41%、MSH2 50%／39%、MSH6 13%／17%、PMS2 11%／8%。四個 MMR 基因的風險不同，要分開記。"
+        },
+        {
+          "text": "MSI-H 是腫瘤的分子特徵，不是侵犯深度或淋巴結轉移的判定因子。上方 JSCCR 2019 追加手術的病理條件（垂直切緣、SM ≥ 1000 µm、LVI、por／sig／muc、budding BD2／3）都不含 MSI。「深層 SM 癌 MSI-H 比率較高」的說法，目前未找到支持的文獻。"
+        },
+        {
+          "text": "dMMR／MSI-H 的臨床用途是篩出 Lynch syndrome（本人與家屬的基因檢測及監測），以及晚期腫瘤的免疫治療選擇；不用來決定 T1 CRC 是否追加手術。"
+        }
+      ]
+    },
+    {
+      "h": "切除前判斷深度",
+      "points": [
+        {
+          "text": "pT1 CRC 不等於 Stage I：Stage 還要看 N 與 M。"
+        },
+        {
+          "text": "NICE type 3／JNET type 3 代表深層 SM 侵犯（≥ T1b），特異度高，依 JNET 原始流程宜直接考慮手術。"
+        },
+        {
+          "text": "MCE 主要用於判讀信心不足的 JNET type 2B；Matsumura 2023 另建議 M-NBI 判為 ≥ T1b 者也可加做 MCE。"
+        },
+        {
+          "text": "深度判讀要靠 IEE／放大觀察，HDWL 不能取代。MCE 的 invasive pattern 是界線清楚區域內的不規則 pit（VI 高度不規則～VN），需用 crystal violet 染色判讀。"
+        },
+        {
+          "text": "前瞻性研究：M-NBI 後再加 MCE，預測 ≥ T1b 的敏感度上升，特異度沒有提升；MCE 不會同時提高兩者。"
+        }
+      ]
+    },
+    {
+      "h": "內視鏡切除方式",
+      "table": {
+        "head": [
+          "方式",
+          "剝離層次",
+          "重點"
+        ],
+        "rows": [
+          [
+            "ESD",
+            "SM 層",
+            "可切到 SM 全層，en bloc 檢體利於判讀深度"
+          ],
+          [
+            "EID",
+            "固有肌層的內環肌與外縱肌之間",
+            "為直腸設計：直腸外縱肌連續成層（結腸外縱肌集中成 taeniae）、中下段直腸位於腹膜外；可保留直腸壁、提高深層 R0"
+          ],
+          [
+            "eFTR",
+            "全層",
+            "需 full-thickness resection device（如 Ovesco FTRD），受器械限制只適合小病灶"
+          ],
+          [
+            "EMR",
+            "SM 淺層",
+            "大於 2 cm 常需分片，深部 margin 不足，不適合疑似深層 T1"
+          ]
+        ],
+        "note": "TAMIS 是經肛門的外科局部切除，不屬於內視鏡治療。"
+      },
+      "points": [
+        {
+          "text": "診斷性切除的目的是拿到 en bloc、垂直斷面足夠的檢體，才能完整評估上表的病理因子；切除後一律依病理決定是否追加手術。"
+        }
+      ]
+    },
+    {
+      "h": "高齡、多共病的 cT1 直腸癌",
+      "points": [
+        {
+          "text": "TME 有可觀的併發症與功能損失；高齡多共病者要權衡 competing risks，不治療、局部切除後追蹤，都是可討論的選項。"
+        },
+        {
+          "text": "局部切除（EID、ESD、TAMIS）先取得完整病理，再依結果制定以病人為中心的計畫；高風險病灶可考慮追加化放療，而非一律 TME。"
+        }
+      ]
+    },
+    {
+      "h": "內視鏡可切除的範圍",
+      "points": [
+        {
+          "text": "本篇聚焦大腸pT1切除後病理。食道、Barrett及胃病灶的治癒性條件不同，請各讀器官專篇，不將本篇Haggitt／JSCCR直接外推。"
+        }
+      ]
+    },
+    {
+      "h": "術後三條路：局部殘留與轉移風險分開",
+      "table": {
+        "head": [
+          "結果",
+          "判斷重點",
+          "處置方向"
+        ],
+        "rows": [
+          [
+            "低／極低風險治癒性（ESGE 2022）",
+            "en bloc、R0（切緣陰性）、分化良好／中等、無LVI；若有SM侵犯須符合淺層及無BD2/3等條件。",
+            "通常不需追加治療；依情境安排監測。R0不等於其他風險自動陰性。"
+          ],
+          [
+            "僅局部風險（ESGE 2022限定情境）",
+            "內視鏡完整切除，但分塊或水平切緣陽性；無SM侵犯且無其他高風險。",
+            "考慮內視鏡監測／再治療，而非自動追加腸切除。"
+          ],
+          [
+            "高風險／非治癒性或無法充分評估",
+            "LVI、垂直切緣陽性、深層SM侵犯、不良分化或BD2/3等；分塊造成關鍵病理不明也不可判治癒。",
+            "完成分期、專家病理複核與多專科討論；依風險及病人狀況考慮追加腸切除＋淋巴結廓清。"
+          ]
+        ],
+        "note": "JSCCR 2019的SM≥1000 µm與ESGE的sm1條件應保留各自定義；不要悄悄混合界值。影像預測與病理確診要分開。"
+      }
+    },
+    {
+      "h": "追蹤分流：先確認是哪一種切除結果",
+      "table": {
+        "head": [
+          "情境／依據",
+          "時間與目標",
+          "限制"
+        ],
+        "rows": [
+          [
+            "一般腺瘤／SSL完整切除、優質全大腸鏡（USMSTF 2020）",
+            "1–2顆<10 mm管狀腺瘤：7–10年；腺瘤≥10 mm或高度異生：3年；SSL≥10 mm、SSL合併異生或TSA：3年。",
+            "這是一般息肉監測；不適用已確診侵犯癌、IBD、遺傳症候群或特定家族史。清腸不足／未完整切除須另外處理；ESGE與USMSTF其他分組不同，不混抄。"
+          ],
+          [
+            "≥20 mm息肉分塊切除（ESGE 2020）",
+            "3–6個月先複查疤痕；再於該次早期複查後12個月監測，找晚發復發。",
+            "USMSTF為約6個月、再隔1年、再隔3年；兩條時程分開標示。若病理為侵犯癌，不能只套疤痕追蹤。"
+          ],
+          [
+            "大腸惡性病灶治癒性ESD（ESGE 2022 Rec.33）",
+            "12個月大腸鏡；後續依息肉及大腸癌指引。",
+            "此為大腸ESD的低／極低風險治癒性結果，不外推為所有切法與所有癌的一律時程；不套上消化道3–6個月建議。"
+          ],
+          [
+            "僅局部風險：無SM侵犯、無其他高風險，水平切緣陽性／分塊（ESGE 2022）",
+            "內視鏡再治療或監測；早期3–6個月確認局部，無復發後銜接監測。",
+            "不能在pT1、垂直切緣陽性或病理無法判讀時，直接宣稱只是局部風險。"
+          ],
+          [
+            "pT1未追加腸切除（JSCCR 2019 CQ-1）",
+            "內視鏡之外，合併CT等影像及腫瘤標記，尋找淋巴結與遠端轉移；由團隊訂時程。",
+            "高風險但未手術者須個別化密集計畫；不在此捏造所有個案通用的CT／CEA間隔。"
+          ],
+          [
+            "已追加腸切除／淋巴結廓清",
+            "依最終pTNM及腫瘤團隊的大腸癌術後監測方案。",
+            "不能再沿用單純息肉切除後的7–10年時程。"
+          ]
+        ],
+        "note": "前提是完整檢查、清腸適當、切除與病理可評估。Colonoscopy（大腸鏡）看局部與新病灶；computed tomography（CT，電腦斷層）及carcinoembryonic antigen（CEA，癌胚抗原）用於相應癌症風險監測，三者不能互相取代。"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": "JSCCR 的深度閾值是 SM ≥ 1000 µm；不是 2000 µm。"
+    },
+    {
+      "text": "SM 800 µm（無莖病灶、其他條件陰性）是 curative resection；不是 non-curative。"
+    },
+    {
+      "text": "Haggitt level 3不是單獨的手術指徵，但也不代表一定治癒；需核對切緣、LVI、分化、budding及適用指引的深度量法。"
+    },
+    {
+      "text": "最強的 LNM 預測因子是 LVI；不是侵犯深度，也不是 margin（且垂直斷面比水平斷面重要）。"
+    },
+    {
+      "text": "高風險因子要個別評估並考量病人狀況，不用固定項數決定手術。先內視鏡切除再追加手術，不會降低手術成功率或增加轉移風險。"
+    },
+    {
+      "text": "EID 主要用於直腸；不能在大腸任一腸段操作。"
+    },
+    {
+      "text": "JNET type 3 宜直接考慮手術，不是常規再加 MCE（依 JNET 原始流程；Matsumura 2023 建議 M-NBI 判為 ≥ T1b 者也可加做 MCE）。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Japanese Society for Cancer of the Colon and Rectum (JSCCR) guidelines 2019 for the treatment of colorectal cancer",
+      "org": "Hashiguchi Y, et al. Int J Clin Oncol 25:1–42",
+      "year": 2020,
+      "url": "https://doi.org/10.1007/s10147-019-01485-z"
+    },
+    {
+      "title": "Deep submucosal invasion is not an independent risk factor for lymph node metastasis in T1 colorectal cancer: a meta-analysis",
+      "org": "Zwager LW, et al. Gastroenterology 163:174–189",
+      "year": 2022,
+      "url": "https://doi.org/10.1053/j.gastro.2022.04.010"
+    },
+    {
+      "title": "Histopathological risk factors for lymph node metastases in T1 colorectal cancer: meta-analysis",
+      "org": "Ebbehøj AL, et al. Br J Surg 108:769–776",
+      "year": 2021,
+      "url": "https://doi.org/10.1093/bjs/znab168"
+    },
+    {
+      "title": "JGES guidelines for colorectal endoscopic submucosal dissection/endoscopic mucosal resection (2nd edition)",
+      "org": "Tanaka S, et al. Dig Endosc 32:219–239",
+      "year": 2020,
+      "url": "https://doi.org/10.1111/den.13545"
+    },
+    {
+      "title": "Endoscopic intermuscular dissection for deep submucosal invasive cancer in the rectum: a new endoscopic approach",
+      "org": "Moons LMG, et al. Endoscopy 54:993–998",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1748-8573"
+    },
+    {
+      "title": "Endoscopic full-thickness resection of T1 colorectal cancers: a retrospective analysis from a multicenter Dutch eFTR registry",
+      "org": "Zwager LW, et al. Endoscopy 54:475–485",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1637-9051"
+    },
+    {
+      "title": "Prognostic factors in colorectal carcinomas arising in adenomas: implications for lesions removed by endoscopic polypectomy",
+      "org": "Haggitt RC, et al. Gastroenterology 89:328–336",
+      "year": 1985,
+      "url": "https://doi.org/10.1016/0016-5085(85)90333-6"
+    },
+    {
+      "title": "Narrow-band imaging (NBI) magnifying endoscopic classification of colorectal tumors proposed by the Japan NBI Expert Team",
+      "org": "Sano Y, et al. Dig Endosc 28:526–533",
+      "year": 2016,
+      "url": "https://doi.org/10.1111/den.12644"
+    },
+    {
+      "title": "Diagnostic value of adding magnifying chromoendoscopy to magnifying narrow-band imaging endoscopy for colorectal polyps",
+      "org": "Matsumura T, et al. Clin Gastroenterol Hepatol 21:2551–2559",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.cgh.2023.01.028"
+    },
+    {
+      "title": "Standardized Pathology Report for Colorectal Cancer, 2nd Edition（Lymphatic invasion and venous invasion；Figure 3）",
+      "org": "Kim BH, et al. J Pathol Transl Med 54:1–19",
+      "year": 2020,
+      "url": "https://doi.org/10.4132/jptm.2019.09.28"
+    },
+    {
+      "title": "ESGE 2022：ESD後治癒性與追蹤（Recommendations 25–33）",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1811-7025.pdf",
+      "year": 2022,
+      "org": "Pimentel-Nunes et al."
+    },
+    {
+      "title": "ESGE 2020：息肉切除後追蹤",
+      "url": "https://www.esge.com/post-polypectomy-colonoscopy-surveillance-esge-guideline-update-2020",
+      "year": 2020,
+      "org": "Hassan et al."
+    },
+    {
+      "title": "USMSTF 2020：息肉切除後追蹤（不適用於惡性息肉）",
+      "url": "https://www.asge.org/home/resources/publications/guidelines/recommendations-for-follow-up-after-colonoscopy-and-polypectomy-a-consensus-update-by-the-us-multi-society-task-force-on-colorectal-cancer",
+      "year": 2020,
+      "org": "Gupta et al."
+    },
+    {
+      "title": "AGA Clinical Practice Update on Endoscopic Resection for Early Colorectal Cancer: Commentary（已讀全文）",
+      "org": "Ngamruengphong S, et al. Gastroenterology 169:1558–1564",
+      "year": 2025,
+      "url": "https://doi.org/10.1053/j.gastro.2025.09.001"
+    },
+    {
+      "title": "Risk-based pathology reporting after endoscopic submucosal dissection for early gastrointestinal cancer: international consensus standards（已讀全文；Table 1 未展開，依正文整理）",
+      "org": "Khalaf K, et al. Gut (online 2026)",
+      "year": 2026,
+      "url": "https://doi.org/10.1136/gutjnl-2025-337567"
+    },
+    {
+      "title": "ACG clinical guideline: Genetic testing and management of hereditary gastrointestinal cancer syndromes",
+      "org": "Syngal S, et al. Am J Gastroenterol 110:223–262",
+      "year": 2015,
+      "url": "https://doi.org/10.1038/ajg.2014.435"
+    },
+    {
+      "title": "Colorectal cancer incidences in Lynch syndrome: a comparison of results from the prospective lynch syndrome database and the international mismatch repair consortium",
+      "org": "Møller P, et al. Hered Cancer Clin Pract 20:36",
+      "year": 2022,
+      "url": "https://doi.org/10.1186/s13053-022-00241-1"
+    },
+    {
+      "title": "Dominantly inherited micro-satellite instable cancer – the four Lynch syndromes – an EHTG, PLSD position statement",
+      "org": "Møller P, et al. Hered Cancer Clin Pract 21:19",
+      "year": 2023,
+      "url": "https://doi.org/10.1186/s13053-023-00263-3"
+    }
+  ],
+  "remarks": [
+    "有莖病灶的 SM 深度以頭莖交界為基準線、閾值同為 1000 µm（日本大腸癌取扱い規約）；莖部侵犯（Haggitt level 3）距基準線 ≥ 1000 µm 在 JSCCR 下仍屬高風險，與 Haggitt 1985 不同。AGA 2025 與 Gut 2026 都沒有明寫 level 3 本身是否高風險。",
+    "「深層 SM 癌淋巴侵犯高達 20%」與 JSCCR 的 12.5% 不符。",
+    "非治癒性內視鏡切除後追加手術，長期結果與直接手術相近（AGA 2025 引 Tamaru 2024、Oh 2021；兩篇原文未核對）。",
+    "eFTR 適應大小：文獻多以 ≤ 20–30 mm 為範圍；AGA 2025 寫疑深部 SM 侵犯且 < 2 cm 的特定 T1 CRC 可考慮。",
+    "偶發性 MLH1 缺失多為啟動子甲基化，MMR 異常不只見於遺傳性大腸癌。"
+  ]
+}

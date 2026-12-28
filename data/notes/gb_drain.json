@@ -1,0 +1,240 @@
+{
+  "frame": "不能開刀的急性膽囊炎，膽囊引流有三條路，各有取捨。\n• PTGBD：最普及、成功率高，但外管不舒服、拔管後易復發。\n• ETGBD（經乳頭）：不穿透管壁、出血穿孔少，但要插進膽囊管，成功率較低。\n• EUS-GBD（經胃或十二指腸壁放 LAMS）：成功率高、復發與再介入少，ESGE 2022 建議在有經驗的中心優先於 PTGBD。",
+  "abbr": "PTGBD percutaneous transhepatic gallbladder drainage（經皮穿肝膽囊引流）｜ETGBD endoscopic transpapillary gallbladder drainage（內視鏡經乳頭膽囊引流）｜EUS-GBD endoscopic ultrasound-guided gallbladder drainage（內視鏡超音波導引膽囊引流）｜LAMS lumen-apposing metal stent（管腔貼合型金屬支架）｜IDUS intraductal ultrasonography（管腔內超音波；膽道情境為膽管內超音波）｜TG18 Tokyo Guidelines 2018（東京指引2018版）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（10項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "PTGBD",
+            "percutaneous transhepatic gallbladder drainage",
+            "經皮穿肝膽囊引流"
+          ],
+          [
+            "ETGBD",
+            "endoscopic transpapillary gallbladder drainage",
+            "內視鏡經乳頭膽囊引流"
+          ],
+          [
+            "EUS-GBD",
+            "endoscopic ultrasound-guided gallbladder drainage",
+            "內視鏡超音波導引膽囊引流"
+          ],
+          [
+            "LAMS",
+            "lumen-apposing metal stent",
+            "管腔貼合型金屬支架"
+          ],
+          [
+            "IDUS",
+            "intraductal ultrasonography",
+            "管腔內超音波；膽道情境為膽管內超音波"
+          ],
+          [
+            "TG18",
+            "Tokyo Guidelines 2018",
+            "東京指引2018版"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "EGBS",
+            "endoscopic gallbladder stenting",
+            "內視鏡膽囊支架置放"
+          ],
+          [
+            "ENGBD",
+            "endoscopic nasogallbladder drainage",
+            "內視鏡鼻膽囊引流"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：另一個引流目標：膽囊",
+      "points": [
+        {
+          "text": "膽囊炎引流與膽管阻塞引流不同。先問是否適合膽囊切除，再比較經皮、經乳頭與EUS導引膽囊引流。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/eus_bd.html",
+          "text": "上一站：ERCP失敗後：EUS膽道引流"
+        },
+        {
+          "href": "notes/chronic_panc.html",
+          "text": "下一站：另一條管道：慢性胰臟炎與主胰管"
+        }
+      ]
+    },
+    {
+      "h": "三種膽囊引流比較",
+      "table": {
+        "head": [
+          "比較項目",
+          "PTGBD｜經皮穿肝膽囊引流",
+          "ETGBD｜內視鏡經乳頭膽囊引流",
+          "EUS-GBD｜內視鏡超音波導引膽囊引流"
+        ],
+        "rows": [
+          [
+            "英文全名",
+            "Percutaneous transhepatic gallbladder drainage",
+            "Endoscopic transpapillary gallbladder drainage",
+            "Endoscopic ultrasound-guided gallbladder drainage"
+          ],
+          [
+            "路徑",
+            "由皮膚穿過肝臟，直接置管進入膽囊",
+            "經十二指腸乳頭、膽管及膽囊管進入膽囊",
+            "經胃或十二指腸壁直接穿刺膽囊，建立膽囊與胃腸道間通道"
+          ],
+          [
+            "引流管位置",
+            "通常留體外引流管，需要外管照護",
+            "可放內支架，或經鼻引流管；不一定全為內引流",
+            "通常以內支架引流；本篇主要比較 LAMS 技術"
+          ],
+          [
+            "技術成功率",
+            "高；不需經膽囊管插管",
+            "較低，膽囊管插管是瓶頸",
+            "高；DRAC 1 中與經皮引流相近"
+          ],
+          [
+            "主要負擔／風險",
+            "外管疼痛、不適、阻塞或滑脫；穿刺亦有出血、膽漏風險",
+            "膽囊管插管困難；不需穿透胃腸壁，仍有經乳頭操作相關風險",
+            "需穿透胃腸壁；注意出血、穿孔、膽漏與支架誤置"
+          ],
+          [
+            "比較重點",
+            "作為經皮引流對照組；DRAC 1 中疼痛、復發與再介入多於 EUS-GBD",
+            "成功率較 PTGBD 低；「整體併發症不比 PTGBD 高」待查證",
+            "DRAC 1 中相較經皮引流，疼痛、復發與再介入較少；不是所有個案都適用"
+          ],
+          [
+            "日後膽囊切除",
+            "可作暫時引流；後續是否手術須重新評估",
+            "不形成膽囊與胃腸道間瘻管",
+            "形成膽囊與胃腸道間瘻管；若未來可能手術，應先與外科討論"
+          ]
+        ],
+        "note": "先評估是否適合膽囊切除；這張表比較的是需非手術膽囊引流時的三條路。TG18：PTGBD 是手術高風險者的標準替代方式；ETGBD 與 EUS-GBD 可在高量中心由熟練者施行。ESGE 2022：有經驗且兩種方式皆可施行時，EUS-GBD 優先於經皮引流。DRAC 1 的比較限定極高手術風險急性膽囊炎族群。PTGBD 的目標是膽囊，不同於以膽管為目標的 PTBD（percutaneous transhepatic biliary drainage，經皮穿肝膽道引流）。"
+      }
+    },
+    {
+      "h": "三種膽囊引流：路徑與鏡下外觀",
+      "figs": [
+        {
+          "src": "img/gbd_routes2020.jpg",
+          "cap": "三種引流路徑：A 經皮經肝，B 經乳頭、膽囊管進入膽囊，C EUS 導引經胃腸壁建立通道。這張是解剖示意，對照下圖真實支架外觀。Fugazza et al. 2020，Figure 2，CC BY-NC 3.0，未修改。"
+        },
+        {
+          "src": "img/gbd_lams2020.jpg",
+          "cap": "EUS-GBD 後在胃腔內看到的電燒型 lumen-apposing metal stent（LAMS，腔道對貼金屬支架）開口。圖為置放後外觀；病例圖不能取代穿刺視窗、血管與腔道距離的術前評估。Fugazza et al. 2020，Figure 4，CC BY-NC 3.0，未修改。"
+        }
+      ]
+    },
+    {
+      "h": "ETGBD 技術重點",
+      "points": [
+        {
+          "text": "成敗取決於膽囊管插管；細的親水性導絲（如 0.025 inch）有助於通過扭曲的膽囊管。"
+        },
+        {
+          "text": "膽囊管從膽管左側分出時較易成功，從右側往尾端分出時較易失敗（待查證）。"
+        },
+        {
+          "text": "IDUS 可協助找到膽囊管開口、提高插管率，但整體併發症較多（待查證）。"
+        },
+        {
+          "text": "術後出血、穿孔、支架阻塞、支架滑脫各約 2%（待查證）。"
+        }
+      ]
+    },
+    {
+      "h": "EUS-GBD",
+      "points": [
+        {
+          "text": "主要適應症：不適合手術的急性膽囊炎。ESGE 2022 強烈建議兩者皆可時優先 EUS-GBD，因併發症與再介入較少。"
+        },
+        {
+          "text": "DRAC 1 隨機試驗（Teoh 2020）：與 PTGBD 相比，一年併發症、再介入、再住院、膽囊炎復發都較少，疼痛也較輕；技術與臨床成功率相近。"
+        },
+        {
+          "text": "LAMS 建立的管道可讓內視鏡進入膽囊，直接碎石取石。"
+        },
+        {
+          "text": "介入性 EUS 可做胰臟腫瘤穿刺、液體積聚與膽道引流、膽囊引流；腔外治療前要與病人做 shared decision making，並和外科討論。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "ETGBD 的整體併發症不比 PTGBD 高；它的弱點是技術成功率較低。"
+    },
+    {
+      "text": "ETGBD 不穿透管壁，不會讓日後膽囊切除更困難；是 EUS-GBD 會形成瘻管。"
+    },
+    {
+      "text": "EUS-GBD 比 ETGBD 容易出血或穿孔；ETGBD 的出血穿孔風險較低。"
+    },
+    {
+      "text": "EUS-GBD 的膽囊炎復發比 PTGBD 少，不是較多。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tokyo Guidelines 2018: management strategies for gallbladder drainage in patients with acute cholecystitis",
+      "org": "Mori Y, et al. J Hepatobiliary Pancreat Sci 25:87–95",
+      "year": 2018,
+      "url": "https://doi.org/10.1002/jhbp.504"
+    },
+    {
+      "title": "Therapeutic endoscopic ultrasound: ESGE Guideline",
+      "org": "van der Merwe SW, et al. Endoscopy 54:185–205",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1717-1391"
+    },
+    {
+      "title": "Endosonography-guided gallbladder drainage versus percutaneous cholecystostomy in very high-risk surgical patients with acute cholecystitis (DRAC 1)",
+      "org": "Teoh AYB, et al. Gut 69:1085–1091",
+      "year": 2020,
+      "url": "https://doi.org/10.1136/gutjnl-2019-319996"
+    },
+    {
+      "title": "Endoscopic Ultrasound-Guided Gallbladder Drainage: Current Perspectives（Figures 2、4）",
+      "org": "Fugazza A, et al. Clin Exp Gastroenterol",
+      "year": 2020,
+      "url": "https://doi.org/10.2147/CEG.S203626"
+    }
+  ],
+  "remarks": [
+    "膽囊管走向與插管成功率：單中心研究只顯示尾側分支成功率有偏低趨勢，未達統計意義。",
+    "TG18 摘要未直接比較 ETGBD 與 PTGBD 的併發症率。"
+  ]
+}

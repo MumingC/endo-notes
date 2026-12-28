@@ -1,0 +1,915 @@
+{
+  "frame": "IEE 解決兩件事：找得到（detection）與判得準（characterization：良惡性、組織型、深度）；AI 是在同一條路上再加一層輔助。\n• 先懂原理：短波長看表層（NBI），長波長看深層與出血（RDI）；染色另成一類。\n• 再背各器官的放大分類：胃 VS／MESDA-G、食道 JES、大腸 NICE／JNET，每一型對應處置。\n• AI 看證據強度：CADe 提高 ADR 有 RCT 支持，但進階病灶與 PCCRC 的效益仍未證實。",
+  "abbr": "IEE image-enhanced endoscopy（影像強化內視鏡）｜NBI narrow-band imaging（窄頻影像）｜BLI blue laser imaging / blue light imaging（藍雷射／藍光影像；依設備光源命名）｜LCI linked color imaging（聯動色彩影像）｜TXI texture and color enhancement imaging（紋理與色彩增強影像）｜RDI red dichromatic imaging（紅色雙色影像）｜M-NBI magnifying narrow-band imaging（放大窄頻影像）｜HDWL high-definition white light（高解析白光）｜MCE magnifying chromoendoscopy（放大染色內視鏡）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜POEM peroral endoscopic myotomy（經口內視鏡肌切開術）｜EUS endoscopic ultrasonography（內視鏡超音波）｜HP Helicobacter pylori（幽門螺旋桿菌；本篇不是hyperplastic polyp）｜GERD gastroesophageal reflux disease（胃食道逆流疾病）｜EoE eosinophilic esophagitis（嗜酸性食道炎）｜UC ulcerative colitis（潰瘍性結腸炎）｜CD Crohn's disease（克隆氏症）｜DL demarcation line（分界線）｜MV microvascular pattern（微血管型態）｜MS microsurface pattern（微表面型態）｜VS vessel plus surface classification（血管加表面分類）｜MESDA-G magnifying endoscopy simple diagnostic algorithm for early gastric cancer（早期胃癌放大內視鏡簡易診斷流程）｜LBC light blue crest（淺藍色脊線）｜MTB marginal turbid band（邊緣混濁帶）｜WOS white opaque substance（白色不透明物質）｜RAC regular arrangement of collecting venules（規則排列的集合小靜脈）｜IM intestinal metaplasia（腸上皮化生）｜EGGIM endoscopic grading of gastric intestinal metaplasia（胃腸上皮化生內視鏡分級）｜OLGIM Operative Link on Gastric Intestinal Metaplasia Assessment（胃腸上皮化生評估連結分期）｜MAPS II Management of epithelial precancerous conditions and lesions in the stomach, guideline update II（胃上皮癌前狀態與病變管理指引第二版）｜IPCL intrapapillary capillary loop（上皮乳頭內微血管環）｜JES Japan Esophageal Society（日本食道學會）｜EP epithelium（上皮層）｜LPM lamina propria mucosae（黏膜固有層）｜MM muscularis mucosae（黏膜肌層）｜SM submucosa（黏膜下層）｜NICE NBI International Colorectal Endoscopic classification（窄頻影像大腸內視鏡國際分類）｜JNET Japan NBI Expert Team classification（日本窄頻影像專家團隊分類）｜SSL sessile serrated lesion（無蒂鋸齒狀病變）｜LST laterally spreading tumor（側向生長型腫瘤）｜ADR adenoma detection rate（腺瘤偵測率）｜APC adenomas per colonoscopy（每次大腸鏡的腺瘤數；本篇不是氬電漿凝固）｜PCCRC post-colonoscopy colorectal cancer（大腸鏡後大腸直腸癌）｜CADe computer-aided detection（電腦輔助偵測）｜CNN convolutional neural network（卷積神經網路）｜DNUC deep neural network for evaluation of ulcerative colitis（評估潰瘍性結腸炎的深度神經網路）｜UCEIS Ulcerative Colitis Endoscopic Index of Severity（潰瘍性結腸炎內視鏡嚴重度指數）｜AUROC area under the receiver operating characteristic curve（受試者工作特徵曲線下面積）｜AET acid exposure time（酸暴露時間）｜HSI hyperspectral imaging（高光譜影像）｜SSD Single Shot MultiBox Detector（單次多框物件偵測器）｜CADx computer-aided diagnosis（電腦輔助診斷（判讀息肉性質））｜CAQ computer-assisted quality assurance（電腦輔助品質監測）｜PIVI Preservation and Incorporation of Valuable Endoscopic Innovations（ASGE 訂定新技術可取代病理的門檻）｜NPV negative predictive value（陰性預測值）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（66項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "IEE",
+            "image-enhanced endoscopy",
+            "影像強化內視鏡"
+          ],
+          [
+            "NBI",
+            "narrow-band imaging",
+            "窄頻影像"
+          ],
+          [
+            "BLI",
+            "blue laser imaging / blue light imaging",
+            "藍雷射／藍光影像；依設備光源命名"
+          ],
+          [
+            "LCI",
+            "linked color imaging",
+            "聯動色彩影像"
+          ],
+          [
+            "TXI",
+            "texture and color enhancement imaging",
+            "紋理與色彩增強影像"
+          ],
+          [
+            "RDI",
+            "red dichromatic imaging",
+            "紅色雙色影像"
+          ],
+          [
+            "M-NBI",
+            "magnifying narrow-band imaging",
+            "放大窄頻影像"
+          ],
+          [
+            "HDWL",
+            "high-definition white light",
+            "高解析白光"
+          ],
+          [
+            "MCE",
+            "magnifying chromoendoscopy",
+            "放大染色內視鏡"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "POEM",
+            "peroral endoscopic myotomy",
+            "經口內視鏡肌切開術"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "HP",
+            "Helicobacter pylori",
+            "幽門螺旋桿菌；本篇不是hyperplastic polyp"
+          ],
+          [
+            "GERD",
+            "gastroesophageal reflux disease",
+            "胃食道逆流疾病"
+          ],
+          [
+            "EoE",
+            "eosinophilic esophagitis",
+            "嗜酸性食道炎"
+          ],
+          [
+            "UC",
+            "ulcerative colitis",
+            "潰瘍性結腸炎"
+          ],
+          [
+            "CD",
+            "Crohn's disease",
+            "克隆氏症"
+          ],
+          [
+            "DL",
+            "demarcation line",
+            "分界線"
+          ],
+          [
+            "MV",
+            "microvascular pattern",
+            "微血管型態"
+          ],
+          [
+            "MS",
+            "microsurface pattern",
+            "微表面型態"
+          ],
+          [
+            "VS",
+            "vessel plus surface classification",
+            "血管加表面分類"
+          ],
+          [
+            "MESDA-G",
+            "magnifying endoscopy simple diagnostic algorithm for early gastric cancer",
+            "早期胃癌放大內視鏡簡易診斷流程"
+          ],
+          [
+            "LBC",
+            "light blue crest",
+            "淺藍色脊線"
+          ],
+          [
+            "MTB",
+            "marginal turbid band",
+            "邊緣混濁帶"
+          ],
+          [
+            "WOS",
+            "white opaque substance",
+            "白色不透明物質"
+          ],
+          [
+            "RAC",
+            "regular arrangement of collecting venules",
+            "規則排列的集合小靜脈"
+          ],
+          [
+            "IM",
+            "intestinal metaplasia",
+            "腸上皮化生"
+          ],
+          [
+            "EGGIM",
+            "endoscopic grading of gastric intestinal metaplasia",
+            "胃腸上皮化生內視鏡分級"
+          ],
+          [
+            "OLGIM",
+            "Operative Link on Gastric Intestinal Metaplasia Assessment",
+            "胃腸上皮化生評估連結分期"
+          ],
+          [
+            "MAPS II",
+            "Management of epithelial precancerous conditions and lesions in the stomach, guideline update II",
+            "胃上皮癌前狀態與病變管理指引第二版"
+          ],
+          [
+            "IPCL",
+            "intrapapillary capillary loop",
+            "上皮乳頭內微血管環"
+          ],
+          [
+            "JES",
+            "Japan Esophageal Society",
+            "日本食道學會"
+          ],
+          [
+            "EP",
+            "epithelium",
+            "上皮層"
+          ],
+          [
+            "LPM",
+            "lamina propria mucosae",
+            "黏膜固有層"
+          ],
+          [
+            "MM",
+            "muscularis mucosae",
+            "黏膜肌層"
+          ],
+          [
+            "SM",
+            "submucosa",
+            "黏膜下層"
+          ],
+          [
+            "NICE",
+            "NBI International Colorectal Endoscopic classification",
+            "窄頻影像大腸內視鏡國際分類"
+          ],
+          [
+            "JNET",
+            "Japan NBI Expert Team classification",
+            "日本窄頻影像專家團隊分類"
+          ],
+          [
+            "SSL",
+            "sessile serrated lesion",
+            "無蒂鋸齒狀病變"
+          ],
+          [
+            "LST",
+            "laterally spreading tumor",
+            "側向生長型腫瘤"
+          ],
+          [
+            "ADR",
+            "adenoma detection rate",
+            "腺瘤偵測率"
+          ],
+          [
+            "APC",
+            "adenomas per colonoscopy",
+            "每次大腸鏡的腺瘤數；本篇不是氬電漿凝固"
+          ],
+          [
+            "PCCRC",
+            "post-colonoscopy colorectal cancer",
+            "大腸鏡後大腸直腸癌"
+          ],
+          [
+            "CADe",
+            "computer-aided detection",
+            "電腦輔助偵測"
+          ],
+          [
+            "CNN",
+            "convolutional neural network",
+            "卷積神經網路"
+          ],
+          [
+            "DNUC",
+            "deep neural network for evaluation of ulcerative colitis",
+            "評估潰瘍性結腸炎的深度神經網路"
+          ],
+          [
+            "UCEIS",
+            "Ulcerative Colitis Endoscopic Index of Severity",
+            "潰瘍性結腸炎內視鏡嚴重度指數"
+          ],
+          [
+            "AUROC",
+            "area under the receiver operating characteristic curve",
+            "受試者工作特徵曲線下面積"
+          ],
+          [
+            "AET",
+            "acid exposure time",
+            "酸暴露時間"
+          ],
+          [
+            "HSI",
+            "hyperspectral imaging",
+            "高光譜影像"
+          ],
+          [
+            "SSD",
+            "Single Shot MultiBox Detector",
+            "單次多框物件偵測器"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸學會"
+          ],
+          [
+            "AI",
+            "artificial intelligence",
+            "人工智慧"
+          ],
+          [
+            "CRC",
+            "colorectal cancer",
+            "大腸直腸癌"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "JGES",
+            "Japan Gastroenterological Endoscopy Society",
+            "日本消化內視鏡學會"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "ROC",
+            "receiver operating characteristic",
+            "受試者工作特徵曲線"
+          ],
+          [
+            "CADx",
+            "computer-aided diagnosis",
+            "電腦輔助診斷（判讀息肉性質）"
+          ],
+          [
+            "CAQ",
+            "computer-assisted quality assurance",
+            "電腦輔助品質監測"
+          ],
+          [
+            "PIVI",
+            "Preservation and Incorporation of Valuable Endoscopic Innovations",
+            "ASGE 訂定新技術可取代病理的門檻"
+          ],
+          [
+            "NPV",
+            "negative predictive value",
+            "陰性預測值"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "IEE 的分類與光學原理",
+      "table": {
+        "head": [
+          "技術",
+          "原理",
+          "主要用途"
+        ],
+        "rows": [
+          [
+            "NBI（BLI 類似）",
+            "約 415 nm 藍光＋540 nm 綠光，對準血紅素兩個吸收峰；藍光只到表層",
+            "表層微血管與表面結構"
+          ],
+          [
+            "RDI",
+            "綠 520–550、琥珀 595–610、紅 620–640 nm；長波長穿透深；不含藍光",
+            "深層粗血管、出血點；ESD／POEM 與急性出血止血"
+          ],
+          [
+            "Lugol 碘染",
+            "正常鱗狀上皮含肝醣而染色，癌與異形不染",
+            "食道鱗狀細胞癌的篩檢與定範圍"
+          ],
+          [
+            "Indigo carmine／crystal violet／醋酸",
+            "對比染色／染上皮細胞／醋酸白化",
+            "凸顯凹凸與 pit pattern"
+          ]
+        ],
+        "note": "IEE 分 optical-based（NBI、BLI、LCI、TXI、RDI 等）與 dye-based；可提高偵測率，也能預測分化與深度。"
+      },
+      "points": [
+        {
+          "text": "RDI 下，高濃度血液（出血源）強烈吸收琥珀光而呈橘色，周邊稀釋的血液呈黃色且較透明，因此容易找到出血點。"
+        },
+        {
+          "text": "RDI 強化較深層的粗血管，可評估 UC 發炎程度；表層微血管是 NBI 的強項。"
+        },
+        {
+          "text": "放大觀察前避免沖水過猛或碰觸黏膜造成出血，以免血液遮蔽微血管。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "比較 DL 與界內 MV／MS 的規則性；重點是界內是否不規則。"
+        },
+        {
+          "text": "放大 NBI 看微表面是否消失、血管是否扭曲不規則；未分化型等診斷需病理確認。"
+        },
+        {
+          "text": "大腸息肉：白光看輪廓，NBI 看血管與表面，染色看 pit。"
+        }
+      ]
+    },
+    {
+      "h": "胃：早期胃癌的放大判讀",
+      "points": [
+        {
+          "text": "流程：先在白光下看黏膜型態與顏色，有疑慮處再用 NBI／BLI 放大確認。"
+        },
+        {
+          "text": "MESDA-G：有 DL，且 MV 或 MS 不規則（irregular 或 absent），診斷為癌；DL 內不規則處就是標靶切片的位置。"
+        },
+        {
+          "text": "Corkscrew pattern 多見於未分化型癌（Nakayoshi 2004：48/56）；分化型常見 fine network。"
+        },
+        {
+          "text": "LBC 與 WOS 反映腸型表型，有助推測組織型態，不是用來判斷深度。"
+        },
+        {
+          "text": "VS classification 對未分化型癌的診斷力較差；放大 NBI 不能取代切片。"
+        },
+        {
+          "text": "未分化型胃癌須 cT1a、無潰瘍、≤ 2 cm 才在 ESD 適應症內（JGES 第二版，2021）。"
+        }
+      ]
+    },
+    {
+      "h": "胃：腸化生與風險分層",
+      "points": [
+        {
+          "text": "放大 NBI 下 LBC 診斷 IM 敏感度 89%、特異度 93%（Uedo 2006）；MTB 也是 IM 指標，NBI 優於白光。"
+        },
+        {
+          "text": "EGGIM 以 NBI 評估 IM 範圍，可預測嚴重度。"
+        },
+        {
+          "text": "MAPS II（2019）：IEE 導引切片；胃竇（含胃角）與胃體分兩瓶。"
+        },
+        {
+          "text": "範圍廣的萎縮或 IM 除菌後仍須定期胃鏡；MAPS II 建議每 3 年。"
+        },
+        {
+          "text": "RAC 存在代表沒有 HP 感染的正常胃，與胃癌風險呈負相關；RAC 消失提示 HP 感染。"
+        }
+      ]
+    },
+    {
+      "h": "食道：JES 放大分類與 Barrett's",
+      "table": {
+        "head": [
+          "IPCL 型",
+          "特徵",
+          "預測深度"
+        ],
+        "rows": [
+          [
+            "Type A",
+            "正常或輕度不規則",
+            "非癌（發炎、低度異形）"
+          ],
+          [
+            "B1",
+            "扭曲、擴張、口徑不一、形狀不一四項都有，仍有 loop",
+            "T1a-EP／LPM"
+          ],
+          [
+            "B2",
+            "無 loop、拉長、多層或不規則分支",
+            "T1a-MM／T1b-SM1"
+          ],
+          [
+            "B3",
+            "高度擴張，口徑 > B2 三倍，常呈綠色",
+            "T1b-SM2"
+          ]
+        ],
+        "note": "Oyama 2017（211 例前瞻研究）：整體準確度 90.5%；B1 預測 EP／LPM 敏感度 97.5%、特異度 72.9%。"
+      },
+      "points": [
+        {
+          "text": "B1 的陽性概似比 = 0.975 ÷ 0.271 ≈ 3.6，提高預測力但不等於確診。"
+        },
+        {
+          "text": "食道表淺病灶：碘染定範圍並切片，M-NBI 或 EUS 判深度，ESD 前仍要 CT 評估轉移。"
+        },
+        {
+          "text": "典型擴張扭曲的 B 型血管醫師肉眼即可判讀，最不需要 AI 輔助。"
+        },
+        {
+          "text": "Barrett's 食道要有病理證實；NBI 與放大可找出可能有異形的區域作標靶切片，並非都要 ESD。"
+        }
+      ]
+    },
+    {
+      "h": "大腸：NICE／JNET 與處置",
+      "table": {
+        "head": [
+          "JNET（對應 NICE）",
+          "病理",
+          "處置"
+        ],
+        "rows": [
+          [
+            "Type 1（NICE 1）",
+            "增生性息肉／SSL",
+            "依部位與大小決定"
+          ],
+          [
+            "Type 2A（NICE 2）",
+            "低度異形",
+            "內視鏡切除"
+          ],
+          [
+            "Type 2B（NICE 2）",
+            "高度異形／淺層 SM 癌",
+            "內視鏡 en bloc 切除"
+          ],
+          [
+            "Type 3（NICE 3）",
+            "深層 SM 癌（≥ T1b）",
+            "外科手術"
+          ]
+        ],
+        "note": "Kudo pit pattern 對應：II 增生、III／IV 腺瘤、VI 不規則（可能淺層 SM）、VN 無結構（深層 SM）。JNET 只有 1、2A、2B、3 四型。"
+      },
+      "points": [
+        {
+          "text": "Paris classification 描述表淺病灶型態，LST 也用它描述。"
+        },
+        {
+          "text": "NBI 可鑑別 neoplastic 與 non-neoplastic 息肉。"
+        },
+        {
+          "text": "< 1 cm 的良性息肉可用 cold snare 切除。"
+        },
+        {
+          "text": "有莖息肉（Ip）可先在根部 endoloop 或 hemoclip 預防出血再切。"
+        },
+        {
+          "text": "凹陷型（Paris IIc）即使 < 1 cm，SM 侵犯風險仍高，必須用 IEE 或染色評估。"
+        },
+        {
+          "text": "M-NBI 後加做 MCE：≥ T1b 敏感度 63.1%→77.4%，特異度沒有提升（Matsumura 2023）。HDWL 不等同 IEE。"
+        },
+        {
+          "text": "MCE 的 invasive pattern 是界線內不規則或無結構 pit（VI 高度不規則～VN）。"
+        }
+      ]
+    },
+    {
+      "h": "大腸鏡品質：ADR",
+      "points": [
+        {
+          "text": "ADR 是最被廣泛接受的品質指標；ADR 每增加 1%，interval cancer 風險降 3%（Corley 2014）。"
+        },
+        {
+          "text": "最低門檻：ASGE／ACG 2015 為 25%；2024 版提高到 35%（男 40%、女 30%）。"
+        },
+        {
+          "text": "提高 ADR 的方法：良好腸道準備、退鏡技術、IEE、mucosa exposure devices（如 cap、Endocuff）。"
+        }
+      ]
+    },
+    {
+      "h": "大腸鏡 AI（CADe）：證據與限制",
+      "table": {
+        "head": [
+          "結果",
+          "目前證據"
+        ],
+        "rows": [
+          [
+            "ADR、APC",
+            "RCT 統合分析一致提升（Hassan 2021：ADR 36.6% vs 25.2%；Soleymanjahi 2024：44.7% vs 36.7%）"
+          ],
+          [
+            "IEE 之上再加 CADe",
+            "已有 RCT 顯示可再提高 ADR（Miyaguchi 2024：LCI＋AI 58.8% vs 單用 LCI 43.5%）"
+          ],
+          [
+            "進階病灶",
+            "每次檢查的進階病灶數沒有差異，偵測率僅小幅上升"
+          ],
+          [
+            "PCCRC、CRC 死亡",
+            "沒有直接證據，只有模擬推估"
+          ],
+          [
+            "真實世界研究",
+            "結果不一，許多回溯性研究未見 ADR 顯著提升"
+          ]
+        ],
+        "note": "2025 指引：AGA 不做建議；BMJ／MAGIC 弱建議不常規使用；ESGE 弱建議使用。"
+      },
+      "points": [
+        {
+          "text": "多找到的主要是小型腺瘤，臨床意義有限；也多切 non-neoplastic 息肉，增加病理負擔與成本。"
+        },
+        {
+          "text": "CADe 只能標出畫面上出現的病灶，無法彌補黏膜沒有暴露出來造成的盲區。"
+        },
+        {
+          "text": "常說 AI「對初學者幫助較大」，但證據不一致（Miyaguchi 2024 專家與 trainee 的 ADR 無差異）。"
+        }
+      ]
+    },
+    {
+      "h": "2025 亞太共識與 JGES 立場聲明：大腸鏡 AI 怎麼用",
+      "table": {
+        "head": [
+          "工具",
+          "亞太共識 2025（10 條，含台灣代表）"
+        ],
+        "rows": [
+          [
+            "CADe",
+            "可提升 ADR（統合分析相對增加約 24%；對 ADR 偏低的醫師最有用）。可用且符合成本效益時考慮使用；「優先於傳統大腸鏡」只勉強達共識，因為還沒有降低 PCCRC 的資料。"
+          ],
+          [
+            "ADR 之外",
+            "使用 CADe 時建議同時報告 APC，作為額外品質指標。"
+          ],
+          [
+            "CADx",
+            "可用來判讀息肉性質，但還不足以決定要不要切除；也不足以區分 SSL 與 hyperplastic polyp（一研究對 SSL 敏感度僅 17.1%）。"
+          ],
+          [
+            "CAQ",
+            "可即時監測退鏡速度、清腸品質、皺摺檢查；有的話可用於標準化報告與自動建議追蹤間隔。"
+          ],
+          [
+            "導入",
+            "需讓醫師與護理人員參與以建立信任；AI 應納入大腸鏡訓練；使用 AI 時應告知病人。"
+          ]
+        ],
+        "note": "PIVI 門檻：diagnose-and-leave（直腸乙狀結腸 ≤ 5 mm hyperplastic polyp）要求對腺瘤組織的 NPV ≥ 90%；resect-and-discard 要求依光學判讀排定的追蹤間隔與病理結果一致 ≥ 90%。多中心研究中 CADx 單獨判讀常達不到此門檻。"
+      },
+      "points": [
+        {
+          "text": "風險面（亞太共識）：偽陽性、過度依賴造成 deskilling、警示太多造成認知負荷、資料隱私；成本效益在亞太各國差異大，要考量醫療公平。"
+        },
+        {
+          "text": "JGES 2025 立場聲明（9 條，僅讀摘要）：日本已有 10 種以上 AI 內視鏡醫材核准，但臨床普及不順，原因是利弊平衡評估不足、成本效益不明、缺乏可靠指引與健保給付；聲明涵蓋檢查品質、成本效益、臨床缺點、使用前應具備的知識、醫療安全與法律責任。"
+        },
+        {
+          "text": "重點：CADe 提升 ADR／APC 有 RCT 支持；降低 PCCRC 仍無直接證據；CADx 還不能取代病理決定切除。"
+        }
+      ]
+    },
+    {
+      "h": "AI 在 IBD、膠囊與其他",
+      "points": [
+        {
+          "text": "UC 常用 Mayo endoscopic subscore 與 UCEIS（血管、出血、糜爛潰瘍三項，0–8 分）；深度學習可評分並監測緩解。"
+        },
+        {
+          "text": "Endocytoscopy 是約 520 倍超放大的接觸式內視鏡，配合 AI 可判斷 UC 是否達組織學癒合。"
+        },
+        {
+          "text": "CNN 判讀小腸膠囊敏感度 99.9%（醫師 74.6%），時間 5.9 vs 96.6 分鐘（Ding 2019）；特異度不一定提高。"
+        },
+        {
+          "text": "深度學習可區分 CD、腸道 Behçet、腸結核；區分 CD 與 UC 比區分 IBD 與正常難。"
+        },
+        {
+          "text": "膠囊健保給付限不明原因消化道出血、經多次胃鏡大腸鏡等仍無法確診者（見膠囊筆記）。"
+        },
+        {
+          "text": "pH-impedance 的 AET 軟體已算得準確，AI 價值較低（見 GERD 診斷筆記）。"
+        },
+        {
+          "text": "HSI 用於醫學已發展多年，彩色影像轉光譜後仍可建 AI；SSD 屬深度學習演算法。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "RDI 是 optical-based IEE，用綠、琥珀、紅光；不是色素內視鏡，也不含藍光。"
+    },
+    {
+      "text": "RDI 出血點呈橘色、周邊稀薄血液呈黃色。"
+    },
+    {
+      "text": "呈黃色調、用來找出血點的影像是 RDI，不是 NBI。"
+    },
+    {
+      "text": "LBC／WOS 預測組織型態，不是侵犯深度；IEE 不能取代切片。"
+    },
+    {
+      "text": "Corkscrew pattern 提示未分化型癌，不是 well-differentiated；合併潰瘍則超出 ESD 適應症。"
+    },
+    {
+      "text": "RAC 存在代表 HP 陰性、低風險；RAC 消失才提示 HP 感染。"
+    },
+    {
+      "text": "胃角切片放胃竇瓶，不與胃體同瓶；IM 評估採 IEE 導引，不是單純隨機切片。"
+    },
+    {
+      "text": "肥胖與 GERD 是賁門癌的危險因子，不是 non-cardia 胃癌的。"
+    },
+    {
+      "text": "IPCL B1 敏感度高不代表確診，也不能省略 CT／EUS 分期。"
+    },
+    {
+      "text": "依 JNET 原始流程，Type 3 直接手術；不需常規再加 MCE。"
+    },
+    {
+      "text": "ADR 門檻是 25%（2015）／35%（2024），不是 5%。"
+    },
+    {
+      "text": "CADe 提高 ADR，但沒有證實減少 PCCRC，也不是對 advanced polyp 幫助最大。"
+    },
+    {
+      "text": "UCEIS 只有血管、出血、糜爛潰瘍三項，沒有「狹窄」。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Development and clinical usefulness of a unique red dichromatic imaging technology in gastrointestinal endoscopy: a narrative review",
+      "org": "Uraoka T, Igarashi M. Ther Adv Gastroenterol 15:17562848221118302",
+      "year": 2022,
+      "url": "https://doi.org/10.1177/17562848221118302"
+    },
+    {
+      "title": "Appearance of enhanced tissue features in narrow-band endoscopic imaging",
+      "org": "Gono K, et al. J Biomed Opt 9:568–577",
+      "year": 2004,
+      "url": "https://doi.org/10.1117/1.1695563"
+    },
+    {
+      "title": "A new grading assessment of eosinophilic esophagitis using red dichromatic imaging: a pilot study",
+      "org": "Kuribayashi S, et al. Gastrointest Endosc 100:300–304",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.gie.2024.02.007"
+    },
+    {
+      "title": "Validation of red dichromatic imaging score (RDI score) to evaluate the severity of ulcerative colitis",
+      "org": "Hashimoto Y, et al. Surg Endosc 37:3627–3633",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s00464-022-09852-0"
+    },
+    {
+      "title": "Magnifying endoscopy simple diagnostic algorithm for early gastric cancer (MESDA-G)",
+      "org": "Muto M, et al. Dig Endosc 28:379–393",
+      "year": 2016,
+      "url": "https://doi.org/10.1111/den.12638"
+    },
+    {
+      "title": "Magnifying endoscopy combined with narrow band imaging system for early gastric cancer: correlation of vascular pattern with histopathology",
+      "org": "Nakayoshi T, et al. Endoscopy 36:1080–1084",
+      "year": 2004,
+      "url": "https://doi.org/10.1055/s-2004-825961"
+    },
+    {
+      "title": "Guidelines for endoscopic submucosal dissection and endoscopic mucosal resection for early gastric cancer (second edition)",
+      "org": "Ono H, et al. (JGES／JGCA) Dig Endosc 33:4–20",
+      "year": 2021,
+      "url": "https://doi.org/10.1111/den.13883"
+    },
+    {
+      "title": "A new method of diagnosing gastric intestinal metaplasia: narrow-band imaging with magnifying endoscopy",
+      "org": "Uedo N, et al. Endoscopy 38:819–824",
+      "year": 2006,
+      "url": "https://doi.org/10.1055/s-2006-944632"
+    },
+    {
+      "title": "Management of epithelial precancerous conditions and lesions in the stomach (MAPS II)",
+      "org": "Pimentel-Nunes P, et al. Endoscopy 51:365–388",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0859-1883"
+    },
+    {
+      "title": "Prediction of the invasion depth of superficial squamous cell carcinoma based on microvessel morphology: magnifying endoscopic classification of the Japan Esophageal Society",
+      "org": "Oyama T, et al. Esophagus 14:105–112",
+      "year": 2017,
+      "url": "https://doi.org/10.1007/s10388-016-0527-7"
+    },
+    {
+      "title": "NBI magnifying endoscopic classification of colorectal tumors proposed by the Japan NBI Expert Team",
+      "org": "Sano Y, et al. Dig Endosc 28:526–533",
+      "year": 2016,
+      "url": "https://doi.org/10.1111/den.12644"
+    },
+    {
+      "title": "Endoscopic prediction of deep submucosal invasive carcinoma: validation of the NICE classification",
+      "org": "Hayashi N, et al. Gastrointest Endosc 78:625–632",
+      "year": 2013,
+      "url": "https://doi.org/10.1016/j.gie.2013.04.185"
+    },
+    {
+      "title": "Diagnostic value of adding magnifying chromoendoscopy to magnifying narrow-band imaging endoscopy for colorectal polyps",
+      "org": "Matsumura T, et al. Clin Gastroenterol Hepatol 21:2551–2559",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.cgh.2023.01.028"
+    },
+    {
+      "title": "The Paris endoscopic classification of superficial neoplastic lesions: esophagus, stomach, and colon",
+      "org": "Participants in the Paris Workshop. Gastrointest Endosc 58(6 Suppl):S3–S43",
+      "year": 2003,
+      "url": "https://doi.org/10.1016/s0016-5107(03)02159-x"
+    },
+    {
+      "title": "Adenoma detection rate and risk of colorectal cancer and death",
+      "org": "Corley DA, et al. N Engl J Med 370:1298–1306",
+      "year": 2014,
+      "url": "https://doi.org/10.1056/NEJMoa1309086"
+    },
+    {
+      "title": "Quality indicators for colonoscopy (ASGE／ACG)",
+      "org": "Rex DK, et al. Gastrointest Endosc 100:352–381",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.gie.2024.04.2905"
+    },
+    {
+      "title": "Performance of artificial intelligence in colonoscopy for adenoma and polyp detection: a systematic review and meta-analysis",
+      "org": "Hassan C, et al. Gastrointest Endosc 93:77–85",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.gie.2020.06.059"
+    },
+    {
+      "title": "Artificial intelligence-assisted colonoscopy for polyp detection: a systematic review and meta-analysis",
+      "org": "Soleymanjahi S, et al. Ann Intern Med 177:1652–1663",
+      "year": 2024,
+      "url": "https://doi.org/10.7326/ANNALS-24-00981"
+    },
+    {
+      "title": "Linked-color imaging with or without artificial intelligence for adenoma detection: a randomized trial",
+      "org": "Miyaguchi K, et al. Endoscopy 56:376–383",
+      "year": 2024,
+      "url": "https://doi.org/10.1055/a-2239-8145"
+    },
+    {
+      "title": "AGA living clinical practice guideline on computer-aided detection-assisted colonoscopy",
+      "org": "Sultan S, et al. Gastroenterology 168:691–700",
+      "year": 2025,
+      "url": "https://doi.org/10.1053/j.gastro.2025.01.002"
+    },
+    {
+      "title": "Use of CADe colonoscopy in colorectal cancer screening and surveillance: ESGE Position Statement",
+      "org": "Bretthauer M, et al. Endoscopy 57:667–673",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2543-0370"
+    },
+    {
+      "title": "Computer aided detection and diagnosis of polyps in adult patients undergoing colonoscopy: a living clinical practice guideline",
+      "org": "Foroutan F, et al. BMJ 388:e082656",
+      "year": 2025,
+      "url": "https://doi.org/10.1136/bmj-2024-082656"
+    },
+    {
+      "title": "Developing an instrument to assess the endoscopic severity of ulcerative colitis: the UCEIS",
+      "org": "Travis SPL, et al. Gut 61:535–542",
+      "year": 2012,
+      "url": "https://doi.org/10.1136/gutjnl-2011-300486"
+    },
+    {
+      "title": "Development and validation of a deep neural network for accurate evaluation of endoscopic images from patients with ulcerative colitis",
+      "org": "Takenaka K, et al. Gastroenterology 158:2150–2157",
+      "year": 2020,
+      "url": "https://doi.org/10.1053/j.gastro.2020.02.012"
+    },
+    {
+      "title": "Fully automated diagnostic system with artificial intelligence using endocytoscopy to identify histologic inflammation in ulcerative colitis",
+      "org": "Maeda Y, et al. Gastrointest Endosc 89:408–415",
+      "year": 2019,
+      "url": "https://doi.org/10.1016/j.gie.2018.09.024"
+    },
+    {
+      "title": "Gastroenterologist-level identification of small-bowel diseases and normal variants by capsule endoscopy using a deep-learning model",
+      "org": "Ding Z, et al. Gastroenterology 157:1044–1054",
+      "year": 2019,
+      "url": "https://doi.org/10.1053/j.gastro.2019.06.025"
+    },
+    {
+      "title": "Deep-learning system for real-time differentiation between Crohn's disease, intestinal Behçet's disease, and intestinal tuberculosis",
+      "org": "Kim JM, et al. J Gastroenterol Hepatol 36:2141–2148",
+      "year": 2021,
+      "url": "https://doi.org/10.1111/jgh.15433"
+    },
+    {
+      "title": "Medical hyperspectral imaging: a review",
+      "org": "Lu G, Fei B. J Biomed Opt 19:010901",
+      "year": 2014,
+      "url": "https://doi.org/10.1117/1.JBO.19.1.010901"
+    },
+    {
+      "title": "Asia-Pacific consensus on the use of artificial intelligence in colorectal cancer screening and surveillance",
+      "org": "Koh FH, et al. iGIE 4:390–399",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.igie.2025.04.001"
+    },
+    {
+      "title": "Artificial intelligence in gastrointestinal endoscopy: the Japan Gastroenterological Endoscopy Society position statements",
+      "org": "Mori Y, et al. Dig Endosc 37:1116–1122",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/den.15075"
+    }
+  ],
+  "remarks": [
+    "LCI＋AI 的 ADR 58.8% 高於單用 LCI 43.5%（Miyaguchi 2024 RCT，800 人）。AI 的進階病灶偵測率小幅上升（12.7% vs 11.5%，RR 1.16，Soleymanjahi 2024）。",
+    "真實世界回溯研究常顯示 CADe 未顯著提升 ADR，與 RCT 為主的整體結論不同，分開看。",
+    "RDI 預測 EoE 嗜酸性球浸潤只有一篇 21 人的前導研究（Kuribayashi 2024）。",
+    "Endocytoscopy 是高倍接觸式光學顯微鏡原理（可連續放大至約 520 倍）；confocal laser endomicroscopy 是另一種技術。",
+    "JGES 指引寫放大染色可用 indigo carmine、crystal violet 等；JNET type 3 是否加做 MCE，Matsumura 2023 與原始流程有張力。",
+    "MAPS II 對進展期萎縮／IM 建議每 3 年追蹤；台灣本土建議間隔未查證。"
+  ]
+}

@@ -1,0 +1,1074 @@
+{
+  "frame": "先問五個問題：是不是早期病灶？影像是否可疑？深度與病理如何？能否內視鏡切除？切除後怎麼追蹤？\n• 影像是光學判斷，不能取代病理；背景腸化生也不等於癌。\n• 先依本文順序理解，再看實例與版本比較表。",
+  "abbr": "NBI narrow-band imaging（窄頻影像）｜VS vessel plus surface classification（血管加表面分類）｜DL demarcation line（分界線）｜MV microvascular pattern（微血管型態）｜MS microsurface pattern（微表面型態）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（48項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "NBI",
+            "narrow-band imaging",
+            "窄頻影像"
+          ],
+          [
+            "VS",
+            "vessel plus surface classification",
+            "血管加表面分類"
+          ],
+          [
+            "DL",
+            "demarcation line",
+            "分界線"
+          ],
+          [
+            "MV",
+            "microvascular pattern",
+            "微血管型態"
+          ],
+          [
+            "MS",
+            "microsurface pattern",
+            "微表面型態"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "BLI",
+            "blue laser imaging / blue light imaging",
+            "藍雷射／藍光影像；依設備光源命名"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "EGGIM",
+            "endoscopic grading of gastric intestinal metaplasia",
+            "胃腸上皮化生內視鏡分級"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "GERD",
+            "gastroesophageal reflux disease",
+            "胃食道逆流疾病"
+          ],
+          [
+            "IEE",
+            "image-enhanced endoscopy",
+            "影像強化內視鏡"
+          ],
+          [
+            "IM",
+            "intestinal metaplasia",
+            "腸上皮化生"
+          ],
+          [
+            "LBC",
+            "light blue crest",
+            "淺藍色脊線"
+          ],
+          [
+            "LCI",
+            "linked color imaging",
+            "聯動色彩影像"
+          ],
+          [
+            "LVI",
+            "lymphovascular invasion",
+            "淋巴管／血管侵犯"
+          ],
+          [
+            "MCE",
+            "magnifying chromoendoscopy",
+            "放大染色內視鏡"
+          ],
+          [
+            "MESDA-G",
+            "magnifying endoscopy simple diagnostic algorithm for early gastric cancer",
+            "早期胃癌放大內視鏡簡易診斷流程"
+          ],
+          [
+            "NET",
+            "neuroendocrine tumor",
+            "神經內分泌腫瘤"
+          ],
+          [
+            "OLGA",
+            "Operative Link for Gastritis Assessment",
+            "胃炎萎縮評估連結分期"
+          ],
+          [
+            "OLGIM",
+            "Operative Link on Gastric Intestinal Metaplasia Assessment",
+            "胃腸上皮化生評估連結分期"
+          ],
+          [
+            "PET",
+            "positron emission tomography",
+            "正子攝影"
+          ],
+          [
+            "RAC",
+            "regular arrangement of collecting venules",
+            "規則排列的集合小靜脈"
+          ],
+          [
+            "TXI",
+            "texture and color enhancement imaging",
+            "紋理與色彩增強影像"
+          ],
+          [
+            "WOS",
+            "white opaque substance",
+            "白色不透明物質"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "EHMSG",
+            "European Helicobacter and Microbiota Study Group",
+            "歐洲幽門螺旋桿菌與微生物群研究組"
+          ],
+          [
+            "ESP",
+            "European Society of Pathology",
+            "歐洲病理學會"
+          ],
+          [
+            "JGCA",
+            "Japanese Gastric Cancer Association",
+            "日本胃癌學會"
+          ],
+          [
+            "WLI",
+            "white-light imaging",
+            "白光影像"
+          ],
+          [
+            "EGC",
+            "early gastric cancer",
+            "早期胃癌"
+          ],
+          [
+            "UL",
+            "ulceration",
+            "潰瘍；UL0／UL1為無／有潰瘍或潰瘍瘢痕的分類代號"
+          ],
+          [
+            "WZ",
+            "white zone",
+            "白色區域／腺窩上皮白色輪廓"
+          ],
+          [
+            "MAPS II",
+            "Management of epithelial precancerous conditions and lesions in the stomach, guideline update II",
+            "胃上皮癌前狀態與病變管理指引第二版"
+          ],
+          [
+            "MAPS III",
+            "Management of epithelial precancerous conditions and early neoplasia of the stomach, guideline update III",
+            "胃上皮癌前狀態與早期腫瘤管理指引第三版"
+          ],
+          [
+            "eCura",
+            "endoscopic curability",
+            "內視鏡切除治癒性；JGCA 術後病理分級 A／B／C-1／C-2"
+          ],
+          [
+            "HM",
+            "horizontal margin",
+            "水平切緣；HM0／HM1 為陰性／陽性"
+          ],
+          [
+            "VM",
+            "vertical margin",
+            "垂直切緣；VM0／VM1 為陰性／陽性"
+          ],
+          [
+            "SM1",
+            "submucosal invasion < 500 µm from the muscularis mucosae",
+            "黏膜下淺層侵犯（距黏膜肌層 < 500 µm），即 pT1b1"
+          ],
+          [
+            "US",
+            "ultrasonography",
+            "超音波"
+          ],
+          [
+            "APC",
+            "argon plasma coagulation",
+            "氬氣電漿凝固術"
+          ],
+          [
+            "PS",
+            "performance status",
+            "體能狀態"
+          ],
+          [
+            "CEA",
+            "carcinoembryonic antigen",
+            "癌胚抗原"
+          ],
+          [
+            "CA19-9",
+            "carbohydrate antigen 19-9",
+            "醣類抗原 19-9"
+          ],
+          [
+            "WGA",
+            "white globe appearance",
+            "白色球狀外觀"
+          ],
+          [
+            "VEC",
+            "vessels within epithelial circle",
+            "上皮環內血管"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "先讀這裡：本頁的閱讀路線",
+      "table": {
+        "head": [
+          "順序",
+          "要回答的問題",
+          "用哪個工具／指引",
+          "讀完要分清楚"
+        ],
+        "rows": [
+          [
+            "1｜定義與外觀",
+            "什麼叫早期胃癌？",
+            "Paris 分類（只描述外觀，不是指引）",
+            "侵犯黏膜或黏膜下層的定義，與 Paris 外觀分類不同"
+          ],
+          [
+            "2–3｜找病灶與定性",
+            "哪裡可疑？是否符合癌的光學條件？",
+            "VS 分類 → MESDA-G（Muto 2016 放大 NBI 診斷流程）",
+            "先看背景與表面，再依血管加表面分類走光學判讀流程；接著練習三個分界線實例"
+          ],
+          [
+            "4｜深度與病理",
+            "切片是哪一型？是否疑深部侵犯？",
+            "白光深度徵象；術前影像：MAPS III／ESGE 2022 與台灣 2025 共識看法不同（見 4）",
+            "光學診斷、臨床深度與切除後病理各自回答不同問題"
+          ],
+          [
+            "5–6｜治療與術後判讀",
+            "術前能否切？切完是否治癒？",
+            "JGCA 第 5／6 版（術前適應症、術後 eCura）；台灣 2025 共識差異並排在 5b",
+            "適應症與術後治癒性評估不可混用"
+          ],
+          [
+            "7｜背景風險",
+            "胃的其他部位仍有什麼風險？",
+            "EGGIM／Kimura（評分）→ MAPS III（監測指引）；台灣 2025 篩檢策略在 7c",
+            "依範圍評分工具及管理指引做背景風險分層"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "三個名稱不互相競爭，各管一步：MESDA-G 回答「是不是癌」→ JGCA 回答「能不能 ESD、切完是否治癒」→ MAPS III 回答「其餘胃黏膜的萎縮／腸化生要多久追一次」。真正與 JGCA 有出入的是台灣 2025 共識，已拆進對應步驟（4、5b、7c），不再獨立放在頁尾。"
+        },
+        {
+          "text": "不要一次背完全部縮寫。第一次讀先走主線；第二次再用表格記組織型、大小、潰瘍與指引版本。實圖保留來源與影像限制。"
+        }
+      ]
+    },
+    {
+      "h": "1｜先定義早期胃癌，再描述 Paris 外觀",
+      "table": {
+        "head": [
+          "Paris type 0",
+          "外觀"
+        ],
+        "rows": [
+          [
+            "0-I",
+            "隆起，高度超過正常黏膜約兩倍（參考值：切片夾杯高度約 2.5 mm）"
+          ],
+          [
+            "0-IIa",
+            "輕微隆起，低於上述高度"
+          ],
+          [
+            "0-IIb",
+            "平坦"
+          ],
+          [
+            "0-IIc",
+            "輕微凹陷"
+          ],
+          [
+            "0-III",
+            "潰瘍（excavated）"
+          ]
+        ],
+        "note": "Type 0 是內視鏡外觀的描述，用於看起來像表淺癌的病灶，不代表實際侵犯深度。Borrmann 1–4 型用於進行癌。"
+      },
+      "points": [
+        {
+          "text": "Early gastric cancer（EGC，早期胃癌）：癌侵犯限於 mucosa（黏膜）或 submucosa（黏膜下層），即 T1；定義不要求沒有淋巴結轉移。相對地，「能不能內視鏡治療」還要評估淋巴結轉移風險，不能只因叫早期就一律切除。"
+        },
+        {
+          "text": "Borrmann 分類只用於進行癌；早期癌用 Paris type 0 描述。"
+        }
+      ]
+    },
+    {
+      "h": "2｜先找可疑區：白光、影像強化與目標切片",
+      "points": [
+        {
+          "text": "先以 white-light imaging（WLI，白光影像）掃描全胃，注意局部發紅、褪色、隆起、凹陷或表面不整，再用 image-enhanced endoscopy（IEE，影像強化內視鏡）及放大觀察細節。NBI、blue laser imaging（BLI，藍雷射影像）、linked color imaging（LCI，聯動色彩影像）與 texture and color enhancement imaging（TXI，紋理與色彩增強影像）是不同技術，不能只記成所有模式都看同一種顏色。"
+        },
+        {
+          "text": "局部病灶與背景黏膜要分開看。Intestinal metaplasia（IM，腸上皮化生）是背景變化，不等於癌；light blue crest（LBC，淺藍色脊線）與 white opaque substance（WOS，白色不透明物質）的定義及實圖在下方背景辨識小節。"
+        },
+        {
+          "text": "外院切片只有 dysplasia 時，要在放大下找出 DL 內最不規則處做目標切片，才能證實癌。"
+        },
+        {
+          "text": "IEE 不能取代病理切片。"
+        }
+      ]
+    },
+    {
+      "h": "2b｜看背景：LBC 細線與 WOS 白色遮蔽",
+      "table": {
+        "head": [
+          "名詞",
+          "在放大 NBI 看什麼",
+          "代表什麼／不能推出什麼"
+        ],
+        "rows": [
+          [
+            "Light blue crest（LBC，淺藍色脊線）",
+            "上皮表面脊緣出現細薄藍白色線條，不是血管",
+            "提示 intestinal metaplasia（IM，腸上皮化生）；可能與腸型上皮刷狀緣的光學反射有關。不是癌的專屬徵象，沒有 LBC 也不能排除 IM"
+          ],
+          [
+            "White opaque substance（WOS，白色不透明物質）",
+            "表面出現白色不透明區，遮住下方微血管；看其形狀與排列是否規則",
+            "與上皮內脂滴累積有關，可見於 IM、腺瘤及部分胃癌；不是黏液、潰瘍白苔、膿或一般反光的同義詞，也不是脂肪瘤"
+          ],
+          [
+            "WOS 遮住 MV 時怎麼辦？",
+            "在清晰影像下，轉而看可見的 WOS／MS 輪廓、分布、排列及 DL",
+            "規則或不規則形態可提供鑑別線索，但「有 WOS」本身不能診斷癌；不能把被遮住的血管硬判成規則或不規則"
+          ]
+        ],
+        "note": "LBC／WOS 是影像徵象，不是另一套侵犯深度分類；光學表現型線索也不等同已確定病理組織型。"
+      },
+      "points": [
+        {
+          "text": "簡單對照：LBC 是「沿表面脊緣的藍白細線」；WOS 是「遮住下方血管的白色不透明區」。MCE／WZ 則是 VS 判讀時本來就要觀察的腺窩邊緣白色輪廓，不能見到白線就全部叫 WOS。"
+        },
+        {
+          "text": "LBC 與 WOS 對組織型態的提示，應理解為腸型分化／組織表現型的線索；不是據此確定腺癌、分化程度或良惡性，也不能預測侵犯深度。侵犯深度須另用形態、其他影像與切除標本病理評估。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "LBC 實例（Muto 2016，Figure 7；胃體腸上皮化生）：白光與一般 NBI 外觀未必明顯；放大後見絨毛狀表面，沿上皮表面脊緣有藍白色細線（light blue crest）。請看線條所在的表面邊緣，不是把藍色血管或反光點當作 LBC。",
+          "link": {
+            "text": "看原圖：Muto 2016",
+            "href": "https://doi.org/10.1111/den.12638"
+          }
+        },
+        {
+          "text": "WOS 實例（Muto 2016，Figure 11；胃竇病灶）：放大 NBI 下，分界線內的白色不透明物質遮蔽微血管，但微表面排列不規則；切除後病理為分化良好黏膜內腺癌。此例藉「DL＋不規則 MS」符合光學診斷，不是單憑有白色就診斷癌，也不是所有 WOS 都有本例的病理結果。",
+          "link": {
+            "text": "看原圖：Muto 2016",
+            "href": "https://doi.org/10.1111/den.12638"
+          }
+        }
+      ]
+    },
+    {
+      "h": "3｜光學定性：VS 分類與 MESDA-G"
+    },
+    {
+      "h": "3a｜VS：把微血管與微表面分開描述",
+      "table": {
+        "head": [
+          "項目／英文全名",
+          "看哪裡",
+          "如何描述"
+        ],
+        "rows": [
+          [
+            "Vessels plus surface classification（VS classification，血管加表面分類）",
+            "放大 narrow-band imaging（NBI，窄頻影像）中的微血管及上皮微表面",
+            "是一套描述及診斷架構，不是侵犯深度分期，也不是只要看見血管就算癌"
+          ],
+          [
+            "Microvascular pattern（MV，微血管型態；V）",
+            "上皮下微小血管的形狀、口徑、分布與排列",
+            "Regular（規則）：形態相近、分布對稱、排列規則；irregular（不規則）：形狀不一、分布不對稱、排列雜亂等"
+          ],
+          [
+            "Microsurface pattern（MS，微表面型態；S）",
+            "Marginal crypt epithelium／white zone（MCE／WZ，腺窩邊緣上皮／白色帶）、腺窩開口及其間區域",
+            "比較每個白色輪廓的形狀與排列是否一致；不是單看整塊黏膜紅或白"
+          ],
+          [
+            "Absent（缺失／不可見）與影像品質不足",
+            "在足夠清楚影像中判斷某種型態是否不可見",
+            "和低解析度、失焦、出血或黏液造成的無法判讀不同；WOS 可遮蔽 MV，此時改評估可見表面，不能說沒有血管"
+          ]
+        ],
+        "note": "MV 與 MS 各自評為 regular／irregular／absent；不要把其中一項的結果直接代替另一項。"
+      },
+      "points": [
+        {
+          "text": "再找 demarcation line（DL，分界線）：病灶與背景的 MV 和／或 MS 突然改變之處。DL 加不規則 MV 和／或不規則 MS 符合早期胃癌的光學診斷條件，不要求兩者同時不規則，也不代表已取得病理。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "比較方式：regular 形態一致、分布對稱、排列規則；irregular 形狀不一、分布不對稱、排列紊亂；absent 指清晰影像下該結構不可見，不等於畫質不足。"
+        }
+      ]
+    },
+    {
+      "h": "3b｜MESDA-G：把 VS 變成判讀順序",
+      "points": [
+        {
+          "text": "Magnifying Endoscopy Simple Diagnostic Algorithm for early Gastric cancer（MESDA-G，早期胃癌放大內視鏡簡易診斷流程；Muto 2016）：在放大 narrow-band imaging（NBI，窄頻影像）下，先找 demarcation line（DL，分界線），再看界內的 microvascular（MV，微血管）與 microsurface（MS，微表面）pattern。DL 加上不規則 MV 和／或不規則 MS，符合癌的光學診斷條件；無 DL 或有 DL 但無不規則 MV／MS，流程判為非癌，仍須注意下述限制。"
+        },
+        {
+          "text": "DL 是病灶與周圍黏膜之間，MV 或 MS pattern「突然改變」所形成的邊界。觀察血管形態、分布，以及腺窩周圍白色上皮輪廓的形狀與排列是否在某處突變；不是單憑紅白色差，也不是一條固定的白色解剖線。DL 本身不等於癌，必須再判讀界內結構。"
+        },
+        {
+          "text": "閱讀順序：先確認影像清晰 → 找 DL → 分別評界內 MV、MS → 判斷是否符合光學條件 → 以目標切片／病理確認。以下三例沿同一順序比較，避免只憑紅白色差判癌。"
+        },
+        {
+          "text": "口試答法：「白光發現可疑病灶後改放大 NBI。先找 DL；有 DL，再分別看界內的 MV 與 MS，任一 irregular 就符合癌的光學診斷，同時用 DL 標出側向範圍。若懷疑未分化型或除菌後病灶，DL 可能不清楚，要加做周邊切片確認範圍。」這是依 Muto 2016 與 Kurumi 2021 組成的答法，不是指引原句。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "MESDA-G 流程：可疑病灶 → 先問有無 DL：無 DL 判為非癌；有 DL 再看界內有無 irregular microvascular pattern（IMVP，不規則微血管型態）和／或 irregular microsurface pattern（IMSP，不規則微表面型態）：有則判為癌，無則判為非癌。兩者只需其一不規則（and/or）。",
+          "link": {
+            "text": "看原圖：Muto 2016",
+            "href": "https://doi.org/10.1111/den.12638"
+          }
+        }
+      ]
+    },
+    {
+      "h": "3c｜連續看三例：無 DL、有 DL 但規則、有 DL 且不規則",
+      "figs": [
+        {
+          "src": "img/mesdag_fig6.jpg",
+          "cap": "範例一｜無 DL：A 為一般胃鏡的胃竇發紅病灶；B 為放大 NBI。由背景走向發紅區，血管與表面結構逐漸改變，沒有突然切換的邊界，流程判為非癌。Miyaoka et al. 2020，Figure 6；原圖未修改，CC BY-NC-ND 4.0。"
+        },
+        {
+          "src": "img/mesdag_fig7.jpg",
+          "cap": "範例二｜有 DL，仍可非癌：看 B 的黃色箭頭，兩側 MV／MS pattern 突然改變，形成 DL；但界內血管與表面輪廓的形狀、分布及排列規則，因此流程判為非癌。Miyaoka et al. 2020，Figure 7；原圖未修改，CC BY-NC-ND 4.0。"
+        },
+        {
+          "src": "img/mesdag_fig8.jpg",
+          "cap": "範例三｜DL 加不規則結構：B 黃色箭頭標出 DL；界內血管形態不一、分布不對稱、排列紊亂，表面結構亦不規則或局部消失，符合癌的光學診斷。Miyaoka et al. 2020，Figure 8；原圖未修改，CC BY-NC-ND 4.0。"
+        }
+      ],
+      "points": [
+        {
+          "text": "先比較背景與病灶，找「突然改變」，不是只找發紅區。"
+        },
+        {
+          "text": "記憶：DL 問的是「邊界在哪裡」，不規則 MV／MS 才進一步回答「是否符合癌」。"
+        },
+        {
+          "text": "不必 MV 與 MS 同時不規則；有 DL 且任一項不規則，即符合 MESDA-G 癌的判定條件。"
+        }
+      ]
+    },
+    {
+      "h": "3d｜停下來核對：光學判讀的限制與爭議",
+      "points": [
+        {
+          "text": "此流程對分化型早期胃癌較有用；褪色、平坦的未分化型癌（例如 signet ring cell carcinoma，印戒細胞癌）可保留規則表面、缺乏 DL。遇到這類可疑病灶須切片確認，不能把「沒有 DL → 非癌」當成所有胃病灶的排癌規則。"
+        },
+        {
+          "text": "Muto 2016 原文 pp. 389–390 的限制：證據主要來自 intestinal type（腸型），diffuse-type early gastric cancer（瀰漫型早期胃癌）的診斷效能未明；接觸易出血或黏液覆蓋會妨礙取得清晰影像。影像解析度不足造成的看不清是資料不足，不能寫成型態規則、不規則或 absent（缺失）。原文 p. 388 另述 white opaque substance（WOS，白色不透明物質）可遮蔽微血管，此時改評估其表面形態；這不等同畫質不足。"
+        },
+        {
+          "text": "微表面結構消失合併螺旋狀、口徑不一的 corkscrew 血管，提示未分化型癌；分化型多呈網狀血管，並保留部分表面結構。 這是提示而非專一證據，corkscrew 也可見於部分 NET，需合併整體表現與病理。"
+        },
+        {
+          "text": "胃 neuroendocrine tumor（NET，神經內分泌腫瘤）不能以表面外觀排除：Sato 2015 第 348 頁 Figure 1A–B、第 349 頁正文顯示第一型胃 NET 大部分表面可保留正常腺窩，但中央凹陷處可缺乏腺窩並有擴張的上皮下血管及 corkscrew-shaped capillaries（螺旋狀微血管）。因此，表面結構異常或 corkscrew 均不是排除 NET 的依據；需組織病理確認。"
+        },
+        {
+          "text": "除菌後胃癌：表面常被類似胃炎的非癌上皮覆蓋，DL 不明顯的比例較高，範圍判斷也較不可靠（Kurumi 2021）。"
+        },
+        {
+          "text": "範圍診斷：分化型的凹陷或平坦病灶，DL 與病理邊界的一致性很高；未分化型較差，看到腺窩間部稍微變寬就應切片（Kurumi 2021）。"
+        },
+        {
+          "text": "侵犯深度：以放大 NBI 判斷深度的證據不足，目前沒有定論；深度仍依第 4 節的白光形態與其他檢查評估（Kurumi 2021）。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "不規則微血管型態（IMVP）的亞分類：fine network pattern（FNP，細網狀型）血管互相連成網，較常見於分化型癌；corkscrew pattern（CSP，螺旋狀型）為彎曲扭轉、彼此不相連的孤立血管，提示未分化型癌。兩者都是 irregular MV 的一種，只是組織型提示，不能取代病理。"
+        }
+      ]
+    },
+    {
+      "h": "3e｜VS 以外的放大 NBI 名詞：WGA 與血管型態",
+      "table": {
+        "head": [
+          "名詞",
+          "在放大 NBI 看什麼",
+          "提示什麼"
+        ],
+        "rows": [
+          [
+            "White globe appearance（WGA，白色球狀外觀）",
+            "上皮內血管下方、小於 1 mm 的白色球狀物",
+            "約 20% 早期胃癌可見、腺瘤少見，特異度高；但看不到也不能排除癌"
+          ],
+          [
+            "Mesh pattern（網狀型）",
+            "互相連成網的微血管",
+            "分化型（tubular）腺癌；與 3d 圖中的 fine network pattern（FNP，細網狀型）同類"
+          ],
+          [
+            "Loop pattern（環狀型）",
+            "不規則環狀微血管，white zone（WZ，白色帶）呈不規則管狀",
+            "分化型腺癌，腺管扭曲分支"
+          ],
+          [
+            "Wavy microvessels（波浪狀微血管，corkscrew 類）",
+            "腺體結構消失，稀疏、各自不規則蜿蜒的血管",
+            "未分化型癌；與 3d 圖中的 corkscrew pattern（CSP，螺旋狀型）同類"
+          ],
+          [
+            "Vessels within epithelial circle（VEC，上皮環內血管）",
+            "圓形的腺窩邊緣上皮內包著血管",
+            "乳突狀腺癌，黏膜下侵犯的比例較高"
+          ]
+        ],
+        "note": "整理自 Kurumi 2021。這些是組織型的提示，不是病理診斷；LBC 與 WOS 見 2b。"
+      }
+    },
+    {
+      "h": "4｜再評估深度，並取得病理",
+      "points": [
+        {
+          "text": "Clinical T1a（cT1a，臨床判斷黏膜內癌）是術前估計；pathological T1a（pT1a，病理證實黏膜內癌）需切除標本判讀。原切片可提供組織型，但通常不能代表整塊病灶的最深侵犯、切緣或淋巴血管侵犯。"
+        },
+        {
+          "text": "白光下提示深部黏膜下侵犯（SM2，≥ 500 µm）的徵象：皺襞末端融合（fusion）或杵狀腫大、non-extension sign（充氣後病灶仍僵硬不展開）、明顯隆起或深凹。"
+        },
+        {
+          "text": "Choi 2010 的早期胃癌研究：白光判深度準確度 73.7%，endoscopic ultrasonography（EUS，內視鏡超音波）為 67.4%；該研究不支持 EUS 較好，不能泛化成所有情境都無用。"
+        },
+        {
+          "text": "MAPS III（2025）與 ESGE 2022 都不建議內視鏡切除前常規做 EUS、CT、MRI 或 PET-CT，除非懷疑深部侵犯或不適合內視鏡切除。"
+        },
+        {
+          "text": "術前目標切片確認 differentiated type（分化型）或 undifferentiated type（未分化型）等組織資訊；再合併大小、有無潰瘍與臨床深度決定治療。不要把「像癌」與「適合切除」當同一個問題。"
+        },
+        {
+          "text": "深度判斷：共識說明 EUS 深度評估較 CT 好，但依操作者而異；日本指引以白光加放大 NBI 為主，EUS 留給難判病例。台灣建議把 CT 列為必要、放大 NBI 或 EUS 擇一加做，並不把 EUS 視為必要檢查。"
+        }
+      ],
+      "table": {
+        "head": [
+          "台灣 2025 共識（建議編號）",
+          "內容",
+          "證據／建議強度"
+        ],
+        "rows": [
+          [
+            "術前必要檢查（1-3）",
+            "顯影 CT 為必要；再加放大 NBI 或 EUS 評估侵犯深度與範圍。CT 區分 T1 與進行癌準確率 64–95%，但難分 T1a／T1b；PET-CT 對可內視鏡治療病灶敏感度低。",
+            "證據 IV、強度 C"
+          ],
+          [
+            "影像疑似淋巴結轉移（1-4）",
+            "CT／EUS 或內視鏡評估懷疑淋巴結轉移時，為安全起見建議手術；不常規做 EUS 細針抽吸。",
+            "證據 V、強度 D"
+          ]
+        ],
+        "note": "與本節下方 MAPS III／ESGE 2022「不建議常規做 CT」的差別：台灣共識把顯影 CT 列為必要，放大 NBI 或 EUS 擇一加做。來源：Yen CC, et al. J Formos Med Assoc 2026：17 家醫學中心 36 位專家，以 modified Delphi 投票 23 個臨床問題，≥ 75% 同意為共識；證據等級 I–V、建議強度 A–E。本表只整理第一部分（篩檢、診斷與早期胃癌內視鏡治療）。"
+      }
+    },
+    {
+      "h": "5｜治療：術前適應症與 ESD 操作"
+    },
+    {
+      "h": "5a｜術前選治療：JGCA 適應症與版本",
+      "table": {
+        "head": [
+          "術前病灶（臨床 cT1a）",
+          "第 5 版（2018）",
+          "第 6 版（2021）"
+        ],
+        "rows": [
+          [
+            "分化型、UL0、≤ 2 cm",
+            "絕對適應症（EMR／ESD）",
+            "同左"
+          ],
+          [
+            "分化型、UL0、> 2 cm",
+            "絕對適應症（ESD）",
+            "同左"
+          ],
+          [
+            "分化型、UL1、≤ 3 cm",
+            "絕對適應症（ESD）",
+            "同左"
+          ],
+          [
+            "未分化型、UL0、≤ 2 cm",
+            "擴大適應症（expanded）",
+            "絕對適應症（ESD）"
+          ],
+          [
+            "其他（未分化型 UL1、超過大小、cT1b 等）",
+            "相對適應症：標準為手術",
+            "同左"
+          ]
+        ],
+        "note": "第 6 版的 expanded indication 只剩一種：絕對適應症病灶 ESD 後（eCura C-1），黏膜內的局部復發。 UL0 代表無潰瘍／瘢痕，UL1 代表有潰瘍或瘢痕；表格是術前適應症，不是切除後治癒性判定。"
+      },
+      "points": [
+        {
+          "text": "Japanese Gastric Cancer Association（JGCA，日本胃癌學會）的 Japanese Gastric Cancer Treatment Guidelines（日本胃癌治療指引）提供下表治療適應症。Endoscopic mucosal resection（EMR，內視鏡黏膜切除術）與 ESD 是切除術式；先確認引用的是第 5 或第 6 版，再對照組織型、大小、UL 與臨床深度。"
+        },
+        {
+          "text": "ESD 是早期胃癌的首選治療之一，符合適應症者長期預後與手術相當。"
+        },
+        {
+          "text": "白光已有明顯深部侵犯徵象、影像學沒有轉移時，標準治療是胃切除手術，不做 diagnostic ESD。術前分期以 CT 為主，PET 不優先。"
+        }
+      ]
+    },
+    {
+      "h": "5b｜JGCA 與台灣 2025 共識：適應症哪裡不同",
+      "table": {
+        "head": [
+          "情境（台灣建議編號）",
+          "JGCA（見 5a）",
+          "台灣 2025 共識",
+          "證據／建議強度"
+        ],
+        "rows": [
+          [
+            "未分化型／印戒細胞（1-5）",
+            "第 6 版：cT1a、UL0、≤ 2 cm 為絕對適應症；第 5 版為擴大適應症",
+            "條件式支持 ESD：限黏膜內、< 20 mm、無潰瘍、CT 無淋巴結或遠端轉移。",
+            "證據 IV、強度 C"
+          ],
+          [
+            "臨床 cT1b（1-6）",
+            "相對適應症：標準為手術",
+            "原則手術；但若僅淺層黏膜下（< 500 µm）、< 30 mm、CT 無轉移、切片無 LVI，可考慮 ESD（適合不願或不宜手術者，需密切追蹤）。",
+            "證據 IV、強度 C；同意度 93%"
+          ],
+          [
+            "分片切除或切緣無法評估（1-7）",
+            "術後依 eCura 判定（見 6）",
+            "一般建議手術；低風險特徵（如僅水平切緣陽性）者可在專家中心考慮再次 ESD。",
+            "證據 II、強度 D"
+          ],
+          [
+            "不適合手術者（1-8）",
+            "—（本頁未整理）",
+            "高齡、共病或衰弱者，病灶符合內視鏡治癒標準時，建議 EMR／ESD 取代手術；先經多專科討論並告知風險。",
+            "證據 IV、強度 C"
+          ]
+        ],
+        "note": "台灣共識是本土臨床參考，與 JGCA 版本分開看。"
+      },
+      "points": [
+        {
+          "text": "與 JGCA 的差異（易混）：JGCA 第 6 版把未分化型 cT1a、UL0、≤ 2 cm 列為絕對適應症；台灣共識寫 < 20 mm 且只給條件式支持（強度 C），理由是本土資料顯示完整切除率較低、存活相近。JGCA 第 5 版則把同一族群列為 expanded indication。"
+        },
+        {
+          "text": "未分化型合併潰瘍：台灣共識的 ESD 條件明列「無潰瘍」，與 JGCA 一致。"
+        },
+        {
+          "text": "cT1b 例外要記數字：< 500 µm、< 30 mm、CT 無轉移、切片無 LVI。文中引用的研究顯示 cT1b 做 ESD 的整塊切除率 84%、完整切除率 63%，且即使符合擴大標準仍約 3% 淋巴結轉移，所以預設仍是胃切除加淋巴結廓清。"
+        },
+        {
+          "text": "第二、三部分（非內視鏡重點，略記）：局部進行癌術前以胸腹骨盆顯影 CT 為必要；cT2–3 且淋巴結陽性或 cT4 者建議圍手術期化療（三藥合併為主幹）；晚期胃癌治療前同時以免疫組織化學檢測 HER2、PD-L1、錯配修復蛋白（mismatch repair）與 CLDN18.2。"
+        }
+      ]
+    },
+    {
+      "h": "5c｜確定要做 ESD 後：操作重點",
+      "points": [
+        {
+          "text": "標記點打在病灶邊緣外側；環周切開沿標記點的外側進行，不是把標記點連線切開。"
+        },
+        {
+          "text": "剝離面在黏膜下層深層、靠近固有肌層，才能確保垂直切緣陰性。"
+        },
+        {
+          "text": "部位難度：胃竇視野穩定、操作較容易；胃體大彎有血液積聚、血管較粗，較困難。"
+        },
+        {
+          "text": "Lugol 碘染色用於食道鱗狀上皮，對胃黏膜沒有幫助。"
+        }
+      ]
+    },
+    {
+      "h": "6｜切除後換一個問題：是否治癒、如何追蹤",
+      "points": [
+        {
+          "text": "切除後才用完整標本判斷 endoscopic curability（eCura，內視鏡切除治癒性），JGCA 第 6 版分 A、B、C-1、C-2 四級（下表）。四級都以整塊切除、水平切緣陰性（horizontal margin，HM0）、垂直切緣陰性（vertical margin，VM0）、無 LVI 為前提，再依深度、組織型、大小與有無潰瘍（UL）分級。eCura A／B 都算治癒性切除，B 的淋巴結轉移風險很低但不是零，所以追蹤要加影像。"
+        },
+        {
+          "text": "歐洲指引把追蹤時程寫得更細：ESGE 2022 ESD 指引（建議 32）建議上消化道治癒性 ESD 後 3–6 個月做一次內視鏡、之後每年一次（弱建議、低品質證據）；正文指出多數中心持續至少 5 年，且追蹤間隔 > 12 個月時，發現的異時性病灶較大、較晚期、需開刀的比例較高。MAPS III（建議 29）同樣建議 3–6 個月後每年一次高品質內視鏡；極低風險切除後不建議例行 EUS、MRI、CT 或 PET，風險較高者可考慮。"
+        },
+        {
+          "text": "為什麼要長期內視鏡追蹤：內視鏡切除後保留的胃黏膜遠多於手術，異時性病灶約 10–20%（ESGE 2022）。H. pylori 除菌可降低異時性病灶，JGCA 與 MAPS III 都建議切除後除菌。ESGE 2022（建議 30）建議追蹤時用高解析白光加色素內視鏡（染劑或虛擬），只切片可疑處。"
+        },
+        {
+          "text": "術前「符合切除適應症」不等於術後「病理已證明治癒」。完整標本須核對侵犯深度、組織型、大小、切緣與 LVI，再依治癒性與個案風險決定內視鏡追蹤、追加局部治療或外科評估。"
+        },
+        {
+          "text": "早期胃癌切除後的追蹤，與僅有背景萎縮／IM 的追蹤是兩條不同路徑。第 7 節的每 3 年是癌前背景風險分層的建議，不可直接套成胃癌 ESD 後的固定間隔。"
+        }
+      ],
+      "table": {
+        "head": [
+          "eCura（JGCA 第 6 版）",
+          "條件（皆需整塊切除、水平切緣陰性 HM0、垂直切緣陰性 VM0、無 LVI）",
+          "後續處置與追蹤"
+        ],
+        "rows": [
+          [
+            "A（UL0）",
+            "pT1a；分化型為主不限大小，未分化型為主 ≤ 2 cm（未分化成分長度 > 2 cm 改判 C-2）",
+            "每年內視鏡；檢查 H. pylori，陽性則除菌；異時性胃癌風險長期存在，須長期追蹤"
+          ],
+          [
+            "A（UL1）",
+            "pT1a、分化型為主、≤ 3 cm",
+            "同上"
+          ],
+          [
+            "B",
+            "pT1b1（SM1，距黏膜肌層 < 500 µm）、分化型為主、≤ 3 cm（黏膜下侵犯部分含未分化成分改判 C-2）",
+            "每年 1–2 次內視鏡，加腹部 ultrasonography（US，超音波）或 CT 監測轉移；H. pylori 處理同 A"
+          ],
+          [
+            "C-1",
+            "分化型，僅因非整塊切除或水平切緣陽性（HM1）而不符 A／B",
+            "淋巴結轉移風險低：依院內政策並取得同意，擇一：再次 ESD、外科切除、密切觀察（期待第一次 ESD 的燒灼效果）、雷射或 argon plasma coagulation（APC，氬氣電漿凝固術）燒灼。分化型 ≤ 3 cm 且屬 UL1、pT1a 或 pT1b1 者，先以內視鏡重估殘存範圍；切除加殘存長度合計 > 3 cm 時，標準為胃切除加淋巴結廓清。水平切緣陽性處或分片切除線落在黏膜下侵犯部分者，因組織學診斷無法確定，建議胃切除加淋巴結廓清"
+          ],
+          [
+            "C-2",
+            "其餘所有不符 A、B、C-1 者",
+            "標準為胃切除加淋巴結廓清。高齡或重大共病無法手術時，須評估並充分說明殘存淋巴結轉移、局部復發與遠端轉移的風險，以及復發通常無法治癒、預後差"
+          ]
+        ],
+        "note": "eCura 是術後病理判定，不是術前適應症（術前見 5a）。JGCA 原文寫 annual or biannual，日文原版為每年 1–2 次。"
+      }
+    },
+    {
+      "h": "6a｜胃切除術後：JGCA 參考追蹤時程（CQ17）",
+      "table": {
+        "head": [
+          "項目",
+          "Stage I（JGCA Fig. 10）",
+          "Stage II–III（JGCA Fig. 11）"
+        ],
+        "rows": [
+          [
+            "問診、performance status（PS，體能狀態）、體重",
+            "第 1、6、12 個月，之後每半年至第 3 年，再於第 4、5 年",
+            "第 1 個月起每 3 個月至第 2 年，之後每半年至第 5 年"
+          ],
+          [
+            "抽血（含腫瘤標記 carcinoembryonic antigen（CEA，癌胚抗原）＋carbohydrate antigen 19-9（CA19-9，醣類抗原 19-9））",
+            "同問診",
+            "同問診"
+          ],
+          [
+            "CT 和／或 US",
+            "第 1、2、3、4、5 年",
+            "第 6、12、18、24、30、36 個月，第 4、5 年"
+          ],
+          [
+            "內視鏡",
+            "第 1、3、5 年",
+            "第 1、3、5 年"
+          ]
+        ],
+        "note": "JGCA 標明此表僅供參考：沒有前瞻性研究比較術後追蹤方式，定期追蹤能否延長存活的證據也很少。需要時再考慮胸部 X 光、上消化道攝影、大腸鏡、骨骼掃描或 PET；5 年後另擬追蹤計畫。"
+      },
+      "points": [
+        {
+          "text": "原則追蹤 5 年；5 年後仍可能出現復發或異時性多發癌，由各機構結合轉診醫師、健檢等方式個別決定（JGCA CQ17）。"
+        },
+        {
+          "text": "腫瘤標記在復發時升高，可比影像發現早約 2–3 個月；CT、腫瘤標記與內視鏡用於偵測復發、殘胃腫瘤與第二原發癌。"
+        },
+        {
+          "text": "與 6 節的差別：這張表是胃切除術後；內視鏡切除後依 eCura 分級追蹤，不要混用。"
+        }
+      ]
+    },
+    {
+      "h": "7｜背景風險：萎縮、腸化生與胃鏡品質"
+    },
+    {
+      "h": "7a｜EGGIM 是評分，MAPS III 是指引",
+      "table": {
+        "head": [
+          "名稱與種類",
+          "回答什麼問題",
+          "不要混成什麼"
+        ],
+        "rows": [
+          [
+            "Endoscopic Grading of Gastric Intestinal Metaplasia（EGGIM，胃腸上皮化生內視鏡評分）｜量表",
+            "影像上化生分布多廣？五區各0–2分，合計0–10分；≥5提示廣泛變化",
+            "不是指引、不是胃癌侵犯深度，也不是病理確診"
+          ],
+          [
+            "Management of epithelial precancerous conditions and early neoplasia of the stomach（MAPS III，第三版胃上皮癌前病變與早期腫瘤管理指引）｜2025年指引",
+            "如何高品質檢查、切片、分層、處理與追蹤？",
+            "不是另一個分數，III也不是病人第三期"
+          ],
+          [
+            "Kimura–Takemoto｜內視鏡萎縮分類",
+            "白光下萎縮邊界在哪裡？C1–C3／O1–O3",
+            "不是 IM 組織分型"
+          ],
+          [
+            "Operative Link for Gastritis Assessment（OLGA，胃炎萎縮病理分期）／Operative Link on Gastric Intestinal Metaplasia assessment（OLGIM，胃腸上皮化生病理分期）｜病理分期",
+            "分區切片中的萎縮／IM 程度與分布？0–IV期",
+            "不是 EGGIM 0–10分，分期不可互換"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "MAPS III 由 European Society of Gastrointestinal Endoscopy（ESGE，歐洲消化道內視鏡學會）、European Helicobacter and Microbiota Study Group（EHMSG，歐洲幽門螺旋桿菌與微生物群研究組）及 European Society of Pathology（ESP，歐洲病理學會）共同更新。本文 JGCA 表格依日本指引，不能把兩套指引的年份／適應症名詞混用。"
+        },
+        {
+          "text": "EGGIM 的五區為胃竇小彎、胃竇大彎、胃角、胃體小彎、胃體大彎。每區無 IM 為0分、占該區黏膜≤30%為1分、>30%為2分。分數愈高表示範圍愈廣，不表示已經變癌；完整計分表與範例見「萎縮／腸上皮化生」筆記。"
+        }
+      ]
+    },
+    {
+      "h": "7b｜背景風險與胃鏡品質：不要和癌切除後混用",
+      "points": [
+        {
+          "text": "Non-cardia gastric cancer（非賁門胃癌）主要與 Helicobacter pylori（H. pylori，幽門螺旋桿菌）有關；肥胖及 gastroesophageal reflux disease（GERD，胃食道逆流疾病）主要與賁門癌風險相關。"
+        },
+        {
+          "text": "Regular arrangement of collecting venules（RAC，規則排列的集合小靜脈）清楚支持 H. pylori 陰性的黏膜表現；缺乏 RAC 不能單獨診斷感染，存在也不能證明終生未感染，需合併除菌史與感染檢測。"
+        },
+        {
+          "text": "癌前病變分期切片：胃竇／胃角與胃體分兩瓶，各至少 2 片（MAPS III）；胃角不和胃體同瓶。"
+        },
+        {
+          "text": "MAPS III：廣泛內視鏡變化（Kimura C3 以上或 EGGIM ≥ 5），或進展期病理萎縮分期（OLGA／OLGIM III–IV）等高風險背景，一般每 3 年高品質內視鏡。輕中度、僅限胃竇且無其他風險因素者不建議例行監測；有胃癌家族史、不完全型 IM 或持續感染等須另評估。這不是胃癌切除後的追蹤表。"
+        },
+        {
+          "text": "有癌前病變者與內視鏡或手術治療後，都建議根除 H. pylori（MAPS III）；腸上皮化生不是根除無效的絕對分界。"
+        },
+        {
+          "text": "胃鏡品質：系統性拍攝不同部位（至少 22 張，待查證），觀察時間至少 7 分鐘。"
+        }
+      ]
+    },
+    {
+      "h": "7c｜台灣 2025 共識：誰該做第一次胃鏡",
+      "table": {
+        "head": [
+          "議題（建議編號）",
+          "台灣 2025 共識內容",
+          "證據／建議強度"
+        ],
+        "rows": [
+          [
+            "篩檢對象與方式（1-1）",
+            "45–74 歲 H. pylori 檢測陽性者（糞便抗原、尿素呼氣、血清或尿液抗體皆可），做一次胃鏡，之後依風險以影像強化內視鏡（IEE）監測。",
+            "證據 III、強度 B；專家同意度 71%"
+          ],
+          [
+            "非侵入性預篩（1-2）",
+            "糞便抗原（現症感染）及／或血清 H. pylori 抗體（過去感染）可用於預篩高風險者；尿素呼氣試驗不符群體篩檢成本效益。",
+            "證據 III、強度 D；同意度僅 46%（弱共識）"
+          ]
+        ],
+        "note": "篩檢回答「誰該做第一次胃鏡」；MAPS III 回答「已知萎縮／IM 者多久追蹤」。兩者不同問題。"
+      },
+      "points": [
+        {
+          "text": "台灣背景：癌登資料顯示胃癌發生率排第 10、癌症死亡排第 8，只約 35% 早期發現；近十年發生率下降，推測與公衛改善及廣泛 H. pylori 篩檢有關。台灣消化系醫學會 2024 指引採一次性糞便抗原篩檢（45–74 歲），陽性者由公費根除；共識指出台灣自 2026 年起以糞便 H. pylori 檢測篩檢高風險者。"
+        },
+        {
+          "text": "與日韓比較：日本、韓國採族群胃鏡篩檢（韓國 40 歲以上），台灣則是「先 H. pylori 檢測、陽性才胃鏡」。共識也建議晚期萎縮性胃炎、腸上皮化生（IM）、內視鏡切除或胃切除後的病人接受監測，但未給固定間隔；背景萎縮／IM 的間隔仍看 MAPS III（見 7a、7b）。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "早期胃癌的定義不包含「沒有淋巴結轉移」。"
+    },
+    {
+      "text": "EUS 判斷深度並不明顯優於白光，也達不到 90% 以上的準確度。"
+    },
+    {
+      "text": "LBC、WOS 用於預測組織表現型，不能預測侵犯深度。"
+    },
+    {
+      "text": "VS classification 不能用於所有組織型；未分化型常不適用。"
+    },
+    {
+      "text": "Corkscrew 血管合併微表面消失提示未分化型，不是 well-differentiated。"
+    },
+    {
+      "text": "未分化型合併潰瘍，不論大小都不在 ESD 適應症內，標準治療是手術。"
+    },
+    {
+      "text": "未分化型 UL0 ≤ 2 cm：第 5 版是 expanded，第 6 版是 absolute；引用時寫清楚版本。"
+    },
+    {
+      "text": "有深部侵犯徵象時，EUS 不是必要檢查，PET 也不優先於 CT。"
+    },
+    {
+      "text": "肥胖與 GERD 是賁門癌的危險因子，不是 non-cardia 胃癌。"
+    },
+    {
+      "text": "ESD 前仍要切片確認組織型；不能為了避免纖維化而省略。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Japanese Gastric Cancer Treatment Guidelines 2021 (6th edition)",
+      "org": "Japanese Gastric Cancer Association. Gastric Cancer 26:1–25",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s10120-022-01331-8"
+    },
+    {
+      "title": "Japanese gastric cancer treatment guidelines 2018 (5th edition)",
+      "org": "Japanese Gastric Cancer Association. Gastric Cancer 24:1–21",
+      "year": 2021,
+      "url": "https://doi.org/10.1007/s10120-020-01042-y"
+    },
+    {
+      "title": "Guidelines for endoscopic submucosal dissection and endoscopic mucosal resection for early gastric cancer (second edition)",
+      "org": "Ono H, et al. Dig Endosc 33:4–20",
+      "year": 2021,
+      "url": "https://doi.org/10.1111/den.13883"
+    },
+    {
+      "title": "Magnifying endoscopy simple diagnostic algorithm for early gastric cancer (MESDA-G)（已核對全文，pp. 387–390、Figures 13–18）",
+      "org": "Muto M, et al. Dig Endosc 28:379–393",
+      "year": 2016,
+      "url": "https://doi.org/10.1111/den.12638"
+    },
+    {
+      "title": "Comparison of endoscopic ultrasonography and conventional endoscopy for prediction of depth of tumor invasion in early gastric cancer",
+      "org": "Choi J, et al. Endoscopy 42:705–713",
+      "year": 2010,
+      "url": "https://doi.org/10.1055/s-0030-1255617"
+    },
+    {
+      "title": "Nature of white opaque substance in gastric epithelial neoplasia as visualized by magnifying endoscopy with narrow-band imaging",
+      "org": "Yao K, et al. Dig Endosc 24:419–425",
+      "year": 2012,
+      "url": "https://doi.org/10.1111/j.1443-1661.2012.01314.x"
+    },
+    {
+      "title": "Management of epithelial precancerous conditions and early neoplasia of the stomach (MAPS III): ESGE, EHMSG and ESP Guideline update 2025",
+      "org": "Dinis-Ribeiro M, et al. Endoscopy 57:504–554",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2529-5025"
+    },
+    {
+      "title": "Update on the Paris classification of superficial neoplastic lesions in the digestive tract",
+      "org": "Endoscopic Classification Review Group. Endoscopy 37:570–578",
+      "year": 2005,
+      "url": "https://doi.org/10.1055/s-2005-861352"
+    },
+    {
+      "title": "Diagnosis of early gastric cancer using image enhanced endoscopy: a systematic approach（Figures 6–8：DL 判讀病例）",
+      "org": "Miyaoka M, et al. Transl Gastroenterol Hepatol 5:50",
+      "year": 2020,
+      "url": "https://tgh.amegroups.org/article/view/5736/html"
+    },
+    {
+      "title": "Endoscopic diagnosis and management of type I neuroendocrine tumors（已核對全文，pp. 348–349、Figure 1A–D）",
+      "org": "Sato Y. World J Gastrointest Endosc 7:346–353",
+      "year": 2015,
+      "url": "https://doi.org/10.4253/wjge.v7.i4.346"
+    },
+    {
+      "title": "A multicenter prospective study of the real-time use of narrow-band imaging in the diagnosis of premalignant gastric conditions and lesions（EGGIM）",
+      "org": "Pimentel-Nunes P, et al. Endoscopy 48:723–730",
+      "year": 2016,
+      "url": "https://doi.org/10.1055/s-0042-108435"
+    },
+    {
+      "title": "2025 Taiwan consensus and management guidelines for gastric cancer（已讀全文，Part I 為主）",
+      "org": "Yen CC, et al. J Formos Med Assoc (2026, online ahead of print)",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.jfma.2026.09.041"
+    },
+    {
+      "title": "Endoscopic submucosal dissection for superficial gastrointestinal lesions: ESGE Guideline – Update 2022（已讀全文：建議 30–34、6.1.3 Stomach）",
+      "org": "Pimentel-Nunes P, et al. Endoscopy 54:591–622",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1811-7025"
+    },
+    {
+      "title": "Fundamentals, diagnostic capabilities, and perspective of narrow band imaging for early gastric cancer",
+      "org": "Kurumi H, et al. J Clin Med 10(13):2918",
+      "year": 2021,
+      "url": "https://doi.org/10.3390/jcm10132918"
+    }
+  ],
+  "remarks": [
+    "Paris 分類以約兩倍黏膜厚度區分 0-I 與 0-IIa，2.5 mm（切片夾）是參考值，不是各器官統一的絕對閾值。",
+    "「IM 是 point of no return」為傳統說法；MAPS III 建議癌前病變者也要根除 H. pylori。",
+    "2025 台灣胃癌共識（建議 1-5）對未分化型黏膜內癌只條件式支持 ESD，且大小寫 < 20 mm、需無潰瘍。",
+    "Yao 2012 脂滴研究只核對書目與摘要；Miyaoka 原始全文未取得。"
+  ]
+}

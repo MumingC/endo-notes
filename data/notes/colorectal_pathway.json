@@ -1,0 +1,448 @@
+{
+  "frame": "大腸息肉與早期大腸癌的閱讀主線：看型態 → 光學估深度 → 選擇切法 → 術後病理 → 追加處置 → 分流追蹤。\n先用這頁掌握決策，再到分篇看真實影像。這裡聚焦息肉與早期癌，不涵蓋完整晚期大腸癌治療。",
+  "abbr": "CRC colorectal cancer（大腸直腸癌）｜LVI lymphovascular invasion（淋巴管／血管侵犯）｜BD tumor budding grade（腫瘤出芽分級代號）｜R0 R0 resection / microscopically margin-negative resection（此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫）｜HP hyperplastic polyp（增生性息肉）｜IBD inflammatory bowel disease（發炎性腸道疾病）｜USMSTF US Multi-Society Task Force on Colorectal Cancer（美國大腸癌多學會工作小組）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜JSCCR Japanese Society for Cancer of the Colon and Rectum（日本大腸直腸癌學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（23項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "CRC",
+            "colorectal cancer",
+            "大腸直腸癌"
+          ],
+          [
+            "LVI",
+            "lymphovascular invasion",
+            "淋巴管／血管侵犯"
+          ],
+          [
+            "BD",
+            "tumor budding grade",
+            "腫瘤出芽分級代號"
+          ],
+          [
+            "R0",
+            "R0 resection / microscopically margin-negative resection",
+            "此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫"
+          ],
+          [
+            "HP",
+            "hyperplastic polyp",
+            "增生性息肉"
+          ],
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "USMSTF",
+            "US Multi-Society Task Force on Colorectal Cancer",
+            "美國大腸癌多學會工作小組"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "JSCCR",
+            "Japanese Society for Cancer of the Colon and Rectum",
+            "日本大腸直腸癌學會"
+          ],
+          [
+            "CSP",
+            "cold snare polypectomy",
+            "冷圈套息肉切除術"
+          ],
+          [
+            "EFTR",
+            "endoscopic full-thickness resection",
+            "內視鏡全層切除術"
+          ],
+          [
+            "EID",
+            "endoscopic intermuscular dissection",
+            "內視鏡肌層間剝離術"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "HSP",
+            "hot snare polypectomy",
+            "熱圈套息肉切除術"
+          ],
+          [
+            "JNET",
+            "Japan NBI Expert Team classification",
+            "日本窄頻影像專家團隊分類"
+          ],
+          [
+            "LST",
+            "laterally spreading tumor",
+            "側向生長型腫瘤"
+          ],
+          [
+            "MM",
+            "muscularis mucosae",
+            "黏膜肌層"
+          ],
+          [
+            "MP",
+            "muscularis propria",
+            "固有肌層"
+          ],
+          [
+            "NBI",
+            "narrow-band imaging",
+            "窄頻影像"
+          ],
+          [
+            "NICE",
+            "NBI International Colorectal Endoscopic classification",
+            "窄頻影像大腸內視鏡國際分類"
+          ],
+          [
+            "SM",
+            "submucosa",
+            "黏膜下層"
+          ],
+          [
+            "SSL",
+            "sessile serrated lesion",
+            "無蒂鋸齒狀病變"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "閱讀入口：依序開啟分篇",
+      "links": [
+        {
+          "href": "notes/polyp_dx.html",
+          "text": "① 判讀：Paris／LST、NICE／JNET／Kudo與病理類型"
+        },
+        {
+          "href": "notes/polypectomy.html",
+          "text": "② 切除：CSP／EMR／ESD、傷口與復發"
+        },
+        {
+          "href": "notes/t1crc.html",
+          "text": "③ 術後：Haggitt、病理風險、追加治療與追蹤"
+        }
+      ],
+      "points": [
+        {
+          "text": "深度預測決定怎麼取得標本；切完的病理才決定治癒性。先分辨正在回答哪一個問題。"
+        }
+      ]
+    },
+    {
+      "h": "先看整條路線：每一步要回答什麼",
+      "table": {
+        "head": [
+          "步驟",
+          "要問的問題",
+          "下一步"
+        ],
+        "rows": [
+          [
+            "① 壁層與型態",
+            "有莖／無莖？Paris形態、LST亞型？",
+            "型態提供風險線索；先找凹陷、大結節及最不規則區。"
+          ],
+          [
+            "② 切除前光學判讀",
+            "較像HP／SSL、腺瘤、黏膜內／淺層癌，或深層侵犯？",
+            "NICE／JNET／Kudo依正確影像模式整合；低信心時轉專家評估。"
+          ],
+          [
+            "③ 選切法",
+            "是否懷疑侵犯癌、需要完整病理？",
+            "先決定能否分塊，再依型態、組織預測、大小、位置與技術選CSP／EMR／ESD等。"
+          ],
+          [
+            "④ 術後讀病理",
+            "切緣、深度、分化、LVI、budding是否可評估？",
+            "分治癒性、局部風險與高風險；有莖癌另看Haggitt。"
+          ],
+          [
+            "⑤ 後續處置",
+            "局部再治療，還是需要淋巴結處理？",
+            "局部殘留風險與轉移風險分開；高風險完成分期與多專科討論。"
+          ],
+          [
+            "⑥ 追蹤",
+            "追蹤疤痕、新息肉，還是癌症復發？",
+            "依結果與具名指引分流，不用單一「定期追蹤」帶過。"
+          ]
+        ],
+        "note": ""
+      }
+    },
+    {
+      "h": "先理解壁層：Tis、T1、T2與Haggitt不是同一組數字",
+      "table": {
+        "head": [
+          "層次／分期",
+          "定義",
+          "如何理解"
+        ],
+        "rows": [
+          [
+            "Mucosa（黏膜）：上皮、固有層、muscularis mucosae（MM，黏膜肌層）",
+            "Tis：原位／黏膜內癌，尚未進入黏膜下層。",
+            "不要把MM和更深處的固有肌層混淆。"
+          ],
+          [
+            "Submucosa（SM，黏膜下層）",
+            "T1：癌穿過MM進入SM。",
+            "Haggitt 1–4可都屬T1；日本以侵犯深度µm再評估風險。"
+          ],
+          [
+            "Muscularis propria（MP，固有肌層）",
+            "T2：癌侵入MP。",
+            "Haggitt level 4仍限於SM，不是T4，也不表示已達MP。"
+          ],
+          [
+            "c／p前綴",
+            "clinical（c，臨床估計）；pathological（p，病理判定）。",
+            "cT1是切除前估計，pT1需標本證實；內視鏡分型不能直接取代術後病理。"
+          ]
+        ],
+        "note": ""
+      },
+      "figs": [
+        {
+          "src": "img/haggitt_kim2020_fig2.jpg",
+          "cap": "有莖大腸惡性息肉的真實病理與SM深度量測｜Kim 2020 Figure 2完整原圖，© 2020 The Korean Society of Pathologists/The Korean Society for Cytopathology，CC BY-NC 4.0，未修改。A左上：在同一張病理切片標出Head／Neck／Stalk／Beyond stalk的位置，是位置教學，並非四個不同level病例；B右上：從頸部基準線向下量侵犯深度；C左下：無莖病灶MM不連續時的參考線；D右下：desmin染色輔助辨識MM。部位為大腸，未提供精確腸段。來源：DOI 10.4132/jptm.2019.09.28，Figure 2，點圖放大。"
+        }
+      ]
+    },
+    {
+      "h": "切除前分類的分工：不要硬做一對一換算",
+      "table": {
+        "head": [
+          "工具",
+          "影像／看什麼",
+          "對切法的用途"
+        ],
+        "rows": [
+          [
+            "Paris／laterally spreading tumor（LST，側向生長型腫瘤）",
+            "白光型態：有莖、隆起、平坦、凹陷；LST看顆粒與大結節／偽凹陷。",
+            "先找到最可疑區；不是病理確診。"
+          ],
+          [
+            "NBI International Colorectal Endoscopic classification（NICE，NBI大腸內視鏡國際分類）",
+            "narrow-band imaging（NBI，窄頻影像）：顏色、血管、表面；可不放大。",
+            "1不能單獨分HP與SSL；2範圍廣，不能全部當低度腺瘤；3提示深層SM侵犯。"
+          ],
+          [
+            "Japan NBI Expert Team classification（JNET，日本NBI專家分類）",
+            "放大NBI的血管與表面：1／2A／2B／3。",
+            "2B涵蓋多種組織與深度，常需補充pit判讀及專家評估；3提示深層侵犯。"
+          ],
+          [
+            "Kudo pit pattern（Kudo腺窩開口分型）",
+            "放大染色內視鏡觀察pit；與NBI看血管不是同一模式。",
+            "IIIL／IV常支持腺瘤；VI依不規則程度風險不同，VN高度懷疑深層侵犯。"
+          ],
+          [
+            "整合結論",
+            "先描述，再估組織與深度；影像品質不足就標不確定。",
+            "不可把NICE 2直接等同JNET 2A，或把任一分類當成已證實LVI／治癒性。"
+          ]
+        ],
+        "note": ""
+      },
+      "refs": [
+        {
+          "text": "大腸病灶放大 NBI 真實照片（Hattori 2014，Figure 1）：上排 A–C＝NICE 1，中排 D–F＝NICE 2，下排 G–I＝NICE 3；逐排比較顏色、血管、表面，而非只看息肉大小。圖說未列各格精確腸段及病理，不能自行補成確診標籤。",
+          "link": {
+            "text": "看原圖：Hattori 2014，Figure 1",
+            "href": "https://doi.org/10.4253/wjge.v6.i12.600"
+          }
+        }
+      ]
+    },
+    {
+      "h": "選切法：先看癌的疑慮，再看大小",
+      "table": {
+        "head": [
+          "病灶情境",
+          "切法方向",
+          "為什麼"
+        ],
+        "rows": [
+          [
+            "無深層侵犯徵象的非有莖腺瘤",
+            "≤9 mm：cold snare polypectomy（CSP，冷圈套切除）；10–19 mm：hot snare polypectomy（HSP，熱圈套切除）；≥20 mm常用hot endoscopic mucosal resection（EMR，內視鏡黏膜切除）。",
+            "大型良性腺瘤可分塊，但需完整清除及疤痕監測；不是所有大息肉都要ESD。"
+          ],
+          [
+            "無異生sessile serrated lesion（SSL，無蒂鋸齒狀病變）",
+            "CSP／cold EMR，可依大小分塊。",
+            "不能把一般腺瘤10 mm熱切門檻套到所有SSL；懷疑異生區需完整取材評估。"
+          ],
+          [
+            "疑似淺層侵犯癌／需完整病理的病灶",
+            "en bloc（整塊）切除；能完整套除可en bloc EMR，否則評估endoscopic submucosal dissection（ESD，內視鏡黏膜下剝離）等。",
+            "保留可判讀的深度、垂直切緣與其他風險；不要先分塊再補救病理。"
+          ],
+          [
+            "有莖息肉／惡性息肉",
+            "通常HSP；預留足夠莖部標本與可判讀切緣，視出血風險預處理。",
+            "不能把所有有莖癌套用無莖病灶的光學深度決策；術後需看Haggitt及完整病理。"
+          ],
+          [
+            "非有莖病灶明顯深層侵犯徵象／疑T2以上",
+            "轉介完整評估、分期與外科／多專科討論。",
+            "局部切除不能處理區域淋巴結；低信心或複雜大息肉先請專家，勿僅因大小直接轉手術。"
+          ]
+        ],
+        "note": "主要依ESGE 2024；EID／EFTR等進階術式限適當位置及專家中心，不是一般大腸病灶的常規首選。"
+      }
+    },
+    {
+      "h": "術後三條路：局部殘留與轉移風險分開",
+      "table": {
+        "head": [
+          "結果",
+          "判斷重點",
+          "處置方向"
+        ],
+        "rows": [
+          [
+            "低／極低風險治癒性（ESGE 2022）",
+            "en bloc、R0（切緣陰性）、分化良好／中等、無LVI；若有SM侵犯須符合淺層及無BD2/3等條件。",
+            "通常不需追加治療；依情境安排監測。R0不等於其他風險自動陰性。"
+          ],
+          [
+            "僅局部風險（ESGE 2022限定情境）",
+            "內視鏡完整切除，但分塊或水平切緣陽性；無SM侵犯且無其他高風險。",
+            "考慮內視鏡監測／再治療，而非自動追加腸切除。"
+          ],
+          [
+            "高風險／非治癒性或無法充分評估",
+            "LVI、垂直切緣陽性、深層SM侵犯、不良分化或BD2/3等；分塊造成關鍵病理不明也不可判治癒。",
+            "完成分期、專家病理複核與多專科討論；依風險及病人狀況考慮追加腸切除＋淋巴結廓清。"
+          ]
+        ],
+        "note": "JSCCR 2019的SM≥1000 µm與ESGE的sm1條件應保留各自定義；不要悄悄混合界值。影像預測與病理確診要分開。"
+      }
+    },
+    {
+      "h": "把判讀串到處置：四個教學情境（非真實病例）",
+      "table": {
+        "head": [
+          "假設情境",
+          "決策順序"
+        ],
+        "rows": [
+          [
+            "8 mm無莖、光學符合低度腺瘤",
+            "光學判讀無深層侵犯疑慮 → CSP完整切除 → 核對實際病理與全大腸息肉數量 → 排一般息肉追蹤。"
+          ],
+          [
+            "25 mm病灶，局部凹陷且JNET 2B",
+            "先評估最可疑區，必要時補放大染色pit → 專家評估整塊切除 → 用標本確認深度及病理風險；不能把2B直接當已確診pT1。"
+          ],
+          [
+            "有莖癌，Haggitt 3但LVI陽性",
+            "Level 3不代表治癒 → LVI仍屬高風險條件 → 分期與多專科評估追加腸切除及淋巴結廓清。"
+          ],
+          [
+            "30 mm腺瘤分塊EMR，無侵犯癌",
+            "若完整清除仍有局部復發風險 → 早期疤痕複查；不要因「大」或「分塊」就直接判需要腸切除。"
+          ]
+        ],
+        "note": "以上刻意設定條件用於練習流程，不是對文獻圖追加未證實的診斷。"
+      }
+    },
+    {
+      "h": "追蹤入口：先分三種問題",
+      "table": {
+        "head": [
+          "追蹤目標",
+          "閱讀重點"
+        ],
+        "rows": [
+          [
+            "新息肉／異時性病灶",
+            "一般完整切除依組織、數量、大小與具名指引排時程；不能用於已確診侵犯癌。"
+          ],
+          [
+            "切除疤痕／殘留復發",
+            "≥20 mm分塊切除：ESGE 2020早期3–6個月複查，再隔12個月監測。"
+          ],
+          [
+            "pT1癌的局部／淋巴結／遠端復發",
+            "治癒性ESD、未追加手術的pT1、追加外科手術後分開安排，詳見T1 CRC的完整分流表。"
+          ]
+        ],
+        "note": "USMSTF與ESGE的適用族群及時程分開標示；見分篇，不把所有人合併成同一時程。"
+      },
+      "links": [
+        {
+          "href": "notes/t1crc.html",
+          "text": "完整追蹤分流表：一般息肉／分塊切除／治癒性ESD／pT1未追加手術"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "ESGE 2024：大腸息肉切除／EMR",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38670139/",
+      "year": 2024,
+      "org": "Ferlitsch et al."
+    },
+    {
+      "title": "ESGE 2022：ESD後治癒性與追蹤（Recommendations 25–33）",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1811-7025.pdf",
+      "year": 2022,
+      "org": "Pimentel-Nunes et al."
+    },
+    {
+      "title": "ESGE 2020：息肉切除後追蹤",
+      "url": "https://www.esge.com/post-polypectomy-colonoscopy-surveillance-esge-guideline-update-2020",
+      "year": 2020,
+      "org": "Hassan et al."
+    },
+    {
+      "title": "USMSTF 2020：息肉切除後追蹤（不適用於惡性息肉）",
+      "url": "https://www.asge.org/home/resources/publications/guidelines/recommendations-for-follow-up-after-colonoscopy-and-polypectomy-a-consensus-update-by-the-us-multi-society-task-force-on-colorectal-cancer",
+      "year": 2020,
+      "org": "Gupta et al."
+    },
+    {
+      "title": "JSCCR 2019：pT1內視鏡切除後處置與監測（CQ-1）",
+      "org": "Hashiguchi et al.",
+      "year": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6946738/"
+    }
+  ],
+  "traps": [
+    {
+      "text": "高風險腺瘤（未來新病灶風險）不等於高風險pT1癌（淋巴結轉移／非治癒性風險）。"
+    }
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "frame": "SEL 的處置先靠 EUS 判斷起源層與回音，再決定取組織、追蹤或切除。\n• 診斷：EUS 看層次與特徵；MP 來源或疑 GIST 者要取組織（EUS-FNB 或 MIAB）。\n• 處置：依大小、病理、惡性潛能與症狀；診斷明確的良性 SEL 不需追蹤。\n• 切除：依起源深度選 ESD、STER 或 EFTR；傷口關閉技術是關鍵。",
+  "abbr": "SEL subepithelial lesion（上皮下病灶）｜EGD esophagogastroduodenoscopy（食道胃十二指腸鏡）｜EUS endoscopic ultrasonography（內視鏡超音波）｜CE-EUS contrast-enhanced endoscopic ultrasonography（對比增強內視鏡超音波）｜GIST gastrointestinal stromal tumor（胃腸道基質瘤）｜MP muscularis propria（固有肌層）｜EUS-FNA endoscopic ultrasound-guided fine-needle aspiration（內視鏡超音波導引細針抽吸）｜EUS-FNB endoscopic ultrasound-guided fine-needle biopsy（內視鏡超音波導引細針切片）｜MIAB mucosal incision-assisted biopsy（黏膜切開輔助切片）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜STER submucosal tunneling endoscopic resection（黏膜下隧道內視鏡切除術）｜EFTR endoscopic full-thickness resection（內視鏡全層切除術）｜FTRD full-thickness resection device（全層切除裝置）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜DMI deep mural injury（深層腸壁損傷）｜AGA American Gastroenterological Association（美國胃腸學會）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜NET neuroendocrine tumor（神經內分泌腫瘤）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（31項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "SEL",
+            "subepithelial lesion",
+            "上皮下病灶"
+          ],
+          [
+            "EGD",
+            "esophagogastroduodenoscopy",
+            "食道胃十二指腸鏡"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "CE-EUS",
+            "contrast-enhanced endoscopic ultrasonography",
+            "對比增強內視鏡超音波"
+          ],
+          [
+            "GIST",
+            "gastrointestinal stromal tumor",
+            "胃腸道基質瘤"
+          ],
+          [
+            "MP",
+            "muscularis propria",
+            "固有肌層"
+          ],
+          [
+            "EUS-FNA",
+            "endoscopic ultrasound-guided fine-needle aspiration",
+            "內視鏡超音波導引細針抽吸"
+          ],
+          [
+            "EUS-FNB",
+            "endoscopic ultrasound-guided fine-needle biopsy",
+            "內視鏡超音波導引細針切片"
+          ],
+          [
+            "MIAB",
+            "mucosal incision-assisted biopsy",
+            "黏膜切開輔助切片"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "STER",
+            "submucosal tunneling endoscopic resection",
+            "黏膜下隧道內視鏡切除術"
+          ],
+          [
+            "EFTR",
+            "endoscopic full-thickness resection",
+            "內視鏡全層切除術"
+          ],
+          [
+            "FTRD",
+            "full-thickness resection device",
+            "全層切除裝置"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "DMI",
+            "deep mural injury",
+            "深層腸壁損傷"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "FNA",
+            "fine-needle aspiration",
+            "細針抽吸"
+          ],
+          [
+            "FNB",
+            "fine-needle biopsy",
+            "細針切片"
+          ],
+          [
+            "ROSE",
+            "rapid on-site evaluation",
+            "現場即時細胞學評估"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "SMA",
+            "smooth muscle actin",
+            "平滑肌肌動蛋白"
+          ],
+          [
+            "BPA",
+            "best practice advice",
+            "最佳實務建議"
+          ],
+          [
+            "KIT",
+            "KIT proto-oncogene, receptor tyrosine kinase",
+            "KIT受體酪胺酸激酶基因"
+          ],
+          [
+            "DOG1",
+            "discovered on gastrointestinal stromal tumor 1",
+            "胃腸道基質瘤相關免疫標記，亦稱ANO1"
+          ],
+          [
+            "CD117",
+            "cluster of differentiation 117",
+            "分化群117，KIT相關免疫標記"
+          ],
+          [
+            "S100",
+            "S100 protein family",
+            "S100蛋白家族；是命名代號，非術式英文縮寫"
+          ],
+          [
+            "NET",
+            "neuroendocrine tumor",
+            "神經內分泌腫瘤"
+          ],
+          [
+            "NEN",
+            "neuroendocrine neoplasm",
+            "神經內分泌腫瘤（含 NET 與神經內分泌癌）"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "EUS 判讀：起源層與回音",
+      "table": {
+        "head": [
+          "SEL 種類",
+          "起源層",
+          "回音",
+          "大小（mm）",
+          "邊界",
+          "好發部位"
+        ],
+        "rows": [
+          [
+            "Duplication cyst（重複性囊腫）",
+            "第 3 層／壁外",
+            "無回音，無 Doppler 訊號",
+            "—",
+            "清楚，有時可見 5 層",
+            "任何部位"
+          ],
+          [
+            "Varices（靜脈曲張）",
+            "第 3 層",
+            "無回音，有 Doppler 訊號",
+            "—",
+            "清楚，蛇行",
+            "任何部位"
+          ],
+          [
+            "Lymphangioma（淋巴管瘤）",
+            "第 3 層",
+            "無回音，內有分隔，無 Doppler 訊號",
+            "—",
+            "清楚",
+            "任何部位"
+          ],
+          [
+            "Granular cell tumor（顆粒細胞瘤）",
+            "第 2、3 層",
+            "低回音，但比肌層亮；不均質",
+            "< 20",
+            "不一",
+            "食道"
+          ],
+          [
+            "Gastric inflammatory fibroid polyp（胃發炎性纖維性息肉）",
+            "第 2、3 層",
+            "低回音；均質；息肉狀",
+            "8–18",
+            "不清楚",
+            "胃竇、小腸"
+          ],
+          [
+            "Neuroendocrine neoplasm（NEN，神經內分泌腫瘤）",
+            "第 2、3 層",
+            "低回音／中等偏低回音／高回音",
+            "—",
+            "清楚",
+            "胃、小腸、直腸"
+          ],
+          [
+            "Ectopic pancreas（異位胰臟）",
+            "第 3、4 層",
+            "低回音；不均質，內有囊狀或管狀結構；中央臍凹",
+            "< 5–20",
+            "不清楚",
+            "胃竇（至 88%）、胃體；十二指腸 16%"
+          ],
+          [
+            "Leiomyoma（平滑肌瘤）",
+            "第 2／4 層",
+            "低回音，與肌層相近、比 GIST 低；均質；少數多房或呈平滑肌瘤病",
+            "不一",
+            "清楚",
+            "食道或胃，消化道任何部位"
+          ],
+          [
+            "GIST，低風險",
+            "第 2／4 層",
+            "低回音；不均質；血管豐富",
+            "< 30",
+            "良性時清楚",
+            "食道 5%、胃、小腸、直腸"
+          ],
+          [
+            "GIST，高風險",
+            "第 2／4 層",
+            "低回音；不均質，有囊狀空間或高回音灶",
+            "> 30",
+            "不規則",
+            "食道 5%、胃、小腸、直腸"
+          ],
+          [
+            "Lymphoma（淋巴瘤）",
+            "第 2、3、4 層",
+            "低回音",
+            "不一",
+            "不規則",
+            "胃、小腸"
+          ],
+          [
+            "Schwannoma（神經鞘瘤）",
+            "第 4 層",
+            "低回音；均質，有時有周邊暈（marginal halo）",
+            "—",
+            "清楚",
+            "胃體"
+          ],
+          [
+            "Glomus tumor（血管球瘤）",
+            "第 3／4 層",
+            "低回音／高回音；血管豐富，內有回音",
+            "不一",
+            "清楚",
+            "任何部位"
+          ],
+          [
+            "Endometriosis（子宮內膜異位症）",
+            "第 4、5 層",
+            "低回音；不均質；可延伸至直腸陰道隔",
+            "20–50",
+            "不規則",
+            "直腸、乙狀結腸"
+          ],
+          [
+            "Lipoma（脂肪瘤）",
+            "第 3 層",
+            "高回音；均質",
+            "不一",
+            "清楚",
+            "任何部位"
+          ],
+          [
+            "Brunner gland hyperplasia（布氏腺增生）",
+            "第 2 或 3 層",
+            "等回音／高回音；均質；有時內有管狀結構",
+            "—",
+            "清楚",
+            "十二指腸球部"
+          ],
+          [
+            "Metastasis（轉移）",
+            "任何層",
+            "低回音",
+            "—",
+            "不規則",
+            "任何部位"
+          ]
+        ],
+        "note": "顏色：黑＝無回音、紅＝高回音、綠＝低回音。翻譯自 ESGE 2022 SEL 指引 Table 1（Deprez PH, et al. Endoscopy 54:412–429）；「—」為原表未列。原表異位胰臟列第 3、4 層，本站「EUS 基礎與對比增強」筆記則寫第 2–3 層、可延伸第 4 層。病理鑑別：GIST 為 CD117（KIT）／DOG1（discovered on GIST-1）陽性；leiomyoma 為 SMA（smooth muscle actin）／desmin 陽性、CD117 陰性；schwannoma 為 S100 陽性。",
+        "marks": [
+          [
+            "無回音",
+            "anechoic"
+          ],
+          [
+            "高回音灶",
+            "hyperechoic"
+          ],
+          [
+            "高回音",
+            "hyperechoic"
+          ],
+          [
+            "低回音",
+            "hypoechoic"
+          ],
+          [
+            "中等偏低回音",
+            "hypoechoic"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "第一次看 EUS，先讀「EUS 基礎與對比增強」筆記的五層對照：由腔內往外亮、暗、亮、暗、亮；第 2 層包含黏膜肌層，第 4 層是固有肌層。起源層不能只按螢幕上下位置判定，也不能由第 4 層低回音直接確診 GIST。"
+        },
+        {
+          "text": "本站補充（ESGE 表未列）：CE-EUS 上 GIST 多為高增強、leiomyoma 多為低增強，但也可等增強或增強，不能取代免疫染色；GIST 以胃最常見、leiomyoma 以食道最常見；lipoma 內視鏡偏黃、軟（cushion sign）；schwannoma 外觀難與 GIST 區分，靠 S100 陽性。"
+        },
+        {
+          "text": "ESGE 2022：EUS 是描述 SEL 特徵（大小、位置、起源層、回音、形狀）的最佳工具，但單靠 EUS 無法分辨所有 SEL 種類。"
+        },
+        {
+          "text": "AGA 2022：不確定的 SEL，或一般切片無法診斷者，首選 EUS 評估。"
+        },
+        {
+          "text": "鑑別小型 SEL 的起源層與內部特徵，一般認為 EUS 優於 CT 與 MRI（待查證）。"
+        },
+        {
+          "text": "GIST 在 EUS 上的 high-risk features：不規則腔外邊界、cystic spaces、echogenic foci、異質性（heterogeneity），以及潰瘍與較大體積。"
+        },
+        {
+          "text": "CE-EUS 高增強（hyper-enhancement）傾向支持 GIST、低增強傾向支持 leiomyoma，但兩者可重疊（平滑肌瘤也可能有增強），確診靠組織與免疫染色；高增強也不是 GIST 惡性度的指標，預測高風險的是腫瘤內不規則血管與無增強區。"
+        },
+        {
+          "text": "EUS 的惡性徵象（腔外生長、異質回音、不規則邊界）可初步分辨良惡性，但準確度有限（約 6–7 成，待查證），仍需組織確認。"
+        },
+        {
+          "text": "EUS 見第 3 層多個無回音的圓形或管狀結構、Doppler 有血流 → 靜脈曲張（SEL mimic），不可切片或切除；預防出血可做 EUS 導引 coil（可合併 cyanoacrylate）。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ce_eus.html",
+          "text": "EUS 五層對照：EUS 基礎與對比增強筆記"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "表面平滑、略黃的隆起，加上 EUS 第 3 層均質高回音 → lipoma。"
+        },
+        {
+          "text": "表面黏膜正常的食道隆起，加上 EUS 均質低回音 → 先想 leiomyoma。"
+        }
+      ]
+    },
+    {
+      "h": "組織取得 1｜先分清楚兩個問題",
+      "points": [
+        {
+          "text": "先問「這個病灶需不需要組織診斷」，再問「若要取樣，用哪種方法」。下表是各指引的對照整理，並非把不同學會拼成一條共同指引。"
+        },
+        {
+          "text": "先用 endoscopic ultrasonography（EUS，內視鏡超音波）確認 subepithelial lesion（SEL，上皮下病灶）的起源層、大小與血管。若是靜脈曲張等血管性假性 SEL，不可當成實質腫瘤直接切片。"
+        }
+      ]
+    },
+    {
+      "h": "組織取得 2｜什麼情況要取？",
+      "table": {
+        "head": [
+          "情境",
+          "先做的決定",
+          "對應指引"
+        ],
+        "rows": [
+          [
+            "典型 lipoma／pancreatic rest，診斷有把握",
+            "不必把所有典型良性病灶都送 mucosal incision-assisted biopsy（MIAB，黏膜切開輔助切片）／EUS-guided fine-needle biopsy（EUS-FNB，EUS 導引細針組織切片）；AGA 在典型外觀合併正常黏膜切片的情況不需進一步評估或追蹤",
+            "AGA 2022 best practice advice（BPA，最佳實務建議）7；ESGE 2022 對明確良性 SEL 不建議例行追蹤"
+          ],
+          [
+            "診斷不明，或一般切片沒有診斷",
+            "先 EUS 判斷起源層、血管及可取樣性，而非一直重複表面切片",
+            "AGA 2022 BPA 2；ESGE 2022"
+          ],
+          [
+            "MP 來源，需區分 GIST 與 leiomyoma",
+            "AGA 建議取樣，偏好 FNB／EUS-guided fine-needle aspiration（EUS-FNA，EUS 導引細針抽吸）；但 <2 cm 的 MP 病灶也可考慮 EUS 追蹤，需與整體風險及診斷需求一起讀",
+            "AGA 2022 BPA 4、8"
+          ],
+          [
+            "疑似 GIST，且 >20 mm、有高風險徵象，或將接受手術／腫瘤治療",
+            "ESGE 建議組織診斷；其重點是取樣適應情境，不是單靠大小判斷良惡性",
+            "ESGE 2022，弱建議、極低品質證據"
+          ],
+          [
+            "實質、非脂肪瘤樣 SEL，仍需建立診斷",
+            "建議 EUS 加組織取得；FNB 單獨，或 FNA＋rapid on-site evaluation（ROSE，現場即時細胞學評估）",
+            "ACG 2023"
+          ]
+        ],
+        "note": "ESGE 原文有兩個不同門檻：『疑似 GIST >20 mm』是本表的組織診斷情境；『SEL ≥20 mm／<20 mm』是決定取樣之後選方法，見組織取得 3。不要把 > 與 ≥ 改成同一句。"
+      }
+    },
+    {
+      "h": "組織取得 3｜有哪些方法？",
+      "table": {
+        "head": [
+          "方法／英文全名",
+          "怎麼取得",
+          "較適合的情境與限制",
+          "指引怎麼說"
+        ],
+        "rows": [
+          [
+            "一般 forceps biopsy／bite-on-bite biopsy（重複咬取切片）",
+            "一般切片多只到黏膜；同點逐次咬深，或採 deep-well／tunnel biopsy",
+            "可及的淺層病灶；陰性可能只是沒取到病灶，不能排除腫瘤",
+            "AGA 2022 BPA 1、3：有時可確診；不是所有 SEL 都能靠一般切片"
+          ],
+          [
+            "EUS-guided fine-needle biopsy（EUS-FNB，EUS 導引細針組織切片）",
+            "EUS 定位後穿刺，取得組織條，供組織學與免疫染色",
+            "實質、較深層，尤其 muscularis propria（MP，固有肌層）來源且需鑑別 GIST／leiomyoma",
+            "AGA 2022：MP 病灶偏好 FNB 或 FNA；ACG 2023：FNB 可單獨使用；ESGE 2022：≥20 mm 與 MIAB 並列"
+          ],
+          [
+            "EUS-guided fine-needle aspiration（EUS-FNA，EUS 導引細針抽吸）",
+            "抽取細胞或細胞塊；rapid on-site evaluation（ROSE，現場即時細胞學評估）可評估取樣是否足夠",
+            "可用於深層病灶；若需完整組織結構與免疫染色，需考量檢體品質",
+            "AGA 2022：FNA 也是選項；ACG 2023 的建議組合為 FNA＋ROSE，不能簡化為任何 FNA 都與 FNB 等同"
+          ],
+          [
+            "Mucosal incision-assisted biopsy（MIAB，黏膜切開輔助切片）",
+            "切開覆蓋黏膜、露出病灶，再直接以切片鉗取組織；之後止血／關閉切口",
+            "管腔內可接近的 SEL；小病灶可考慮，但需技術、止血及關閉能力",
+            "ESGE 2022：≥20 mm 與 FNB 並列；<20 mm 若要取樣，MIAB 第一選擇、FNB 第二（弱建議）"
+          ],
+          [
+            "Unroofing／隧道等切開暴露變型",
+            "移除覆蓋黏膜等方式露出或取得病灶",
+            "部分技術可歸入 MIAB 家族；進階取樣或切除須依起源層與操作者能力選擇",
+            "AGA 2022 BPA 3、5：黏膜下層病灶的選項之一；進階切除限具備相關技術者"
+          ]
+        ],
+        "note": "MIAB 與 bite-on-bite 是不同操作：前者先切開黏膜暴露病灶，後者使用切片鉗在同一點逐次往深部取樣。 MIAB 在 ESGE 文獻是多種切開暴露取樣技巧的總稱，部分 unroofing／黏膜下隧道技術可歸在此家族，並非各列都是互斥術式。"
+      },
+      "points": [
+        {
+          "text": "可記成三條取樣路徑：①從表面以鉗逐次咬深；②EUS 定位後用針穿刺（FNB／FNA）；③切開黏膜暴露病灶後直接夾取（MIAB 家族）。『取樣』與『完整切除』是不同目標。"
+        },
+        {
+          "text": "已決定要取樣後，ESGE 2022 依大小選方法：SEL ≥20 mm → EUS-FNB 或 MIAB 並列建議，依可及性與專長選擇（強建議、中等品質證據）；SEL <20 mm → MIAB 優先、FNB 次之（弱建議、低品質證據）。這是選方法；要不要取樣先看組織取得 2。"
+        }
+      ]
+    },
+    {
+      "h": "組織取得 4｜各指引到底著重什麼？",
+      "table": {
+        "head": [
+          "文件",
+          "重點",
+          "閱讀時避免的誤解"
+        ],
+        "rows": [
+          [
+            "AGA 2022 Clinical Practice Update（專家建議）",
+            "主要依起源層列出可用方法；MP 偏好 FNB／FNA",
+            "沒有把 MIAB 與 FNB 依 20 mm 分層並列為其核心建議；那是 ESGE 的寫法"
+          ],
+          [
+            "ESGE 2022 SEL guideline",
+            "分開描述組織診斷的情境與依大小選取樣方法",
+            "並列建議不代表任何大小、位置或技術條件下診斷率完全相同"
+          ],
+          [
+            "ACG 2023 clinical guideline",
+            "實質非脂肪瘤樣 SEL 的 EUS＋取樣；FNB 或 FNA＋ROSE",
+            "不能用 AGA『FNB 或 FNA』省略 ACG 對 ROSE 的條件"
+          ],
+          [
+            "ESGE 2025 EUS tissue-sampling technical review",
+            "重申 ≥20 mm 的 FNB／MIAB 並列；<20 mm 有適當專長時可優先 MIAB",
+            "這是技術更新，不是要求所有小 SEL 都取樣；MIAB 需考量出血風險與中心經驗"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "記憶點：一般切片可能太淺；MP 要想到 EUS-FNB／FNA；依 ESGE 用 MIAB 時，先確認「已決定取樣」再看 20 mm 門檻。MIAB 有出血風險，但不能因此說成「指引不建議使用」。"
+        }
+      ]
+    },
+    {
+      "h": "追蹤或切除",
+      "table": {
+        "head": [
+          "情況",
+          "建議",
+          "出處"
+        ],
+        "rows": [
+          [
+            "診斷明確、無症狀的 leiomyoma、lipoma、異位胰臟、granular cell tumor、schwannoma、glomus tumor",
+            "不追蹤",
+            "ESGE 2022"
+          ],
+          [
+            "內視鏡外觀符合 lipoma 或 pancreatic rest，且黏膜切片正常",
+            "不需進一步評估或追蹤",
+            "AGA 2022"
+          ],
+          [
+            "未確診、無症狀的食道／胃 SEL < 10 mm",
+            "3–6 個月 EGD，之後每 2–3 年",
+            "ESGE 2022"
+          ],
+          [
+            "未確診 10–20 mm",
+            "3–6 個月 EGD，之後每 1–2 年",
+            "ESGE 2022"
+          ],
+          [
+            "未確診、無症狀、> 20 mm 而未切除",
+            "6 個月 EGD＋EUS，之後每 6–12 個月",
+            "ESGE 2022"
+          ],
+          [
+            "MP 來源、< 2 cm",
+            "考慮以 EUS 追蹤",
+            "AGA 2022"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "要考慮切除的情況：有潰瘍、出血或造成症狀（即使是良性）；胃 GIST > 2 cm（AGA 2022）。"
+        },
+        {
+          "text": "ESGE 2022：病理證實 < 20 mm 的胃 GIST，可考慮切除取代追蹤（經多專科討論）；< 20 mm、嘗試取組織仍無法確診的胃 SEL，為避免不必要追蹤，可選擇內視鏡切除。"
+        },
+        {
+          "text": "組織確認惡性（如 GIST）、追蹤中變大、EUS 疑惡性或無法長期追蹤者，約 2–3 cm 以內可考慮內視鏡切除取代外科（待查證；ESGE 2022 以 20 mm 為界）。"
+        },
+        {
+          "text": "AGA 2022：內視鏡切除 SEL 應由具進階切除技術的內視鏡醫師執行。"
+        }
+      ]
+    },
+    {
+      "h": "內視鏡切除術式",
+      "table": {
+        "head": [
+          "術式",
+          "做法",
+          "適用"
+        ],
+        "rows": [
+          [
+            "ESD／endoscopic muscular dissection",
+            "從黏膜下層剝離，必要時切入部分 MP",
+            "第 3 層或淺層 MP 的病灶"
+          ],
+          [
+            "STER",
+            "在病灶近端切開黏膜、建立黏膜下隧道，在隧道內切除後關閉入口",
+            "MP 來源，約 3–4 cm 以下；食道、賁門最常用"
+          ],
+          [
+            "EFTR",
+            "全層切除後關閉缺損；exposed 先切後關，non-exposed 先關後切（如 FTRD）",
+            "深層 MP 或腔外生長；exposed 最適合胃，食道與十二指腸避免"
+          ]
+        ],
+        "note": "STER 約 3–4 cm 以下、exposed EFTR 最適合胃而食道與十二指腸避免，出自 AGA 2024 EFTR 臨床更新。術式依病灶起源深度與位置選擇；傷口關閉技術與醫材進步，是 SEL 內視鏡切除得以發展的關鍵。"
+      },
+      "points": [
+        {
+          "text": "AGA 2022 依是否穿破 MP 分類：non-exposed（不破壞 MP）包含 STER；exposed（穿破 MP、與腹腔相通）在 AGA 圖表中列 ESD 與 EFTR。"
+        },
+        {
+          "text": "EMR 只切到黏膜與部分黏膜下層，無法完整切除起源於 MP 的 GIST。"
+        },
+        {
+          "text": "切除後依 Sydney classification 評估 DMI（原為大腸 EMR 的分類，借用到 SEL 切除）：type III–V（target sign、穿孔）要關閉；原研究 type I–II 由操作者決定；ESGE 2024 建議 Type II 夾閉。完整分型見上方 DMI 延伸閱讀。"
+        }
+      ]
+    },
+    {
+      "h": "2026 韓國指引：上消化道 SEL 診斷與內視鏡治療（11 項建議）",
+      "table": {
+        "head": [
+          "主題",
+          "韓國 2026 重點",
+          "與既有指引比較"
+        ],
+        "rows": [
+          [
+            "EUS 角色",
+            "強烈建議用 EUS 評估胃 SEL；單用 EUS（未取組織）準確度約 48–91%，病灶愈小愈差",
+            "與 ESGE 2022「EUS 是最佳描述工具但無法分辨所有種類」一致"
+          ],
+          [
+            "< 1 cm",
+            "有 rolling sign、無高風險特徵者，單靠胃鏡追蹤即可（約 5% 變大、中高風險 GIST 極少）",
+            "≥ 1 cm 才建議以 EUS 精確量測；與「< 2 cm 不需 EUS」的說法不同層次"
+          ],
+          [
+            "> 2 cm 疑 GIST",
+            "EUS 單獨準確度有限，治療決策需要病理時建議取組織",
+            "ESGE 2022 同樣以 > 20 mm 疑 GIST 為取組織情境"
+          ],
+          [
+            "取樣方法",
+            "MIAB 診斷率 91% vs EUS-FNA／FNB 76.7%；< 2 cm 差距最大（90.1% vs 56%），≥ 2 cm 兩者相近",
+            "方向與 ESGE 2022（< 20 mm MIAB 優先、≥ 20 mm 並列）一致"
+          ],
+          [
+            "> 1 cm 追蹤",
+            "最大徑增加 ≥ 25% 視為有意義變大；EUS 不確定時 6 個月追蹤，穩定再 12 個月；EUS 明確良性者不論大小不需規則追蹤",
+            "ESGE 2022 的分級間隔較細；兩者都認為明確良性不需追蹤"
+          ],
+          [
+            "GIST < 2 cm",
+            "病理證實者建議切除（內視鏡或手術），以完成風險分層（約 2.4% 為中高風險）；未確診、無高風險特徵者可追蹤",
+            "與 ESGE 2022「證實 < 20 mm 胃 GIST 可考慮切除」一致"
+          ],
+          [
+            "胃 GIST > 2 cm",
+            "內視鏡切除與手術皆可行：手術完整切除率較高，但復發與併發症相近、內視鏡時間較短；腔內突出型可 ESD，壁內或向漿膜突出型用 EFTR 或手術",
+            "AGA 2022：胃 GIST > 2 cm 考慮切除"
+          ],
+          [
+            "切除術式",
+            "MP 來源：EFTR 與隧道切除（STER）的整塊／完整切除率高於 ESD，但經驗不足時 ESD 亦可；黏膜下層病灶（多為胃 NET）ESD 優於 EMR",
+            "MP 來源 GIST 不適合 EMR"
+          ],
+          [
+            "切除後追蹤",
+            "完整切除的良性 SEL 不需追蹤；GIST 與 NET 需規則內視鏡及影像追蹤；不完全切除者依病灶類型選擇觀察、再切或手術",
+            "條件式建議、專家共識"
+          ]
+        ],
+        "note": "韓國 Helicobacter 與上消化道研究學會 2026 指引（系統性回顧加兩輪 Delphi 共識，見來源）。線上全文的建議條文本身未完整顯示，表格依各關鍵問題的實證摘要整理。"
+      },
+      "points": [
+        {
+          "text": "胃 NET < 2 cm（韓國指引）：type 1 < 1 cm 預後極佳、幾乎不需手術，位於黏膜下層者偏好內視鏡切除；1–2 cm 依侵犯深度與分級決定；type 3 < 2 cm 依大小、深度、分級個別化。"
+        },
+        {
+          "text": "極小的 G1 type 1 胃 NET（韓國指引）：條件式建議監測優於切除。原稿寫 < 0.5 cm，因法律風險考量最終改為「very small」（一般指 ≤ 5 mm）；但 < 0.5 cm 仍有約 3.4% 淋巴血管侵犯，只適合能規則胃鏡追蹤者。多發小病灶可切最大者＋監測其餘、全部切除，或全部 < 5 mm 時單純監測。（NET 細節見消化道 NET 筆記）"
+        },
+        {
+          "text": "「< 2 cm 一律不需 EUS」並不正確：韓國指引建議 ≥ 1 cm 就用 EUS 量測。韓國統合分析中 FNB 檢體足夠率高於 FNA（94.9% vs 80.6%），MIAB 診斷率約 89–91%、出血率約 5%，並不支持「MIAB 因出血太高而不建議」。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "單靠 EUS 不能分辨所有 SEL 種類；EUS 是描述特徵的最佳工具，但常需組織確認。"
+    },
+    {
+      "text": "≥ 20 mm 的 SEL，ESGE 認為 EUS-FNB 與 MIAB 同樣建議；不是 FNB 優於 MIAB。"
+    },
+    {
+      "text": "診斷明確、無症狀的 schwannoma 與 granular cell tumor 不需追蹤；不是要持續追蹤。"
+    },
+    {
+      "text": "MP 來源、< 2 cm 的 SEL 仍要考慮 EUS 追蹤；不是只用胃鏡、也不是不必追蹤。"
+    },
+    {
+      "text": "SEL 出血就考慮切除；不是止血後就不需切除（不論有無潰瘍）。"
+    },
+    {
+      "text": "篩檢時意外發現 SEL，不必立刻用一般切片鉗切片（取不到病灶），先做 EUS 判斷層次。"
+    },
+    {
+      "text": "MIAB 是指引認可的組織取得方式；不是因出血風險高而不建議。"
+    },
+    {
+      "text": "CE-EUS 高增強是 GIST 的診斷特徵，不是 high-risk feature。"
+    },
+    {
+      "text": "STER 一般用於約 3–4 cm 以下的病灶；> 5 cm 不容易從隧道取出。STER 屬 non-exposed。"
+    },
+    {
+      "text": "DMI type III–V 要內視鏡關閉；不是 II–V 都只要觀察。"
+    },
+    {
+      "text": "胃靜脈曲張預防出血要用 coil／cyanoacrylate；epinephrine 注射不是靜脈曲張的治療。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Endoscopic management of subepithelial lesions including neuroendocrine neoplasms: ESGE Guideline",
+      "org": "Deprez PH, et al. Endoscopy 54:412–429",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1751-5742"
+    },
+    {
+      "title": "AGA Clinical Practice Update on Management of Subepithelial Lesions Encountered During Routine Endoscopy: Expert Review",
+      "org": "Sharzehi K, Sethi A, Savides T. Clin Gastroenterol Hepatol 20:2435–2443",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.cgh.2022.05.054"
+    },
+    {
+      "title": "AGA Clinical Practice Update on Endoscopic Full-Thickness Resection for the Management of Gastrointestinal Subepithelial Lesions: Commentary",
+      "org": "D'Souza LS, Yang D, Diehl D. Gastroenterology 166:345–349",
+      "year": 2024,
+      "url": "https://doi.org/10.1053/j.gastro.2023.11.016"
+    },
+    {
+      "title": "Deep mural injury and perforation after colonic endoscopic mucosal resection: a new classification and analysis of risk factors (Sydney DMI classification)",
+      "org": "Burgess NG, et al. Gut 66:1779–1789",
+      "year": 2017,
+      "url": "https://doi.org/10.1136/gutjnl-2015-309848"
+    },
+    {
+      "title": "Colorectal polypectomy and EMR: ESGE Guideline – Update 2024（§7.4.1、Figures 8–9）",
+      "org": "ESGE",
+      "year": 2024,
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2024_a-2304-3219.pdf"
+    },
+    {
+      "title": "ACG Clinical Guideline: Diagnosis and Management of Gastrointestinal Subepithelial Lesions",
+      "org": "Jacobson BC, et al. Am J Gastroenterol 118:46–58",
+      "year": 2023,
+      "url": "https://doi.org/10.14309/ajg.0000000000002100"
+    },
+    {
+      "title": "Endoscopic ultrasound-guided tissue sampling: ESGE Technical and Technology Review（SEL sampling recommendations）",
+      "org": "Facciorusso A, et al. Endoscopy",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2524-2596"
+    },
+    {
+      "title": "Practice Guidelines for the Diagnosis and Treatment of Subepithelial Lesion Observed in Upper Gastrointestinal Endoscopy",
+      "org": "Kim BJ, et al. J Gastroenterol Hepatol 41:488–501",
+      "year": 2026,
+      "url": "https://doi.org/10.1111/jgh.70225"
+    }
+  ],
+  "remarks": [
+    "AGA 2022 把 STER 歸為 non-exposed，ESD 與 EFTR 列為 exposed；STER 一般最適合食道與賁門，胃底操作較困難。",
+    "ESGE 2022 的切除建議以 20 mm 為界（< 20 mm GIST 可切除取代追蹤）；AGA 2022 是胃 GIST > 2 cm 考慮切除。",
+    "Rolling sign 代表脂肪或液體成分、submucosal tunnel biopsy 診斷率優於 EUS-FNA，都待查證（後者的比較研究規模小）。",
+    "平滑肌瘤病理：SMA 陽性、CD117 與 S100 陰性的紡錘形細胞；CD117 零星深色細胞多為 Cajal 間質細胞或肥大細胞。"
+  ]
+}

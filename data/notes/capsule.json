@@ -1,0 +1,351 @@
+{
+  "frame": "小腸膠囊內視鏡（SBCE）是小腸檢查的第一線，安全、可看全小腸，但不能切片、不能治療。\n• 用在誰：疑似小腸出血、缺鐵性貧血、疑似或已知克隆氏症；出血要越早做越好。\n• 最大風險是滯留：先辨認高風險族群，再決定是否先做 patency capsule 或橫斷面影像。\n• 做得好不好：ESGE 品質指標、讀片速度、AI 輔助；看到病灶後交給深部小腸鏡處理。",
+  "abbr": "SBCE small-bowel capsule endoscopy（小腸膠囊內視鏡）｜DAE device-assisted enteroscopy（器械輔助式深部小腸鏡）｜CD Crohn's disease（克隆氏症）｜UC ulcerative colitis（潰瘍性結腸炎）｜IBD inflammatory bowel disease（發炎性腸道疾病）｜MRE magnetic resonance enterography（磁振小腸攝影）｜PJS Peutz-Jeghers syndrome（黑斑息肉症候群）｜CNN convolutional neural network（卷積神經網路）｜NSAID nonsteroidal anti-inflammatory drug（非類固醇抗發炎藥）｜fps frames per second（每秒影格數）｜CTE computed tomography enterography（電腦斷層小腸攝影）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（16項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "SBCE",
+            "small-bowel capsule endoscopy",
+            "小腸膠囊內視鏡"
+          ],
+          [
+            "DAE",
+            "device-assisted enteroscopy",
+            "器械輔助式深部小腸鏡"
+          ],
+          [
+            "CD",
+            "Crohn's disease",
+            "克隆氏症"
+          ],
+          [
+            "UC",
+            "ulcerative colitis",
+            "潰瘍性結腸炎"
+          ],
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "MRE",
+            "magnetic resonance enterography",
+            "磁振小腸攝影"
+          ],
+          [
+            "PJS",
+            "Peutz-Jeghers syndrome",
+            "黑斑息肉症候群"
+          ],
+          [
+            "CNN",
+            "convolutional neural network",
+            "卷積神經網路"
+          ],
+          [
+            "NSAID",
+            "nonsteroidal anti-inflammatory drug",
+            "非類固醇抗發炎藥"
+          ],
+          [
+            "fps",
+            "frames per second",
+            "每秒影格數"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "AI",
+            "artificial intelligence",
+            "人工智慧"
+          ],
+          [
+            "FDA",
+            "Food and Drug Administration",
+            "美國食品藥物管理局"
+          ],
+          [
+            "PEG",
+            "polyethylene glycol",
+            "聚乙二醇清腸劑；本篇不是經皮內視鏡胃造廔"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "CTE",
+            "computed tomography enterography",
+            "電腦斷層小腸攝影"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "適應症與施行時機（ESGE 2022）",
+      "points": [
+        {
+          "text": "胃鏡與大腸鏡排除後仍懷疑小腸出血，SBCE 是第一線檢查，優先於其他內視鏡與放射學檢查。"
+        },
+        {
+          "text": "明顯（overt）小腸出血要盡早做 SBCE，理想是出血後 48 小時內，以提高診斷與後續治療率。"
+        },
+        {
+          "text": "SBCE 原則上安排在門診進行。檢查前使用清腸藥（以 PEG 為主）可改善小腸能見度。"
+        },
+        {
+          "text": "心律調節器、植入式去顫器：735 次檢查的彙整分析沒有心臟事件，臨床上不視為絕對禁忌；FDA 與廠商標示仍列為禁忌（Tabet 2019）。"
+        },
+        {
+          "text": "膠囊只能診斷，不能切片或治療；SBCE 發現病灶後，以 DAE 確認並治療。兩者適應症不同、互補。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "膠囊下見同心圓薄膜樣狹窄（diaphragm），加上長期止痛藥史，支持 NSAID 腸病變。"
+        }
+      ]
+    },
+    {
+      "h": "膠囊滯留：定義、高風險族群與預防",
+      "points": [
+        {
+          "text": "滯留定義（ICCE 共識）：吞服後至少 2 週仍未排出，或需要介入才能取出。"
+        },
+        {
+          "text": "滯留率最高的是已確診的 CD（約 4.6–8.2%），高於疑似 CD（約 2.4–3.6%）與小腸出血（約 1.2–2.1%）。"
+        },
+        {
+          "text": "已確診 CD：ESGE 2022 建議 SBCE 前先做 patency capsule 以降低滯留。"
+        },
+        {
+          "text": "疑似 CD：沒有阻塞症狀時不需常規先做影像或 patency capsule；有阻塞症狀或已知狹窄時，先做小腸橫斷面影像，並考慮 patency capsule。"
+        },
+        {
+          "text": "無症狀的膠囊滯留可密切觀察臨床症狀；有症狀或需要取出時，用 DAE 或手術。"
+        }
+      ]
+    },
+    {
+      "h": "做膠囊前要不要先排除阻塞（ESGE 2022）",
+      "table": {
+        "head": [
+          "情況",
+          "SBCE 前要不要先做檢查",
+          "建議強度"
+        ],
+        "rows": [
+          [
+            "疑似 CD，無阻塞症狀或已知狹窄",
+            "不需常規做橫斷面影像，也不需常規用 patency capsule",
+            "Strong, high"
+          ],
+          [
+            "疑似 CD，有阻塞症狀或已知狹窄",
+            "先做專用小腸橫斷面影像（CTE／MRE）；並先用 patency capsule",
+            "Strong, moderate／low"
+          ],
+          [
+            "已確診 CD",
+            "常規先用 patency capsule，降低滯留率",
+            "Strong, moderate"
+          ],
+          [
+            "疑似小腸腫瘤",
+            "不需特定檢查；只有判斷有滯留風險時才先做",
+            "Strong, low"
+          ],
+          [
+            "影像已懷疑小腸腫瘤",
+            "優先考慮 DAE，而不是 SBCE",
+            "Strong, low"
+          ],
+          [
+            "疑似小腸出血",
+            "不需常規影像或 patency capsule（滯留率約 1.2–2.1%）",
+            "—"
+          ]
+        ],
+        "note": "ESGE 2022 全文建議35明確反對疑似小腸腫瘤者一律先做特定檢查，只有滯留高風險者例外；建議15支持有阻塞症狀者先做小腸橫斷面影像。影像已見疑似腫瘤時優先考慮 DAE（建議36），膠囊發現高度疑似腫瘤後做影像分期（建議37），都不同於一律先做影像。"
+      },
+      "links": [
+        {
+          "href": "https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1973-3796.pdf#page=6",
+          "text": "ESGE 官方全文：Table 1 建議14–16（疑似克隆氏症／阻塞）"
+        },
+        {
+          "href": "https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1973-3796.pdf#page=8",
+          "text": "ESGE 官方全文：Table 1 建議35–38（小腸腫瘤）"
+        },
+        {
+          "href": "https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1973-3796.pdf#page=22",
+          "text": "小腸腫瘤正文：膠囊前檢查、滯留風險與器械輔助小腸鏡"
+        }
+      ]
+    },
+    {
+      "h": "ESGE 2025 小腸膠囊品質指標",
+      "table": {
+        "head": [
+          "指標",
+          "最低標準"
+        ],
+        "rows": [
+          [
+            "適當清腸率",
+            "≥ 80%"
+          ],
+          [
+            "完整看到盲腸（或造口）",
+            "≥ 80%（即不完整檢查 ≤ 20%）"
+          ],
+          [
+            "病灶偵測率",
+            "≥ 30%（目標 ≥ 50%）"
+          ],
+          [
+            "明顯出血在 48 小時內施行",
+            "≥ 75%（目標 ≥ 90%）"
+          ],
+          [
+            "滯留率",
+            "< 2%"
+          ],
+          [
+            "讀片速度",
+            "單畫面 ≤ 10 fps；雙／多鏡頭 ≤ 20 fps"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "克隆氏症與 PJS",
+      "points": [
+        {
+          "text": "CD：SBCE 對黏膜病灶較敏感，可提升診斷率，評估受影響腸段範圍比 MRI 準確；但腸壁外與穿透性併發症仍需橫斷面影像。"
+        },
+        {
+          "text": "CD：Lewis score 可用於追蹤（ESGE 2022）；基準 Lewis score ≥ 350 預測 2 年內發作（Ben-Horin 2019）。"
+        },
+        {
+          "text": "CD 術後復發：SBCE 敏感度與 MRE 相當（100% vs 97%）、高於腸超音波，但特異度較低（69% vs 84%）；術後仍可用 SBCE 監測（Yung 2018）。"
+        },
+        {
+          "text": "PJS：以 SBCE 和／或 MRE 監測小腸息肉；較大或有症狀的息肉以 DAE 切除（ESGE 2022 門檻 > 15 mm，2015 版為 > 10–15 mm）。"
+        }
+      ]
+    },
+    {
+      "h": "膠囊種類、健保給付與 AI",
+      "points": [
+        {
+          "text": "CapsoCam SV：四顆側視鏡頭拍 360° 環景影像，影像存在膠囊內記憶體，不需外接紀錄器、不用無線傳輸；病人需回收膠囊才能讀片。"
+        },
+        {
+          "text": "健保給付（原文待查證）：不明原因消化道出血，經 2 次以上胃鏡及大腸鏡（兒童 1 次以上）仍找不到原因，且經其他影像或小腸鏡仍無法確診；需以內視鏡診斷或追蹤的慢性小腸病變（如小腸 CD）。不明原因腹痛不在給付內。"
+        },
+        {
+          "text": "AI 輔助讀片：提高 sensitivity 與 accuracy、大幅縮短判讀時間；specificity 不一定提高。"
+        },
+        {
+          "text": "深度學習（CNN）可辨識出血、發炎、潰瘍、息肉；區分 CD 與 UC 的表現低於區分 IBD 與正常腸道；已有模型嘗試區分 CD、腸結核與 Behçet's disease。"
+        },
+        {
+          "text": "長期使用 NSAID 的小腸病變：黏膜糜爛、潰瘍，以及特徵性的環狀薄膜樣狹窄（diaphragm）。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "心律調節器不是絕對禁忌（研究顯示安全，但廠商標示仍列禁忌）。"
+    },
+    {
+      "text": "滯留風險最高的是已確診 CD，不是不明原因腹痛或出血。"
+    },
+    {
+      "text": "ESGE 2022 不建議所有疑似 CD 常規先做影像或 patency capsule；只有已確診 CD（patency capsule）或有阻塞症狀者需要。"
+    },
+    {
+      "text": "ESGE 2025 病灶偵測率最低標準是 ≥ 30%（目標 50%）；出血的時機指標是 48 小時內，不是 2 小時。"
+    },
+    {
+      "text": "CD 術後仍可用 SBCE 監測（不是禁忌）。"
+    },
+    {
+      "text": "膠囊不能切片、不能治療；治療小腸出血靠 DAE。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Small-bowel capsule endoscopy and device-assisted enteroscopy for diagnosis and treatment of small-bowel disorders: ESGE Guideline – Update 2022",
+      "org": "Pennazio M, et al. Endoscopy 55:58–95",
+      "year": 2023,
+      "url": "https://doi.org/10.1055/a-1973-3796"
+    },
+    {
+      "title": "Performance measures for small-bowel endoscopy: an ESGE Quality Improvement Initiative – Update 2025",
+      "org": "Sidhu R, et al. Endoscopy 57:366–389",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2522-1995"
+    },
+    {
+      "title": "Pooled analysis of the efficacy and safety of video capsule endoscopy in patients with implantable cardiac devices",
+      "org": "Tabet R, et al. Can J Gastroenterol Hepatol 2019:3953807",
+      "year": 2019,
+      "url": "https://doi.org/10.1155/2019/3953807"
+    },
+    {
+      "title": "Assessment of small bowel mucosal healing by video capsule endoscopy for the prediction of short-term and long-term risk of Crohn's disease flare: a prospective cohort study",
+      "org": "Ben-Horin S, et al. Lancet Gastroenterol Hepatol 4:519–528",
+      "year": 2019,
+      "url": "https://doi.org/10.1016/S2468-1253(19)30088-3"
+    },
+    {
+      "title": "Capsule endoscopy, magnetic resonance enterography, and small bowel ultrasound for evaluation of postoperative recurrence in Crohn's disease: systematic review and meta-analysis",
+      "org": "Yung DE, et al. Inflamm Bowel Dis 24:93–100",
+      "year": 2018,
+      "url": "https://doi.org/10.1093/ibd/izx027"
+    },
+    {
+      "title": "ICCE consensus for capsule retention",
+      "org": "Cave D, et al. Endoscopy 37:1065–1067",
+      "year": 2005,
+      "url": "https://doi.org/10.1055/s-2005-870264"
+    },
+    {
+      "title": "ESGE 2022 官方全文（含補充資料）：建議15、20、35–37",
+      "org": "Pennazio M, et al. Endoscopy 2023;55:58–95",
+      "year": 2022,
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1973-3796.pdf#page=22"
+    }
+  ],
+  "remarks": [
+    "息肉切除閾值：ESGE 2015 為 > 10–15 mm；ESGE 2022 已改為 > 15 mm 或有症狀。",
+    "心律調節器：Tabet 2019 彙整 735 次檢查無心臟事件，但 FDA 與主要植入裝置廠商標示仍列為禁忌。",
+    "健保給付條文未核對現行原文。",
+    "磁控膠囊用途、FDA 核可的 AI 軟體與市場主流產品會隨時間改變。"
+  ]
+}

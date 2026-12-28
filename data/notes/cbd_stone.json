@@ -1,0 +1,670 @@
+{
+  "frame": "膽管結石閱讀主線：是否需要 ERCP → 評估困難 → 選開口／碎石 → 未清除時先引流並安排再處理。\n• 預測困難且適合擴張：有限度切開＋大球囊；遠端膽管狹窄或傳統方法不可行時，改評估碎石。\n• 機械碎石與膽道鏡依可行性及專業選擇，不只按結石大小決定。\n• 數據、版本差異與大小分層放在各站的收合補充。",
+  "abbr": "CBD common bile duct（總膽管）｜ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜EST endoscopic sphincterotomy（內視鏡括約肌切開術）｜EPBD endoscopic papillary balloon dilation（內視鏡乳頭球囊擴張術）｜EPLBD endoscopic papillary large balloon dilation（內視鏡乳頭大球囊擴張術）｜ESLBD endoscopic sphincterotomy with large balloon dilation（內視鏡括約肌切開合併大球囊擴張）｜PEP post-endoscopic retrograde cholangiopancreatography pancreatitis（內視鏡逆行性膽胰管攝影後胰臟炎）｜ML mechanical lithotripsy（機械碎石術）｜EHL electrohydraulic lithotripsy（水電擊碎石術）｜Ho:YAG holmium:yttrium-aluminum-garnet laser（鈥釔鋁石榴石雷射）｜ESWL extracorporeal shock wave lithotripsy（體外震波碎石術）｜EUS endoscopic ultrasonography（內視鏡超音波）｜MRCP magnetic resonance cholangiopancreatography（磁振膽胰管攝影）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（20項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "CBD",
+            "common bile duct",
+            "總膽管"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EST",
+            "endoscopic sphincterotomy",
+            "內視鏡括約肌切開術"
+          ],
+          [
+            "EPBD",
+            "endoscopic papillary balloon dilation",
+            "內視鏡乳頭球囊擴張術"
+          ],
+          [
+            "EPLBD",
+            "endoscopic papillary large balloon dilation",
+            "內視鏡乳頭大球囊擴張術"
+          ],
+          [
+            "ESLBD",
+            "endoscopic sphincterotomy with large balloon dilation",
+            "內視鏡括約肌切開合併大球囊擴張"
+          ],
+          [
+            "PEP",
+            "post-endoscopic retrograde cholangiopancreatography pancreatitis",
+            "內視鏡逆行性膽胰管攝影後胰臟炎"
+          ],
+          [
+            "ML",
+            "mechanical lithotripsy",
+            "機械碎石術"
+          ],
+          [
+            "EHL",
+            "electrohydraulic lithotripsy",
+            "水電擊碎石術"
+          ],
+          [
+            "Ho:YAG",
+            "holmium:yttrium-aluminum-garnet laser",
+            "鈥釔鋁石榴石雷射"
+          ],
+          [
+            "ESWL",
+            "extracorporeal shock wave lithotripsy",
+            "體外震波碎石術"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "MRCP",
+            "magnetic resonance cholangiopancreatography",
+            "磁振膽胰管攝影"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "OR",
+            "odds ratio",
+            "勝算比"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "CI",
+            "confidence interval",
+            "信賴區間"
+          ],
+          [
+            "WEO",
+            "World Endoscopy Organization",
+            "世界內視鏡組織"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：治療分支A：膽管結石",
+      "points": [
+        {
+          "text": "依適應症 → 開口 → 取石／碎石閱讀。EST／EPBD／EPLBD／ESLBD負責開口；機械、膽道鏡碎石是處理結石本身。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/cannulation.html",
+          "text": "上一站：進入膽管：插管與括約肌切開"
+        },
+        {
+          "href": "notes/stricture_dx.html",
+          "text": "下一站：治療分支B：狹窄定位與取樣"
+        }
+      ]
+    },
+    {
+      "h": "閱讀路線：先決策，再查操作",
+      "table": {
+        "head": [
+          "順序",
+          "先回答的問題",
+          "細節放哪裡"
+        ],
+        "rows": [
+          [
+            "1｜適應症",
+            "需要 ERCP／先引流嗎？",
+            "膽管炎、膽源性胰臟炎的情境"
+          ],
+          [
+            "2｜總覽",
+            "這次取石走哪條路？",
+            "流程圖；來源與版本另收合"
+          ],
+          [
+            "3｜困難評估",
+            "困難在石頭、位置，還是膽管？",
+            "先看解剖，不硬套大小分層"
+          ],
+          [
+            "4｜開口",
+            "切開、小球囊，或大球囊？",
+            "正文術式全名；詳細比較與試驗收合"
+          ],
+          [
+            "5｜碎石",
+            "機械碎石或膽道鏡？",
+            "選擇理由在正文，清除率與器械細節收合"
+          ],
+          [
+            "6｜未清除",
+            "如何引流、何時再處理？",
+            "支架計畫；特殊部位另列"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "1｜先判斷是否需要 ERCP",
+      "points": [
+        {
+          "text": "ESGE 2019：所有能耐受的 CBD 結石病人都應取石，不論有無症狀。"
+        },
+        {
+          "text": "其他適應症包括不明原因的膽管狹窄（取組織、引流）與十二指腸壺腹腺瘤的內視鏡乳突切除。無症狀的慢性胰臟炎不是 ERCP 的適應症。"
+        },
+        {
+          "text": "最需要 ERCP 的是急性膽管炎（含膽源性胰臟炎合併膽管炎）：ESGE 2019 依 Tokyo Guidelines 2018 分級，重度盡快（合併敗血性休克者 12 小時內）、中度 48–72 小時內引流，輕度擇期。"
+        },
+        {
+          "text": "膽源性胰臟炎若沒有膽管炎或膽道阻塞，不建議 48 小時內緊急 ERCP（ASGE 2019）；仍懷疑 CBD 結石時，先用 EUS 或 MRCP 確認。"
+        },
+        {
+          "text": "慢性腹痛、超音波只見膽囊結石、無症狀但有家族史者，都不是 ERCP 的適應症。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ampullary.html",
+          "text": "壺腹腺瘤：評估與內視鏡乳頭切除"
+        }
+      ]
+    },
+    {
+      "h": "2｜先看取石決策流程",
+      "figs": [
+        {
+          "src": "img/cbd_stone_algorithm_2026.webp",
+          "maxw": 1000,
+          "cap": "困難膽管結石取石流程：依 ESGE／ASGE 2019、2025 歐洲膽道鏡共識與2026經口膽道鏡指引整合的中文教學重繪（AI 輔助；非單一指引原圖、非病例影像）。先判斷能否安全取石，再依膽管解剖選擴張、碎石或暫時引流。點圖可放大。"
+        }
+      ],
+      "points": [
+        {
+          "text": "流程圖是閱讀路線，並非每位病人都必須逐關嘗試：一般取石、EST＋EPLBD 或碎石任一步成功後，確認清除即可結束取石；若不適合大球囊擴張或傳統方法預期不可行，可直接評估膽道鏡碎石。失敗後進入右側欄不代表新發現遠端狹窄。"
+        },
+        {
+          "text": "安全與追蹤：遠端膽管狹窄時不做 EPLBD；球囊上限為遠端膽管直徑。病況或操作不宜繼續、仍需引流時放暫時支架並排定再處理；3–6個月是 ESGE 2019 的移除／更換時限，不是必須等滿才再取石。膽管炎與引流時機另見下方適應症。"
+        }
+      ]
+    },
+    {
+      "h": "流程圖來源與指引年份：需要時展開",
+      "collapsible": true,
+      "points": [
+        {
+          "text": "截至2026-10-28，本次檢索的 ESGE／ASGE 官網膽管結石整體指引仍為2019版；較新的2025歐洲共識與2026經口膽道鏡指引屬專門技術更新，不能誤標為 ESGE／ASGE 2026 取石新版。"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://doi.org/10.1002/ueg2.70123",
+          "text": "2025 歐洲膽道鏡／胰管鏡共識全文：Table 2 S21、S23"
+        },
+        {
+          "href": "https://doi.org/10.1002/jhbp.70036",
+          "text": "2026 經口膽道鏡指引全文：§3.6.3–3.6.5（2025-12先行發表）"
+        }
+      ]
+    },
+    {
+      "h": "3｜預測困難：結石、位置與膽管解剖",
+      "table": {
+        "head": [
+          "類別",
+          "因子"
+        ],
+        "rows": [
+          [
+            "結石本身",
+            "直徑 > 1.5 cm（ESGE）／> 10 mm（ASGE）、多顆、形狀特殊（桶狀）、特別硬、坎頓（impacted）"
+          ],
+          [
+            "位置",
+            "肝內膽管、cystic duct（如 Mirizzi）、位於狹窄上方"
+          ],
+          [
+            "膽管型態",
+            "結石遠端膽管變窄、S 形（sigmoid-shaped）CBD、遠端 CBD 較短、遠端 CBD 角度 < 135°（ASGE 另列走向斜、乳突旁）"
+          ],
+          [
+            "病人與解剖（待查證）",
+            "高齡（> 65 歲）、乳突旁憩室、術後改變的解剖（如 Billroth II）；年齡不在 ESGE／ASGE 的定義內"
+          ]
+        ],
+        "note": "ESGE 2019 §6（p478）定義：大小、數量、形狀、位置，加上遠端狹窄、S 形、坎頓、遠端短、角度 < 135° 等解剖因素；Fig. 2 用於預測一般取石會失敗的是「> 1.5 cm、多顆、遠端 CBD 窄、CBD 有角度」。ASGE 2019 Q4 Discussion 以 > 10 mm、硬度／形狀、遠端異常、坎頓、數量多描述。兩份都沒有列年齡。"
+      }
+    },
+    {
+      "h": "4｜開口：先分清切開與球囊擴張",
+      "table": {
+        "head": [
+          "縮寫",
+          "英文全名",
+          "中文與操作概念"
+        ],
+        "rows": [
+          [
+            "EST",
+            "Endoscopic Sphincterotomy",
+            "內視鏡括約肌切開術：用切開刀切開乳頭括約肌。"
+          ],
+          [
+            "EPBD",
+            "Endoscopic Papillary Balloon Dilation",
+            "內視鏡乳頭球囊擴張術：以球囊擴張乳頭開口。"
+          ],
+          [
+            "EPLBD",
+            "Endoscopic Papillary Large Balloon Dilation",
+            "內視鏡乳頭大球囊擴張術：以大球囊擴張乳頭開口。"
+          ],
+          [
+            "ESLBD",
+            "Endoscopic Sphincterotomy with Large Balloon Dilation",
+            "內視鏡括約肌切開合併大球囊擴張：本篇指先limited EST（有限度切開），再做EPLBD。"
+          ]
+        ],
+        "note": "EST是切開；EPBD／EPLBD是擴張。EPLBD是球囊擴張本身，ESLBD則明確包含切開；適用情境與風險見下方比較表。"
+      }
+    },
+    {
+      "h": "4a｜EPLBD 安全界線：口徑、阻力與時間",
+      "points": [
+        {
+          "text": "氣球大小依結石大小與遠端 CBD 直徑選擇，最大直徑不可超過遠端 CBD（狹窄段上方）的直徑；也要考量遠端是否狹窄與病人耐受度。ESGE §6.1：EPLBD 氣球 12–20 mm，多數研究以遠端 CBD 直徑選大小；氣球大於遠端直徑或有狹窄時穿孔風險增加。"
+        },
+        {
+          "text": "緩慢充氣、觀察腰身（waist）消失；腰身持續或有阻力時不可一直加壓，專家建議壓力不超過製造商建議最大壓力的 75%（75% rule），並停止加壓、改用其他方法。"
+        },
+        {
+          "text": "若要先切開，只做小切或中切（ESGE：乳突頂端距離的 1/3–1/2）；全切 EST 後立刻大氣球擴張會增加出血與穿孔（亞洲 946 人多中心：大切開整體不良事件 OR 3.4、出血 OR 6.2）。"
+        },
+        {
+          "text": "ESGE §6.1：EPLBD 擴張時間為腰身消失後 30–60 秒；RCT 顯示 30 秒與 60 秒的併發症相近。注意這和小球囊 EPBD 的「擴張 5 分鐘優於 1 分鐘」是不同情境。"
+        }
+      ]
+    },
+    {
+      "h": "開口方式詳細比較與指引差異（EST／EPBD／EPLBD）",
+      "table": {
+        "head": [
+          "比較項目",
+          "EPBD",
+          "EPLBD／ESLBD"
+        ],
+        "rows": [
+          [
+            "英文全名／中文",
+            "EPBD = Endoscopic Papillary Balloon Dilation（內視鏡乳頭球囊擴張術）",
+            "EPLBD = Endoscopic Papillary Large Balloon Dilation（內視鏡乳頭大球囊擴張術）；ESLBD = Endoscopic Sphincterotomy with Large Balloon Dilation（內視鏡括約肌切開合併大球囊擴張）"
+          ],
+          [
+            "定義",
+            "不切開，用小氣球（通常 ≤ 10 mm，多為 8 mm）擴張乳突",
+            "≥ 12 mm 氣球；ESLBD = 先小切（limited EST）再 EPLBD"
+          ],
+          [
+            "適用",
+            "ESGE 2019 §5.4：主要用於凝血異常，或術後解剖改變且結石 < 8 mm；不建議常規使用。乳突旁憩室、想保留 sphincter of Oddi 功能者為其他文獻觀點",
+            "大石、困難結石；CBD 需擴張（≥ 12 mm）"
+          ],
+          [
+            "優點",
+            "出血少，保留括約肌功能",
+            "減少機械碎石需求（ESGE 約少 30–50%；ASGE 2019 RCT 9.1% vs 26.1%）"
+          ],
+          [
+            "注意",
+            "較常需 ML；擴張太短（≤ 1 分鐘）PEP 較高",
+            "遠端 CBD 狹窄為禁忌；不可先全切 EST 再擴張；凝血異常者可不切開直接 EPLBD（ESGE Fig. 2）"
+          ]
+        ],
+        "note": "EPLBD原文是Endoscopic Papillary Large Balloon Dilation，指大球囊擴張；ESLBD原文是Endoscopic Sphincterotomy with Large Balloon Dilation，指先limited EST（有限度括約肌切開）再合併大球囊擴張。兩者不是同一縮寫；完整風險與情境見下方。"
+      },
+      "points": [
+        {
+          "text": "ESGE 2019 §6.1（p479，強建議／高品質證據）：limited EST＋EPLBD 是困難 CBD 結石的第一線方法，影像已見大石時同一次就做。ESGE Fig. 2 註明凝血異常者可不切開直接 EPLBD；以前做過 EST 的復發結石，直接擴張原開口，避免延長切開造成出血或穿孔。乳突旁憩室、術後解剖時不切開直接 EPLBD 來自其他文獻；統合分析（Liu 2019）顯示有無先做 EST 的成功率與 PEP 相當。"
+        },
+        {
+          "text": "ESGE 與 ASGE 對「EST＋大球囊 vs 只做 EST」的結論不同：ESGE §6.1 認為整體取石成功率相同，主要好處是機械碎石少約 30–50%；ASGE 2019 Q3（條件性建議／中等證據）的 9 篇 RCT 統合顯示完全清除率較高（96.9% vs 90.7%，OR 2.8），整體不良事件 6.0% vs 8.2% 無顯著差異。兩者都支持 EST 後加大球囊。"
+        },
+        {
+          "text": "Cochrane 2006：EPBD 出血較少，但需要 ML 較多、PEP 較高。EPBD 的益處是減少出血與保留括約肌功能，不是減少胰臟炎或提高取石成功率。"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "h": "小球囊 EPBD：擴張時間試驗",
+      "points": [
+        {
+          "text": "EPBD 只撐開不切開括約肌，術後乳頭水腫可壓迫胰管開口，這是擴張太短時 PEP 較高的機轉。"
+        },
+        {
+          "text": "台灣 RCT（Liao 2010）：EPBD 擴張 5 分鐘比 1 分鐘，PEP 較低（4.8% vs 15.1%），取石失敗也較少。"
+        },
+        {
+          "text": "統合分析（Liao 2012）：擴張時間與 PEP 成反比；≤ 1 分鐘的短擴張 PEP 高於 EST，> 1 分鐘的長擴張與 EST 相當（OR 1.14，95% CI 0.56–2.35）。"
+        },
+        {
+          "text": "WEO 2025：小球囊 EPBD（≤ 10 mm）只在不適合 EST（如出血傾向）時取代切開，擴張時間 > 1 分鐘至 5 分鐘可降低胰臟炎（條件式、低證據）；與 Liao 2010 方向一致。"
+        },
+        {
+          "text": "同一分析中，長擴張的整體併發症有較少的趨勢，但未達統計顯著（OR 0.61，95% CI 0.36–1.04）。"
+        },
+        {
+          "text": "氣球 < 10 mm 較容易引發胰臟炎；亞洲人做 EPBD 不會有較高的 PEP（待查證）。"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "h": "5｜碎石：先看能否套住，再看直視碎石需求",
+      "table": {
+        "head": [
+          "方法",
+          "適合怎麼想",
+          "不要誤讀"
+        ],
+        "rows": [
+          [
+            "機械碎石（mechanical lithotripsy，ML）",
+            "能安全套住結石；大球囊失敗或不適用時可選",
+            "坎頓、結石很大或比膽管粗時可能失敗；不強行套取"
+          ],
+          [
+            "膽道鏡直視碎石",
+            "水電擊碎石（electrohydraulic lithotripsy，EHL）或雷射；傳統方法失敗或預期不可行時考慮",
+            "不必每例都先做機械碎石；選擇依解剖、設備與專業"
+          ],
+          [
+            "體外震波碎石（extracorporeal shock wave lithotripsy，ESWL）",
+            "ESGE 2019：其他方法失敗且缺乏管內碎石設備時考慮",
+            "不是困難膽管結石一律優先的碎石法"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "2025歐洲共識 Table 2 S21：有經驗操作者的傳統取石失敗，或認為不可行時，應考慮膽道鏡直視碎石（中等證據）；S23 支持依設備與經驗選 EHL（水電擊碎石）或雷射，不要求所有人都先接受機械碎石。"
+        },
+        {
+          "text": "2026經口膽道鏡指引 §3.6.3：膽道鏡碎石對困難膽管結石有效（弱建議、證據B），尤其結石比遠端膽管粗者；狹窄膽管仍須注意穿孔。§3.6.5 未認定 EHL 或雷射有足夠證據一律較優。"
+        }
+      ]
+    },
+    {
+      "h": "碎石證據與器械：清除率、併發症及雷射細節",
+      "points": [
+        {
+          "text": "ESGE 2019 §6.2（強建議／中等證據）：EST＋EPLBD 失敗或不適用時用機械碎石；成功率 76–91%，併發症 3–34%，可能需多次。失敗預測因子：坎頓、結石 > 30 mm、結石／CBD 直徑比 > 1（結石比膽管寬）。"
+        },
+        {
+          "text": "機械碎石的併發症：網籃卡住或斷裂（trapped／broken basket）、牽引線斷裂、手柄斷裂，以及膽管炎、胰臟炎、出血、穿孔。ESGE：預定碎石時用經內視鏡通道（through the scope）的碎石網；一般網籃套住大石卡在乳突時，改用內視鏡外（out of the scope）緊急碎石。"
+        },
+        {
+          "text": "膽道鏡下 EHL 或雷射碎石治療困難結石有效且安全（ESGE 2019 §6.3 強建議／中等證據）；單次清除率 69–81%，多次後 97–100%，併發症平均約 7%（以膽管炎最常見）。機型與碎石方式依當地設備與經驗選擇（弱建議）。"
+        },
+        {
+          "text": "ASGE 2019 Q4（條件性建議／很低品質證據）：困難大石可選膽道鏡碎石或含乳頭擴張的傳統方法。182 篇研究：完全清除率兩者都約 92%；第一次就清乾淨膽道鏡較低（69% vs 81%），差異限於有用乳頭擴張的研究；只有在沒做乳頭擴張的研究，膽道鏡才較好（92% vs 79%）。雷射與 EHL 相近（94% vs 91%）。"
+        },
+        {
+          "text": "Ho:YAG 雷射波長約 2.1 µm（2100 nm），能量被水強烈吸收，組織穿透約 0.4–0.5 mm，對周圍組織傷害低。"
+        }
+      ],
+      "collapsible": true
+    },
+    {
+      "h": "6｜這次未清除：暫時引流與再處理計畫",
+      "points": [
+        {
+          "text": "ESGE 2019 §5.3（強建議／中等證據）：取不出來且需引流時，放暫時性塑膠支架；支架可能讓結石縮小或變少，之後再取的成功率 44–96%。"
+        },
+        {
+          "text": "ESGE 2019 §5.5（強建議／中等證據）：這類塑膠支架要在 3–6 個月內移除或更換。RCT：每 3 個月定期更換的膽管炎 7.7%，有症狀才換 35.9%。"
+        },
+        {
+          "text": "ESGE 2019 §5.5（強建議／中等證據）反對以永久支架取代取石：六個系列的膽管炎 34–63%、追蹤 16–39 個月死亡率 2.3–23.5%。只有高齡、多重共病、餘命有限者可審慎考慮。全覆膜自膨式金屬支架（fully covered self-expandable metal stent）可作為塑膠支架替代，但留置時間與成本效益未定。"
+        }
+      ]
+    },
+    {
+      "h": "6a｜特殊解剖與位置：不要只放大乳頭",
+      "table": {
+        "head": [
+          "困難成因",
+          "策略"
+        ],
+        "rows": [
+          [
+            "遠端 CBD 狹窄",
+            "不做 EPLBD；改膽道鏡碎石或先放支架"
+          ],
+          [
+            "肝內膽管結石",
+            "EPLBD 無法處理；膽道鏡、經皮或手術，多專科處理"
+          ],
+          [
+            "坎頓石",
+            "不強行網籃取石；推回擴張處、碎石、先放支架或手術"
+          ]
+        ],
+        "note": "先定位狹窄與結石位置，再決定膽道鏡、引流、經皮或外科路徑；不是所有困難都能靠大球囊解決。"
+      }
+    },
+    {
+      "h": "6b｜Mirizzi：膽囊頸／膽囊管結石壓迫膽管",
+      "points": [
+        {
+          "text": "膽囊頸或 cystic duct 的結石外壓或侵蝕總肝管，造成近端膽管擴張、膽汁滯留型黃疸。膽道攝影可見總肝管在 cystic duct 高度平滑變窄，上方肝內膽管擴張。"
+        },
+        {
+          "text": "處置以手術切除膽囊為主；膽道鏡碎石可作為替代，但不論何種策略都要切除膽囊（ASGE 2019）。"
+        }
+      ]
+    },
+    {
+      "h": "ESWL 與急性膽管炎器械：延伸重點",
+      "collapsible": true,
+      "points": [
+        {
+          "text": "ESGE 2019 §6.4（弱建議／低品質證據）：ESWL 只在傳統方法失敗、又沒有膽道鏡碎石時考慮。需放鼻膽管定位與灌洗、多次碎石再 ERCP 取碎片；清除率 70–90%，雷射最終清除率優於 ESWL（83–97% vs 53–73%），不良事件 9–35.7%。"
+        },
+        {
+          "text": "急性膽管炎合併 CBD 結石的 ERCP 基本器械：導管與 0.035 inch 導線、sphincterotome 與電刀貼片、取石網或機械碎石網。ESWL 是體外碎石機，不屬於 ERCP 器械。"
+        }
+      ]
+    },
+    {
+      "h": "舊的大小分層：不是現行指引門檻",
+      "collapsible": true,
+      "table": {
+        "head": [
+          "困難成因",
+          "策略"
+        ],
+        "rows": [
+          [
+            "大石 1.5–1.8 cm",
+            "EPLBD"
+          ],
+          [
+            "大石 2–3 cm",
+            "EPLBD＋ML"
+          ],
+          [
+            "大石 ≥ 4 cm",
+            "EPLBD＋膽道鏡 EHL／雷射碎石"
+          ]
+        ],
+        "note": "依結石大小分層的數字來源待查證；ESGE 2019 與 ASGE 2019 都沒有這些分層。ESGE Fig. 2 流程：預測困難 → limited EST＋EPLBD（同一次；已切開者擴張原開口）→ 失敗則機械碎石、膽道鏡碎石或 ESWL → 再失敗或院內沒有這些技術，放暫時塑膠支架並轉醫學中心或考慮手術。"
+      }
+    },
+    {
+      "h": "看圖練習：對照上述路徑與特殊病例",
+      "points": [
+        {
+          "text": "CT 與膽胰影像要和感染、膽道、胰臟病史一起看，才分得出處置目標。"
+        },
+        {
+          "text": "膽管攝影看狹窄高度與有無結石外壓；膽囊管或膽囊頸結石外壓總肝管 → Mirizzi syndrome。"
+        },
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "ESLBD 是先小切再用 ≥ 12 mm 氣球擴張；不是全切，也不是 ≥ 10 mm。EPLBD 也可不先切開。"
+    },
+    {
+      "text": "EPBD 的益處是出血少、保留括約肌功能；不是減少胰臟炎，也不是提高取石成功率。"
+    },
+    {
+      "text": "EPBD 擴張時間越長，PEP 越低（5 分鐘優於 1 分鐘）；不是越長越高。"
+    },
+    {
+      "text": "EPLBD 腰身持續或遇阻力時，壓力不超過製造商建議最大壓力的 75% 並停止加壓、改用其他方法；不是一路加到 burst pressure。"
+    },
+    {
+      "text": "遠端 CBD 狹窄與肝內膽管結石不適合 EPLBD 取石。"
+    },
+    {
+      "text": "坎頓結石不可在 EPLBD 後用網籃強行取石。"
+    },
+    {
+      "text": "機械碎石也會引起胰臟炎；不是只有出血和膽管炎。"
+    },
+    {
+      "text": "無症狀 CBD 結石仍是 ERCP 適應症；無症狀慢性胰臟炎不是。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Endoscopic management of common bile duct stones: European Society of Gastrointestinal Endoscopy (ESGE) guideline",
+      "org": "Manes G, et al. Endoscopy 51:472–491",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0862-0346"
+    },
+    {
+      "title": "ASGE guideline on the role of endoscopy in the evaluation and management of choledocholithiasis",
+      "org": "ASGE Standards of Practice Committee; Buxbaum JL, et al. Gastrointest Endosc 89:1075–1105",
+      "year": 2019,
+      "url": "https://doi.org/10.1016/j.gie.2018.10.001"
+    },
+    {
+      "title": "International consensus guidelines for endoscopic papillary large-balloon dilation",
+      "org": "Kim TH, et al. Gastrointest Endosc 83:37–47",
+      "year": 2016,
+      "url": "https://doi.org/10.1016/j.gie.2015.06.016"
+    },
+    {
+      "title": "Endoscopic papillary large balloon dilation: guidelines for pursuing zero mortality",
+      "org": "Lee DK, Han JW. Clin Endosc 45:299–304",
+      "year": 2012,
+      "url": "https://doi.org/10.5946/ce.2012.45.3.299"
+    },
+    {
+      "title": "Randomized trial of 1-minute versus 5-minute endoscopic balloon dilation for extraction of bile duct stones",
+      "org": "Liao WC, et al. Gastrointest Endosc 72:1154–1162",
+      "year": 2010,
+      "url": "https://doi.org/10.1016/j.gie.2010.07.009"
+    },
+    {
+      "title": "Balloon dilation with adequate duration is safer than sphincterotomy for extracting bile duct stones: a systematic review and meta-analyses",
+      "org": "Liao WC, et al. Clin Gastroenterol Hepatol 10:1101–1109",
+      "year": 2012,
+      "url": "https://doi.org/10.1016/j.cgh.2012.05.017"
+    },
+    {
+      "title": "Endoscopic balloon sphincter dilation (sphincteroplasty) versus sphincterotomy for common bile duct stones",
+      "org": "Weinberg BM, et al. Cochrane Database Syst Rev CD004890",
+      "year": 2006,
+      "url": "https://doi.org/10.1002/14651858.CD004890.pub2"
+    },
+    {
+      "title": "Tokyo Guidelines 2018: initial management of acute biliary infection and flowchart for acute cholangitis",
+      "org": "Miura F, et al. J Hepatobiliary Pancreat Sci 25:31–40",
+      "year": 2018,
+      "url": "https://doi.org/10.1002/jhbp.509"
+    },
+    {
+      "title": "Is endoscopic papillary large balloon dilation safe for treating large CBD stones?",
+      "org": "Shim CS, et al. Saudi J Gastroenterol 22:251–259",
+      "year": 2016,
+      "url": "https://doi.org/10.4103/1319-3767.187599"
+    },
+    {
+      "title": "Comparison of endoscopic papillary large balloon dilation with and without a prior endoscopic sphincterotomy for the treatment of patients with large and/or multiple common bile duct stones: a systematic review and meta-analysis",
+      "org": "Liu P, et al. Ther Clin Risk Manag 15:91–101",
+      "year": 2019,
+      "url": "https://doi.org/10.2147/TCRM.S182615"
+    },
+    {
+      "title": "Safety parameters for the use of holmium:YAG laser in the treatment of biliary calculi: the ex-vivo porcine model",
+      "org": "Patel V, et al. Medicina 60:346",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/medicina60020346"
+    },
+    {
+      "title": "European Consensus Recommendations for Direct Cholangioscopy and Pancreatoscopy Using a Modified Delphi Process",
+      "org": "Palmeri E, et al. United European Gastroenterol J 13:1652–1667",
+      "year": 2025,
+      "url": "https://doi.org/10.1002/ueg2.70123"
+    },
+    {
+      "title": "Clinical Practice Guidelines for Peroral Cholangioscopy",
+      "org": "Nagai K, et al. J Hepatobiliary Pancreat Sci 33:58–71",
+      "year": 2026,
+      "url": "https://doi.org/10.1002/jhbp.70036"
+    }
+  ],
+  "remarks": [
+    "75% rule 來自韓國專家建議（Lee & Han 2012），作者自述 75% 是任意訂定，只適用於腰身持續或有阻力時；指的是製造商建議最大壓力，不是 burst pressure。",
+    "大球囊的硬上限是遠端 CBD 直徑（Lee & Han 2012、Shim 2016）；結石大小是選擇氣球的參考，不是上限。綜論寫氣球 12–20 mm、CBD 不得小於氣球。",
+    "Cochrane 2006：EPBD 取石成功率略低於 EST（RR 0.90）。",
+    "Ho:YAG 波長 2100–2140 nm（約 2.1 µm）。Patel 2024 離體研究顯示直接接觸鑽孔效果較強，但避免光纖頂住結石；2025 歐洲共識建議直接或近直接（約 2 mm）接近結石碎石。",
+    "ESGE 2019 與 ASGE 2019 的困難結石定義以結石與解剖因素為主，沒有列年齡；膽管彎曲（S 形 CBD、遠端角度 < 135°）有 ESGE 支持。",
+    "機械碎石清除率 76–91%（ESGE 2019 §6.2）；失敗預測因子是坎頓、> 30 mm、結石／CBD 直徑比 > 1。"
+  ]
+}

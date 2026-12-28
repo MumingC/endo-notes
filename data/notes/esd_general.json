@@ -1,0 +1,709 @@
+{
+  "frame": "ESD 類進階技術的重點分三塊：怎麼切、切完怎麼收、術後怎麼判斷。\n• 怎麼切：依器官、病灶深度與位置選術式（ESD、third space、EID、EFTR），以及水下、肛門口、胃竇等部位技巧。\n• 怎麼收：傷口關閉只在有證據的情境做（右側大腸 ≥ 2 cm、十二指腸、DMI III–V），並預測出血風險。\n• 術後：辨認 PECS、預防食道狹窄，依病理判斷是否為治癒性切除。",
+  "abbr": "ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜TSE third-space endoscopy（第三空間內視鏡）｜POEM peroral endoscopic myotomy（經口內視鏡肌切開術）｜G-POEM gastric peroral endoscopic myotomy（經口內視鏡幽門肌切開術）｜STER submucosal tunneling endoscopic resection（黏膜下隧道內視鏡切除術）｜SEL subepithelial lesion（上皮下病灶）｜MP muscularis propria（固有肌層）｜EID endoscopic intermuscular dissection（內視鏡肌層間剝離術）｜EFTR endoscopic full-thickness resection（內視鏡全層切除術）｜FTRD full-thickness resection device（全層切除裝置）｜TAMIS transanal minimally invasive surgery（經肛門微創手術）｜RFA radiofrequency ablation（射頻消融）｜OTSC over-the-scope clip（套帽式夾）｜PGA polyglycolic acid（聚乙醇酸）｜HGD high-grade dysplasia（高度異生）｜LST laterally spreading tumor（側向生長型腫瘤）｜DMI deep mural injury（深層腸壁損傷）｜PECS post-endoscopic submucosal dissection coagulation syndrome（內視鏡黏膜下剝離後電凝症候群）｜LVI lymphovascular invasion（淋巴管／血管侵犯）｜UC ulcerative colitis（潰瘍性結腸炎）｜NET neuroendocrine tumor（神經內分泌腫瘤）｜WEO World Endoscopy Organization（世界內視鏡組織）｜SNADET superficial non-ampullary duodenal epithelial tumor（表淺非乳頭部十二指腸上皮腫瘤）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（39項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "TSE",
+            "third-space endoscopy",
+            "第三空間內視鏡"
+          ],
+          [
+            "POEM",
+            "peroral endoscopic myotomy",
+            "經口內視鏡肌切開術"
+          ],
+          [
+            "G-POEM",
+            "gastric peroral endoscopic myotomy",
+            "經口內視鏡幽門肌切開術"
+          ],
+          [
+            "STER",
+            "submucosal tunneling endoscopic resection",
+            "黏膜下隧道內視鏡切除術"
+          ],
+          [
+            "SEL",
+            "subepithelial lesion",
+            "上皮下病灶"
+          ],
+          [
+            "MP",
+            "muscularis propria",
+            "固有肌層"
+          ],
+          [
+            "EID",
+            "endoscopic intermuscular dissection",
+            "內視鏡肌層間剝離術"
+          ],
+          [
+            "EFTR",
+            "endoscopic full-thickness resection",
+            "內視鏡全層切除術"
+          ],
+          [
+            "FTRD",
+            "full-thickness resection device",
+            "全層切除裝置"
+          ],
+          [
+            "TAMIS",
+            "transanal minimally invasive surgery",
+            "經肛門微創手術"
+          ],
+          [
+            "RFA",
+            "radiofrequency ablation",
+            "射頻消融"
+          ],
+          [
+            "OTSC",
+            "over-the-scope clip",
+            "套帽式夾"
+          ],
+          [
+            "PGA",
+            "polyglycolic acid",
+            "聚乙醇酸"
+          ],
+          [
+            "HGD",
+            "high-grade dysplasia",
+            "高度異生"
+          ],
+          [
+            "LST",
+            "laterally spreading tumor",
+            "側向生長型腫瘤"
+          ],
+          [
+            "DMI",
+            "deep mural injury",
+            "深層腸壁損傷"
+          ],
+          [
+            "PECS",
+            "post-endoscopic submucosal dissection coagulation syndrome",
+            "內視鏡黏膜下剝離後電凝症候群"
+          ],
+          [
+            "LVI",
+            "lymphovascular invasion",
+            "淋巴管／血管侵犯"
+          ],
+          [
+            "UC",
+            "ulcerative colitis",
+            "潰瘍性結腸炎"
+          ],
+          [
+            "NET",
+            "neuroendocrine tumor",
+            "神經內分泌腫瘤"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸學會"
+          ],
+          [
+            "CSP",
+            "cold snare polypectomy",
+            "冷圈套息肉切除術"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "JNET",
+            "Japan NBI Expert Team classification",
+            "日本窄頻影像專家團隊分類"
+          ],
+          [
+            "NICE",
+            "NBI International Colorectal Endoscopic classification",
+            "窄頻影像大腸內視鏡國際分類"
+          ],
+          [
+            "R0",
+            "R0 resection / microscopically margin-negative resection",
+            "此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫"
+          ],
+          [
+            "SM",
+            "submucosa",
+            "黏膜下層"
+          ],
+          [
+            "CRP",
+            "C-reactive protein",
+            "C反應蛋白"
+          ],
+          [
+            "WBC",
+            "white blood cell count",
+            "白血球數"
+          ],
+          [
+            "LST-G",
+            "laterally spreading tumor, granular type",
+            "顆粒型側向生長腫瘤"
+          ],
+          [
+            "LST-NG",
+            "laterally spreading tumor, nongranular type",
+            "非顆粒型側向生長腫瘤"
+          ],
+          [
+            "MAPS II",
+            "Management of epithelial precancerous conditions and lesions in the stomach, guideline update II",
+            "胃上皮癌前狀態與病變管理指引第二版"
+          ],
+          [
+            "MAPS III",
+            "Management of epithelial precancerous conditions and early neoplasia of the stomach, guideline update III",
+            "胃上皮癌前狀態與早期腫瘤管理指引第三版"
+          ],
+          [
+            "WEO",
+            "World Endoscopy Organization",
+            "世界內視鏡組織"
+          ],
+          [
+            "SNADET",
+            "superficial non-ampullary duodenal epithelial tumor",
+            "表淺非乳頭部十二指腸上皮腫瘤"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "大腸息肉／早期癌閱讀路線",
+      "links": [
+        {
+          "href": "notes/colorectal_pathway.html",
+          "text": "總覽：大腸息肉與早期癌完整處置路線"
+        },
+        {
+          "href": "notes/polyp_dx.html",
+          "text": "① 判讀：Paris／LST、NICE／JNET／Kudo與病理類型"
+        },
+        {
+          "href": "notes/polypectomy.html",
+          "text": "② 切除：CSP／EMR／ESD、傷口與復發"
+        },
+        {
+          "href": "notes/t1crc.html",
+          "text": "③ 術後：Haggitt、病理風險、追加治療與追蹤"
+        }
+      ],
+      "points": [
+        {
+          "text": "先辨認與估深度，再選切法；切完看病理，決定追加處置與追蹤。總覽可連續閱讀，分篇保留實圖與技術細節。"
+        }
+      ]
+    },
+    {
+      "h": "Third space endoscopy",
+      "points": [
+        {
+          "text": "TSE 的步驟：黏膜切開 → 黏膜下剝離建立隧道 → 在隧道空間內做診斷與治療 → 關閉黏膜入口。"
+        },
+        {
+          "text": "黏膜入口要開在離目標（括約肌切開處或腫瘤）一段距離的近端，讓隧道上方黏膜完整，關閉入口即可隔開管腔與切開處。"
+        },
+        {
+          "text": "常見應用：STER、achalasia 的 POEM、胃輕癱的 G-POEM。Inoue 於 2008 年首次在人體做 POEM（2010 年發表）。"
+        },
+        {
+          "text": "STER：AGA 2022 SEL 臨床更新列為 non-exposed；AGA 2024 EFTR 臨床更新建議用於約 3–4 cm 以下的病灶（詳見 SEL 筆記）。"
+        },
+        {
+          "text": "POEM 是 achalasia 內視鏡治療中療效最持久者；G-POEM 針對合併 pylorospasm 的胃輕癱，成功率不如 POEM 治療 achalasia（詳見 achalasia、胃輕癱筆記）。"
+        },
+        {
+          "text": "介入性 EUS 可做組織取樣、液體積聚引流、膽囊引流；這類腔外治療前要與病人做 shared decision making。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "水下 ESD 注意黏膜下剝離平面與血管；不要把肌層暴露直接視為穿孔。"
+        },
+        {
+          "text": "直腸腫瘤做診斷性切除時，要能完整評估深度，並考量 en bloc 的需求。"
+        }
+      ]
+    },
+    {
+      "h": "各部位 ESD 技巧",
+      "points": [
+        {
+          "text": "水下 ESD：浮力撐開黏膜下層、視野放大；出血像煙霧般飄散，可見氣泡。在空氣中才會出現光源的白色反光點。"
+        },
+        {
+          "text": "胃 ESD：先在病灶外緣電燒標記，再於標記點外側切開黏膜（不是沿標記點連線）；剝離面在黏膜下層深層、靠近肌層，以確保垂直切緣。"
+        },
+        {
+          "text": "胃竇 ESD 比胃體大彎容易（待查證）。Lugol 只用於食道鱗狀上皮；早期胃癌用 Paris 分類，Borrmann 用於進行性胃癌。"
+        },
+        {
+          "text": "ESGE 2022 不建議切除前常規做 EUS（判斷黏膜下侵犯的準確度有限）；術前仍需切片確認病理。"
+        },
+        {
+          "text": "胃 neuroendocrine tumor（NET，神經內分泌腫瘤）不能以表面外觀排除：Sato 2015 第 348 頁 Figure 1A–B、第 349 頁正文顯示第一型胃 NET 大部分表面可保留正常腺窩，但中央凹陷處可缺乏腺窩並有擴張的上皮下血管及 corkscrew-shaped capillaries（螺旋狀微血管）。因此，表面結構異常或 corkscrew 均不是排除 NET 的依據；需組織病理確認。"
+        },
+        {
+          "text": "肛門口附近的 LST 仍可做 ESD：依重力方向決定擺位；反轉操作性一般不如正向；傷口不需常規夾閉。注意痔靜脈叢出血與疼痛。"
+        }
+      ]
+    },
+    {
+      "h": "適應症與術式選擇",
+      "table": {
+        "head": [
+          "比較",
+          "ESD",
+          "RFA"
+        ],
+        "rows": [
+          [
+            "學習時間",
+            "較長",
+            "較短"
+          ],
+          [
+            "治療深度",
+            "切除含黏膜下層的整塊檢體",
+            "只燒灼到黏膜層"
+          ],
+          [
+            "病理檢體",
+            "有，可做病理分期",
+            "沒有"
+          ],
+          [
+            "> 3/4 周徑",
+            "術後較易狹窄",
+            "狹窄較少"
+          ]
+        ],
+        "note": "ESGE 2022：ESD 是大多數表淺食道鱗狀細胞癌與表淺胃病灶的首選；十二指腸與小腸不建議常規 ESD。"
+      },
+      "points": [
+        {
+          "text": "UC 合併 dysplasia 不適合 ESD：病灶在發炎黏膜、Kudo Vn、邊界不清；小型 0-Isp 腺瘤用 polypectomy 即可（詳見 IBD 筆記）。"
+        },
+        {
+          "text": "大腸腫瘤依表面構造判讀後配對處置：adenoma → hot EMR／ESD；deep SM 癌、T2 以上 → 外科（判讀細節見大腸息肉判讀筆記）。"
+        }
+      ]
+    },
+    {
+      "h": "T1 大腸癌的切除方式",
+      "table": {
+        "head": [
+          "方式",
+          "切除層次",
+          "限制／性質"
+        ],
+        "rows": [
+          [
+            "ESD",
+            "整層黏膜下層",
+            "可判讀黏膜下侵犯深度；大腸各段皆可"
+          ],
+          [
+            "EID",
+            "環肌與縱肌之間",
+            "文獻幾乎都在直腸（有完整縱肌層），其他腸段尚未建立"
+          ],
+          [
+            "EFTR（FTRD）",
+            "全層",
+            "受器械限制，只能切小型病灶"
+          ],
+          [
+            "TAMIS",
+            "全層",
+            "外科手術，不屬內視鏡治療"
+          ]
+        ],
+        "note": "疑 T1 癌要整塊切除以評估深度；EMR 較難整塊取得足夠深度，最不適合。切除後依病理決定是否追加手術。"
+      }
+    },
+    {
+      "h": "LST-G vs LST-NG",
+      "table": {
+        "head": [
+          "次分型",
+          "黏膜下侵犯型態",
+          "切除時"
+        ],
+        "rows": [
+          [
+            "LST-G homogeneous",
+            "少見",
+            "多可分片 EMR"
+          ],
+          [
+            "LST-G nodular mixed",
+            "集中在大結節下",
+            "大結節處要整塊切除"
+          ],
+          [
+            "LST-NG flat elevated",
+            "可多灶、不易預測",
+            "較易 non-lifting，需染色評估"
+          ],
+          [
+            "LST-NG pseudo-depressed",
+            "最高，常多灶性",
+            "建議 ESD 整塊切除"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "傷口關閉與出血預防",
+      "table": {
+        "head": [
+          "情境",
+          "證據／建議"
+        ],
+        "rows": [
+          [
+            "大腸 ≥ 20 mm 病灶 EMR 後",
+            "預防性夾閉只在近端（右側）降低延遲出血（9.6% → 3.3%）；遠端無益，也未證明能預防穿孔（CLIP trial 2019）"
+          ],
+          [
+            "大腸 ESD 後",
+            "指引不建議常規全面閉合"
+          ],
+          [
+            "十二指腸 EMR／ESD 後",
+            "建議做預防措施：夾閉、OTSC、PGA sheet 覆蓋（日本十二指腸癌指引 2021 CQ5，弱建議；2025 版已發表，未能取得全文核對）。WEO 2026 立場聲明進一步建議：十二指腸內視鏡切除後應常規完整關閉傷口。"
+          ],
+          [
+            "DMI type III–V",
+            "deep mural injury（DMI，深層腸壁損傷）：III 是 MP 損傷／target sign；IV／V 為穿孔，須關閉。完整分型見本頁上方「DMI」延伸閱讀。"
+          ],
+          [
+            "所有息肉切除後",
+            "不需常規夾閉"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "內視鏡縫線系統的關閉力量比止血夾強、能承受較大張力，可救援併發症，但本身也可能造成併發症；費用與操作限制下不能全面取代止血夾。"
+        },
+        {
+          "text": "腸胃道穿孔多數可先用內視鏡關閉（止血夾、OTSC、縫線），不是只能外科救援。"
+        },
+        {
+          "text": "BEST-J score 預測胃 ESD 後出血：10 個變項（各類抗血栓藥與停藥、洗腎、腫瘤 > 30 mm、下 1/3、多發病灶）；≥ 5 分出血率約 29.7%（Hatta 2021）。"
+        },
+        {
+          "text": "< 10 mm 的大腸扁平息肉，cold snare 比 hot snare 的延遲出血更少。"
+        },
+        {
+          "text": "Sydney DMI 原為大腸 EMR 切除後的肌層傷害分類。ESGE 2024 也建議 Type II 夾閉；與早期研究由操作者決定有所不同，詳見獨立 DMI 筆記。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/dmi_kerrison2025_fig7.webp",
+          "cap": "Sydney DMI 六型原始病例圖：A=0，B=I，C=II，D=II 夾閉後，E=III，F=III 夾閉後，G=IV，H=V。0 是藍色完整黏膜下層；I 是完整肌層露出；II 平面不清；III 肌層已受傷；IV／V 有孔洞，V 合併污染。Kerrison & Burgess 2025，Figure 7，CC BY 4.0；僅轉 WebP，未裁切。"
+        }
+      ]
+    },
+    {
+      "h": "2026 WEO：十二指腸 SNADET 的診斷與治療",
+      "table": {
+        "head": [
+          "聲明",
+          "重點（意譯）",
+          "證據品質／建議強度"
+        ],
+        "rows": [
+          [
+            "1.1–1.3 觀察範圍",
+            "診斷性胃鏡應常規看十二指腸球部與第二部分；建議常規看主乳頭（品質指標，記錄率至少 50%）；只有影像或檢驗懷疑遠端病灶時才延伸到第三、四部分。",
+            "低／弱"
+          ],
+          [
+            "1.4 發現",
+            "高解析白光是找 SNADET 的第一步；紅色、較大、凹陷、結節不均提示高度腺瘤或癌。",
+            "中／強"
+          ],
+          [
+            "1.5–1.6 特徵化",
+            "影像強化內視鏡（可加放大）用於判斷性質、劃定範圍與決定切除適應症，並區分低度與高度異生；全面均勻的 white opaque substance（白色不透明物質）偏向低度腺瘤，此物質不規則或缺失、表面或血管不規則偏向高度異生或癌。",
+            "中／強"
+          ],
+          [
+            "1.7 切片",
+            "切片要謹慎，只取 1–2 塊，以免黏膜下纖維化妨礙切除；有經驗者影像判讀有把握時可不切片。",
+            "中／強"
+          ],
+          [
+            "1.8 合併大腸檢查",
+            "發現 SNADET 應建議做大腸鏡（與大腸腺瘤、大腸癌相關）。",
+            "高／強"
+          ],
+          [
+            "1.9 疑侵犯乳頭",
+            "側向生長且懷疑侵犯乳頭者，用側視十二指腸鏡評估；cap 輔助前視鏡較一般胃鏡好，但不能取代。",
+            "低／弱"
+          ],
+          [
+            "2.1–2.2 治療選擇",
+            "內視鏡切除是散發性 SNADET 的首選；無深部黏膜下侵犯徵象者為第一線治療。< 6 mm 可考慮冷切。",
+            "2.1 低／弱；2.2 高／強"
+          ],
+          [
+            "2.3 疑表淺腺癌",
+            "應嘗試整塊切除，術式（EMR 或 ESD）依當地專業能力；> 2 cm 分片 EMR 或 ESD 的選擇視機構經驗。",
+            "低／弱"
+          ],
+          [
+            "2.4 十二指腸 ESD",
+            "只由 ESD 經驗豐富者執行；文獻術中穿孔約 8.5–15%，學習曲線約 25 例熟練、50 例精通。",
+            "中／強"
+          ],
+          [
+            "2.5 延遲性併發症",
+            "接觸膽汁、胰液使延遲出血／穿孔風險升高，尤其第二部分與未關閉傷口者；> 30 mm 出血風險高。",
+            "中／強"
+          ],
+          [
+            "2.6 關閉傷口",
+            "以夾子或縫合裝置完整關閉傷口，特別是乳頭以遠、> 10 mm、使用電燒切除者；關閉可使延遲性併發症由約 21% 降到約 4%。冷切後是否需要預防性關閉仍不明。",
+            "中／強"
+          ],
+          [
+            "2.7 追蹤",
+            "依病理個別化；分片切除者第一次追蹤在 3–6 個月（ESGE：3 個月，無復發再 1 年後）。",
+            "低／弱"
+          ]
+        ],
+        "note": "Arantes VN, et al. Dig Endosc 2026（WEO 胃與十二指腸委員會）：22 位國際專家兩輪 Delphi，≥ 80% 同意為共識，並評定證據品質與建議強度；9 條診斷、7 條治療聲明。"
+      },
+      "points": [
+        {
+          "text": "SNADET（superficial non-ampullary duodenal epithelial tumor，表淺非乳頭部十二指腸上皮腫瘤）：十二指腸壁薄、血管豐富、持續接觸膽汁胰液，所以切除併發症比胃、大腸高，關閉傷口與術者經驗是重點。"
+        },
+        {
+          "text": "關閉傷口的正確說法：不是所有十二指腸切除都一律關閉；WEO 2.6 指的是乳頭以遠、> 10 mm、電燒切除後「應完整關閉」（91% 專家同意、強建議）。小傷口可只用 through-the-scope 夾；> 15 mm 困難，可用夾子加 endoloop、牽線法、OTSC 或縫合裝置。關不起來時要重新評估是否適合內視鏡切除並備外科支援。"
+        },
+        {
+          "text": "各指引對照：日本十二指腸癌指引 2021 CQ5 是「建議預防措施（弱建議）」；WEO 2026 以中等證據、強建議支持完整關閉。注意部位差異：大腸 ESD 後全面關閉傷口並非指引建議，十二指腸則是建議關閉。"
+        }
+      ]
+    },
+    {
+      "h": "併發症",
+      "points": [
+        {
+          "text": "PECS：電燒造成腸壁全層熱傷害但沒有穿孔，表現為發燒、局部腹痛、WBC／CRP 上升；穿孔（free air）不屬於 PECS。"
+        },
+        {
+          "text": "食道 ESD 的併發症：術中穿孔、延遲性出血、吸入性肺炎、食道狹窄。"
+        },
+        {
+          "text": "缺損超過 3/4 周徑時狹窄風險高，要做 steroid 預防（局部注射或口服）；也有主張局部注射合併口服（待查證）。"
+        }
+      ]
+    },
+    {
+      "h": "術後：治癒性切除判斷",
+      "points": [
+        {
+          "text": "ESGE 2022 very low risk（治癒性）切除：en bloc R0、不超過黏膜內癌（鱗狀細胞癌不超過 m2）、分化良好或中等、無 LVI、無潰瘍；不需進一步分期或治療，只要追蹤。"
+        },
+        {
+          "text": "Barrett 相關腺癌符合上述條件（pT1a、分化良好、R0、LVI 陰性）時，追蹤即可，不需食道切除、化放療或輔助化療。（胃病灶的切除後風險分層請依 MAPS III 2025。）"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "TSE 的黏膜入口與目標處要有距離；不是開在同一位置。"
+    },
+    {
+      "text": "G-POEM 的效果不如 POEM 治療 achalasia；不是比較好。"
+    },
+    {
+      "text": "大腸病灶切除後夾閉的效益只限右側 ≥ 2 cm 的延遲出血；不是任何部位都能預防出血與穿孔，也不是所有息肉都要夾閉。"
+    },
+    {
+      "text": "DMI type III–V 要關閉；不是 II–V 都只觀察。"
+    },
+    {
+      "text": "內視鏡縫線系統不能全面取代止血夾。"
+    },
+    {
+      "text": "穿孔可先內視鏡關閉；不是只能外科救援。"
+    },
+    {
+      "text": "PECS 沒有穿孔；有 free air 就不是 PECS。"
+    },
+    {
+      "text": "RFA 只燒到黏膜層；ESD 才能取得含黏膜下層的檢體。"
+    },
+    {
+      "text": "肛門口附近血管豐富，但仍可電刀切開做 ESD。"
+    },
+    {
+      "text": "沒有指引因縫合工具進步而建議切除所有 1–2 cm 腫瘤。"
+    },
+    {
+      "text": "胃 ESD 前要切片確認病理；不是為了避免纖維化而不切片。"
+    },
+    {
+      "text": "EID 目前證據幾乎都在直腸；不是任何腸段都已可操作。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Endoscopic submucosal dissection for superficial gastrointestinal lesions: ESGE Guideline – Update 2022",
+      "org": "Pimentel-Nunes P, et al. Endoscopy 54:591–622",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1811-7025"
+    },
+    {
+      "title": "Clip closure prevents bleeding after endoscopic resection of large colon polyps in a randomized trial",
+      "org": "Pohl H, et al. Gastroenterology 157:977–984",
+      "year": 2019,
+      "url": "https://doi.org/10.1053/j.gastro.2019.03.019"
+    },
+    {
+      "title": "Prediction model of bleeding after endoscopic submucosal dissection for early gastric cancer: BEST-J score",
+      "org": "Hatta W, et al. Gut 70:476–484",
+      "year": 2021,
+      "url": "https://doi.org/10.1136/gutjnl-2019-319926"
+    },
+    {
+      "title": "Clinical practice guidelines for duodenal cancer 2021",
+      "org": "Nakagawa K, et al. J Gastroenterol 57:927–941",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/s00535-022-01919-y"
+    },
+    {
+      "title": "Deep mural injury and perforation after colonic endoscopic mucosal resection: a new classification and analysis of risk factors",
+      "org": "Burgess NG, et al. Gut 66:1779–1789",
+      "year": 2017,
+      "url": "https://doi.org/10.1136/gutjnl-2015-309848"
+    },
+    {
+      "title": "Peroral endoscopic myotomy (POEM) for esophageal achalasia",
+      "org": "Inoue H, et al. Endoscopy 42:265–271",
+      "year": 2010,
+      "url": "https://doi.org/10.1055/s-0029-1244080"
+    },
+    {
+      "title": "AGA Clinical Practice Update on Management of Subepithelial Lesions Encountered During Routine Endoscopy: Expert Review",
+      "org": "Sharzehi K, Sethi A, Savides T. Clin Gastroenterol Hepatol 20:2435–2443",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.cgh.2022.05.054"
+    },
+    {
+      "title": "AGA Clinical Practice Update on Endoscopic Full-Thickness Resection for the Management of Gastrointestinal Subepithelial Lesions: Commentary",
+      "org": "D'Souza LS, Yang D, Diehl D. Gastroenterology 166:345–349",
+      "year": 2024,
+      "url": "https://doi.org/10.1053/j.gastro.2023.11.016"
+    },
+    {
+      "title": "Clinical practice guidelines for duodenal cancer 2025",
+      "org": "Yasuda S, et al. J Gastroenterol",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s00535-026-02514-1"
+    },
+    {
+      "title": "Colorectal polypectomy and EMR: ESGE Guideline – Update 2024（§7.4.1、Figures 8–9）",
+      "org": "ESGE",
+      "year": 2024,
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2024_a-2304-3219.pdf"
+    },
+    {
+      "title": "Updates in the endoscopic management of colorectal polyps（Figures 6–7：DMI 實圖）",
+      "org": "Kerrison C, Burgess NG. Indian J Gastroenterol",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s12664-025-01838-9"
+    },
+    {
+      "title": "Magnifying endoscopy simple diagnostic algorithm for early gastric cancer (MESDA-G)（已核對全文，pp. 387–390、Figures 13–18）",
+      "org": "Muto M, et al. Dig Endosc 28:379–393",
+      "year": 2016,
+      "url": "https://doi.org/10.1111/den.12638"
+    },
+    {
+      "title": "Diagnosis of early gastric cancer using image enhanced endoscopy: a systematic approach（Figures 6–8 可供對照）",
+      "org": "Miyaoka M, et al. Transl Gastroenterol Hepatol 5:50",
+      "year": 2020,
+      "url": "https://tgh.amegroups.org/article/view/5736/html"
+    },
+    {
+      "title": "Endoscopic diagnosis and management of type I neuroendocrine tumors（已核對全文，pp. 348–349、Figure 1A–D）",
+      "org": "Sato Y. World J Gastrointest Endosc 7:346–353",
+      "year": 2015,
+      "url": "https://doi.org/10.4253/wjge.v7.i4.346"
+    },
+    {
+      "title": "World Endoscopy Organization position statements for the role of endoscopy on the diagnosis and treatment of superficial non-ampullary duodenal epithelial tumors（已讀全文，Tables 1–2）",
+      "org": "Arantes VN, et al. Dig Endosc 38:e70240",
+      "year": 2026,
+      "url": "https://doi.org/10.1111/den.70240"
+    }
+  ],
+  "remarks": [
+    "ESGE 2022 全文未能確認類固醇合併療法的建議等級。",
+    "POEM 成功率 1–2 年 91–98%、3–5 年 82–92% 待查證。",
+    "第一例人體 POEM 於 2008 年完成（Inoue），2010 年發表。",
+    "FTRD：文獻多建議病灶 ≤ 30 mm，實際切除標本約 25 mm。",
+    "水下畫面沒有明顯光源反光點；有反光點的是空氣中的畫面。",
+    "十二指腸傷口：日本 2021 版 CQ5 建議 EMR／ESD 後做夾閉或覆蓋等預防（弱建議）；2025 版（Yasuda 2026）只讀到摘要，等級未核對。"
+  ]
+}

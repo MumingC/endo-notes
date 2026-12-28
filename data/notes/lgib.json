@@ -1,0 +1,302 @@
+{
+  "frame": "急性下消化道出血大多會自行停止，死亡率不高；處置重點是先穩定、再找出血點、依病因止血。\n• 時機：住院病人的大腸鏡不必搶在 24 小時內（ACG 2023）。\n• 定位：嚴重出血先做 CTA；找到出血點後可選大腸鏡或血管栓塞。\n• 止血方法看病因：憩室用止血夾或結紮，血管擴張類病灶用 APC。\n• 服抗栓藥者：依 INR 與血小板決定是否矯正，FFP 不是首選。",
+  "abbr": "LGIB lower gastrointestinal bleeding（下消化道出血）｜UGIB upper gastrointestinal bleeding（上消化道出血）｜CTA computed tomography angiography（電腦斷層血管攝影）｜APC argon plasma coagulation（氬電漿凝固術）｜EBL endoscopic band ligation（內視鏡套紮術）｜RFA radiofrequency ablation（射頻消融）｜FFP fresh frozen plasma（新鮮冷凍血漿）｜PCC prothrombin complex concentrate（凝血酶原複合物濃縮劑）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（11項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "LGIB",
+            "lower gastrointestinal bleeding",
+            "下消化道出血"
+          ],
+          [
+            "UGIB",
+            "upper gastrointestinal bleeding",
+            "上消化道出血"
+          ],
+          [
+            "CTA",
+            "computed tomography angiography",
+            "電腦斷層血管攝影"
+          ],
+          [
+            "APC",
+            "argon plasma coagulation",
+            "氬電漿凝固術"
+          ],
+          [
+            "EBL",
+            "endoscopic band ligation",
+            "內視鏡套紮術"
+          ],
+          [
+            "RFA",
+            "radiofrequency ablation",
+            "射頻消融"
+          ],
+          [
+            "FFP",
+            "fresh frozen plasma",
+            "新鮮冷凍血漿"
+          ],
+          [
+            "PCC",
+            "prothrombin complex concentrate",
+            "凝血酶原複合物濃縮劑"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "INR",
+            "international normalized ratio",
+            "國際標準化比值"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "流行病學",
+      "points": [
+        {
+          "text": "LGIB 約占消化道出血的 20%；隨人口老化，發生率有逐漸超過 UGIB 的趨勢。"
+        },
+        {
+          "text": "最常見原因是大腸憩室出血，其次為血管擴張、息肉切除後出血、缺血性腸炎。"
+        },
+        {
+          "text": "Aspirin 與 NSAIDs 會增加 LGIB 與憩室再出血的風險。"
+        },
+        {
+          "text": "多數自行止血，死亡率低（英國全國稽核住院死亡約 3.4%），死亡多與年齡和共病有關。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "直腸微血管擴張與出血，加上骨盆放療史，支持放射性直腸炎。"
+        }
+      ]
+    },
+    {
+      "h": "大腸鏡的時機與止血",
+      "table": {
+        "head": [
+          "病因",
+          "內視鏡止血",
+          "備註"
+        ],
+        "rows": [
+          [
+            "憩室出血",
+            "止血夾、EBL（可合併 epinephrine）",
+            "止血後留 clip 或刺青標記，方便再出血時定位"
+          ],
+          [
+            "血管擴張（angioectasia）",
+            "APC（非接觸式熱凝）",
+            "常在右側大腸、年長者"
+          ],
+          [
+            "放射性直腸炎",
+            "APC（多需 1–3 次）、RFA",
+            "藥物與內視鏡都無效時才考慮手術"
+          ]
+        ],
+        "note": "ACG 2016：APC 用於血管擴張出血；憩室出血可用止血夾或 EBL 止血。「再出血率 < 30%」待查證。"
+      },
+      "points": [
+        {
+          "text": "ACG 2023：需要住院大腸鏡者，建議做非緊急大腸鏡；24 小時內的緊急大腸鏡沒有改善再出血等預後。"
+        },
+        {
+          "text": "CTA 找到出血點後，可依位置與資源選擇大腸鏡止血或血管攝影栓塞，不一定要栓塞。"
+        },
+        {
+          "text": "ASGE 2026 也比較了緊急與非緊急大腸鏡：24 小時內的緊急大腸鏡沒有降低 30 天死亡、手術或輸血需求，只縮短住院約 1 天，與 ACG 2023 方向一致。"
+        }
+      ]
+    },
+    {
+      "h": "放射性直腸炎",
+      "points": [
+        {
+          "text": "骨盆腔放射治療後數月至數年出現血便，直腸可見多發的微血管擴張、易滲血。"
+        },
+        {
+          "text": "補水、止瀉藥只能處理腹瀉，不能止住血管擴張的出血；出血要靠 APC、RFA 等內視鏡治療。"
+        }
+      ]
+    },
+    {
+      "h": "服抗栓藥時的出血",
+      "points": [
+        {
+          "text": "ACG 2016：INR 1.5–2.5 仍可做內視鏡止血；INR > 2.5 應在內視鏡前考慮矯正。"
+        },
+        {
+          "text": "大量出血或需內視鏡止血時，血小板維持 ≥ 5 萬/μL。"
+        },
+        {
+          "text": "FFP 不是首選；warfarin 相關出血需快速矯正時 PCC 優先（ACG-CAG 2022）。"
+        }
+      ]
+    },
+    {
+      "h": "2026 ASGE：急性 LGIB 的內視鏡角色（已核對全文）",
+      "table": {
+        "head": [
+          "問題",
+          "ASGE 2026 建議",
+          "強度／證據"
+        ],
+        "rows": [
+          [
+            "血便＋血行動力不穩",
+            "除非影像已直接證實下消化道出血，一律先做胃鏡排除上消化道出血源",
+            "Best practice advice"
+          ],
+          [
+            "初始檢查：大腸鏡 vs CT",
+            "兩者皆可。穩定（含復甦後穩定）→ 大腸鏡；復甦後仍不穩 → 顯影 CT ± 血管攝影（陽性即栓塞，愈快愈好）",
+            "條件式、極低"
+          ],
+          [
+            "大腸鏡時機",
+            "病人夠穩定、能完成完整清腸時就做，不論時間（不強求 24 小時內）",
+            "條件式、中等"
+          ],
+          [
+            "清腸",
+            "建議完整清腸；例外：強烈懷疑遠端出血源，或位置已知的醫源性出血（息肉切除／EMR／ESD 後、肛管創傷）。放射性直腸炎仍要完整清腸（APC 有爆炸風險）",
+            "強建議、極低"
+          ],
+          [
+            "憩室出血：EBL vs 止血夾",
+            "依位置、經驗與器材。橫結腸及更近端（右側）→ 可行時用 EBL；遠端（左側）→ 止血夾",
+            "條件式、極低"
+          ],
+          [
+            "憩室出血：夾法",
+            "選止血夾時，可行就直接夾血管（direct），優於夾閉整個憩室口（indirect），近端大腸尤然",
+            "條件式、極低"
+          ],
+          [
+            "切除後出血",
+            "TTS 止血夾或熱凝為首選；止血粉作輔助或救援",
+            "Best practice advice"
+          ],
+          [
+            "血管性病灶（angioectasia、放射性直腸炎）",
+            "APC",
+            "Best practice advice"
+          ],
+          [
+            "惡性腫瘤出血",
+            "止血粉或 Nd:YAG 雷射作暫時止血（緩和或手術前過渡）",
+            "Best practice advice"
+          ],
+          [
+            "手術",
+            "最後手段：內視鏡與放射介入都不適用或都失敗時",
+            "Best practice advice"
+          ]
+        ],
+        "note": "Forbes N, et al. ASGE 2026（Gastrointest Endosc，online ahead of print），Table 1 與內文已核對。Best practice advice 不做 GRADE 分級。"
+      },
+      "points": [
+        {
+          "text": "CT vs 大腸鏡（8 篇回溯世代）：先做 CT 者 30 天死亡（OR 12.6）、輸血、住院天數較高，但病人本就較老、較不穩，選擇偏差大；診斷率與初次止血率（約 19–29%）無差異。腎功能中度不良不應阻止嚴重出血者做 CT。"
+        },
+        {
+          "text": "大腸鏡時機（4 篇 RCT）：急診（< 24 小時）與非急診的死亡、再出血、手術、放射介入、輸血、不良事件皆無差異；急診組住院約少 1 天。只看用 24 小時切點的 RCT 時，急診組再出血反而較高（OR 3.05）。若要在 24 小時內做，仍須完整清腸，並在器材齊全的環境進行。"
+        },
+        {
+          "text": "可觀察不介入的例子：穩定、不需輸血、近期已有高品質大腸鏡且只見乙狀結腸憩室者。核醫掃描僅在 CT 或內視鏡不可行或無結論時使用。"
+        },
+        {
+          "text": "憩室 EBL vs 止血夾（7 篇觀察性研究，2329 人，全來自亞洲）：EBL 再出血較少（OR 0.33）、放射介入較少（OR 0.43），但好處只見於右側病灶；EBL 不良事件有增加趨勢（穿孔者全需手術）。EBL 需退鏡裝上結紮器再進鏡，先放標記夾或刺青有助重新找到出血點。"
+        },
+        {
+          "text": "直接 vs 間接夾法（9 篇觀察性研究）：初次止血率相同，但直接夾法再出血較少（OR 0.58）、放射介入較少（OR 0.50）。間接夾法是夾閉整個憩室口，大憩室需 zipper 多夾；開口窄小的憩室難以在內部直接夾。"
+        },
+        {
+          "text": "切除後出血可延遲到 30 天才出現；用 TTS 夾或接觸／非接觸熱凝，右側大腸熱凝要注意穿孔。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "LGIB 的死亡率不高（約 3–4%），不是 > 10%。"
+    },
+    {
+      "text": "現行 ACG 2023 不建議為了趕 24 小時內做緊急大腸鏡；ACG 2016 舊版曾建議高風險者 24 小時內做。"
+    },
+    {
+      "text": "放射性直腸炎出血不會靠止瀉藥快速改善。"
+    },
+    {
+      "text": "CTA 找到出血點後不一定要栓塞；大腸鏡止血也是選項。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Management of patients with acute lower gastrointestinal bleeding: an updated ACG guideline",
+      "org": "Sengupta N, et al. Am J Gastroenterol 118:208–231",
+      "year": 2023,
+      "url": "https://doi.org/10.14309/ajg.0000000000002130"
+    },
+    {
+      "title": "ACG Clinical Guideline: Management of patients with acute lower gastrointestinal bleeding",
+      "org": "Strate LL, Gralnek IM. Am J Gastroenterol 111:459–474",
+      "year": 2016,
+      "url": "https://doi.org/10.1038/ajg.2016.41"
+    },
+    {
+      "title": "Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology",
+      "org": "Oakland K, et al. Gut 68:776–789",
+      "year": 2019,
+      "url": "https://doi.org/10.1136/gutjnl-2018-317807"
+    },
+    {
+      "title": "ACG-CAG Clinical Practice Guideline: Management of anticoagulants and antiplatelets during acute GI bleeding and the periendoscopic period",
+      "org": "Abraham NS, et al. Am J Gastroenterol 117:542–558",
+      "year": 2022,
+      "url": "https://doi.org/10.14309/ajg.0000000000001627"
+    },
+    {
+      "title": "American Society for Gastrointestinal Endoscopy guideline on the role of endoscopy in acute lower gastrointestinal bleeding（已核對全文）",
+      "org": "Forbes N, et al. Gastrointest Endosc (online ahead of print)",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.gie.2026.06.046"
+    }
+  ],
+  "remarks": [
+    "「發生率逐漸高於 UGIB」待查證；住院死亡率 3.4% 取自 BSG 2019 引用的英國全國稽核。",
+    "大腸鏡時機：ACG 2016 曾建議高風險且持續出血者 24 小時內做；ACG 2023 改為非緊急。ASGE 2026（全文）：不論時間、穩定且能完整清腸就做（條件式）；憩室出血右側可行時 EBL、左側止血夾（條件式、極低）。",
+    "放射性直腸炎 APC 平均約 1–3 次。"
+  ]
+}

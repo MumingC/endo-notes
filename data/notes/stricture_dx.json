@@ -1,0 +1,432 @@
+{
+  "frame": "膽道狹窄的診斷是「先假設惡性，再設法取得組織」。\n• 原因：不明狹窄多數是惡性，但約三分之一是良性（IgG4-SC、PSC、術後損傷）。\n• 取樣路徑依位置選：遠端靠 EUS＋ERCP，肝門靠 ERCP brush＋biopsy，仍不明時加 cholangioscopy（ESGE 2025）。\n• 影像與病理鑑別：PSC、IgG4-SC、CCA、autoimmune pancreatitis 各有特徵。",
+  "abbr": "CCA cholangiocarcinoma（膽管癌）｜PSC primary sclerosing cholangitis（原發性硬化性膽管炎）｜IgG4-SC immunoglobulin G4-related sclerosing cholangitis（免疫球蛋白G4相關硬化性膽管炎）｜AIP autoimmune pancreatitis（自體免疫性胰臟炎）｜PBC primary biliary cholangitis（原發性膽汁性膽管炎）｜EUS-TA endoscopic ultrasound-guided tissue acquisition（內視鏡超音波導引組織採檢）｜FNA fine-needle aspiration（細針抽吸）｜FNB fine-needle biopsy（細針切片）｜IBD inflammatory bowel disease（發炎性腸道疾病）｜CBD common bile duct（總膽管）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（26項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "CCA",
+            "cholangiocarcinoma",
+            "膽管癌"
+          ],
+          [
+            "PSC",
+            "primary sclerosing cholangitis",
+            "原發性硬化性膽管炎"
+          ],
+          [
+            "IgG4-SC",
+            "immunoglobulin G4-related sclerosing cholangitis",
+            "免疫球蛋白G4相關硬化性膽管炎"
+          ],
+          [
+            "AIP",
+            "autoimmune pancreatitis",
+            "自體免疫性胰臟炎"
+          ],
+          [
+            "PBC",
+            "primary biliary cholangitis",
+            "原發性膽汁性膽管炎"
+          ],
+          [
+            "EUS-TA",
+            "endoscopic ultrasound-guided tissue acquisition",
+            "內視鏡超音波導引組織採檢"
+          ],
+          [
+            "FNA",
+            "fine-needle aspiration",
+            "細針抽吸"
+          ],
+          [
+            "FNB",
+            "fine-needle biopsy",
+            "細針切片"
+          ],
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "CBD",
+            "common bile duct",
+            "總膽管"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "CEA",
+            "carcinoembryonic antigen",
+            "癌胚抗原"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "EUS-FNA",
+            "endoscopic ultrasound-guided fine-needle aspiration",
+            "內視鏡超音波導引細針抽吸"
+          ],
+          [
+            "HCC",
+            "hepatocellular carcinoma",
+            "肝細胞癌"
+          ],
+          [
+            "MRCP",
+            "magnetic resonance cholangiopancreatography",
+            "磁振膽胰管攝影"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "AFP",
+            "alpha-fetoprotein",
+            "甲型胎兒蛋白"
+          ],
+          [
+            "HBsAg",
+            "hepatitis B surface antigen",
+            "B型肝炎表面抗原"
+          ],
+          [
+            "IgG4",
+            "immunoglobulin G4",
+            "免疫球蛋白G4"
+          ],
+          [
+            "FISH",
+            "fluorescence in situ hybridization",
+            "螢光原位雜交"
+          ],
+          [
+            "CD138",
+            "cluster of differentiation 138",
+            "分化群138免疫標記"
+          ],
+          [
+            "FCSEMS",
+            "fully covered self-expandable metal stent",
+            "全覆膜自膨式金屬支架"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：治療分支B：狹窄定位與取樣",
+      "points": [
+        {
+          "text": "這篇負責狹窄位置、可能病因及取樣。支架選擇讀膽道支架選擇，肝門引流範圍讀肝門阻塞；需要急迫感染引流時不等待完整病理才處理。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/cbd_stone.html",
+          "text": "上一站：治療分支A：膽管結石"
+        },
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "下一站：狹窄治療：支架種類與良性狹窄"
+        }
+      ]
+    },
+    {
+      "h": "不明狹窄：原因與機率",
+      "points": [
+        {
+          "text": "不明膽道狹窄指 ERCP 取樣後仍無法確診者；多數最後是惡性，但最多約三分之一是良性。"
+        },
+        {
+          "text": "常見原因：perihilar CCA、IgG4-SC、PSC、膽管損傷。PBC 侵犯的是肝內小膽管，不會造成膽管攝影上的狹窄。"
+        },
+        {
+          "text": "良性膽道狹窄最常見的原因是手術後損傷，以膽囊切除術最多；其他包括肝移植吻合處、慢性胰臟炎、PSC、IgG4-SC。"
+        }
+      ]
+    },
+    {
+      "h": "依位置選取樣路徑（ESGE 2025）",
+      "table": {
+        "head": [
+          "狹窄位置",
+          "建議取樣"
+        ],
+        "rows": [
+          [
+            "遠端肝外，合併黃疸，無胰臟腫塊",
+            "EUS-TA＋ERCP 取樣合併"
+          ],
+          [
+            "遠端肝外，無黃疸或症狀",
+            "以 EUS 為優先（待查證；不需要先引流）"
+          ],
+          [
+            "肝門",
+            "ERCP：brush cytology＋透視下切片一起做"
+          ],
+          [
+            "肝門，ERCP 取樣不足",
+            "無法根治切除或有可及管外病灶時，才加 EUS-TA"
+          ],
+          [
+            "ERCP 取樣後仍不明",
+            "加 cholangioscopy 直視下切片"
+          ]
+        ],
+        "note": "初步影像以 MRI／MRCP 為主；腫瘤標記（CA19-9）不能單獨區分良惡性。"
+      },
+      "points": [
+        {
+          "text": "可切除的疑似胰臟腫瘤造成的狹窄，術前不一定要有切片證據；影像高度懷疑時可直接手術。"
+        }
+      ]
+    },
+    {
+      "h": "取組織的方法",
+      "points": [
+        {
+          "text": "Brush cytology 敏感度低，刷兩次以上（double brushing）可提高診斷率。"
+        },
+        {
+          "text": "併用兩種以上方法（brush、forceps biopsy、FISH、EUS-FNA／FNB）可提高惡性診斷的敏感度。"
+        },
+        {
+          "text": "惡性遠端狹窄或有腫塊時，EUS-FNA／FNB 的診斷率高於 ERCP 取樣。"
+        },
+        {
+          "text": "Cholangioscopy 直視下切片最好在第一次 ERCP、放支架之前做，肝外狹窄至少取 4 塊（ESGE 2025 cholangioscopy 品質標準）。"
+        },
+        {
+          "text": "取樣後診斷未定、合併膽管炎：先放可取出的支架（塑膠或 FCSEMS）跨過狹窄引流，不放 uncovered SEMS；理由與 ESGE 2026 更新見膽道支架「病因未明」。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "膽道支架：病因未明先放可取出的支架"
+        }
+      ]
+    },
+    {
+      "h": "PSC、IgG4-SC、CCA 鑑別",
+      "table": {
+        "head": [
+          "",
+          "PSC",
+          "IgG4-SC",
+          "CCA"
+        ],
+        "rows": [
+          [
+            "狹窄分布",
+            "瀰漫、多處",
+            "單一或多處（type 1–4）",
+            "多為單一"
+          ],
+          [
+            "膽管攝影",
+            "band-like 狹窄、串珠狀（beaded）、枯枝狀（pruned）",
+            "節段性狹窄、下段 CBD 狹窄、長狹窄合併上游擴張",
+            "—"
+          ],
+          [
+            "管壁／邊界",
+            "邊界較不清楚",
+            "對稱增厚、邊界平滑",
+            "不對稱增厚、邊界不清"
+          ],
+          [
+            "合併疾病",
+            "IBD",
+            "AIP；血清 IgG4 ≥ 135 mg/dL",
+            "—"
+          ]
+        ],
+        "note": "IgG4-SC 依日本 2020 診斷基準按狹窄位置分 type 1（只侵犯遠端膽管）到 type 4（肝門）。"
+      }
+    },
+    {
+      "h": "看圖鑑別：膽管癌 vs AIP",
+      "table": {
+        "head": [
+          "",
+          "CBD cancer",
+          "AIP（type 1）"
+        ],
+        "rows": [
+          [
+            "影像",
+            "膽管局部狹窄或增厚，上游膽管擴張",
+            "胰臟瀰漫腫大（sausage-shaped），EUS 呈瀰漫低迴音"
+          ],
+          [
+            "檢驗",
+            "CA19-9、CEA 常升高",
+            "IgG4 可升高；CA19-9 多正常"
+          ],
+          [
+            "病理",
+            "惡性腺上皮細胞",
+            "淋巴漿細胞浸潤、storiform fibrosis；CD138（syndecan-1）標出大量漿細胞"
+          ]
+        ],
+        "note": "IgG4 正常不能排除 AIP，CA19-9 正常也不能排除癌症；最後靠影像加組織。"
+      },
+      "points": [
+        {
+          "text": "刷檢細胞學怎麼看：先看排列（整齊蜂巢狀片 vs 擁擠立體團塊），再看細胞核（大小一致 vs 變大、大小不一、核膜不規則、核質比高）。背景有大量發炎細胞時，核變大可以只是反應性變化。"
+        },
+        {
+          "text": "IgG4 硬化性膽管炎／AIP 的刷檢通常只見發炎與反應性非典型，看不到 IgG4 漿細胞浸潤或 storiform fibrosis；這些要靠組織切片（如乳頭或 EUS-FNB）加 IgG4 免疫染色。所以「刷檢只有非典型」既不能排除癌，也不能確診 IgG4 病變。"
+        },
+        {
+          "text": "Sugimoto 2015（手術證實膽管癌 76 例、良性狹窄 50 例）：刷檢抹片敏感度 32%，刷完再沖洗收集的膽汁沖洗液提高到 70%；良性病例無偽陽性。細胞學特異度高、敏感度低，陰性不能排除癌。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "膽道刷檢後沖洗液細胞學（Papanicolaou 染色，400 倍）。a 正常膽管上皮（class I）：蜂巢狀單層片狀排列，細胞核小而大小一致、間距平均。b 良性但有非典型（class III）：上皮團中核變大、排列較亂，背景有發炎細胞；IgG4 硬化性膽管炎、PSC、結石或放過支架後常見，是最容易被誤判為癌的情形。c 腺癌（class V）：立體巢狀細胞團，核明顯變大、大小不一、核膜不規則，核質比高。",
+          "link": {
+            "text": "看原圖：Sugimoto 2015，Figure 2",
+            "href": "https://doi.org/10.1055/s-0034-1391666"
+          }
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "膽管癌要把 CT 與刷檢細胞學一起看；不能把所有膽道狹窄單憑影像判為惡性。"
+        },
+        {
+          "text": "CT／EUS 見瀰漫胰臟腫大與低回音支持 AIP，須與局部胰癌整體鑑別。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "PSC 多處狹窄、CCA 多單一狹窄。"
+    },
+    {
+      "text": "PSC 的典型表現是 band-like、beaded、pruned；「下段 CBD 狹窄」較支持 IgG4-SC，「匯合部狹窄後擴張」也不是 PSC 特徵。"
+    },
+    {
+      "text": "良性狹窄最常見原因是膽囊切除術後，不是肝移植。"
+    },
+    {
+      "text": "PBC 不會造成膽管狹窄，不在不明狹窄的鑑別名單內。"
+    },
+    {
+      "text": "可切除的胰臟腫瘤不需「務必」術前 EUS 切片。"
+    },
+    {
+      "text": "B 肝帶原者的阻塞性黃疸不一定是 HCC；沒有肝腫塊時，要先評估膽管與胰臟。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Diagnostic work-up of bile duct strictures: ESGE Guideline",
+      "org": "Facciorusso A, et al. Endoscopy 57:166–185",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2481-7048"
+    },
+    {
+      "title": "Quality standards and curriculum for training in cholangiopancreatoscopy: ESGE Position Statement",
+      "org": "Johnson G, et al. Endoscopy 57:1056–1069",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2619-8434"
+    },
+    {
+      "title": "Endoscopic and novel approaches for evaluation of indeterminate biliary strictures",
+      "org": "Lin TY, et al. J Formos Med Assoc 125:907–910",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.jfma.2025.05.036"
+    },
+    {
+      "title": "EASL Clinical Practice Guidelines on sclerosing cholangitis",
+      "org": "European Association for the Study of the Liver. J Hepatol 77:761–806",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.jhep.2022.05.011"
+    },
+    {
+      "title": "Classification and diagnostic criteria for IgG4-related sclerosing cholangitis",
+      "org": "Naitoh I, Nakazawa T. Gut Liver 16:28–36",
+      "year": 2022,
+      "url": "https://doi.org/10.5009/gnl210116"
+    },
+    {
+      "title": "ASGE guideline on the role of endoscopy in the management of malignant hilar obstruction",
+      "org": "Qumseya BJ, et al. Gastrointest Endosc 94:222–234.e22",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.gie.2020.12.035"
+    },
+    {
+      "title": "Cholangiography can discriminate sclerosing cholangitis with autoimmune pancreatitis from primary sclerosing cholangitis",
+      "org": "Nakazawa T, et al. Gastrointest Endosc 60:937–944",
+      "year": 2004,
+      "url": "https://doi.org/10.1016/s0016-5107(04)02229-1"
+    },
+    {
+      "title": "Endoscopic biliary stenting: indications, choice of stents, and results: ESGE Clinical Guideline – Updated October 2017",
+      "org": "Dumonceau JM, et al. Endoscopy 50:910–930",
+      "year": 2018,
+      "url": "https://doi.org/10.1055/a-0659-9864"
+    },
+    {
+      "title": "Diagnosis of bile duct cancer by bile cytology: usefulness of post-brushing biliary lavage fluid",
+      "org": "Sugimoto S, et al. Endosc Int Open 3:E323–E328",
+      "year": 2015,
+      "url": "https://doi.org/10.1055/s-0034-1391666"
+    }
+  ],
+  "remarks": [
+    "CA19-9 < 0.8 U/mL 可能是 Lewis 抗原陰性者，不能單憑它排除胰臟癌。",
+    "ESGE 2025 對合併黃疸的肝外狹窄建議 EUS-TA＋ERCP 合併使用。",
+    "Nakazawa 2004：IgG4-SC 特徵為節段性狹窄、長狹窄合併上游擴張、遠端 CBD 狹窄。",
+    "ESGE 2025 初步影像以 MRI／MRCP 為主。"
+  ]
+}

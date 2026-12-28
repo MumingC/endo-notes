@@ -1,0 +1,315 @@
+{
+  "frame": "胃輕癱要同時符合三件事：有症狀、客觀證實胃排空延遲、排除機械性阻塞。\n• 診斷：先內視鏡排除阻塞，再用標準化的胃排空測試（4 小時固體餐）證實延遲。\n• 治療：飲食、血糖控制、停 opioid 與藥物是第一線；幽門導向治療（G-POEM）留給藥物無效、且選對病人者。",
+  "abbr": "G-POEM gastric peroral endoscopic myotomy（經口內視鏡幽門肌切開術）｜POEM peroral endoscopic myotomy（經口內視鏡肌切開術）｜SGE scintigraphic gastric emptying（胃排空閃爍造影）｜GEBT gastric emptying breath test（胃排空呼氣試驗）｜WMC wireless motility capsule（無線腸胃動力膠囊）｜FD functional dyspepsia（功能性消化不良）｜ICC interstitial cells of Cajal（卡哈爾間質細胞）｜GCSI Gastroparesis Cardinal Symptom Index（胃輕癱主要症狀指數）｜EndoFLIP endoluminal functional lumen imaging probe（管腔內功能性管腔影像探測系統，為設備名稱）｜DI distensibility index（擴張性指數）｜HRM high-resolution manometry（高解析度壓力檢查；本站主要指食道）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（16項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "G-POEM",
+            "gastric peroral endoscopic myotomy",
+            "經口內視鏡幽門肌切開術"
+          ],
+          [
+            "POEM",
+            "peroral endoscopic myotomy",
+            "經口內視鏡肌切開術"
+          ],
+          [
+            "SGE",
+            "scintigraphic gastric emptying",
+            "胃排空閃爍造影"
+          ],
+          [
+            "GEBT",
+            "gastric emptying breath test",
+            "胃排空呼氣試驗"
+          ],
+          [
+            "WMC",
+            "wireless motility capsule",
+            "無線腸胃動力膠囊"
+          ],
+          [
+            "FD",
+            "functional dyspepsia",
+            "功能性消化不良"
+          ],
+          [
+            "ICC",
+            "interstitial cells of Cajal",
+            "卡哈爾間質細胞"
+          ],
+          [
+            "GCSI",
+            "Gastroparesis Cardinal Symptom Index",
+            "胃輕癱主要症狀指數"
+          ],
+          [
+            "EndoFLIP",
+            "endoluminal functional lumen imaging probe",
+            "管腔內功能性管腔影像探測系統，為設備名稱"
+          ],
+          [
+            "DI",
+            "distensibility index",
+            "擴張性指數"
+          ],
+          [
+            "HRM",
+            "high-resolution manometry",
+            "高解析度壓力檢查；本站主要指食道"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "FDA",
+            "Food and Drug Administration",
+            "美國食品藥物管理局"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "GES",
+            "gastric electrical stimulation",
+            "胃電刺激；本站 gastroparesis 依 ACG 2022 語境使用"
+          ],
+          [
+            "MMC",
+            "migrating motor complex",
+            "移行性運動複合波"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "定義、機轉與病因",
+      "points": [
+        {
+          "text": "定義（Rome 2025）：胃與近端小腸沒有機械性阻塞，卻因胃排空延遲出現慢性症狀。"
+        },
+        {
+          "text": "主要（cardinal）症狀是噁心、嘔吐；早飽與餐後飽脹常同時存在。"
+        },
+        {
+          "text": "機轉：迷走神經、平滑肌、ICC 與腸神經元受損，造成胃竇收縮差、幽門功能異常。"
+        },
+        {
+          "text": "病因：最多是 idiopathic，其次是糖尿病；其他包括術後迷走神經損傷，以及 opioid、抗膽鹼藥等藥物。潰瘍性結腸炎不是胃輕癱的病因。"
+        },
+        {
+          "text": "糖尿病胃輕癱與長期血糖控制不良、自律神經病變有關；ACG 2022 建議盡量控制血糖，以減少日後惡化。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "胃排空核醫圖看胃內活性是否隨時間下降；排空延遲仍須先排除機械性阻塞。"
+        }
+      ]
+    },
+    {
+      "h": "胃排空測試：方法與判讀",
+      "table": {
+        "head": [
+          "檢查",
+          "定位",
+          "限制"
+        ],
+        "rows": [
+          [
+            "SGE（閃爍造影）",
+            "黃金標準；固體餐、至少 3 小時，最好 4 小時",
+            "有輻射；低脂 EggBeaters 餐熱量與脂肪低，與 FD 重疊多"
+          ],
+          [
+            "13C-spirulina GEBT",
+            "以 SGE 驗證過，FDA 核准；無輻射、可重複，適合追蹤",
+            "需特定試驗餐"
+          ],
+          [
+            "WMC",
+            "ACG 2022 列為可替代的檢查，可同時看小腸、大腸通過時間",
+            "膠囊是不可消化固體，隨 MMC 排出，不等於食物的排空"
+          ],
+          [
+            "胃超音波",
+            "無輻射",
+            "受操作者影響大；不是共識的診斷工具"
+          ],
+          [
+            "胃鏡見食物殘留",
+            "提示，不能確診",
+            "陽性預測值只有約 55%，受 opioid 等藥物干擾"
+          ]
+        ],
+        "note": "Rome 2025 共識：用混合營養組成的固體餐，做 4 小時 scintigraphy 或呼氣測試。Abell 2008 標準化判讀（低脂蛋白餐，「蛋白」指 egg white，255 kcal、2% 脂肪）：延遲＝1 h 殘留 > 90%、2 h > 60%、4 h > 10%；1 h 殘留 < 30% 為快速排空。延長到 4 小時可提高延遲排空的檢出率。"
+      },
+      "points": [
+        {
+          "text": "ACG 2022：測試前約 48 小時停用會影響排空的藥物（opioid、cannabinoid、prokinetic、止吐藥、neuromodulator）。"
+        },
+        {
+          "text": "只做 2 小時的 scintigraphy 會漏診；延長到 4 小時才能提高診斷準確性。"
+        },
+        {
+          "text": "安排胃排空檢查的情況：糖尿病患出現噁心、嘔吐等症狀；血糖控制不穩而懷疑胃排空異常；嚴重逆流性食道炎評估是否合併排空延遲。內視鏡減重前不需例行安排。"
+        },
+        {
+          "text": "Scintigraphy 判讀：靜態影像中胃內放射活性持續存在，time-activity curve 下降緩慢、半排空時間延長或測不到，代表排空延遲。"
+        }
+      ]
+    },
+    {
+      "h": "治療：先內科，後幽門",
+      "points": [
+        {
+          "text": "第一線：飲食調整（少量多餐、小顆粒低脂飲食）、營養支持、停用 opioid、糖尿病者控制血糖。"
+        },
+        {
+          "text": "藥物：metoclopramide（美國唯一核准藥，有 tardive dyskinesia 警語）、domperidone（可取得地區可用，注意 QT）；erythromycin 會快速耐藥，只適合短期（1–4 週）。止吐藥改善症狀但不加速排空。"
+        },
+        {
+          "text": "症狀不一定都來自排空延遲：胃輕癱與 FD 症狀重疊，要評估是否合併 FD 與心理因素，不能一律直接給 prokinetic。"
+        },
+        {
+          "text": "幽門內肉毒桿菌注射：ACG 2022 依兩個 RCT 不建議使用（strong recommendation）。"
+        }
+      ]
+    },
+    {
+      "h": "G-POEM",
+      "table": {
+        "head": [
+          "項目",
+          "內容"
+        ],
+        "rows": [
+          [
+            "適應症",
+            "藥物治療無效的難治性胃輕癱（ACG 2022：建議幽門肌切開優於不治療，條件式建議）"
+          ],
+          [
+            "臨床成功率",
+            "1 年約 61–72%（統合分析）；與外科 pyloroplasty 相當"
+          ],
+          [
+            "不良事件",
+            "約 8%，多可內視鏡處理"
+          ],
+          [
+            "長期效果",
+            "2–3 年資料仍少，需要更多研究"
+          ]
+        ],
+        "note": "比起外科幽門成形術，G-POEM 併發症較少、住院較短。"
+      },
+      "points": [
+        {
+          "text": "選擇病人：術前可用 EndoFLIP 評估幽門功能。幽門 DI 偏低（可擴張性差）代表 pylorospasm，較可能從 G-POEM 獲益；術後 DI 上升與臨床成功相關。"
+        },
+        {
+          "text": "較佳候選者（待查證）：合併 pylorospasm、GCSI 平均 > 2（以噁心、嘔吐為主）、4 小時殘留 > 20%、對其他幽門導向治療有反應。"
+        },
+        {
+          "text": "Third-space endoscopy 用於胃輕癱的理由：部分病人有 pylorospasm，切開幽門可改善症狀。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "EndoFLIP 幽門 DI 低才代表 pylorospasm；DI 高（如 > 10 mm²/mmHg）不是。"
+    },
+    {
+      "text": "G-POEM 是藥物無效後的選擇，不是第一線治療。"
+    },
+    {
+      "text": "G-POEM 1 年臨床成功率約六至七成、不良事件約 8%。"
+    },
+    {
+      "text": "難治性胃輕癱不是都能靠幽門導向治療改善：效果取決於有沒有幽門功能異常，肉毒桿菌注射在 RCT 中無效。"
+    },
+    {
+      "text": "診斷特發性胃輕癱需要症狀＋4 小時客觀排空延遲＋排除阻塞；只有脹氣、早飽不夠，2 小時檢查不夠，胃鏡見食物殘留也不夠。"
+    },
+    {
+      "text": "13C-spirulina 呼氣測試是 FDA 核准且仍建議使用的方法，沒有被撤銷。"
+    },
+    {
+      "text": "POEM 用於胃輕癱的效果不如用於 achalasia：胃輕癱的機轉更複雜，幽門只是其中一環。"
+    },
+    {
+      "text": "糖尿病胃輕癱首選不是靜脈 erythromycin，也不是幽門支架。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rome Foundation and international neurogastroenterology and motility societies' consensus on idiopathic gastroparesis",
+      "org": "Schol J, et al. Lancet Gastroenterol Hepatol 10:68–81",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/S2468-1253(24)00284-X"
+    },
+    {
+      "title": "ACG Clinical Guideline: Gastroparesis",
+      "org": "Camilleri M, et al. Am J Gastroenterol 117:1197–1220",
+      "year": 2022,
+      "url": "https://doi.org/10.14309/ajg.0000000000001874"
+    },
+    {
+      "title": "Consensus recommendations for gastric emptying scintigraphy",
+      "org": "Abell TL, et al. Am J Gastroenterol 103:753–763",
+      "year": 2008,
+      "url": "https://doi.org/10.1111/j.1572-0241.2007.01636.x"
+    },
+    {
+      "title": "Systematic review with meta-analysis: one-year outcomes of G-POEM for refractory gastroparesis",
+      "org": "Kamal F, et al. Aliment Pharmacol Ther 55:168–177",
+      "year": 2022,
+      "url": "https://doi.org/10.1111/apt.16725"
+    },
+    {
+      "title": "Long-term efficacy of G-POEM for refractory gastroparesis: a systematic review and meta-analysis",
+      "org": "Mandarino FV, et al. DEN Open 5:e70021",
+      "year": 2024,
+      "url": "https://doi.org/10.1002/deo2.70021"
+    },
+    {
+      "title": "Clinical efficacy of G-POEM in refractory gastroparesis: meta-analysis using surgical pyloroplasty as comparator",
+      "org": "Mohan BP, et al. Surg Endosc 34:3352–3367",
+      "year": 2020,
+      "url": "https://doi.org/10.1007/s00464-019-07135-9"
+    },
+    {
+      "title": "ACG Clinical Guidelines: Diagnosis and Management of Achalasia",
+      "org": "Vaezi MF, et al. Am J Gastroenterol 115:1393–1411",
+      "year": 2020,
+      "url": "https://doi.org/10.14309/ajg.0000000000000731"
+    }
+  ],
+  "remarks": [
+    "標準化切點（Abell 2008）是低脂蛋白餐的 2 小時與 4 小時；3 小時與燕麥餐沒有通用切點。",
+    "EndoFLIP 低 DI 的切點各文獻不一，本頁只寫「DI 偏低」。",
+    "「嚴重逆流性食道炎」列為胃排空檢查適應症，指引未明列。"
+  ]
+}

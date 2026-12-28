@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>NICE Classification</title>
+<style>
+/* Same tokens as the main page; one reading column with figures at full column width. */
+:root{
+  --page:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+  --grid:#e1e0d9; --base:#c3c2b7; --ring:rgba(11,11,11,.10);
+  --accent:#2a78d6; --chip:#eef3fb; --chip-ink:#1c5cab; --warn-bg:#fff4dc; --warn-ink:#7a4d00;
+  --mucosa:#e9a7a0; --mucosa-line:#b8574c; --lesion:#2a78d6;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --page:#0d0d0d; --surface:#1a1a19; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --chip:#1d2a3c; --chip-ink:#9ec5f4; --warn-bg:#3a2c0c; --warn-ink:#fab219;
+  --mucosa:#6b3a35; --mucosa-line:#e08a7f; --lesion:#86b6ef; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --page:#0d0d0d; --surface:#1a1a19; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --chip:#1d2a3c; --chip-ink:#9ec5f4; --warn-bg:#3a2c0c; --warn-ink:#fab219;
+  --mucosa:#6b3a35; --mucosa-line:#e08a7f; --lesion:#86b6ef; color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.75 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  padding:env(safe-area-inset-top,0px) 16px env(safe-area-inset-bottom,0px)}
+main{max-width:760px;margin:0 auto;padding-block:20px 48px}
+a{color:var(--accent)}
+.back{font-size:14px}
+h1{font-size:26px;line-height:1.3;margin:12px 0 4px;text-wrap:balance}
+.lead{color:var(--ink2);margin:0 0 20px}
+h2{font-size:19px;margin:34px 0 8px;padding-top:14px;border-top:1px solid var(--grid);text-wrap:balance}
+h3{font-size:16px;margin:22px 0 6px}
+p,li{max-width:68ch}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+.cite{font-size:12px;color:var(--muted)}
+figure{margin:16px 0;background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:12px}
+figure img{display:block;max-width:100%;height:auto;border-radius:6px;background:#fff}
+figcaption{font-size:13px;color:var(--ink2);margin-top:8px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--grid);padding:7px 8px;text-align:left;vertical-align:top}
+th{color:var(--ink2);font-weight:600;font-size:13px}
+td.code{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:8px;padding:8px 12px;font-size:14px}
+.qid{display:inline-block;font-size:12px;padding:0 7px;border-radius:999px;background:var(--chip);color:var(--chip-ink);font-weight:600}
+.shapes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.shapes div{min-width:0;text-align:center}
+.shapes svg{width:100%;height:auto;display:block}
+.shapes b{display:block;font-size:14px}
+.shapes span{display:block;font-size:12px;color:var(--ink2);line-height:1.4}
+.grp{font-size:13px;color:var(--ink2);margin:14px 0 6px;font-weight:600}
+.grp:first-child{margin-top:0}
+.mucosa{fill:var(--mucosa);stroke:var(--mucosa-line);stroke-width:1.5}
+.les{fill:var(--lesion);fill-opacity:.85}
+@media (max-width:520px){.shapes{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}}
+</style>
+<style>
+.c1{border-left:4px solid var(--base)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tiles div{min-width:0;text-align:center}
+.tiles svg{width:100%;height:auto;display:block;border-radius:8px;background:var(--mucosa)}
+.tiles b{display:block;font-size:14px;margin-top:4px}
+.tiles span{display:block;font-size:12px;color:var(--ink2);line-height:1.4}
+.pit{fill:var(--page);stroke:var(--mucosa-line);stroke-width:1.2}
+.pitl{fill:none;stroke:var(--page);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.ves{fill:none;stroke:var(--mucosa-line);stroke-width:2;stroke-linecap:round}
+@media (max-width:520px){.tiles{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="index.html#themes">← 回筆記</a>
+<h1>NICE Classification</h1>
+<details class="abbreviation-glossary" style="margin:1em 0"><summary style="cursor:pointer;font-weight:700">本頁縮寫原文與中文（9項）</summary><div style="overflow-x:auto"><table><thead><tr><th>縮寫</th><th>英文原文</th><th>中文／語境</th></tr></thead><tbody><tr><td>BLI</td><td>blue laser imaging / blue light imaging</td><td>藍雷射／藍光影像；依設備光源命名</td></tr><tr><td>CRC</td><td>colorectal cancer</td><td>大腸直腸癌</td></tr><tr><td>EMR</td><td>endoscopic mucosal resection</td><td>內視鏡黏膜切除術</td></tr><tr><td>ESD</td><td>endoscopic submucosal dissection</td><td>內視鏡黏膜下剝離術</td></tr><tr><td>IEE</td><td>image-enhanced endoscopy</td><td>影像強化內視鏡</td></tr><tr><td>JNET</td><td>Japan NBI Expert Team classification</td><td>日本窄頻影像專家團隊分類</td></tr><tr><td>NBI</td><td>narrow-band imaging</td><td>窄頻影像</td></tr><tr><td>NICE</td><td>NBI International Colorectal Endoscopic classification</td><td>窄頻影像大腸內視鏡國際分類</td></tr><tr><td>SSL</td><td>sessile serrated lesion</td><td>無蒂鋸齒狀病變</td></tr></tbody></table></div></details>
+<p class="lead">NBI International Colorectal Endoscopic classification。國際專家群在 NBI 下、<b>不需放大</b>就能用的大腸病灶分類，看顏色、血管、表面圖案三項，分成 Type 1–3。日本的 JNET 分類則是在放大 NBI 下把 Type 2 再細分。</p>
+
+<h2>一句話記住</h2>
+<p><b>1 是增生、2 是腺瘤、3 是深層癌</b>。1 可留著，2 內視鏡切，3 開刀。</p>
+
+<h2>三型怎麼看</h2>
+<div class="tw"><table>
+<thead><tr><th></th><th>Type 1</th><th>Type 2</th><th>Type 3</th></tr></thead>
+<tbody>
+<tr><th>顏色</th><td>與背景相同或較淡</td><td>比背景偏棕（來自血管）</td><td>棕到深棕，有時夾雜較白的區塊</td></tr>
+<tr><th>血管</th><td>看不到，或只有零星細絲血管橫過</td><td>棕色血管圍繞白色結構</td><td>血管中斷或消失的區域</td></tr>
+<tr><th>表面圖案</th><td>大小一致的深色或白色點，或沒有圖案</td><td>橢圓、管狀或分枝的白色結構</td><td>不規則或消失</td></tr>
+<tr><th>大致病理</th><td>增生性息肉（SSL 也常落在這裡）</td><td>腺瘤，也包含黏膜內癌與淺層黏膜下侵犯</td><td>深層黏膜下侵犯癌</td></tr>
+<tr><th>處置</th><td>直腸乙狀結腸小增生息肉可不切</td><td>內視鏡切除</td><td>外科手術</td></tr>
+</tbody></table></div>
+
+<h2>示意</h2>
+<figure>
+<div class="tiles" style="grid-template-columns:repeat(3,1fr)">
+<div><svg viewBox="0 0 100 100" role="img" aria-label="NICE 1：淡色、無明顯血管、均勻小點" style="background:var(--surface);border:1px solid var(--grid)"><circle cx="8" cy="8" r="2.5" fill="var(--base)"/><circle cx="20" cy="8" r="2.5" fill="var(--base)"/><circle cx="32" cy="8" r="2.5" fill="var(--base)"/><circle cx="44" cy="8" r="2.5" fill="var(--base)"/><circle cx="56" cy="8" r="2.5" fill="var(--base)"/><circle cx="68" cy="8" r="2.5" fill="var(--base)"/><circle cx="80" cy="8" r="2.5" fill="var(--base)"/><circle cx="92" cy="8" r="2.5" fill="var(--base)"/><circle cx="14" cy="20" r="2.5" fill="var(--base)"/><circle cx="26" cy="20" r="2.5" fill="var(--base)"/><circle cx="38" cy="20" r="2.5" fill="var(--base)"/><circle cx="50" cy="20" r="2.5" fill="var(--base)"/><circle cx="62" cy="20" r="2.5" fill="var(--base)"/><circle cx="74" cy="20" r="2.5" fill="var(--base)"/><circle cx="86" cy="20" r="2.5" fill="var(--base)"/><circle cx="98" cy="20" r="2.5" fill="var(--base)"/><circle cx="8" cy="32" r="2.5" fill="var(--base)"/><circle cx="20" cy="32" r="2.5" fill="var(--base)"/><circle cx="32" cy="32" r="2.5" fill="var(--base)"/><circle cx="44" cy="32" r="2.5" fill="var(--base)"/><circle cx="56" cy="32" r="2.5" fill="var(--base)"/><circle cx="68" cy="32" r="2.5" fill="var(--base)"/><circle cx="80" cy="32" r="2.5" fill="var(--base)"/><circle cx="92" cy="32" r="2.5" fill="var(--base)"/><circle cx="14" cy="44" r="2.5" fill="var(--base)"/><circle cx="26" cy="44" r="2.5" fill="var(--base)"/><circle cx="38" cy="44" r="2.5" fill="var(--base)"/><circle cx="50" cy="44" r="2.5" fill="var(--base)"/><circle cx="62" cy="44" r="2.5" fill="var(--base)"/><circle cx="74" cy="44" r="2.5" fill="var(--base)"/><circle cx="86" cy="44" r="2.5" fill="var(--base)"/><circle cx="98" cy="44" r="2.5" fill="var(--base)"/><circle cx="8" cy="56" r="2.5" fill="var(--base)"/><circle cx="20" cy="56" r="2.5" fill="var(--base)"/><circle cx="32" cy="56" r="2.5" fill="var(--base)"/><circle cx="44" cy="56" r="2.5" fill="var(--base)"/><circle cx="56" cy="56" r="2.5" fill="var(--base)"/><circle cx="68" cy="56" r="2.5" fill="var(--base)"/><circle cx="80" cy="56" r="2.5" fill="var(--base)"/><circle cx="92" cy="56" r="2.5" fill="var(--base)"/><circle cx="14" cy="68" r="2.5" fill="var(--base)"/><circle cx="26" cy="68" r="2.5" fill="var(--base)"/><circle cx="38" cy="68" r="2.5" fill="var(--base)"/><circle cx="50" cy="68" r="2.5" fill="var(--base)"/><circle cx="62" cy="68" r="2.5" fill="var(--base)"/><circle cx="74" cy="68" r="2.5" fill="var(--base)"/><circle cx="86" cy="68" r="2.5" fill="var(--base)"/><circle cx="98" cy="68" r="2.5" fill="var(--base)"/><circle cx="8" cy="80" r="2.5" fill="var(--base)"/><circle cx="20" cy="80" r="2.5" fill="var(--base)"/><circle cx="32" cy="80" r="2.5" fill="var(--base)"/><circle cx="44" cy="80" r="2.5" fill="var(--base)"/><circle cx="56" cy="80" r="2.5" fill="var(--base)"/><circle cx="68" cy="80" r="2.5" fill="var(--base)"/><circle cx="80" cy="80" r="2.5" fill="var(--base)"/><circle cx="92" cy="80" r="2.5" fill="var(--base)"/><circle cx="14" cy="92" r="2.5" fill="var(--base)"/><circle cx="26" cy="92" r="2.5" fill="var(--base)"/><circle cx="38" cy="92" r="2.5" fill="var(--base)"/><circle cx="50" cy="92" r="2.5" fill="var(--base)"/><circle cx="62" cy="92" r="2.5" fill="var(--base)"/><circle cx="74" cy="92" r="2.5" fill="var(--base)"/><circle cx="86" cy="92" r="2.5" fill="var(--base)"/><circle cx="98" cy="92" r="2.5" fill="var(--base)"/></svg><b>Type 1</b><span>淡、均勻點狀</span></div>
+<div><svg viewBox="0 0 100 100" role="img" aria-label="NICE 2：棕色血管圍繞白色管狀結構" style="background:var(--mucosa)"><rect x="-6" y="4" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="16" y="4" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="38" y="4" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="60" y="4" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="82" y="4" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="4" y="22" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="26" y="22" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="48" y="22" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="70" y="22" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="92" y="22" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="-6" y="40" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="16" y="40" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="38" y="40" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="60" y="40" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="82" y="40" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="4" y="58" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="26" y="58" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="48" y="58" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="70" y="58" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="92" y="58" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="-6" y="76" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="16" y="76" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="38" y="76" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="60" y="76" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="82" y="76" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="4" y="94" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="26" y="94" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="48" y="94" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="70" y="94" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/><rect x="92" y="94" width="16" height="9" rx="4.5" fill="var(--page)" stroke="var(--mucosa-line)" stroke-width="2.2"/></svg><b>Type 2</b><span>棕色血管包住白色結構</span></div>
+<div><svg viewBox="0 0 100 100" role="img" aria-label="NICE 3：深棕、血管中斷、圖案消失" style="background:var(--mucosa-line)"><path class="pitl" d="M14 20 l10 4 M60 14 l6 10 M30 70 l12 -4 M70 62 l4 12" style="stroke-opacity:.7"/><ellipse cx="50" cy="45" rx="18" ry="12" fill="var(--mucosa)" fill-opacity=".8"/></svg><b>Type 3</b><span>深棕、血管中斷、無結構</span></div>
+</div>
+<figcaption>示意圖，非真實影像。</figcaption>
+</figure>
+
+<h2>JNET：把 Type 2 拆開</h2>
+<p>NICE 2 同時包含良性腺瘤與可能已有淺層侵犯的癌，處置差很多。JNET（Japan NBI Expert Team）用放大 NBI 把它拆成 2A 與 2B。</p>
+<div class="tw"><table>
+<thead><tr><th>JNET</th><th>血管</th><th>表面</th><th>大致病理</th><th>處置方向</th></tr></thead>
+<tbody>
+<tr><td class="code">1</td><td>看不到</td><td>規則的深色或白色點，與周圍相似</td><td>增生性息肉、SSL</td><td>依位置與大小決定</td></tr>
+<tr><td class="code">2A</td><td>管徑與分布規則</td><td>規則</td><td>低度異型黏膜內腫瘤</td><td>內視鏡切除</td></tr>
+<tr><td class="code">2B</td><td>管徑不一、分布不規則</td><td>不規則或模糊</td><td>高度異型黏膜內腫瘤至淺層黏膜下侵犯</td><td>建議加做放大染色（Kudo）評估；多半 en bloc 切除</td></tr>
+<tr><td class="code">3</td><td>疏血管區、粗血管中斷</td><td>無結構</td><td>深層黏膜下侵犯癌</td><td>外科手術</td></tr>
+</tbody></table></div>
+<p>和 Kudo 的對應與染色方法見 <a href="kudo.html">Kudo pit pattern</a>。</p>
+
+<h2>判讀練習：從影像到處置</h2>
+<ul>
+  <li><b>管狀、分枝狀結構排列規則</b>：NICE 2（JNET 2A），腺瘤，hot EMR／ESD。病灶較大但表面仍規則，也還是 NICE 2。</li>
+  <li><b>血管管徑不一、排列不規則</b>：JNET 2B，深度不確定，再加放大染色看 pit；沒有深部侵犯徵象時以內視鏡 en bloc 切除。</li>
+  <li><b>中央表面結構紊亂、看不到規則圖案</b>：NICE 3（JNET 3），深層黏膜下侵犯，外科切除。</li>
+  <li><b>合併腸壁變形</b>：可能已到 T2 以上。NICE 3 只能告訴你「至少深層黏膜下侵犯、該開刀」，T2 以上要靠其他線索與影像分期判斷。</li>
+</ul>
+
+<h2>容易搞混的地方</h2>
+<ul>
+  <li>pT1 CRC 不等同 Stage I；NICE 3 或 JNET 3 宜考慮手術。</li>
+  <li>JNET 中不適合內視鏡切除的是 <b>Type 3</b>。</li>
+  <li>需要加做放大染色區分深度的是 <b>2B</b>；依 JNET 原始流程，Type 3 不需常規再做。</li>
+</ul>
+<p class="note">NICE 不需放大、三型；JNET 需放大、四型。2B 和 3 的處置不同，最容易混淆。</p>
+
+<h2>參考資料</h2>
+<ol class="cite">
+  <li>Hewett DG, et al. Validation of a simple classification system for endoscopic diagnosis of small colorectal polyps using narrow-band imaging. <i>Gastroenterology</i> 2012;143(3):599–607. <a href="https://doi.org/10.1053/j.gastro.2012.05.006" target="_blank" rel="noopener">doi:10.1053/j.gastro.2012.05.006</a></li>
+  <li>Hayashi N, et al. Endoscopic prediction of deep submucosal invasive carcinoma: validation of the NICE classification. <i>Gastrointest Endosc</i> 2013;78(4):625–32. <a href="https://doi.org/10.1016/j.gie.2013.04.185" target="_blank" rel="noopener">doi:10.1016/j.gie.2013.04.185</a></li>
+  <li>Sano Y, et al. Narrow-band imaging (NBI) magnifying endoscopic classification of colorectal tumors proposed by the Japan NBI Expert Team. <i>Dig Endosc</i> 2016;28(5):526–33. <a href="https://doi.org/10.1111/den.12644" target="_blank" rel="noopener">doi:10.1111/den.12644</a></li>
+</ol>
+<p><a class="back" href="index.html#themes">← 回筆記</a></p>
+</main>
+<script src="lightbox.js"></script>
+</body>
+</html>

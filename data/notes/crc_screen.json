@@ -1,0 +1,357 @@
+{
+  "frame": "大腸癌篩檢是在無症狀時找出早期癌與進行性腺瘤，以降低死亡率。\n• 一般風險族群：台灣以 FIT 兩年一次為主，陽性者接大腸鏡；成效取決於 FIT 閾值與後續大腸鏡品質。\n• 遺傳性等高風險族群：直接用大腸鏡。\n之後依序：對象與工具 → FIT 閾值 → 台灣成效 → 間隔癌 → 大腸鏡品質。",
+  "abbr": "CRC colorectal cancer（大腸直腸癌）｜FIT fecal immunochemical test（糞便免疫潛血檢查）｜PPV positive predictive value（陽性預測值）｜ADR adenoma detection rate（腺瘤偵測率）｜PCCRC post-colonoscopy colorectal cancer（大腸鏡後大腸直腸癌）｜WEO World Endoscopy Organization（世界內視鏡組織）｜ACS acute coronary syndrome（急性冠心症）｜ACG American College of Gastroenterology（美國胃腸科醫學會）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜IBD inflammatory bowel disease（發炎性腸道疾病）｜aRR adjusted relative risk（校正相對風險）｜mt-sDNA multitarget stool DNA test（多標靶糞便 DNA 檢測）｜mt-sRNA multitarget stool RNA test（多標靶糞便 RNA 檢測）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（15項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "CRC",
+            "colorectal cancer",
+            "大腸直腸癌"
+          ],
+          [
+            "FIT",
+            "fecal immunochemical test",
+            "糞便免疫潛血檢查"
+          ],
+          [
+            "PPV",
+            "positive predictive value",
+            "陽性預測值"
+          ],
+          [
+            "ADR",
+            "adenoma detection rate",
+            "腺瘤偵測率"
+          ],
+          [
+            "PCCRC",
+            "post-colonoscopy colorectal cancer",
+            "大腸鏡後大腸直腸癌"
+          ],
+          [
+            "WEO",
+            "World Endoscopy Organization",
+            "世界內視鏡組織"
+          ],
+          [
+            "ACS",
+            "acute coronary syndrome",
+            "急性冠心症"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "aRR",
+            "adjusted relative risk",
+            "校正相對風險"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "mt-sDNA",
+            "multitarget stool DNA test",
+            "多標靶糞便 DNA 檢測"
+          ],
+          [
+            "mt-sRNA",
+            "multitarget stool RNA test",
+            "多標靶糞便 RNA 檢測"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "篩檢時機、對象與工具",
+      "table": {
+        "head": [
+          "族群",
+          "建議"
+        ],
+        "rows": [
+          [
+            "台灣一般風險（2025 起）",
+            "45–74 歲，每 2 年一次 FIT"
+          ],
+          [
+            "台灣家族史",
+            "40–44 歲，一等親有大腸癌者納入 FIT 篩檢"
+          ],
+          [
+            "美國一般風險（ACS 2018 → 2026 重申）",
+            "45 歲開始、到 75 歲（預期餘命 > 10 年者）；FIT 每年、大腸鏡每 10 年等多種選項，2026 版加入新型糞便分子檢測"
+          ],
+          [
+            "遺傳性大腸癌風險",
+            "大腸鏡為主"
+          ]
+        ],
+        "note": "台灣計畫早期為 50–69 歲，之後為 50–74 歲；2025 年國健署公告擴大為上表。"
+      },
+      "points": [
+        {
+          "text": "篩檢針對的是臨床症前期（preclinical detectable phase）：疾病已存在、可以被檢查找到，但還沒有症狀。已有血便、腹痛等症狀時做的檢查是診斷，不是篩檢。"
+        },
+        {
+          "text": "FIT 也能找到部分進行性腺瘤，因此除了降低死亡率，也有機會降低發生率。"
+        },
+        {
+          "text": "FIT 與大腸鏡都能降低 CRC 死亡率、都能找到早期癌、都符合成本效益（FIT 有 RCT 證據；大腸鏡以觀察性研究為主）。遺傳、家族史、IBD 等高風險族群直接做大腸鏡。"
+        },
+        {
+          "text": "年輕族群（< 50 歲）的大腸癌多位於遠端結腸與直腸，不是以右側為主。"
+        }
+      ]
+    },
+    {
+      "h": "2026 ACS：新型糞便與血液檢測",
+      "table": {
+        "head": [
+          "檢測",
+          "ACS 2026 定位"
+        ],
+        "rows": [
+          [
+            "高敏感度 FIT、高敏感度 guaiac 糞便潛血",
+            "首選糞便檢測，每年一次"
+          ],
+          [
+            "新一代 mt-sDNA、mt-sRNA",
+            "首選糞便檢測，每 3 年一次；CRC 敏感度高，進階癌前病變敏感度中等"
+          ],
+          [
+            "血液 cell-free DNA 檢測",
+            "進階癌前病變與 stage I 癌的敏感度較低，模型推估降低發生率與死亡率的效果較差；只給拒絕或沒完成首選檢測的人"
+          ],
+          [
+            "任何非大腸鏡檢測陽性",
+            "要及時接大腸鏡，最好 6 個月內，篩檢流程才算完成"
+          ]
+        ],
+        "note": "舊版（ACS 2018）把一般風險起始年齡下修到 45 歲；2026 版重申 45–75 歲，並強調提供多種選項，因為「病人真正完成的檢查」才有效。本節依摘要整理。"
+      }
+    },
+    {
+      "h": "FIT 閾值與廠牌",
+      "table": {
+        "head": [
+          "閾值",
+          "敏感度",
+          "PPV",
+          "大腸鏡需求"
+        ],
+        "rows": [
+          [
+            "降低",
+            "上升",
+            "下降",
+            "增加"
+          ],
+          [
+            "提高",
+            "下降",
+            "上升",
+            "減少"
+          ]
+        ],
+        "note": "閾值決定陽性率，是篩檢計畫在偵測率與大腸鏡量能之間的取捨。"
+      },
+      "points": [
+        {
+          "text": "不同廠牌 FIT 的分析特性與閾值單位不同，篩檢成效不能直接互換。"
+        }
+      ]
+    },
+    {
+      "h": "台灣篩檢計畫的成效",
+      "points": [
+        {
+          "text": "百萬人篩檢計畫（2004–2009，50–69 歲）：接受 FIT 篩檢者 CRC 死亡率降低 62%；以 21.4% 涵蓋率計，整體族群死亡率降低 10%（Chiu 2015）。"
+        },
+        {
+          "text": "FIT 陽性後接受大腸鏡者，大腸鏡間隔癌的風險與糞便血紅素濃度相關：≥ 150 µg Hb/g 時 aRR 2.74；ADR < 15% 的環境 aRR 3.09（Chiu 2017）。"
+        }
+      ]
+    },
+    {
+      "h": "間隔癌的命名（WEO）",
+      "table": {
+        "head": [
+          "名稱",
+          "定義"
+        ],
+        "rows": [
+          [
+            "Screen-detected cancer",
+            "由篩檢（含陽性後的大腸鏡）發現"
+          ],
+          [
+            "FIT interval cancer",
+            "FIT 陰性後、下一次應篩檢之前，因症狀等發現"
+          ],
+          [
+            "Colonoscopy interval cancer",
+            "大腸鏡沒有發現癌、下一次建議檢查之前發現"
+          ],
+          [
+            "PCCRC",
+            "大腸鏡未發現癌、之後任何時間診斷的 CRC（統稱）；品質指標用 PCCRC-3y：大腸鏡後 6–36 個月內診斷者"
+          ]
+        ],
+        "note": "間隔癌：篩檢或追蹤檢查未發現癌，之後在下一次建議檢查日期之前被診斷的 CRC（WEO 2015）。PCCRC 範圍較廣，colonoscopy interval cancer 是其中一類（WEO 2018）。"
+      }
+    },
+    {
+      "h": "FIT 陽性者大腸鏡的品質",
+      "table": {
+        "head": [
+          "指標（ACG／ASGE 2024）",
+          "目標"
+        ],
+        "rows": [
+          [
+            "ADR（篩檢、追蹤、診斷性）",
+            "> 35%"
+          ],
+          [
+            "ADR（FIT 等糞便檢查陽性後）",
+            "> 50%"
+          ],
+          [
+            "清腸適當率",
+            "≥ 90%"
+          ],
+          [
+            "正常大腸鏡的退鏡時間",
+            "≥ 8 分鐘"
+          ],
+          [
+            "4–9 mm 息肉以 cold snare 切除",
+            "≥ 90%"
+          ]
+        ],
+        "note": "清腸適當率 ≥ 90% 等同「清腸不良率 < 10%」。"
+      },
+      "points": [
+        {
+          "text": "提升 ADR 的做法：監測退鏡時間、使用高解析內視鏡、右側大腸重複觀察（second look）、改善清腸。"
+        },
+        {
+          "text": "清腸品質好可提升 ADR、減少間隔癌。ESGE 2019 建議 split-dose 清腸；下午檢查可用 same-day；使用經臨床驗證的清腸藥物。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "FIT 陽性者的 ADR 目標是 > 50%；> 35% 是一般大腸鏡的目標，用在 FIT 陽性者太低。"
+    },
+    {
+      "text": "FIT 陰性後在下次篩檢前發現的癌是 FIT interval cancer；沒做過大腸鏡就不叫 PCCRC 或 colonoscopy interval cancer。"
+    },
+    {
+      "text": "降低 FIT 閾值會提高敏感度、降低 PPV；不是兩者一起上升。"
+    },
+    {
+      "text": "年輕型大腸癌以遠端（左側、直腸）居多，不是右側。"
+    },
+    {
+      "text": "遺傳性大腸癌等高風險族群用大腸鏡篩檢；台灣 40–44 歲一等親有大腸癌者則納入 FIT 篩檢。"
+    },
+    {
+      "text": "台灣篩檢對象是 45–74 歲（家族史 40–44 歲），不是 40–79 歲。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "大腸癌擴大篩檢 半年突破103萬人（新聞稿；自 114 年起擴大為 45–74 歲及 40–44 歲一等親有大腸癌者）",
+      "org": "衛生福利部",
+      "year": 2025,
+      "url": "https://mohw.gov.tw/cp-16-83045-1.html"
+    },
+    {
+      "title": "Colorectal cancer screening for average-risk adults: 2018 guideline update from the American Cancer Society",
+      "org": "Wolf AMD, et al. CA Cancer J Clin 68:250–281",
+      "year": 2018,
+      "url": "https://doi.org/10.3322/caac.21457"
+    },
+    {
+      "title": "Effectiveness of fecal immunochemical testing in reducing colorectal cancer mortality from the One Million Taiwanese Screening Program",
+      "org": "Chiu HM, et al. Cancer 121:3221–3229",
+      "year": 2015,
+      "url": "https://doi.org/10.1002/cncr.29462"
+    },
+    {
+      "title": "Faecal haemoglobin concentration influences risk prediction of interval cancers resulting from inadequate colonoscopy quality",
+      "org": "Chiu SY, et al. Gut 66:293–300",
+      "year": 2017,
+      "url": "https://doi.org/10.1136/gutjnl-2015-310256"
+    },
+    {
+      "title": "Definition and taxonomy of interval colorectal cancers: a proposal for standardising nomenclature",
+      "org": "Sanduleanu S, et al. Gut 64:1257–1267",
+      "year": 2015,
+      "url": "https://doi.org/10.1136/gutjnl-2014-307992"
+    },
+    {
+      "title": "World Endoscopy Organization consensus statements on post-colonoscopy and post-imaging colorectal cancer",
+      "org": "Rutter MD, et al. Gastroenterology 155:909–925",
+      "year": 2018,
+      "url": "https://doi.org/10.1053/j.gastro.2018.05.038"
+    },
+    {
+      "title": "Quality indicators for colonoscopy",
+      "org": "Rex DK, et al. Am J Gastroenterol 119:1754–1780",
+      "year": 2024,
+      "url": "https://doi.org/10.14309/ajg.0000000000002972"
+    },
+    {
+      "title": "Bowel preparation for colonoscopy: ESGE Guideline – Update 2019",
+      "org": "Hassan C, et al. Endoscopy 51:775–794",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0959-0505"
+    },
+    {
+      "title": "Colorectal cancer screening: an update to the American Cancer Society guideline, 2026",
+      "org": "Wolf AMD, et al. CA Cancer J Clin 76:e70083",
+      "year": 2026,
+      "url": "https://doi.org/10.3322/caac.70083"
+    }
+  ],
+  "remarks": [
+    "「台灣篩檢計畫 ADR 已高於 40%」未找到國健署官方數字。",
+    "台灣 45 歲起篩檢自 2025 年（114 年）實施，見衛福部 2025-07 新聞稿。",
+    "FIT 也能找到進行性腺瘤（癌前病變）。"
+  ]
+}

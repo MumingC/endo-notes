@@ -1,0 +1,372 @@
+{
+  "frame": "ERCP 的穿孔與出血，都從「哪裡、為什麼發生」推出處置。\n• 穿孔：用 Stapfer 分型判斷位置與原因，再決定手術或保守治療。\n• 出血：先辨認高風險病人，切開時用 blended／Endocut 電流；標準止血無效時可放全包膜金屬支架壓迫止血。\n• 品質：2026 ASGE／ACG 第三版 ERCP 品質指標（深插管 ≥ 90%、結石清除 ≥ 90%、rectal NSAID ≥ 90%）。",
+  "abbr": "ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜EST endoscopic sphincterotomy（內視鏡括約肌切開術）｜PEP post-endoscopic retrograde cholangiopancreatography pancreatitis（內視鏡逆行性膽胰管攝影後胰臟炎）｜ESRD end-stage renal disease（末期腎病）｜SOD sphincter of Oddi dysfunction（歐迪氏括約肌功能障礙）｜FCSEMS fully covered self-expandable metal stent（全覆膜自膨式金屬支架）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜WEO World Endoscopy Organization（世界內視鏡組織）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（15項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EST",
+            "endoscopic sphincterotomy",
+            "內視鏡括約肌切開術"
+          ],
+          [
+            "PEP",
+            "post-endoscopic retrograde cholangiopancreatography pancreatitis",
+            "內視鏡逆行性膽胰管攝影後胰臟炎"
+          ],
+          [
+            "ESRD",
+            "end-stage renal disease",
+            "末期腎病"
+          ],
+          [
+            "SOD",
+            "sphincter of Oddi dysfunction",
+            "歐迪氏括約肌功能障礙"
+          ],
+          [
+            "FCSEMS",
+            "fully covered self-expandable metal stent",
+            "全覆膜自膨式金屬支架"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "WEO",
+            "World Endoscopy Organization",
+            "世界內視鏡組織"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "NSAID",
+            "nonsteroidal anti-inflammatory drug",
+            "非類固醇抗發炎藥"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸病學會"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸病學院"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：術後：不良事件與品質指標",
+      "points": [
+        {
+          "text": "PEP 的預防讀 PEP 預防；這篇集中出血、穿孔、2026 不良事件基準發生率與品質指標。症狀需結合生命徵象、檢驗與影像，不把腹痛一律當 PEP。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/ampullary.html",
+          "text": "上一站：乳頭本身的病灶：壺腹腫瘤"
+        }
+      ]
+    },
+    {
+      "h": "穿孔：Stapfer 分型",
+      "table": {
+        "head": [
+          "分型",
+          "位置與原因（ESGE 2020 引用的比例）",
+          "處置方向"
+        ],
+        "rows": [
+          [
+            "Type I",
+            "十二指腸壁（lateral 或 medial），內視鏡本身造成（18%）",
+            "傷口大，傳統需手術；現多先嘗試內視鏡夾閉"
+          ],
+          [
+            "Type II",
+            "乳頭周圍，sphincterotomy 或 precut 造成；最常見（58%）",
+            "多數可保守或內視鏡治療"
+          ],
+          [
+            "Type III",
+            "膽管或胰管，導絲、導管、取石籃等器械造成（13%）",
+            "多數可保守治療"
+          ],
+          [
+            "Type IV",
+            "只有後腹腔氣體，沒有真正的顯影劑外漏（11%）",
+            "通常不需手術，觀察即可"
+          ]
+        ],
+        "note": "穿孔危險因子：術後解剖改變、乳頭病灶、sphincterotomy、膽道狹窄擴張、膽管擴張、SOD、precut（ESGE 2020）。疑似穿孔應以 CT 確認（ESGE 2020 穿孔立場聲明）。"
+      }
+    },
+    {
+      "h": "Stapfer II 病例：CT 上的游離氣體",
+      "figs": [
+        {
+          "src": "img/ercp_stapfer2_2025.jpg",
+          "cap": "Stapfer II 的 CT 實例：黃箭頭為十二指腸內側、胰十二指腸溝附近的游離氣體；橘箭頭為膽道內氣體，藍箭頭為膽管內顯影劑，三者不能混為同一徵象。CT 必須與疼痛、發燒、腹膜徵象、積液／外漏及臨床經過合併判讀。Simsar et al. 2025，Figure 13，CC BY-NC 4.0，未修改。"
+        }
+      ]
+    },
+    {
+      "h": "Post-sphincterotomy bleeding",
+      "points": [
+        {
+          "text": "ESGE 2020 列出的出血危險因子（有任一項即為高風險）：使用抗凝血劑、血小板 < 50,000/mm³、肝硬化、需透析的 ESRD、術中出血、內視鏡醫師經驗不足。"
+        },
+        {
+          "text": "切開電流用 blended current（含 Endocut），比 pure cut 少輕度出血，且不增加 PEP（ESGE）；WEO 2025 同樣強建議 mixed（blended）電流（高證據）。"
+        },
+        {
+          "text": "Pure coagulation 熱傷深、組織水腫明顯，可能壓迫胰管開口而增加 PEP，不用於乳頭切開。"
+        },
+        {
+          "text": "標準止血（腎上腺素注射、氣球壓迫、夾子、電燒）無效的出血，ESGE 2020 建議暫時放置膽道 FCSEMS 壓迫止血，4–8 週內取出。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/cannulation.html",
+          "text": "括約肌切開的切口大小與小球囊替代（WEO 2025）"
+        }
+      ]
+    },
+    {
+      "h": "2026 ASGE：ERCP 不良事件的基準發生率",
+      "table": {
+        "head": [
+          "不良事件",
+          "ASGE 2026 引用的發生率",
+          "備註"
+        ],
+        "rows": [
+          [
+            "所有不良事件合計",
+            "約 10%；首次處理原生乳頭者約 12%",
+            "以 PEP 為主；與 2017 版相比整體比例變化不大"
+          ],
+          [
+            "PEP",
+            "約 4.1–5.5%；首次 ERCP 最高約 7%",
+            "最常見；多數輕度。風險因子：女性、年輕、曾有胰臟炎、SOD、膽管未擴張、困難插管（含胰管導絲進入）"
+          ],
+          [
+            "臨床顯著出血",
+            "約 1.5–1.9%",
+            "多數發生在括約肌切開後"
+          ],
+          [
+            "膽管炎",
+            "約 1.5–2.5%",
+            "—"
+          ],
+          [
+            "膽囊炎",
+            "約 0.4–0.8%",
+            "FCSEMS 跨過膽囊管開口時風險較高"
+          ],
+          [
+            "穿孔",
+            "約 0.5%",
+            "—"
+          ]
+        ],
+        "note": "數字取自 ASGE 官網對該指引的 journal scan 摘要（指引全文未取得，個別建議與證據等級未核對）。指引另涵蓋胰管治療、膽道鏡／胰管鏡、兒童與孕婦的不良事件，並強調追蹤非計畫性就醫與病人自述結果。"
+      }
+    },
+    {
+      "h": "2026 ERCP 品質指標：值得記的門檻",
+      "table": {
+        "head": [
+          "階段",
+          "指標（13 項中的重點）",
+          "目標"
+        ],
+        "rows": [
+          [
+            "術前",
+            "符合公認適應症並記錄（priority）",
+            "≥ 98%"
+          ],
+          [
+            "術前",
+            "知情同意記錄含 ERCP 特有風險；適當適應症給預防性抗生素",
+            "≥ 98%"
+          ],
+          [
+            "術中",
+            "原生乳頭的目標管道深插管成功（priority）；被 EUS 導引引流救援的病例仍算 ERCP 失敗",
+            "≥ 90%"
+          ],
+          [
+            "術中",
+            "正常解剖的肝外膽管結石取出成功（priority；新版納入 > 10 mm 結石）",
+            "≥ 90%"
+          ],
+          [
+            "術中",
+            "乳頭完整者給 rectal indomethacin 或 diclofenac（priority）",
+            "≥ 90%"
+          ],
+          [
+            "術中",
+            "高風險者是否放預防性胰管支架要記錄與追蹤（新增指標）；輻射劑量記錄",
+            "≥ 98%"
+          ],
+          [
+            "術後",
+            "30 天內非計畫性就醫（priority）；30 天內非計畫性膽道再介入",
+            "< 15%"
+          ],
+          [
+            "術後",
+            "PEP、括約肌切開後出血、30 天內膽管炎：記錄並追蹤，不設固定上限",
+            "記錄率 ≥ 95%"
+          ]
+        ],
+        "note": "ASGE 與 American College of Gastroenterology（美國胃腸病學院）聯合的第三版 ERCP 品質指標（Anderson 2026；前一版 2015）。用於內部品質改善，不用於認證或懲罰性比較。表格依學會摘要（American College of Gastroenterology、AGA 與 ASGE 的期刊摘要）整理，指引全文未取得。"
+      },
+      "points": [
+        {
+          "text": "相對 2015 版的改變：適應症更嚴格；明確支持一般風險、乳頭完整者也給 rectal NSAID；新增預防性胰管支架的追蹤指標；不良事件改為追蹤而非固定門檻。"
+        }
+      ]
+    },
+    {
+      "h": "金屬支架在併發症處理的角色",
+      "points": [
+        {
+          "text": "金屬支架可用於標準止血無效的括約肌切開後出血（暫時 FCSEMS，見上節）與困難或難治的術後膽漏；手術後膽漏首選塑膠支架。遠端惡性阻塞不常規術前引流、需要時放 10 mm SEMS；良性狹窄則 MPS 與 FCSEMS 都是選項，金屬不是遠優於塑膠。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "膽道支架：良性狹窄 MPS vs FCSEMS、膽漏"
+        },
+        {
+          "href": "notes/distal_mbo.html",
+          "text": "遠端惡性阻塞：何時術前引流、為何用 SEMS"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "Stapfer Type IV 只有後腹腔氣體，通常保守觀察；常見誤解是看到後腹腔氣體就要立即手術。"
+    },
+    {
+      "text": "乳頭切開不宜用 pure coagulation；pure cut、blended、Endocut 都可使用，其中 blended 類較少出血。"
+    },
+    {
+      "text": "出血危險因子五項都算，包括內視鏡醫師經驗不足。"
+    },
+    {
+      "text": "金屬支架可用於難治的 EST 後出血與手術後膽漏。惡性狹窄不常規術前引流，需要時才放 10 mm SEMS；良性狹窄時它只是選項之一。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ERCP-related adverse events: ESGE Guideline",
+      "org": "Dumonceau JM, et al. Endoscopy 52:127–149",
+      "year": 2020,
+      "url": "https://doi.org/10.1055/a-1075-4080"
+    },
+    {
+      "title": "Management of duodenal perforation after endoscopic retrograde cholangiopancreatography and sphincterotomy",
+      "org": "Stapfer M, et al. Ann Surg 232:191–198",
+      "year": 2000,
+      "url": "https://doi.org/10.1097/00000658-200008000-00007"
+    },
+    {
+      "title": "Diagnosis and management of iatrogenic endoscopic perforations: ESGE Position Statement – Update 2020",
+      "org": "Paspatis GA, et al. Endoscopy 52:792–810",
+      "year": 2020,
+      "url": "https://doi.org/10.1055/a-1222-3191"
+    },
+    {
+      "title": "Endoscopic biliary stenting: indications, choice of stents, and results: ESGE Clinical Guideline – Updated October 2017",
+      "org": "Dumonceau JM, et al. Endoscopy 50:910–930",
+      "year": 2018,
+      "url": "https://doi.org/10.1055/a-0659-9864"
+    },
+    {
+      "title": "Papillary cannulation and sphincterotomy techniques at ERCP: ESGE Clinical Guideline",
+      "org": "Testoni PA, et al. Endoscopy 48:657–683",
+      "year": 2016,
+      "url": "https://doi.org/10.1055/s-0042-108641"
+    },
+    {
+      "title": "Complications and expected imaging findings after ERCP（Figure 13）",
+      "org": "Simsar M, et al. World J Radiol",
+      "year": 2025,
+      "url": "https://doi.org/10.4329/wjr.v17.i9.110214"
+    },
+    {
+      "title": "Adverse events associated with endoscopic retrograde cholangiopancreatography (ERCP) and ERCP-related procedures",
+      "org": "ASGE Standards of Practice Committee; Forbes N, et al. Gastrointest Endosc 104:532–547",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.gie.2026.05.007"
+    },
+    {
+      "title": "World Endoscopy Organization guidelines on endoscopic retrograde cholangiopancreatography biliary cannulation and sphincterotomy techniques",
+      "org": "Crinò SF, et al. Dig Endosc 37:1029–1053",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/den.15060"
+    },
+    {
+      "title": "Quality indicators for endoscopic retrograde cholangiopancreatography",
+      "org": "Anderson MA, et al. Gastrointest Endosc 103:9–25",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.gie.2025.08.032"
+    }
+  ],
+  "remarks": [
+    "Stapfer 各型的處置方向依原始分類的處理原則與一般教科書；原文全文未開啟，比例數字取自 ESGE 2020 的引用。",
+    "ESGE 只比較 blended 與 pure cut；pure coagulation 增加 PEP 的機轉依教科書。"
+  ]
+}

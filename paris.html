@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Paris Classification</title>
+<style>
+/* Same tokens as the main page; one reading column with figures at full column width. */
+:root{
+  --page:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+  --grid:#e1e0d9; --base:#c3c2b7; --ring:rgba(11,11,11,.10);
+  --accent:#2a78d6; --chip:#eef3fb; --chip-ink:#1c5cab; --warn-bg:#fff4dc; --warn-ink:#7a4d00;
+  --mucosa:#e9a7a0; --mucosa-line:#b8574c; --lesion:#2a78d6;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --page:#0d0d0d; --surface:#1a1a19; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --chip:#1d2a3c; --chip-ink:#9ec5f4; --warn-bg:#3a2c0c; --warn-ink:#fab219;
+  --mucosa:#6b3a35; --mucosa-line:#e08a7f; --lesion:#86b6ef; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --page:#0d0d0d; --surface:#1a1a19; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --chip:#1d2a3c; --chip-ink:#9ec5f4; --warn-bg:#3a2c0c; --warn-ink:#fab219;
+  --mucosa:#6b3a35; --mucosa-line:#e08a7f; --lesion:#86b6ef; color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.75 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  padding:env(safe-area-inset-top,0px) 16px env(safe-area-inset-bottom,0px)}
+main{max-width:760px;margin:0 auto;padding-block:20px 48px}
+a{color:var(--accent)}
+.back{font-size:14px}
+h1{font-size:26px;line-height:1.3;margin:12px 0 4px;text-wrap:balance}
+.lead{color:var(--ink2);margin:0 0 20px}
+h2{font-size:19px;margin:34px 0 8px;padding-top:14px;border-top:1px solid var(--grid);text-wrap:balance}
+h3{font-size:16px;margin:22px 0 6px}
+p,li{max-width:68ch}
+ul,ol{padding-left:22px}
+li{margin:4px 0}
+.cite{font-size:12px;color:var(--muted)}
+figure{margin:16px 0;background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:12px}
+figure img{display:block;max-width:100%;height:auto;border-radius:6px;background:#fff}
+figcaption{font-size:13px;color:var(--ink2);margin-top:8px}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--grid);padding:7px 8px;text-align:left;vertical-align:top}
+th{color:var(--ink2);font-weight:600;font-size:13px}
+td.code{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:8px;padding:8px 12px;font-size:14px}
+.qid{display:inline-block;font-size:12px;padding:0 7px;border-radius:999px;background:var(--chip);color:var(--chip-ink);font-weight:600}
+.shapes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.shapes div{min-width:0;text-align:center}
+.shapes svg{width:100%;height:auto;display:block}
+.shapes b{display:block;font-size:14px}
+.shapes span{display:block;font-size:12px;color:var(--ink2);line-height:1.4}
+.grp{font-size:13px;color:var(--ink2);margin:14px 0 6px;font-weight:600}
+.grp:first-child{margin-top:0}
+.mucosa{fill:var(--mucosa);stroke:var(--mucosa-line);stroke-width:1.5}
+.les{fill:var(--lesion);fill-opacity:.85}
+@media (max-width:520px){.shapes{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="index.html#themes">← 回筆記</a>
+<h1>Paris Classification</h1>
+<details class="abbreviation-glossary" style="margin:1em 0"><summary style="cursor:pointer;font-weight:700">本頁縮寫原文與中文（16項）</summary><div style="overflow-x:auto"><table><thead><tr><th>縮寫</th><th>英文原文</th><th>中文／語境</th></tr></thead><tbody><tr><td>EGJ</td><td>esophagogastric junction</td><td>食道胃交界</td></tr><tr><td>ESD</td><td>endoscopic submucosal dissection</td><td>內視鏡黏膜下剝離術</td></tr><tr><td>IEE</td><td>image-enhanced endoscopy</td><td>影像強化內視鏡</td></tr><tr><td>JNET</td><td>Japan NBI Expert Team classification</td><td>日本窄頻影像專家團隊分類</td></tr><tr><td>LST</td><td>laterally spreading tumor</td><td>側向生長型腫瘤</td></tr><tr><td>NBI</td><td>narrow-band imaging</td><td>窄頻影像</td></tr><tr><td>NICE</td><td>NBI International Colorectal Endoscopic classification</td><td>窄頻影像大腸內視鏡國際分類</td></tr><tr><td>UC</td><td>ulcerative colitis</td><td>潰瘍性結腸炎</td></tr><tr><td>LST-G-H</td><td>laterally spreading tumor, granular homogeneous type</td><td>均一顆粒型側向生長腫瘤</td></tr><tr><td>LST-G-NM</td><td>laterally spreading tumor, granular nodular mixed type</td><td>結節混合顆粒型側向生長腫瘤</td></tr><tr><td>LST-NG-FE</td><td>laterally spreading tumor, nongranular flat elevated type</td><td>非顆粒平坦隆起型側向生長腫瘤</td></tr><tr><td>LST-NG-PD</td><td>laterally spreading tumor, nongranular pseudo-depressed type</td><td>非顆粒偽凹陷型側向生長腫瘤</td></tr><tr><td>G-H</td><td>granular homogeneous</td><td>均一顆粒型</td></tr><tr><td>G-NM</td><td>granular nodular mixed</td><td>結節混合顆粒型</td></tr><tr><td>NG-FE</td><td>nongranular flat elevated</td><td>非顆粒平坦隆起型</td></tr><tr><td>NG-PD</td><td>nongranular pseudo-depressed</td><td>非顆粒偽凹陷型</td></tr></tbody></table></div></details>
+<p class="lead">表淺性消化道腫瘤（superficial neoplastic lesions）的內視鏡外觀分類，2002 年巴黎共識會議訂定，2005 年再修訂。食道、胃、大腸通用，只描述「長什麼樣子」，不代表侵犯深度。</p>
+
+<h2>一句話記住</h2>
+<p><b>Type 0 = 表淺病灶</b>（內視鏡看起來侷限在黏膜或黏膜下層）。再依「凸出、平坦、凹陷」分成 0-I、0-II、0-III；Type 1–5 則是沿用 Borrmann 的進行性癌分類。</p>
+
+<h2>分型總覽</h2>
+<figure>
+<p class="grp">0-I 凸出型（polypoid）</p>
+<div class="shapes">
+  <div>
+    <svg viewBox="0 0 120 80" role="img" aria-label="0-Ip 有莖型"><rect class="mucosa" x="0" y="60" width="120" height="20"/><rect class="les" x="56" y="32" width="8" height="28"/><ellipse class="les" cx="60" cy="24" rx="20" ry="16"/></svg>
+    <b>0-Ip</b><span>有莖 pedunculated</span>
+  </div>
+  <div>
+    <svg viewBox="0 0 120 80" role="img" aria-label="0-Isp 亞有莖型"><rect class="mucosa" x="0" y="60" width="120" height="20"/><path class="les" d="M44 60 Q48 48 44 38 Q40 18 60 16 Q80 18 76 38 Q72 48 76 60 Z"/></svg>
+    <b>0-Isp</b><span>亞有莖 subpedunculated</span>
+  </div>
+  <div>
+    <svg viewBox="0 0 120 80" role="img" aria-label="0-Is 無莖型"><rect class="mucosa" x="0" y="60" width="120" height="20"/><path class="les" d="M34 60 Q36 26 60 24 Q84 26 86 60 Z"/></svg>
+    <b>0-Is</b><span>無莖 sessile</span>
+  </div>
+  <div></div>
+</div>
+<p class="grp">0-II 非凸出、非凹陷型（non-polypoid）</p>
+<div class="shapes">
+  <div>
+    <svg viewBox="0 0 120 80" role="img" aria-label="0-IIa 表面隆起型"><rect class="mucosa" x="0" y="50" width="120" height="30"/><path class="les" d="M28 50 L34 42 L86 42 L92 50 Z"/></svg>
+    <b>0-IIa</b><span>表面隆起 slightly elevated</span>
+  </div>
+  <div>
+    <svg viewBox="0 0 120 80" role="img" aria-label="0-IIb 表面平坦型"><rect class="mucosa" x="0" y="50" width="120" height="30"/><rect class="les" x="30" y="50" width="60" height="5"/></svg>
+    <b>0-IIb</b><span>完全平坦 flat</span>
+  </div>
+  <div>
+    <svg viewBox="0 0 120 80" role="img" aria-label="0-IIc 表面凹陷型"><path class="mucosa" d="M0 50 L30 50 L36 55 L84 55 L90 50 L120 50 L120 80 L0 80 Z"/><path class="les" d="M36 55 L84 55 L84 59 L36 59 Z"/></svg>
+    <b>0-IIc</b><span>表面凹陷 slightly depressed</span>
+  </div>
+  <div></div>
+</div>
+<p class="grp">0-III 凹陷型（excavated）與常見混合型</p>
+<div class="shapes">
+  <div>
+    <svg viewBox="0 0 120 80" role="img" aria-label="0-III 潰瘍凹陷型"><path class="mucosa" d="M0 40 L32 40 Q46 72 60 72 Q74 72 88 40 L120 40 L120 80 L0 80 Z"/><path class="les" d="M38 50 Q48 66 60 66 Q72 66 82 50 L88 40 Q74 72 60 72 Q46 72 32 40 Z"/></svg>
+    <b>0-III</b><span>潰瘍 excavated</span>
+  </div>
+  <div>
+    <svg viewBox="0 0 120 80" role="img" aria-label="0-IIa+IIc 隆起中央凹陷"><rect class="mucosa" x="0" y="50" width="120" height="30"/><path class="les" d="M22 50 L28 40 L46 40 L52 46 L68 46 L74 40 L92 40 L98 50 Z"/></svg>
+    <b>0-IIa+IIc</b><span>隆起為主、中央凹陷</span>
+  </div>
+  <div>
+    <svg viewBox="0 0 120 80" role="img" aria-label="0-IIc+IIa 凹陷為主、邊緣隆起"><path class="mucosa" d="M0 50 L30 50 L34 46 L40 46 L44 56 L76 56 L80 46 L86 46 L90 50 L120 50 L120 80 L0 80 Z"/><path class="les" d="M34 46 L40 46 L44 56 L76 56 L80 46 L86 46 L86 50 L80 50 L78 60 L42 60 L40 50 L34 50 Z"/></svg>
+    <b>0-IIc+IIa</b><span>凹陷為主、邊緣隆起</span>
+  </div>
+  <div>
+    <svg viewBox="0 0 120 80" role="img" aria-label="0-Is+IIc 無莖隆起合併凹陷"><rect class="mucosa" x="0" y="60" width="120" height="20"/><path class="les" d="M30 60 Q32 22 46 22 L52 30 L68 30 L74 22 Q88 22 90 60 Z"/></svg>
+    <b>0-Is+IIc</b><span>隆起合併凹陷</span>
+  </div>
+</div>
+<figcaption>示意圖，非等比例。藍色為病灶、粉色為周圍黏膜。混合型的寫法是<b>面積較大的成分寫在前面</b>：0-IIa+IIc 以隆起為主，0-IIc+IIa 以凹陷為主。</figcaption>
+</figure>
+
+<h2>怎麼分 0-I 和 0-IIa</h2>
+<p>判斷的依據是病灶比周圍黏膜高出多少，用<b>闔起的切片夾</b>當尺：</p>
+<div class="tw"><table>
+<thead><tr><th>部位</th><th>0-I 與 0-IIa 的分界</th><th>參考物</th></tr></thead>
+<tbody>
+<tr><td>胃、大腸</td><td class="code">2.5 mm</td><td>闔起的切片夾兩片 cup 的高度</td></tr>
+<tr><td>食道（Barrett、鱗狀上皮）</td><td class="code">1.2 mm</td><td>單片 cup 的高度</td></tr>
+</tbody></table></div>
+<p>高於分界歸 0-I（再依有無莖細分 p／sp／s），低於分界歸 0-IIa。食道的 0-IIc 與 0-III 也有類似分界：凹陷深於約 0.5 mm 歸 0-III。</p>
+
+<h2>型態與黏膜下侵犯</h2>
+<ul>
+  <li><b>凹陷成分（IIc）是警訊</b>：在大腸，含 0-IIc 的病灶即使很小，黏膜下侵犯的比例也明顯高於 0-IIa 或 0-Is。小於 1 cm 的 IIc 仍應以 IEE 或染色內視鏡評估深度。</li>
+  <li><b>0-Is+IIc、0-IIa+IIc</b> 這類「隆起中有凹陷」的組合，比單純隆起型更常有深層侵犯。</li>
+  <li><b>0-III</b> 在表淺病灶中少見，出現時通常與其他型混合。</li>
+  <li>Paris 只描述外觀，<b>不決定治療</b>；深度仍要搭配 <a href="nice.html">NICE、JNET</a>、<a href="kudo.html">Kudo pit pattern</a>、non-lifting sign 等判斷。</li>
+</ul>
+
+<h2>LST 與 Paris 的對應</h2>
+<p>LST（laterally spreading tumor）指直徑 ≥10 mm、往側面而非往上長的大腸病灶。它是另一套描述方式，但也可以用 Paris 寫出來。</p>
+<div class="tw"><table>
+<thead><tr><th>LST 亞型</th><th>大致對應的 Paris</th><th>黏膜下侵犯風險</th></tr></thead>
+<tbody>
+<tr><td>LST-G-H（granular, homogeneous）</td><td>0-IIa</td><td>最低</td></tr>
+<tr><td>LST-NG-FE（non-granular, flat elevated）</td><td>0-IIa</td><td>低</td></tr>
+<tr><td>LST-G-NM（granular, nodular mixed）</td><td>0-IIa+Is</td><td>中，粗大結節處風險集中</td></tr>
+<tr><td>LST-NG-PD（non-granular, pseudo-depressed）</td><td>0-IIa+IIc 或 0-IIc+IIa</td><td>最高，且常為多灶性侵犯</td></tr>
+</tbody></table></div>
+<p>黏膜下侵犯風險排序（高到低）：<b>NG-PD &gt; G-NM &gt; NG-FE &gt; G-H</b>。</p>
+
+
+<h2>容易搞混的地方</h2>
+<ul>
+  <li>小不代表淺：有凹陷成分（IIc）的病灶，即使很小也可能已有黏膜下侵犯，要先評估深度再決定內視鏡或手術。</li>
+  <li>IIc 即使小於 1 cm，仍應以 IEE 或染色內視鏡評估癌化與深度。</li>
+  <li>早期胃癌的定義是侵犯限於黏膜或黏膜下層，<b>不論有無淋巴結轉移</b>；type 0 的描述則不論組織侵犯深度。</li>
+  <li>LST 也可以用 Paris 描述；和 LST-G-H 相比，其他亞型較容易出現 non-lifting sign。</li>
+  <li>6–9 mm 的表面隆起型以 cold snare 切除。</li>
+  <li>UC 合併 dysplasia：1 cm、邊界清楚的 0-Isp 腺瘤用一般套除即可，不需要 ESD。</li>
+</ul>
+
+<h2>參考資料</h2>
+<ol class="cite">
+  <li>The Paris endoscopic classification of superficial neoplastic lesions: esophagus, stomach, and colon. <i>Gastrointest Endosc</i> 2003;58(6 Suppl):S3–43. <a href="https://doi.org/10.1016/S0016-5107(03)02159-X" target="_blank" rel="noopener">doi:10.1016/S0016-5107(03)02159-X</a></li>
+  <li>Endoscopic Classification Review Group. Update on the Paris classification of superficial neoplastic lesions in the digestive tract. <i>Endoscopy</i> 2005;37(6):570–8. <a href="https://doi.org/10.1055/s-2005-861352" target="_blank" rel="noopener">doi:10.1055/s-2005-861352</a></li>
+</ol>
+<p><a class="back" href="index.html#themes">← 回筆記</a></p>
+</main>
+<script src="lightbox.js"></script>
+</body>
+</html>

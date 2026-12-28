@@ -1,0 +1,543 @@
+{
+  "frame": "PEP 預防分三步：先辨認高風險病人，術中減少對胰管的傷害，再加上藥物與胰管支架。\n• 所有無禁忌者：術前 rectal NSAID。\n• 高風險或導絲誤入胰管：加放預防性胰管支架。\n• 不能用 NSAID：積極 LR 輸液。",
+  "abbr": "ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜PEP post-endoscopic retrograde cholangiopancreatography pancreatitis（內視鏡逆行性膽胰管攝影後胰臟炎）｜NSAID nonsteroidal anti-inflammatory drug（非類固醇抗發炎藥）｜LR lactated Ringer's solution（乳酸林格氏液）｜SOD sphincter of Oddi dysfunction（歐迪氏括約肌功能障礙）｜ESRD end-stage renal disease（末期腎病）｜IDUS intraductal ultrasonography（管腔內超音波；膽道情境為膽管內超音波）｜EPBD endoscopic papillary balloon dilation（內視鏡乳頭球囊擴張術）｜EST endoscopic sphincterotomy（內視鏡括約肌切開術）｜TPS transpancreatic sphincterotomy（經胰管括約肌切開術）｜GTN glyceryl trinitrate（硝酸甘油）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜EUS endoscopic ultrasonography（內視鏡超音波）｜WEO World Endoscopy Organization（世界內視鏡組織）｜MRCP magnetic resonance cholangiopancreatography（磁振膽胰管攝影）｜CQ clinical question（臨床問題（給建議強度））｜BQ background question（背景問題（共識，不分級））｜FRQ future research question（未來研究問題）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（21項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "PEP",
+            "post-endoscopic retrograde cholangiopancreatography pancreatitis",
+            "內視鏡逆行性膽胰管攝影後胰臟炎"
+          ],
+          [
+            "NSAID",
+            "nonsteroidal anti-inflammatory drug",
+            "非類固醇抗發炎藥"
+          ],
+          [
+            "LR",
+            "lactated Ringer's solution",
+            "乳酸林格氏液"
+          ],
+          [
+            "SOD",
+            "sphincter of Oddi dysfunction",
+            "歐迪氏括約肌功能障礙"
+          ],
+          [
+            "ESRD",
+            "end-stage renal disease",
+            "末期腎病"
+          ],
+          [
+            "IDUS",
+            "intraductal ultrasonography",
+            "管腔內超音波；膽道情境為膽管內超音波"
+          ],
+          [
+            "EPBD",
+            "endoscopic papillary balloon dilation",
+            "內視鏡乳頭球囊擴張術"
+          ],
+          [
+            "EST",
+            "endoscopic sphincterotomy",
+            "內視鏡括約肌切開術"
+          ],
+          [
+            "TPS",
+            "transpancreatic sphincterotomy",
+            "經胰管括約肌切開術"
+          ],
+          [
+            "GTN",
+            "glyceryl trinitrate",
+            "硝酸甘油"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "OR",
+            "odds ratio",
+            "勝算比"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "WEO",
+            "World Endoscopy Organization",
+            "世界內視鏡組織"
+          ],
+          [
+            "MRCP",
+            "magnetic resonance cholangiopancreatography",
+            "磁振膽胰管攝影"
+          ],
+          [
+            "CQ",
+            "clinical question",
+            "臨床問題（給建議強度）"
+          ],
+          [
+            "BQ",
+            "background question",
+            "背景問題（共識，不分級）"
+          ],
+          [
+            "FRQ",
+            "future research question",
+            "未來研究問題"
+          ],
+          [
+            "PGW",
+            "pancreatic guidewire-assisted cannulation",
+            "胰管導線輔助插管"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：術前／術中：預防PEP",
+      "points": [
+        {
+          "text": "這篇負責風險與預防；術後腹痛的鑑別不能只靠風險因子。胰管預防支架與膽道治療支架的目的不同。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/altered.html",
+          "text": "下一站：到達乳頭：術後解剖改變"
+        }
+      ]
+    },
+    {
+      "h": "風險因子（ESGE 2020）",
+      "table": {
+        "head": [
+          "類別",
+          "明確（definite）",
+          "可能（likely）"
+        ],
+        "rows": [
+          [
+            "病人",
+            "懷疑 SOD、女性、曾有胰臟炎、曾有 PEP",
+            "年輕、膽管未擴張、無慢性胰臟炎、膽紅素正常、ESRD"
+          ],
+          [
+            "操作",
+            "Difficult cannulation、胰管導絲通過 > 1 次、胰管顯影",
+            "Precut、胰管括約肌切開、膽道 balloon sphincter dilation（EPBD）、結石未清乾淨、IDUS"
+          ]
+        ],
+        "note": "至少 1 個明確或 2 個可能風險因子，就算 PEP 高風險。年紀大不是風險因子，年輕才是。"
+      }
+    },
+    {
+      "h": "預防方法（ESGE 2020）",
+      "table": {
+        "head": [
+          "方法",
+          "建議強度",
+          "對象"
+        ],
+        "rows": [
+          [
+            "Rectal NSAID（diclofenac 或 indomethacin 100 mg，術前）",
+            "強建議",
+            "所有無禁忌者"
+          ],
+          [
+            "預防性胰管支架",
+            "強建議",
+            "高風險：導絲誤入胰管、double guidewire、TPS 後"
+          ],
+          [
+            "積極 LR 輸液",
+            "強建議",
+            "不能用 NSAID、沒放胰管支架、無容積過負荷風險"
+          ],
+          [
+            "Sublingual GTN 5 mg",
+            "弱建議",
+            "NSAID 與積極輸液都不能用時"
+          ],
+          [
+            "Somatostatin",
+            "無建議",
+            "證據不足"
+          ],
+          [
+            "Protease inhibitor（gabexate 等）",
+            "不建議",
+            "—"
+          ]
+        ],
+        "note": "比較 NSAID 給藥途徑的五篇統合分析，都只有直腸給藥有效；口服或靜脈不能取代。"
+      }
+    },
+    {
+      "h": "胰管支架｜款式、留置時間與確認脫落",
+      "points": [
+        {
+          "text": "預防性胰管支架首選短的 5 Fr、胰管內端沒有 internal flange、十二指腸端有 flange 或 pigtail 的款式；5 Fr 優於 3 Fr；5–10 天內確認是否自行脫落。"
+        },
+        {
+          "text": "WEO 2025：已進胰管的高風險者放預防性胰管支架（強建議）：短（3–5 cm）、5 Fr、無內 flange、外端有 flange 或 pigtail；留置不超過 14 天。與 ESGE 2020 一樣都要求確認，不是放了就不管。"
+        },
+        {
+          "text": "胰管支架是否內滑或脫落，最常用腹部 X 光確認（支架不透射線，位置一目了然）。"
+        }
+      ]
+    },
+    {
+      "h": "胰管支架｜內滑的危險因子怎麼讀",
+      "table": {
+        "head": [
+          "因子",
+          "單變項 OR（Cai 2025）",
+          "多變項 OR（95% CI，p）",
+          "解讀"
+        ],
+        "rows": [
+          [
+            "直式支架",
+            "9.0",
+            "4.7（1.06–21.0，p = 0.041）",
+            "獨立危險因子：沒有豬尾或倒鉤固定，摩擦與支撐不足"
+          ],
+          [
+            "殘留胰管結石",
+            "3.2",
+            "8.3（1.8–38.5，p = 0.007）",
+            "獨立危險因子：胰管仍擴張，支架易被推入"
+          ],
+          [
+            "有胰管結石",
+            "0.36",
+            "0.11（0.03–0.41，p = 0.001）",
+            "保護因子：結石常合併狹窄，狹窄夾住支架"
+          ],
+          [
+            "管徑 ≥ 8.5 Fr",
+            "5.5",
+            "2.7（0.75–10.1，p = 0.127）",
+            "不獨立：8.5 Fr 多為直式，調整形狀後效果消失"
+          ],
+          [
+            "長度（每 cm）",
+            "1.34",
+            "1.22（0.95–1.56，p = 0.115）",
+            "不獨立：單變項有關，多變項不顯著"
+          ]
+        ],
+        "note": "Cai 2025：單一中心 9017 次胰管支架，內滑 17 次（0.2%），事件少、信賴區間寬；17 例中 13 例直式、10 例 8.5 Fr。內滑定義為支架完全進入胰管、乳頭看不到遠端。"
+      },
+      "points": [
+        {
+          "text": "管徑效應不一致的原因一：適應症混雜。Gokbulut 2021（626 支）5／7／10 Fr 內滑率 4%／17%／10%，未做多變項分析。5 Fr 多為預防 PEP 的短期支架，放在正常胰管且預期自行掉出；7／10 Fr 多用於慢性胰臟炎狹窄、胰管括約肌切開或小乳頭，而這些情境的內滑率本身就高（慢性胰臟炎 16%、狹窄 14%、胰管括約肌切開 21%、小乳頭 27%）。"
+        },
+        {
+          "text": "原因二：管徑與形狀共線。Cai 2025 的 8.5 Fr 多為直式、5 Fr 多為單豬尾；一起放進模型後，管徑被形狀解釋掉。原因三：不是線性關係，Gokbulut 7 Fr 最高、10 Fr 較低，Cai 8.5 Fr 有 10 例、7 Fr 1 例、10 Fr 0 例；推測粗支架在狹窄段夾得較緊，7 Fr 在擴張胰管內反而易鬆動（研究未直接證明）。"
+        },
+        {
+          "text": "其他研究：Kawaguchi 2015（慢性胰臟炎合併狹窄，內滑 5 例）形狀、管徑、長度都無顯著差異。Johanson 1992 中「管徑大」與內滑有關的是膽管支架；胰管支架只有較長與 SOD 有關，摘要未說明是否為多變項結果，兩種支架不能混用推論。"
+        }
+      ]
+    },
+    {
+      "h": "術中技術與 PEP：一覽（操作細節在各分篇）",
+      "links": [
+        {
+          "href": "notes/cannulation.html",
+          "text": "插管與括約肌切開：導絲插管、TPS、precut"
+        },
+        {
+          "href": "notes/cbd_stone.html",
+          "text": "膽管結石：小球囊 EPBD 擴張時間（Liao 2010）"
+        },
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "膽道支架：放支架前要不要先切開乳頭"
+        }
+      ],
+      "table": {
+        "head": [
+          "技術",
+          "對 PEP 的影響",
+          "細節在哪篇"
+        ],
+        "rows": [
+          [
+            "Guidewire-assisted 插管",
+            "PEP 低於 contrast-assisted（先打顯影劑）插管；ESGE 2016、WEO 2025 都建議首選導絲插管",
+            "插管與括約肌切開"
+          ],
+          [
+            "Transpancreatic sphincterotomy（TPS，經胰管括約肌切開）",
+            "不增加 PEP；network meta-analysis 中 PEP 低於 pancreatic guidewire-assisted（PGW）",
+            "插管與括約肌切開"
+          ],
+          [
+            "困難插管時 early precut",
+            "日本 2023：降低 PEP、提高插管成功率（限有經驗者）；WEO 2025：可能有優勢",
+            "插管與括約肌切開"
+          ],
+          [
+            "小球囊 EPBD（不切開）",
+            "ESGE 2020 列為「可能」風險因子；擴張 > 1 分鐘至 5 分鐘 PEP 較低（Liao 2010：5 分鐘 4.8% vs 1 分鐘 15.1%；WEO 2025 同方向）",
+            "膽管結石"
+          ],
+          [
+            "放膽道支架前先做 EST",
+            "日本 2023：放金屬支架（及 10 Fr 塑膠支架）時加 EST 可能降低 PEP（弱建議、低證據）。ESGE 2020：放單支塑膠支架或 uncovered／partially covered SEMS 不常規 EST；WEO 2025：惡性阻塞放支架前不常規 EST（增加出血）",
+            "膽道支架"
+          ]
+        ],
+        "note": "本表只看「對 PEP 的影響」；技術步驟、適應症與出血風險在右欄分篇，避免同一建議在多頁重複。"
+      }
+    },
+    {
+      "h": "發生率",
+      "points": [
+        {
+          "text": "依 ESGE 2020 引用的統合分析，PEP 發生率約 3.5–9.7%；多數為輕度，死亡率約佔所有 ERCP 的 0.1–0.7%。"
+        }
+      ]
+    },
+    {
+      "h": "2025 JPS/JGES：日本 PEP 指引 2023 版（全文重點）",
+      "points": [
+        {
+          "text": "日本胰臟學會 2015 年首版之後的第 2 版（Mukai 2025，Dig Endosc）。依 GRADE 與 Minds 手冊；只適用成人 ERCP。條文分三類：CQ 給建議強度、BQ 為背景共識（不分級）、FRQ 為待研究問題。"
+        },
+        {
+          "text": "發生率（BQ）：PEP 約 3.5–10%，重症約 0.4–0.5%，胰臟炎死亡率約 0.02–0.7%。知情同意要說明症狀、頻率與可能致命。"
+        },
+        {
+          "text": "病人風險因子（BQ）：懷疑 SOD、女性、曾有胰臟炎、曾有 PEP、分支型胰管內乳頭狀黏液瘤、年輕成人、血清膽紅素正常、無慢性胰臟炎、乳頭開口較長。"
+        },
+        {
+          "text": "操作風險因子（BQ）：precut、胰管插管、double guidewire、插管嘗試 > 5 次、插管時間 > 10 分鐘、乳頭球囊擴張、膽管結石未清乾淨、放大口徑膽道支架（> 10 Fr 塑膠支架或金屬支架）。在熟練醫師監督下，設施與操作者經驗對 PEP 影響不大。"
+        },
+        {
+          "text": "診斷與處置（BQ／CQ）：典型症狀是腹痛出現或加劇，可伴嘔吐、發燒、背痛；依日本急性胰臟炎診斷標準。術後 2–4 小時驗 amylase 或 lipase 可預測 PEP（弱建議、低證據；amylase ≥ 正常上限 5 倍：敏感度約 64%、特異度約 94%；lipase ≥ 3 倍：敏感度約 86%、特異度約 85%）。懷疑時早期做電腦斷層；嚴重度在診斷時、24 小時內、24–48 小時反覆評估；治療比照最新急性胰臟炎指引（強建議）。"
+        },
+        {
+          "text": "治療仍不明（FRQ）：PEP 後再做胰管引流的效益不明；放膽道支架後發生 PEP、懷疑支架壓迫胰液流出時，可考慮移除支架。"
+        },
+        {
+          "text": "避免不必要的 ERCP：診斷性 ERCP 前先做 MRCP（弱建議、低證據）；其他影像找不到總膽管結石時，先 EUS 再決定 ERCP（弱建議、中等證據；4 篇 RCT 統合：EUS-first 避免約 59% 的 ERCP，PEP OR 0.38）。注意：這條是針對懷疑總膽管結石（中度風險）的病人，不是泛指所有 PEP 高風險者。"
+        },
+        {
+          "text": "NSAID 劑量的地區差異：多數 RCT 用單次 100 mg；日本只有 50 mg 劑型且健保只給付 50 mg，低劑量效果未充分驗證，這是日本指引把 rectal NSAID 降為「弱建議」的原因之一（另一原因是部分病人有禁忌）。Manaka 2025 全國觀察資料中日本多用 25–50 mg 栓劑。國際標準劑量仍是 100 mg rectal。"
+        }
+      ],
+      "table": {
+        "head": [
+          "預防措施（CQ／FRQ）",
+          "日本 2023 版結論",
+          "強度／證據品質"
+        ],
+        "rows": [
+          [
+            "暫時性胰管支架（高風險者）",
+            "建議；統合 13 篇 RCT：PEP OR 0.31、重症 OR 0.24；多用 5 Fr、3 cm、直式、內端無 flange、可自行脫落款",
+            "弱建議／高"
+          ],
+          [
+            "Rectal NSAID（indomethacin 或 diclofenac）",
+            "有 PEP 風險者，術前或術後皆可；13 篇 RCT，急性腎損傷僅 0.1%",
+            "弱建議／高"
+          ],
+          [
+            "非直腸途徑 NSAID（口服、肌注、靜脈）",
+            "不建議：效果低",
+            "弱建議（反對）／中"
+          ],
+          [
+            "Gabexate、ulinastatin",
+            "不建議",
+            "強建議（反對）／中"
+          ],
+          [
+            "Nafamostat",
+            "可能有效（OR 0.45），但無法下定論",
+            "無建議／中"
+          ],
+          [
+            "Somatostatin、octreotide",
+            "不建議（統合分析結果不一致）",
+            "強建議（反對）／中"
+          ],
+          [
+            "導絲插管（相對顯影劑插管）",
+            "可能降低 PEP，由醫師／院所決定",
+            "弱建議／中"
+          ],
+          [
+            "困難插管時早期 double guidewire",
+            "不影響 PEP，也不增加插管成功率",
+            "無建議／中"
+          ],
+          [
+            "困難插管時早期 precut",
+            "降低 PEP、提高插管成功率；限有經驗醫師或中心",
+            "弱建議／中"
+          ],
+          [
+            "放膽道塑膠支架時加做 EST",
+            "可能降低 PEP；10 Fr 建議做，7 Fr 不一定需要",
+            "條件式弱建議／低"
+          ],
+          [
+            "放膽道金屬支架時加做 EST",
+            "建議（出血風險可被 PEP 減少抵銷）",
+            "弱建議／低"
+          ],
+          [
+            "舌下 nitrate、積極輸液",
+            "可能有效，需更多研究",
+            "FRQ（未給建議）／中"
+          ]
+        ],
+        "note": "日本版與 ESGE 2020 的差異：胰管支架與 rectal NSAID 證據品質都是「高」，但因日本健保不給付預防性胰管支架、NSAID 只有 50 mg 劑型，強度定為「弱建議」；ESGE 2020 兩者都是強建議。論證據強度，兩者仍是最強的兩項。取石時擴張乳頭，依 PEP 風險建議 EST 或乳頭大球囊擴張；胰管內導絲盡量避免進入分支胰管，細徑 angle-type 導絲可能較安全（BQ）。"
+      }
+    },
+    {
+      "h": "2025 WEO：PEP 預防的部分",
+      "points": [
+        {
+          "text": "WEO 2025：rectal NSAID（indomethacin 或 diclofenac 100 mg，術前 30–90 分鐘至術後立即）用於所有無禁忌者，禁忌含消化性潰瘍、腎功能不全、aspirin／NSAID 過敏（強建議、中等證據）。"
+        },
+        {
+          "text": "WEO 2025：不能用 NSAID 時，住院病人積極輸注 LR（研究方案約 20 mL/kg bolus，之後 3 mL/kg/h 共 8 小時；心、腎功能不全要小心；強建議）。NSAID 可再合併輸液及／或胰管支架（條件式、低證據）。"
+        },
+        {
+          "text": "WEO 2025 引用的統合分析：PEP 整體約 10.2%、高風險約 14.1%、重症約 0.5%、死亡約 0.2%。不同研究的分母不同，不要和 ESGE 的 3.5–9.7% 混成一個數字。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "預防 PEP 有效的是直腸給 NSAID；口服 NSAID 效益最低。"
+    },
+    {
+      "text": "證據最強的是 rectal NSAID 與胰管支架；somatostatin、sublingual nitroglycerin、gabexate 不在此列。"
+    },
+    {
+      "text": "EPBD（balloon sphincter dilation）是「可能」風險因子；女性、difficult cannulation、曾有胰臟炎才是「明確」風險因子。"
+    },
+    {
+      "text": "PEP 風險因子是女性與年輕；年齡 > 65 歲、吸菸、高血壓都不是。"
+    },
+    {
+      "text": "PEP 發生率約 3–10%、多數輕微；不是 < 1%，也不是 20%。治療不靠抗生素，預防也不是靠加重鎮靜。"
+    },
+    {
+      "text": "EPBD 擴張時間較長（5 分鐘）PEP 較低；常見誤解是擴張越久越傷胰管。"
+    },
+    {
+      "text": "日本指引實務的 NSAID 劑量（25–50 mg）低於西方 100 mg；但給藥途徑一樣是直腸，口服或靜脈不能取代。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ERCP-related adverse events: ESGE Guideline",
+      "org": "Dumonceau JM, et al. Endoscopy 52:127–149",
+      "year": 2020,
+      "url": "https://doi.org/10.1055/a-1075-4080"
+    },
+    {
+      "title": "Papillary cannulation and sphincterotomy techniques at ERCP: ESGE Clinical Guideline",
+      "org": "Testoni PA, et al. Endoscopy 48:657–683",
+      "year": 2016,
+      "url": "https://doi.org/10.1055/s-0042-108641"
+    },
+    {
+      "title": "Randomized trial of 1-minute versus 5-minute endoscopic balloon dilation for extraction of bile duct stones",
+      "org": "Liao WC, et al. Gastrointest Endosc 72:1154–1162",
+      "year": 2010,
+      "url": "https://doi.org/10.1016/j.gie.2010.07.009"
+    },
+    {
+      "title": "Incidence and risk factors for biliary and pancreatic stent migration",
+      "org": "Johanson JF, Schmalz MJ, Geenen JE. Gastrointest Endosc 38:341–346",
+      "year": 1992,
+      "url": "https://doi.org/10.1016/s0016-5107(92)70429-5"
+    },
+    {
+      "title": "Incidence, risk factors, and treatment of proximally migrated pancreatic stents",
+      "org": "Gokbulut V, et al. Surg Laparosc Endosc Percutan Tech 31:697–702",
+      "year": 2021,
+      "url": "https://doi.org/10.1097/SLE.0000000000000966"
+    },
+    {
+      "title": "Incidence, risk factors and endoscopic retrieval of proximally migrated pancreatic stents",
+      "org": "Cai YL, et al. Int J Surg 111:3115–3119",
+      "year": 2025,
+      "url": "https://doi.org/10.1097/JS9.0000000000002273"
+    },
+    {
+      "title": "Risk factors for migration, fracture, and dislocation of pancreatic stents",
+      "org": "Kawaguchi Y, et al. Gastroenterol Res Pract 2015:365457",
+      "year": 2015,
+      "url": "https://doi.org/10.1155/2015/365457"
+    },
+    {
+      "title": "Clinical Practice Guidelines for post-ERCP pancreatitis 2023",
+      "org": "Mukai S, et al. Dig Endosc 37:573–587",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/den.15004"
+    },
+    {
+      "title": "World Endoscopy Organization guidelines on endoscopic retrograde cholangiopancreatography biliary cannulation and sphincterotomy techniques",
+      "org": "Crinò SF, et al. Dig Endosc 37:1029–1053",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/den.15060"
+    },
+    {
+      "title": "Current status and trends in ERCP and post-ERCP pancreatitis in Japan: a nationwide observational study",
+      "org": "Manaka T, et al. J Gastroenterol 60:1036–1046",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s00535-025-02254-8"
+    }
+  ],
+  "remarks": [
+    "「Level I/II evidence」是舊版證據分級用語；ESGE 2020 改用 GRADE。",
+    "日本 2023 版（Mukai 2025）：somatostatin／octreotide、gabexate 為強烈不建議，舌下 nitrate 列為待研究。",
+    "EPBD 擴張 5 分鐘 vs 1 分鐘的台灣 RCT 已核對（Liao 2010）。",
+    "胰管支架內滑：直式在 Cai 2025 多變項仍顯著（OR 4.7）；長度（OR 1.22，p = 0.115）與管徑不顯著。"
+  ]
+}

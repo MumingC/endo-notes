@@ -1,0 +1,631 @@
+{
+  "frame": "消化道 NET 全部用同一套 WHO 分級（G1／G2／G3，NEC 另列），但處置依部位而不同；ENETS 2023–2024 已按部位分篇更新。\n• 先分 NET（分化良好）還是 NEC（分化不良）：NEC 不論部位都比照高惡性腫瘤處理。\n• 再看部位、大小、分級、侵犯深度（EUS）與淋巴血管侵犯，決定觀察、內視鏡切除或手術。\n• 內視鏡切除的主戰場是胃 type 1、十二指腸小病灶與直腸 ≤ 1 cm；空迴腸 NET 不論大小都手術。",
+  "abbr": "NEN neuroendocrine neoplasm（神經內分泌腫瘤總稱（含 NET、NEC））｜NET neuroendocrine tumor（神經內分泌腫瘤（分化良好））｜NEC neuroendocrine carcinoma（神經內分泌癌（分化不良））｜MiNEN mixed neuroendocrine–non-neuroendocrine neoplasm（混合型神經內分泌－非神經內分泌腫瘤）｜WHO World Health Organization（世界衛生組織）｜ENETS European Neuroendocrine Tumor Society（歐洲神經內分泌腫瘤學會）｜CAG chronic atrophic gastritis（慢性萎縮性胃炎）｜ECL enterochromaffin-like cell（類腸嗜鉻細胞）｜ZES Zollinger–Ellison syndrome（胃泌素瘤所致卓艾氏症候群）｜MEN1 multiple endocrine neoplasia type 1（第一型多發性內分泌腫瘤）｜NF1 neurofibromatosis type 1（第一型神經纖維瘤病）｜EUS endoscopic ultrasonography（內視鏡超音波）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜eFTR endoscopic full-thickness resection（內視鏡全層切除）｜TAMIS transanal minimally invasive surgery（經肛門微創手術）｜LAR low anterior resection（低位前切除術）｜APR abdominoperineal resection（腹會陰切除術）｜TME total mesorectal excision（全直腸繫膜切除）｜RHC right hemicolectomy（右半結腸切除術）｜MPD main pancreatic duct（主胰管）｜RFA radiofrequency ablation（射頻消融）｜SSA somatostatin analogue（體抑素類似物）｜PRRT peptide receptor radionuclide therapy（胜肽受體放射性核種治療）｜CgA chromogranin A（嗜鉻粒蛋白 A）｜5-HIAA 5-hydroxyindoleacetic acid（5-羥吲哚乙酸（血清素代謝物））｜LVI lymphovascular invasion（淋巴血管侵犯）｜MRI magnetic resonance imaging（磁振造影）｜CT computed tomography（電腦斷層）｜PET positron emission tomography（正子造影）｜CoGNET composite gangliocytoma/neuroma and neuroendocrine tumour（複合型神經節細胞瘤／神經瘤與 NET（舊稱 gangliocytic paraganglioma））｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜NANETS North American Neuroendocrine Tumor Society（北美神經內分泌腫瘤學會）｜NCCN National Comprehensive Cancer Network（美國國家癌症資訊網）｜MAPS III Management of epithelial precancerous conditions and early neoplasia of the stomach, guideline update III（胃上皮癌前狀態與早期腫瘤管理指引第三版）",
+  "guidelines": [
+    "ENETS 2023 胃十二指腸 NET",
+    "ENETS 2023 大腸直腸 NET",
+    "ENETS 2023 闌尾 NET",
+    "ENETS 2024 小腸 NET",
+    "ENETS 2023 非功能性胰臟 NET",
+    "ENETS 2023 功能性胰臟 NET",
+    "ENETS 2023 消化道 NEC",
+    "ENETS 2025 胃、十二指腸、直腸 NET 內視鏡處置立場文件"
+  ],
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（36項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "NEN",
+            "neuroendocrine neoplasm",
+            "神經內分泌腫瘤總稱（含 NET、NEC）"
+          ],
+          [
+            "NET",
+            "neuroendocrine tumor",
+            "神經內分泌腫瘤（分化良好）"
+          ],
+          [
+            "NEC",
+            "neuroendocrine carcinoma",
+            "神經內分泌癌（分化不良）"
+          ],
+          [
+            "MiNEN",
+            "mixed neuroendocrine–non-neuroendocrine neoplasm",
+            "混合型神經內分泌－非神經內分泌腫瘤"
+          ],
+          [
+            "WHO",
+            "World Health Organization",
+            "世界衛生組織"
+          ],
+          [
+            "ENETS",
+            "European Neuroendocrine Tumor Society",
+            "歐洲神經內分泌腫瘤學會"
+          ],
+          [
+            "CAG",
+            "chronic atrophic gastritis",
+            "慢性萎縮性胃炎"
+          ],
+          [
+            "ECL",
+            "enterochromaffin-like cell",
+            "類腸嗜鉻細胞"
+          ],
+          [
+            "ZES",
+            "Zollinger–Ellison syndrome",
+            "胃泌素瘤所致卓艾氏症候群"
+          ],
+          [
+            "MEN1",
+            "multiple endocrine neoplasia type 1",
+            "第一型多發性內分泌腫瘤"
+          ],
+          [
+            "NF1",
+            "neurofibromatosis type 1",
+            "第一型神經纖維瘤病"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "eFTR",
+            "endoscopic full-thickness resection",
+            "內視鏡全層切除"
+          ],
+          [
+            "TAMIS",
+            "transanal minimally invasive surgery",
+            "經肛門微創手術"
+          ],
+          [
+            "LAR",
+            "low anterior resection",
+            "低位前切除術"
+          ],
+          [
+            "APR",
+            "abdominoperineal resection",
+            "腹會陰切除術"
+          ],
+          [
+            "TME",
+            "total mesorectal excision",
+            "全直腸繫膜切除"
+          ],
+          [
+            "RHC",
+            "right hemicolectomy",
+            "右半結腸切除術"
+          ],
+          [
+            "MPD",
+            "main pancreatic duct",
+            "主胰管"
+          ],
+          [
+            "RFA",
+            "radiofrequency ablation",
+            "射頻消融"
+          ],
+          [
+            "SSA",
+            "somatostatin analogue",
+            "體抑素類似物"
+          ],
+          [
+            "PRRT",
+            "peptide receptor radionuclide therapy",
+            "胜肽受體放射性核種治療"
+          ],
+          [
+            "CgA",
+            "chromogranin A",
+            "嗜鉻粒蛋白 A"
+          ],
+          [
+            "5-HIAA",
+            "5-hydroxyindoleacetic acid",
+            "5-羥吲哚乙酸（血清素代謝物）"
+          ],
+          [
+            "LVI",
+            "lymphovascular invasion",
+            "淋巴血管侵犯"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "PET",
+            "positron emission tomography",
+            "正子造影"
+          ],
+          [
+            "CoGNET",
+            "composite gangliocytoma/neuroma and neuroendocrine tumour",
+            "複合型神經節細胞瘤／神經瘤與 NET（舊稱 gangliocytic paraganglioma）"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "NANETS",
+            "North American Neuroendocrine Tumor Society",
+            "北美神經內分泌腫瘤學會"
+          ],
+          [
+            "NCCN",
+            "National Comprehensive Cancer Network",
+            "美國國家癌症資訊網"
+          ],
+          [
+            "MAPS III",
+            "Management of epithelial precancerous conditions and early neoplasia of the stomach, guideline update III",
+            "胃上皮癌前狀態與早期腫瘤管理指引第三版"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "速記：1 看 2 開，危險因子就升級",
+      "table": {
+        "head": [
+          "部位",
+          "一句話"
+        ],
+        "rows": [
+          [
+            "分級",
+            "記「3、20」：Ki-67 < 3% G1、3–20% G2、> 20% G3（核分裂數記「2、20」）；NEC 分化不良，一律當高惡性"
+          ],
+          [
+            "主軸",
+            "< 1 cm 觀察或內視鏡切；1–2 cm 灰色地帶看危險因子；> 2 cm 手術"
+          ],
+          [
+            "危險因子",
+            "G2 以上（高 Ki-67）、淋巴血管侵犯、侵犯固有肌層、切緣陽性 → 處置往上升一級"
+          ],
+          [
+            "胃 type 1",
+            "萎縮性胃炎、高胃泌素，最常見也最乖：< 1 cm 看、> 1 cm 切、> 2 cm 開"
+          ],
+          [
+            "胃 type 3",
+            "散發、胃泌素正常，當胃癌看：只有很小的 G1 可內視鏡，其餘開刀"
+          ],
+          [
+            "十二指腸",
+            "< 1 cm 內視鏡切；壺腹周圍一律開刀"
+          ],
+          [
+            "直腸",
+            "≤ 1 cm 內視鏡切（改良式 EMR／ESD，不要單純圈套）；> 2 cm 開刀"
+          ],
+          [
+            "闌尾",
+            "完全切除且 ≤ 2 cm 就結束；> 2 cm 或切緣陽性 → 右半結腸切除"
+          ],
+          [
+            "胰臟（非功能性）",
+            "1–2 法則加看主胰管：≤ 1 cm 且主胰管正常 → 追蹤；> 2 cm 或主胰管擴張 → 開刀"
+          ],
+          [
+            "空迴腸（唯一例外）",
+            "不論大小都開刀：常多發、很小就轉移淋巴結"
+          ]
+        ],
+        "note": "一句話總結：1 看 2 開，看到危險因子就升級；小腸一律開，胃 3 當癌，壺腹開刀，胰臟加看胰管。易混點：2016 版寫 ≤ 2 cm 的 G1／low G2 pNET 可追蹤，2023 版已改；台灣系列中小腸惡性腫瘤存活率最好的是 GIST，不是 NET。細節與例外見下方各節。"
+      }
+    },
+    {
+      "h": "分級：所有消化道部位共用（WHO 2019／2022）",
+      "table": {
+        "head": [
+          "分級",
+          "分化",
+          "Ki-67 指數",
+          "核分裂數（每 2 mm²）"
+        ],
+        "rows": [
+          [
+            "NET G1",
+            "分化良好",
+            "< 3%",
+            "< 2"
+          ],
+          [
+            "NET G2",
+            "分化良好",
+            "3–20%",
+            "2–20"
+          ],
+          [
+            "NET G3",
+            "分化良好",
+            "> 20%",
+            "> 20"
+          ],
+          [
+            "NEC（小細胞／大細胞）",
+            "分化不良",
+            "> 20%",
+            "> 20"
+          ]
+        ],
+        "note": "Ki-67 在熱點計數至少 500 個細胞；兩指標不一致時取較高者。G3 NET 與 NEC 的 Ki-67 都 > 20%，區分靠分化型態。「low G2」不是 WHO 正式分級：ENETS 2023 胃十二指腸指引把胃 type 1 的 low G2 寫作 Ki-67 < 10%、胃 type 3 寫作 Ki-67 3–10%；轉移病人用 SSA 的門檻也是 Ki-67 < 10%。"
+      },
+      "links": [
+        {
+          "href": "notes/eus_ablation.html",
+          "text": "胰臟 NET 的 EUS 消融（RFA／酒精注射）→ EUS 導引消融筆記"
+        },
+        {
+          "href": "notes/gastric_early.html",
+          "text": "胃 NET 與早期胃癌的外觀鑑別 → 早期胃癌筆記"
+        },
+        {
+          "href": "notes/sb_tumor.html",
+          "text": "小腸 NET 流行病學 → 小腸腫瘤筆記"
+        },
+        {
+          "href": "notes/sel.html",
+          "text": "上皮下病灶的 EUS 鑑別 → SEL／GIST 筆記"
+        }
+      ]
+    },
+    {
+      "h": "分部位處置總表（ENETS 2023–2024）",
+      "table": {
+        "head": [
+          "部位",
+          "特徵",
+          "觀察或內視鏡處理",
+          "建議手術"
+        ],
+        "rows": [
+          [
+            "胃 type 1（約 75–80%）",
+            "CAG、高胃泌素、ECL 增生；多為 G1；轉移 < 5%",
+            "< 1 cm 可觀察；> 1 cm 內視鏡切除（ESD／eFTR 的 R0 率高於 EMR）",
+            "> 2 cm、侵犯固有肌層；高 Ki-67（> 10% 應評估手術）或 LVI 可考慮"
+          ],
+          [
+            "胃 type 2（約 5%）",
+            "ZES／MEN1 的高胃泌素",
+            "依 MEN1 整體處置",
+            "依 MEN1 整體處置"
+          ],
+          [
+            "胃 type 3（約 15–25%）",
+            "散發、胃泌素正常；轉移 > 50%",
+            "G1、≤ 1 cm、局部 → 可考慮內視鏡切除（手術風險高時，< 15 mm 且 Ki-67 < 10% 也可）。ENETS 2025 內視鏡立場：< 10 mm、G1–G2、黏膜下淺層 < 0.5 mm；≥ 10 mm 以手術為主",
+            "G1 局部可楔狀切除；淋巴結轉移、G3（Ki-67 > 20%）或 > 2 cm → 胃切除加淋巴廓清"
+          ],
+          [
+            "十二指腸（非功能性）",
+            "多在 D1–D2；多發要想到 MEN1；壺腹周圍較具侵襲性",
+            "≤ 5 mm（D1）EMR 類技術切除；5–10 mm（部分中心至 15 mm）影像評估後可內視鏡切除，但 D2 穿孔率 15–25%。ENETS 2025：< 1 cm 首選 EMR（ESD 不常規）；≤ 10 mm 低風險者可選擇監測；1–2 cm 通常不建議內視鏡",
+            "> 10 mm（部分中心 10–15 mm 仍內視鏡）、超過黏膜下層、G2–G3、LVI、功能性；壺腹周圍 → 胰十二指腸切除加淋巴廓清（< 20 mm 可考慮較保守術式）"
+          ],
+          [
+            "空迴腸",
+            "常多發（40–60%）、腸繫膜纖維化；約 30% 有類癌症候群",
+            "—",
+            "所有局部可切除者都手術（< 10 mm 也常有淋巴結轉移）：觸診全小腸、保留血管的淋巴廓清（≥ 8 顆）"
+          ],
+          [
+            "闌尾",
+            "多為闌尾炎切除後意外發現；> 80% G1",
+            "完全切除且 ≤ 2 cm：一般不需補做右半結腸切除",
+            "> 2 cm 或切緣陽性（R1／R2）→ 右半結腸切除（年輕者可迴盲部切除）；1–2 cm 高分級可個別考慮"
+          ],
+          [
+            "結腸",
+            "常較大、侵襲性高；結腸 NEN 常為 NEC／MiNEN",
+            "少數 G1、≤ 10 mm 可內視鏡切除",
+            "其餘及 R1 → 比照腺癌手術加區域淋巴廓清；右側結腸 G1／G2 比照小腸 NET"
+          ],
+          [
+            "直腸",
+            "黃色上皮下隆起、約 1 cm 呈甜甜圈狀；常見為小型 G1",
+            "≤ 10 mm：改良式 EMR、ESD 或 eFTR；10–20 mm 完整影像後 MDT 決定",
+            "≥ 20 mm 或淋巴結轉移 → LAR／APR 加 TME"
+          ],
+          [
+            "胰臟（非功能性）",
+            "—",
+            "≤ 1 cm、無症狀、MPD 未擴張 → 主動追蹤；1–2 cm 且 MPD 未擴張 → 依所需術式與共病個別化",
+            "MPD 擴張和／或 > 2 cm → 手術；> 3 cm 常規淋巴廓清"
+          ],
+          [
+            "胰臟 insulinoma",
+            "功能性",
+            "不適合手術的 ≤ 2 cm 局部病灶可考慮 EUS-RFA",
+            "首選保留實質手術（腫瘤 < 2–3 cm 且距 MPD ≥ 3 mm 可摘除）"
+          ],
+          [
+            "任何部位 NEC",
+            "分化不良；轉移者中位存活 11–12 個月",
+            "—",
+            "局部可手術；轉移者以 carboplatin（或 cisplatin）＋ etoposide 為一線化療"
+          ]
+        ],
+        "note": "大小是共通的主軸：1 cm 與 2 cm 是多數部位的分界，例外是空迴腸（不論大小都手術）與胰臟（1 cm／2 cm 加上 MPD 是否擴張）。G2 以上、LVI、侵犯固有肌層、切緣陽性常是升級處置的理由，但各部位門檻不同（例如胃 type 1 的 low G2 仍可內視鏡切除；完全切除的 ≤ 2 cm 闌尾 NET 一般不需補做右半結腸切除）。 2025 ENETS 內視鏡立場文件對胃 type 3、十二指腸小病灶與 R1 的補充與差異，見本頁最後一節。"
+      }
+    },
+    {
+      "h": "胃 NET：先分型，再決定處置",
+      "points": [
+        {
+          "text": "分型靠背景黏膜：除了腫瘤本身，要另外在胃竇與胃體／胃底切片，並建議測胃液 pH；空腹胃泌素在 type 1、2 升高，type 3 正常。CgA 只在 type 3 有腫瘤標記價值，PPI 會干擾胃泌素與 CgA。"
+        },
+        {
+          "text": "EUS：所有 > 1 cm 的胃 NET，以及不論大小的 type 3，都應做 EUS 評估侵犯深度與局部淋巴結。"
+        },
+        {
+          "text": "Type 1 追蹤：切除後 12 個月做胃鏡；未切除者第一次追蹤在 12 個月，之後每 1–2 年。背景 CAG 本身有胃腺癌風險（type 1 病人每年可達 1%），所以胃鏡追蹤也是為了這個。不必重複驗 CgA、胃泌素。"
+        },
+        {
+          "text": "Type 1 R1 切除且 > 1 cm：採升級策略 EMR → ESD → eFTR → 手術。需切除卻無法切除時可用 SSA；胃竇切除已不再常規建議。"
+        },
+        {
+          "text": "依 Sato 2015 的病例影像，第一型胃 NET 表面可保留正常腺窩、凹陷處也可見 corkscrew 微血管，外觀不能排除 NET，需組織病理確認（詳見早期胃癌筆記）。"
+        }
+      ]
+    },
+    {
+      "h": "直腸 NET：內視鏡最常遇到的 NET",
+      "table": {
+        "head": [
+          "大小",
+          "分期檢查",
+          "處置"
+        ],
+        "rows": [
+          [
+            "≤ 10 mm",
+            "一般不需 MRI；但 5–10 mm 合併 LVI 或侵犯固有肌層、任何 G2–G3、EUS 疑淋巴結轉移或 R1 時要做骨盆 MRI（G2–G3 另做遠端分期）",
+            "改良式 EMR（例如 cap-EMR）、ESD 或 eFTR；避免傳統息肉切除（常 R1）"
+          ],
+          [
+            "10–20 mm",
+            "骨盆 MRI；遠端分期：胸部 CT、腹部 CT／MRI、Ga-68 SSTR PET",
+            "完整影像後由 MDT 決定內視鏡或手術"
+          ],
+          [
+            "≥ 20 mm 或淋巴結轉移",
+            "同上",
+            "LAR 或 APR 加 TME（先排除無法切除的遠端轉移）"
+          ]
+        ],
+        "note": "淋巴結轉移率：≤ 10 mm 約 2.5%，11–20 mm 約 12.8%（NCDB）；G1 與 G2 的淋巴結轉移率約 5.2% 與 44.2%。完全切除率：ESD 89%、傳統 EMR 75%，改良式 EMR 約 91–95%。R0、G1、無 LVI、≤ 10 mm 切除後不需追蹤。"
+      },
+      "points": [
+        {
+          "text": "1 cm 的直腸類癌（NET）適合內視鏡切除；不適合 EMR 的是 1 cm 胃 GIST（固有肌層來源）。依 ENETS 2023，≤ 10 mm 的直腸 NET 建議用改良式 EMR、ESD 或 eFTR。"
+        },
+        {
+          "text": "息肉切除後才發現是 NET 且 R1：< 1 cm → 最好再做內視鏡切除或 TAMIS 達 R0；若 EUS、MRI、切片皆陰性也可討論觀察。1–2 cm → 完整檢查後再切（常需全層）。> 2 cm 或高 G2／G3、LVI → 腫瘤學手術。"
+        }
+      ]
+    },
+    {
+      "h": "小腸、闌尾、結腸 NET",
+      "points": [
+        {
+          "text": "小腸惡性腫瘤：美國 NCDB／SEER（Bilimoria）中 NET 在 2000 年後超越腺癌成為最常見；台灣國健署癌登則以 GIST 發生率最高。存活率在台灣手術系列以 GIST 最好（GIST 79.1%、腺癌 46.9%、淋巴瘤 33.2%），不要套用美國 NET 的資料。"
+        },
+        {
+          "text": "空迴腸 NET：手術時要觸診整段小腸找多發病灶；淋巴結常在腫瘤很小時就轉移。疑類癌症候群時以血液或 24 小時尿液 5-HIAA 診斷與追蹤；有類癌症候群者，手術或處置前後給靜脈 SSA。"
+        },
+        {
+          "text": "闌尾 NET：淋巴結轉移本身不影響復發與存活；若出現遠端轉移，要先排除同時存在的迴腸 NET。2016 版建議 1–2 cm 合併 mesoappendix 侵犯 > 3 mm、Ki-67 > 2% 或血管侵犯時補做右半結腸切除；2023 版改為完全切除的 ≤ 2 cm 一般不建議，只有 > 2 cm 或 R1／R2 才建議。"
+        },
+        {
+          "text": "結腸 NEN 預後差（中位存活約 1 年，常為 NEC／MiNEN；盲腸約 9 年，直腸 > 20 年），結腸 NET 除少數小型 G1 外多需比照腺癌手術。"
+        }
+      ]
+    },
+    {
+      "h": "胰臟 NET：ENETS 2023 與 2016 的差別",
+      "points": [
+        {
+          "text": "非功能性 pNET：2023 版以「大小＋主胰管是否擴張」決定——≤ 1 cm、無症狀、MPD 未擴張主動追蹤；1–2 cm 且 MPD 未擴張依所需術式與共病個別化；MPD 擴張或 > 2 cm 建議手術。2016 版則寫 ≤ 2 cm、無症狀的 G1／low G2 可追蹤。"
+        },
+        {
+          "text": "追蹤期間目前沒有證據顯示 SSA 能控制小型非功能性 pNET 進展；EUS-RFA 有初步經驗，但尚缺可靠數據，仍在試驗中。"
+        },
+        {
+          "text": "Insulinoma：首選摘除或中段胰切除等保留實質手術；不適合手術的 ≤ 2 cm 局部 insulinoma 可考慮 EUS-RFA。十二指腸胃泌素瘤不宜 EUS-RFA（穿孔風險）。"
+        },
+        {
+          "text": "對比劑 EUS 上 pNET 多為富血管、早期增強的病灶，與低增強的胰臟腺癌不同（Kitano 2012，見對比劑 EUS 筆記）。"
+        }
+      ]
+    },
+    {
+      "h": "2025 ENETS 內視鏡立場文件：術式、R1 與各部位爭議",
+      "table": {
+        "head": [
+          "部位",
+          "< 1 cm",
+          "1–2 cm",
+          "> 2 cm"
+        ],
+        "rows": [
+          [
+            "胃 type 1",
+            "不一定需要切除",
+            "建議 EMR／ESD 切除",
+            "通常不建議內視鏡（極少數低分級可個別考慮）"
+          ],
+          [
+            "胃 type 3",
+            "G1 時建議內視鏡切除",
+            "通常不建議（極少數低分級可個別考慮）",
+            "不建議內視鏡"
+          ],
+          [
+            "十二指腸（非功能性、非壺腹）",
+            "建議 EMR；ESD 須極度謹慎",
+            "通常不建議（極少數低分級可個別考慮）",
+            "不建議內視鏡"
+          ],
+          [
+            "直腸",
+            "建議 EMR／ESD",
+            "通常不建議（部分低分級可用 ESD）",
+            "不建議內視鏡"
+          ]
+        ],
+        "note": "整理自 ENETS 2025 position paper Table 1（專家共識、非系統性回顧）。功能性或壺腹部 NET 一律以腫瘤學手術為標準，不適用本表。"
+      },
+      "points": [
+        {
+          "text": "術式選擇：NET 常有黏膜下的隱藏部分，單純圈套息肉切除（snare polypectomy）常切不乾淨，三個部位都應避免。多數情況首選 EMR 及其改良法（underwater、cap-assisted、環周切開、ligation-assisted EMR）；胃與直腸可在有經驗的中心用 ESD；十二指腸 ESD 穿孔風險高須謹慎；侵犯較深者可在專門中心考慮 eFTR。預期要開刀者先做刺青定位。"
+        },
+        {
+          "text": "R1 的定義：顯微鏡下切緣「有」腫瘤細胞才算 R1；R2 是肉眼殘留。NET 不套用直腸腺癌環周切緣 ≤ 1 mm 即算 R1 的規則——文中病理圖示腫瘤距墨染切緣 < 1 mm 但未觸及，仍判為 R0。"
+        },
+        {
+          "text": "R1 的意義：現有小型系列顯示 R1 不一定增加復發或轉移，胃 type 1 與小型直腸 NET 可個別化保守處理；但直腸 NET 證據少、生物行為可能具侵襲性，R1 後要延長追蹤。是否再處理依 NET 類型、Ki-67、再治療風險、年齡與共病，由多專科討論決定。"
+        },
+        {
+          "text": "病理報告應標準化，至少包含部位、分類、分級、大小、侵犯深度、淋巴血管侵犯與切緣；資料缺漏或有疑義時建議轉診中心複閱。"
+        },
+        {
+          "text": "胃 type 1 的 Ki-67：預後角色不明確（多變量分析中只有類型與大小有意義）；G2 宜加強追蹤，極罕見的 G3（某系列約 1.6%）要做完整影像與核醫分期。若 type 1 出現高 Ki-67，先回頭確認是否其實是 type 3。"
+        },
+        {
+          "text": "多發 type 1：最低限度是切除 ≥ 10 mm 者；< 5 mm 可只做內視鏡監測；≤ 10 mm 者有研究認為監測間隔可延長到每 2–3 年；空腹胃泌素高者較易進展。反覆多發、難以內視鏡處理時可考慮 SSA（停藥後常復發），netazepide 仍需試驗。背景 CAG 的監測間隔可參考 MAPS III（廣泛變化每 3 年；合併一等親胃癌家族史 1–2 年）。"
+        },
+        {
+          "text": "胃 type 3 的內視鏡上限：< 10 mm、G1–G2、限於黏膜或黏膜下淺層（< 0.5 mm），最好 Ki-67 < 10%；≥ 10 mm 或超過黏膜下淺層者以手術為主。ENETS 與 ESGE（選擇性病例可至 20 mm、限黏膜下層）較支持內視鏡；ASGE、NANETS、NCCN 等則偏向手術。"
+        },
+        {
+          "text": "十二指腸：EUS 用於 ≥ 1 cm 病灶的分期與壺腹周圍評估；疑胃泌素瘤時不論大小都做 EUS，並加 somatostatin receptor PET/CT。壺腹周圍 NET（可合併 NF1、MEN1）多需手術；壺腹部要鑑別 CoGNET。EMR 是首選（穿孔約 2%、piecemeal 常見）；ESD 在十二指腸穿孔率高，不建議常規使用；eFTR 是新興選項（多中心 171 例 R0 約 72%），尤其位於球部近端三分之一以遠者。"
+        },
+        {
+          "text": "小型偶發十二指腸 NET：非功能性、非壺腹、≤ 10 mm、G1、EUS 無侵犯或淋巴結者，可選擇監測（文中認為每年內視鏡加影像合理），尤其不易內視鏡切除時；要切則以 EMR 為主。"
+        },
+        {
+          "text": "直腸：外觀多為黃色、表面平滑的上皮下隆起；> 1 cm 若有表面不規則、充血、潰瘍或中央凹陷，提示較具侵襲性。> 3 mm 疑 NET 者不要先切片或圈套切除（≤ 3 mm 冷夾切片可能已完整移除）；直接用 EMR／ESD。> 1.5 cm 宜改用 ESD 或 eFTR 以降低切緣陽性。R1 後 salvage 內視鏡再切除有效（疤痕以 ESD 或 eFTR 切除，R0 近 100%）。"
+        },
+        {
+          "text": "與上方 ENETS 2023–2024 表格的差異（請注意）：① 胃 type 3 —— 2023 表寫 G1、≤ 1 cm，手術風險高時 < 15 mm 且 Ki-67 < 10% 也可；2025 版把條件改寫為 < 10 mm、G1–G2、黏膜下淺層 < 0.5 mm，並明言 ≥ 10 mm 以手術為主。② 十二指腸 —— 2023 表以 ≤ 5 mm／5–10 mm 分層建議內視鏡切除（部分中心至 15 mm）；2025 版改以 < 1 cm 為主要內視鏡範圍、1–2 cm 通常不建議，並新增 ≤ 10 mm 低風險者「監測」選項與 eFTR。③ 直腸 —— 2025 版新增 > 1.5 cm 偏好 ESD／eFTR 與 > 3 mm 避免切片的細節，方向與 2023 一致。"
+        }
+      ]
+    }
+  ],
+  "traps": [],
+  "sources": [
+    {
+      "title": "European Neuroendocrine Tumor Society (ENETS) 2023 guidance paper for gastroduodenal neuroendocrine tumours (NETs) G1–G3",
+      "org": "Panzuto F, et al. J Neuroendocrinol 35:e13306",
+      "year": 2023,
+      "url": "https://doi.org/10.1111/jne.13306"
+    },
+    {
+      "title": "European Neuroendocrine Tumor Society (ENETS) 2023 guidance paper for colorectal neuroendocrine tumours",
+      "org": "Rinke A, et al. J Neuroendocrinol 35:e13309",
+      "year": 2023,
+      "url": "https://doi.org/10.1111/jne.13309"
+    },
+    {
+      "title": "European Neuroendocrine Tumor Society (ENETS) 2023 guidance paper for appendiceal neuroendocrine tumours (aNET)",
+      "org": "Kaltsas G, et al. J Neuroendocrinol 35:e13332",
+      "year": 2023,
+      "url": "https://doi.org/10.1111/jne.13332"
+    },
+    {
+      "title": "European Neuroendocrine Tumor Society (ENETS) 2024 guidance paper for the management of well-differentiated small intestine neuroendocrine tumours",
+      "org": "Lamarca A, et al. J Neuroendocrinol 36:e13423",
+      "year": 2024,
+      "url": "https://doi.org/10.1111/jne.13423"
+    },
+    {
+      "title": "European Neuroendocrine Tumour Society (ENETS) 2023 guidance paper for nonfunctioning pancreatic neuroendocrine tumours",
+      "org": "Kos-Kudła B, et al. J Neuroendocrinol 35:e13343",
+      "year": 2023,
+      "url": "https://doi.org/10.1111/jne.13343"
+    },
+    {
+      "title": "European Neuroendocrine Tumor Society 2023 guidance paper for functioning pancreatic neuroendocrine tumour syndromes",
+      "org": "Hofland J, et al. J Neuroendocrinol 35:e13318",
+      "year": 2023,
+      "url": "https://doi.org/10.1111/jne.13318"
+    },
+    {
+      "title": "European Neuroendocrine Tumor Society (ENETS) 2023 guidance paper for digestive neuroendocrine carcinoma",
+      "org": "Sorbye H, et al. J Neuroendocrinol 35:e13249",
+      "year": 2023,
+      "url": "https://doi.org/10.1111/jne.13249"
+    },
+    {
+      "title": "Small bowel cancer in the United States: changes in epidemiology, treatment, and survival over the last 20 years",
+      "org": "Bilimoria KY, et al. Ann Surg 249:63–71",
+      "year": 2009,
+      "url": "https://doi.org/10.1097/SLA.0b013e31818e4641"
+    },
+    {
+      "title": "Endoscopic diagnosis and management of type I neuroendocrine tumors（已核對全文，pp. 348–349、Figure 1A–D）",
+      "org": "Sato Y. World J Gastrointest Endosc 7:346–353",
+      "year": 2015,
+      "url": "https://doi.org/10.4253/wjge.v7.i4.346"
+    },
+    {
+      "title": "Characterization of small solid tumors in the pancreas: the value of contrast-enhanced harmonic endoscopic ultrasonography",
+      "org": "Kitano M, et al. Am J Gastroenterol 107:303–310",
+      "year": 2012,
+      "url": "https://doi.org/10.1038/ajg.2011.354"
+    },
+    {
+      "title": "Controversies in NEN: An ENETS position statement on the endoscopic management of localised gastric, duodenal and rectal neuroendocrine neoplasms",
+      "org": "Panzuto F, et al. J Neuroendocrinol 37:e70060",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/jne.70060"
+    }
+  ]
+}

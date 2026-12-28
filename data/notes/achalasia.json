@@ -1,0 +1,700 @@
+{
+  "frame": "HRM 判讀依 Chicago 4.0 的階層：先看 EGJ 能不能放鬆（IRP），再看食道體蠕動。\n• IRP 異常 → disorders of EGJ outflow：achalasia type I／II／III 或 EGJOO。\n• IRP 正常 → disorders of peristalsis：absent contractility、DES、hypercontractile、IEM。\n• 結果模稜兩可時，用姿勢變換、MRS／RDC、TBE、FLIP 補強；確診 achalasia 後依亞型選 PD、LHM 或 POEM。",
+  "abbr": "HRM high-resolution manometry（高解析度壓力檢查；本站主要指食道）｜EGJ esophagogastric junction（食道胃交界）｜LES lower esophageal sphincter（下食道括約肌）｜IRP integrated relaxation pressure（整合鬆弛壓）｜DCI distal contractile integral（遠端收縮積分）｜DL distal latency（遠端潛伏時間；本篇不是demarcation line）｜EGJOO esophagogastric junction outflow obstruction（食道胃交界流出道阻塞）｜DES distal esophageal spasm（遠端食道痙攣；本篇不是塗藥支架）｜IEM ineffective esophageal motility（無效食道蠕動）｜MRS multiple rapid swallows（多次快速吞嚥）｜RDC rapid drink challenge（快速飲水挑戰）｜TBE timed barium esophagram（定時鋇劑食道攝影）｜FLIP functional lumen imaging probe（功能性管腔影像探測器）｜EGJ-DI esophagogastric junction distensibility index（食道胃交界擴張性指數）｜REO reduced esophagogastric junction opening（食道胃交界開放減少）｜NEO normal esophagogastric junction opening（食道胃交界正常開放）｜CD crural diaphragm（橫膈腳；本篇不是Crohn's disease）｜RIP respiratory inversion point（呼吸壓力反轉點）｜PD pneumatic dilation（氣囊擴張術）｜LHM laparoscopic Heller myotomy（腹腔鏡海勒氏肌切開術）｜POEM peroral endoscopic myotomy（經口內視鏡肌切開術）｜TSE third-space endoscopy（第三空間內視鏡）｜GERD gastroesophageal reflux disease（胃食道逆流疾病）｜PPI proton pump inhibitor（質子幫浦抑制劑）｜SAGES Society of American Gastrointestinal and Endoscopic Surgeons（美國消化道內視鏡外科醫師學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（34項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "HRM",
+            "high-resolution manometry",
+            "高解析度壓力檢查；本站主要指食道"
+          ],
+          [
+            "EGJ",
+            "esophagogastric junction",
+            "食道胃交界"
+          ],
+          [
+            "LES",
+            "lower esophageal sphincter",
+            "下食道括約肌"
+          ],
+          [
+            "IRP",
+            "integrated relaxation pressure",
+            "整合鬆弛壓"
+          ],
+          [
+            "DCI",
+            "distal contractile integral",
+            "遠端收縮積分"
+          ],
+          [
+            "DL",
+            "distal latency",
+            "遠端潛伏時間；本篇不是demarcation line"
+          ],
+          [
+            "EGJOO",
+            "esophagogastric junction outflow obstruction",
+            "食道胃交界流出道阻塞"
+          ],
+          [
+            "DES",
+            "distal esophageal spasm",
+            "遠端食道痙攣；本篇不是塗藥支架"
+          ],
+          [
+            "IEM",
+            "ineffective esophageal motility",
+            "無效食道蠕動"
+          ],
+          [
+            "MRS",
+            "multiple rapid swallows",
+            "多次快速吞嚥"
+          ],
+          [
+            "RDC",
+            "rapid drink challenge",
+            "快速飲水挑戰"
+          ],
+          [
+            "TBE",
+            "timed barium esophagram",
+            "定時鋇劑食道攝影"
+          ],
+          [
+            "FLIP",
+            "functional lumen imaging probe",
+            "功能性管腔影像探測器"
+          ],
+          [
+            "EGJ-DI",
+            "esophagogastric junction distensibility index",
+            "食道胃交界擴張性指數"
+          ],
+          [
+            "REO",
+            "reduced esophagogastric junction opening",
+            "食道胃交界開放減少"
+          ],
+          [
+            "NEO",
+            "normal esophagogastric junction opening",
+            "食道胃交界正常開放"
+          ],
+          [
+            "CD",
+            "crural diaphragm",
+            "橫膈腳；本篇不是Crohn's disease"
+          ],
+          [
+            "RIP",
+            "respiratory inversion point",
+            "呼吸壓力反轉點"
+          ],
+          [
+            "PD",
+            "pneumatic dilation",
+            "氣囊擴張術"
+          ],
+          [
+            "LHM",
+            "laparoscopic Heller myotomy",
+            "腹腔鏡海勒氏肌切開術"
+          ],
+          [
+            "POEM",
+            "peroral endoscopic myotomy",
+            "經口內視鏡肌切開術"
+          ],
+          [
+            "TSE",
+            "third-space endoscopy",
+            "第三空間內視鏡"
+          ],
+          [
+            "GERD",
+            "gastroesophageal reflux disease",
+            "胃食道逆流疾病"
+          ],
+          [
+            "PPI",
+            "proton pump inhibitor",
+            "質子幫浦抑制劑"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸學會"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "G-POEM",
+            "gastric peroral endoscopic myotomy",
+            "經口內視鏡幽門肌切開術"
+          ],
+          [
+            "LA",
+            "Los Angeles classification",
+            "洛杉磯食道炎分級"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "STER",
+            "submucosal tunneling endoscopic resection",
+            "黏膜下隧道內視鏡切除術"
+          ],
+          [
+            "EGJ-CI",
+            "esophagogastric junction contractile integral",
+            "食道胃交界收縮積分"
+          ],
+          [
+            "SAGES",
+            "Society of American Gastrointestinal and Endoscopic Surgeons",
+            "美國消化道內視鏡外科醫師學會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "Chicago 4.0：檢查流程與閾值",
+      "points": [
+        {
+          "text": "標準流程：平躺 10 次 5 mL 吞水 → 坐起 ≥ 5 次吞水，再加 MRS 與 RDC。診斷以做滿 10 次吞水的「主要姿勢」為準，另一姿勢與誘發測試是支持證據。"
+        },
+        {
+          "text": "Median IRP 上限依機型與姿勢不同：Medtronic 平躺 15、坐起 12 mmHg；Laborie／Diversatek 平躺 22、坐起 15 mmHg。"
+        },
+        {
+          "text": "單次吞嚥：failed（DCI < 100）、weak（100–450）、hypercontractile（> 8000）、premature（DL < 4.5 s 且 DCI ≥ 450）。全段加壓閾值 30 mmHg。"
+        },
+        {
+          "text": "判讀順序是先看 EGJ outflow（IRP），排除之後才分類蠕動異常；蠕動異常重疊時依 DES → hypercontractile → IEM 的順序判定。不是先用 DCI 分成「過強」與「無效」兩大組。"
+        },
+        {
+          "text": "HRM 是確診 achalasia 的黃金標準（ACG 2020），比傳統 line tracing 更準、可重現；無輻射，可重複追蹤。"
+        },
+        {
+          "text": "HRM 適應症包括非阻塞性吞嚥困難、PPI 無效的逆流症狀（ACG 2022：endoscopy 與 pH 監測無解答時要做），以及抗逆流手術或內視鏡治療前排除 achalasia 與 absent contractility。"
+        },
+        {
+          "text": "Chicago 4.0 只適用於解剖正常者：大型裂孔疝氣、術後或內視鏡／影像看到機械性阻塞時不能直接套用。EGJ 形態與疝氣的判讀見「EGJ 形態與裂孔疝氣」一節。"
+        }
+      ]
+    },
+    {
+      "h": "IRP 異常：Disorders of EGJ outflow",
+      "table": {
+        "head": [
+          "診斷",
+          "Chicago 4.0 條件",
+          "治療重點"
+        ],
+        "rows": [
+          [
+            "Achalasia type I",
+            "IRP 異常＋100% failed peristalsis，無 panesophageal pressurization",
+            "PD、LHM、POEM 皆可"
+          ],
+          [
+            "Achalasia type II",
+            "IRP 異常＋100% failed＋≥ 20% 吞嚥有 panesophageal pressurization",
+            "最常見；各種治療效果都好"
+          ],
+          [
+            "Achalasia type III",
+            "IRP 異常＋≥ 20% premature contraction，且沒有正常蠕動",
+            "需較長的肌切開；POEM 優先"
+          ],
+          [
+            "EGJOO",
+            "平躺與坐起 IRP 都異常＋≥ 20% 平躺吞嚥 intrabolus pressure 升高＋仍有蠕動",
+            "先排除機械／藥物原因；保守處理"
+          ]
+        ],
+        "note": "Achalasia 只要主要姿勢 IRP 異常即可；EGJOO 必須兩種姿勢都異常。ACG 2020：type II 不論哪種治療效果都很好，type III 需要更廣泛的肌切開。"
+      },
+      "points": [
+        {
+          "text": "HRM 上的 EGJOO 一律視為臨床未定（inconclusive）；要有吞嚥困難或非心因性胸痛，再加 TBE（最好含錠劑）或 FLIP 支持阻塞，才算 clinically relevant EGJOO。"
+        },
+        {
+          "text": "只有平躺 IRP 高、只有坐起 IRP 高，或只有 intrabolus pressure 高，都不足以診斷 EGJOO。"
+        },
+        {
+          "text": "EGJOO 超過三分之一可能與機械因素、opioid 或 artifact 有關。先做 endoscopy＋切片，必要時 EUS 或 CT 排除浸潤性病灶，FLIP 協助判斷是否真有阻塞。"
+        },
+        {
+          "text": "EGJOO 或 non-achalasia spastic disorder 做 POEM 的證據有限，AGA 2024 建議只在較不侵入的方法都用過後個別考慮。"
+        },
+        {
+          "text": "Type III 的 opioid 相關性高，應盡量停藥後再檢查。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "Type I、II、III achalasia 的 HRM 圖形差在食道體部：Type I 沒有加壓，Type II 有 panesophageal pressurization，Type III 有 premature contraction；條件見下表。",
+          "link": {
+            "text": "Chicago v4.0 原文",
+            "href": "https://doi.org/10.1111/nmo.14058"
+          }
+        }
+      ]
+    },
+    {
+      "h": "EGJOO 治療：先確認阻塞，再決定是否介入",
+      "points": [
+        {
+          "text": "只有 HRM 的 EGJOO 型態，不等於需要治療：先確認有吞嚥困難／非心因性胸痛，並由 TBE 或 FLIP 支持真正 EGJ 阻塞；排除機械性病灶、術後改變、opioid 影響與 artifact。繼發性原因優先處理原病因。"
+        },
+        {
+          "text": "症狀輕或缺乏客觀阻塞證據時，可先觀察、追蹤與重新評估；不要只為 IRP 偏高就破壞 LES。FLIP 顯示 EGJ 開口正常者，在觀察性研究中多可採保守處理。"
+        }
+      ],
+      "table": {
+        "head": [
+          "選項",
+          "適用情境／限制"
+        ],
+        "rows": [
+          [
+            "觀察與病因處理",
+            "輕症、診斷未定或無客觀阻塞者；機械性病灶依病因處理，opioid 相關者評估減停藥與複查。"
+          ],
+          [
+            "LES 肉毒桿菌注射（botox）",
+            "持續症狀且有阻塞證據者的較低侵入性選項；效果可能不持久，需討論再治療。"
+          ],
+          [
+            "氣壓擴張（pneumatic dilation，PD）",
+            "有臨床相關 EGJOO、持續明顯吞嚥困難者可考慮；需告知穿孔風險。"
+          ],
+          [
+            "肌切開：POEM 或 laparoscopic Heller myotomy",
+            "限經審慎篩選、症狀持續且客觀證實阻塞者；AGA 2024 對 EGJOO 的 POEM 建議：較低侵入性方法用盡後，才個別考慮。術前須討論術後 GERD。"
+          ]
+        ],
+        "note": "目前沒有所有 EGJOO 病人一律適用的治療順序；證據多為觀察性研究，不能直接套用 achalasia 的療效數字。"
+      }
+    },
+    {
+      "h": "IRP 正常：Disorders of peristalsis",
+      "table": {
+        "head": [
+          "診斷",
+          "Chicago 4.0 條件",
+          "臨床意義"
+        ],
+        "rows": [
+          [
+            "Absent contractility",
+            "IRP 正常＋100% failed（DCI < 100）",
+            "常見於 scleroderma、嚴重 GERD；IRP 臨界（平躺 10–15）要想到 type I"
+          ],
+          [
+            "DES",
+            "IRP 正常＋≥ 20% premature contraction",
+            "需有吞嚥困難或胸痛才有臨床意義"
+          ],
+          [
+            "Hypercontractile（含 Jackhammer）",
+            "IRP 正常＋≥ 20% 平躺吞嚥 DCI > 8000",
+            "先排除阻塞；先保守藥物治療"
+          ],
+          [
+            "IEM",
+            "> 70% ineffective，或 ≥ 50% failed",
+            "50–70% 屬未定，靠 MRS 等補強"
+          ]
+        ],
+        "note": "Ineffective swallow＝weak、failed 或 fragmented。Chicago 4.0 把 fragmented peristalsis 併入 IEM，不再分 major／minor disorders。"
+      },
+      "points": [
+        {
+          "text": "Hypercontractile esophagus 只有在合併吞嚥困難或非心因性胸痛時才算臨床相關，且要先排除 achalasia、DES 與機械性阻塞。Chicago 4.0 建議先保守藥物治療，再考慮內視鏡或手術。"
+        },
+        {
+          "text": "Hypercontractile 的收縮仍是正常傳遞的蠕動，食團廓清通常保留；achalasia 與 absent contractility 幾乎沒有有效推進，DES 約一半病人 bolus transit 異常。"
+        },
+        {
+          "text": "Absent contractility 平躺與坐起結果一致、IRP 正常，與 achalasia 的差別在 EGJ 可以放鬆。"
+        }
+      ]
+    },
+    {
+      "h": "誘發測試與補充檢查",
+      "table": {
+        "head": [
+          "測試",
+          "做法與判讀",
+          "主要用途"
+        ],
+        "rows": [
+          [
+            "MRS",
+            "連續快速小口吞嚥；正常時吞嚥中完全抑制，之後收縮增強（DCI 大於單次吞嚥平均）",
+            "評估 contractile reserve，特別是 IEM、抗逆流手術前"
+          ],
+          [
+            "RDC",
+            "坐起快速喝 200 mL；前 30 秒 IRP > 12 mmHg（Medtronic）且 panesophageal pressurization > 20 mmHg 提示阻塞",
+            "找出被隱藏的 EGJ 阻塞"
+          ],
+          [
+            "TBE",
+            "喝大量鋇劑後 1、2、5 分鐘測鋇柱高度，可加錠劑",
+            "確認排空障礙；achalasia 治療後追蹤首選"
+          ],
+          [
+            "FLIP",
+            "鎮靜內視鏡下以 impedance planimetry 測管徑與壓力，看 EGJ 開口與收縮反應",
+            "HRM 未定時的仲裁；可術中評估肌切開"
+          ]
+        ],
+        "note": "MRS 在平躺時做，RDC 在坐起時做，都屬 Chicago 4.0 標準流程的一部分。"
+      },
+      "points": [
+        {
+          "text": "FLIP v2.0（Dallas 2025）：REO＝最大 EGJ 直徑 < 12 mm 且 60 mL 時 EGJ-DI < 2.0 mm²/mmHg；NEO＝≥ 16 mm 且 EGJ-DI ≥ 2.0；其餘為 inconclusive。"
+        },
+        {
+          "text": "FLIP 正常（正常收縮反應＋NEO）時，重大動力疾病不太可能；REO＋收縮減弱或消失（non-spastic obstruction）支持 EGJ outflow 疾病。"
+        },
+        {
+          "text": "FLIP 呈 spastic 收縮反應或 EGJ 開口 inconclusive 時，通常還要做 HRM 和／或 TBE 才能定論。"
+        },
+        {
+          "text": "ACG 2020：FLIP 在 achalasia 的角色仍在發展，適合無法耐受 HRM 或診斷困難的病人。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "Type I achalasia 與 absent contractility 難以區分時，用 RDC、TBE 與 FLIP 輔助判斷。",
+          "link": {
+            "text": "Chicago v4.0 原文",
+            "href": "https://doi.org/10.1111/nmo.14058"
+          }
+        }
+      ]
+    },
+    {
+      "h": "EGJ 形態與裂孔疝氣（Chicago 4.0）",
+      "table": {
+        "head": [
+          "EGJ 型態",
+          "LES–CD 分離",
+          "RIP 位置",
+          "意義"
+        ],
+        "rows": [
+          [
+            "Type 1（Akimoto A）",
+            "< 1 cm（重疊）",
+            "EGJ 複合體上緣",
+            "正常（無疝氣）"
+          ],
+          [
+            "Type 2（Akimoto C）",
+            "> 1 cm",
+            "在 CD 的高度",
+            "不確定是否有疝氣"
+          ],
+          [
+            "Type 3（Akimoto B）",
+            "完全分離",
+            "LES 上方（裂孔疝氣）",
+            "裂孔疝氣"
+          ]
+        ],
+        "note": "Chicago 4.0 以分離距離＋RIP 位置共同定義；type 2 與 type 3 的區分看 RIP，沒有公分閾值。分型名稱（I／II／III 或 Akimoto A／C／B）未達共識，字母順序不對應。這裡的 Type 1／2／3 是 EGJ 形態，不是 achalasia type I／II／III。"
+      },
+      "points": [
+        {
+          "text": "先分清楚：這一節的 Type 1／2／3 描述 EGJ 解剖（LES 與橫膈腳 CD 的相對位置），與上方 achalasia type I／II／III（吞嚥時的蠕動型態）是兩套無關的分型。"
+        },
+        {
+          "text": "怎麼量：LES–CD 分離是吸氣時 CD 訊號中心到 LES 訊號中心的距離（看不清時改用吐氣時的 LES 位置）。RIP（respiratory inversion point，呼吸壓力反轉點）是吸氣時壓力由上升轉為下降的位置；下降代表已在胸腔內。EGJ 複合體由分離距離加 RIP 位置共同定義。"
+        },
+        {
+          "text": "沒有統一的疝氣公分分界：技術回顧把分離 > 1 cm 視為「提示但仍不確定」，判定疝氣的確切閾值沒有共識。分離 > 3 cm 時 RIP 定位與其和 LES 的關係可能不可靠，但這類病人通常 EGJ 已失能。"
+        },
+        {
+          "text": "EGJ-CI（EGJ 收縮積分）：在平靜呼吸、少吞嚥與雜訊的基線段，以 DCI 框框住 LES 與 CD、剛好三個呼吸週期，除以時間，並以胃內壓為參考，單位 mmHg·cm。Chicago 4.0 建議 EGJ-CI < 25 mmHg·cm 可視為 EGJ 低張；技術回顧也提醒各檢查室宜建立自己的正常範圍。"
+        },
+        {
+          "text": "大型裂孔疝氣或食道旁疝氣會改變量測、造成導管彎折偽影，Chicago 4.0 的動力分類只適用於解剖正常者（見本頁第一節）；疝氣的臨床處置意義見下一節「HRM 在 GERD 評估中的角色」。"
+        }
+      ]
+    },
+    {
+      "h": "HRM 在 GERD 評估中的角色",
+      "points": [
+        {
+          "text": "HRM 不能診斷 GERD。Lyon 2.0 中可作為支持證據的 HRM 表現是 EGJ 屏障受損（hiatal hernia、低 EGJ 張力）與低蠕動（IEM、absent contractility）。EGJ 型態、RIP 與 EGJ-CI 的定義見上一節。"
+        },
+        {
+          "text": "抗逆流手術前用 HRM 排除 achalasia、評估蠕動；DCI 偏低時可加做 MRS 看 contractile reserve，作為選擇術式的參考。"
+        },
+        {
+          "text": "HRM 看到疝氣不能直接決定手術，要先有 pH-impedance 等客觀 GERD 證據；尚未證實 GERD 者應停藥檢查。"
+        }
+      ]
+    },
+    {
+      "h": "Achalasia 臨床：症狀、風險與鑑別",
+      "points": [
+        {
+          "text": "症狀：固體與液體都吞不下、逆流、胸痛、體重減輕。火燒心見於 27–42%，常被誤診為 GERD；ACG 2020 建議 PPI 無效的「GERD」要評估 achalasia。"
+        },
+        {
+          "text": "食道鱗狀細胞癌風險明顯上升（約每 300 人年 1 例），但 ACG 2020 不建議常規內視鏡監測。未治療或末期者有吸入性肺炎與營養不良風險。"
+        },
+        {
+          "text": "Endoscopy 可見食道擴張、殘留唾液與食物、EGJ puckering；鋇劑可見擴張與 bird's beak。Endoscopy 也用來排除 pseudoachalasia 與機械性阻塞。"
+        },
+        {
+          "text": "高齡、短期內體重明顯下降，要懷疑 pseudoachalasia（多為 EGJ 附近惡性腫瘤）；ACG 2020 建議以 CT 和／或 EUS 協助診斷。"
+        },
+        {
+          "text": "Epiphrenic diverticulum 位在橫膈上方的遠端食道，屬於壓力性憩室，常合併 achalasia 等動力異常，應安排 HRM。Zenker's diverticulum 則在咽食道交界（Killian's triangle）。"
+        },
+        {
+          "text": "Schatzki ring 是鱗柱狀交界的薄層黏膜環：間歇性吞固體困難、食物卡住，HRM 蠕動與 EGJ 放鬆正常。"
+        }
+      ]
+    },
+    {
+      "h": "Achalasia 治療",
+      "table": {
+        "head": [
+          "治療",
+          "定位（ACG 2020／AGA 2024）",
+          "重點"
+        ],
+        "rows": [
+          [
+            "Botox 注射",
+            "不適合確定性治療者的第一線",
+            "療效數月內下降；長期效果不如 PD 與 LHM"
+          ],
+          [
+            "PD",
+            "Type I、II 有效；與 LHM、POEM 相當",
+            "穿孔約 1.9%，須能接受手術；type III 效果差"
+          ],
+          [
+            "LHM＋fundoplication",
+            "Type I、II 有效；Dor 或 Toupet 皆可",
+            "加做 fundoplication 可減少術後逆流"
+          ],
+          [
+            "POEM",
+            "Type I、II 有效；type III 優先",
+            "肌切開長度可依 HRM 調整；術後逆流較多"
+          ]
+        ],
+        "note": "Stretta（射頻）是 GERD 的治療，不用於 achalasia。食道支架不建議用於長期處理吞嚥困難。"
+      },
+      "points": [
+        {
+          "text": "內視鏡治療中 POEM 最有效、最持久：POEM 對 PD 的 RCT（2019）2 年成功率 92% 對 54%。"
+        },
+        {
+          "text": "POEM 對 LHM＋Dor 的多中心 RCT 5 年追蹤（Lancet Gastroenterol Hepatol 2025）：臨床成功率 75.0% 對 70.8%，POEM 不劣於 LHM，且侵入性較低。"
+        },
+        {
+          "text": "同一試驗 5 年時逆流性食道炎 41% 對 31%，LA B 以上 14% 對 7%；大多為輕度，嚴重食道炎不常見。AGA 2024 建議術後給予抑酸並長期追蹤 GERD。"
+        },
+        {
+          "text": "POEM 也可用於先前 PD 或 LHM 失敗者，以及兒童病人。"
+        },
+        {
+          "text": "POEM 最常見的不良事件是 CO₂ 相關事件（capnoperitoneum、皮下氣腫），多數不需處理；縱膈炎、出血、吸入較少見。"
+        },
+        {
+          "text": "治療後症狀復發：ACG 2020 建議以 TBE 為第一線客觀檢查；不要只靠 Eckardt score 或 HRM 判定失敗。復發可再做 PD 或 POEM。"
+        },
+        {
+          "text": "SAGES 2024 更新（2025 刊出，成人；文獻檢索至 2023 年 3 月）——問題一 POEM 對 Heller myotomy＋fundoplication：type I、II 可選 POEM（搭配適當 PPI）或 LHM＋fundoplication，依醫病共享決策（條件式，低確定性）；type III 偏好 POEM，但屬專家意見。"
+        },
+        {
+          "text": "SAGES「適當 PPI」指針對客觀證實的遠端食道酸暴露異常給藥。RCT 中 POEM 組 12 個月後使用 PPI 較多（勝算比 2.62，高確定性）；LA C／D 食道炎差異不顯著且證據極低。肌切開不加 fundoplication 的客觀逆流約 30% 以上，且近六成酸暴露異常或食道炎者無症狀。"
+        },
+        {
+          "text": "SAGES 專家意見：兩組都可考慮常規上消化道內視鏡追蹤，找出無症狀但逆流嚴重的病人；有症狀者治療前先做客觀 GERD 檢查。"
+        },
+        {
+          "text": "問題二 POEM 對 PD：建議 POEM（條件式；建議句標中等確定性，但證據段落寫極低，原文不一）。RCT 中 POEM 減少吞嚥困難與再介入（每千人少約 348 次再治療）。部分高齡、虛弱、反覆治療失敗者，或不耐長時間處置、全身麻醉者，PD 仍可能較合適；PD 也可當作等待確定性治療的過渡。此臨床問題日後不再更新。"
+        },
+        {
+          "text": "SAGES 2024 未找到兒童新文獻，兒童仍參照 2021 版建議；全文未報告 POEM 的成功率百分比。"
+        }
+      ]
+    },
+    {
+      "h": "Third-space endoscopy（TSE）",
+      "points": [
+        {
+          "text": "TSE 的步驟：黏膜切開 → 黏膜下建立隧道 → 在隧道內做診斷或治療。第一個人體應用是 2008 年 Inoue 以 POEM 治療 achalasia。"
+        },
+        {
+          "text": "黏膜入口要離肌切開處或腫瘤一段距離，隧道上方保留完整黏膜作為屏障，最後關閉入口時才能防止漏。"
+        },
+        {
+          "text": "常見應用：achalasia 的 POEM、上皮下腫瘤切除（STER）、胃輕癱的幽門肌切開（G-POEM，針對可能的 pylorospasm）。"
+        },
+        {
+          "text": "胃輕癱病因多元，G-POEM 的療效不如 POEM 治療 achalasia 穩定。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "Chicago 4.0 先看 IRP（EGJ outflow）再看蠕動；不是先依 DCI 分成 hypercontractile 與 IEM 兩組。"
+    },
+    {
+      "text": "EGJOO 要平躺與坐起 IRP 都異常、仍有蠕動，且需 TBE／FLIP 支持；只有平躺 IRP 高不能診斷。"
+    },
+    {
+      "text": "EGJOO 首選處理是找原因、藥物與追蹤；目前證據不足以把 LES 肌切開當首選。"
+    },
+    {
+      "text": "IRP 正常時不診斷 achalasia：DCI > 8000 ≥ 20% 是 hypercontractile，100% failed 是 absent contractility。"
+    },
+    {
+      "text": "100% failed 合併臨界 IRP（Medtronic 平躺 10–15 mmHg）屬 inconclusive，要考慮 type I，以 TBE／FLIP 補強；不能直接排除 achalasia。"
+    },
+    {
+      "text": "Hypercontractile esophagus 先保守藥物治療；POEM 不是治療主流。"
+    },
+    {
+      "text": "Achalasia 病人常有火燒心；「吞不下所以逆流較少」是誤解。"
+    },
+    {
+      "text": "POEM 後逆流較 LHM 多，但多為輕度；「常有 LA C／D 重度食道炎」是誤解。"
+    },
+    {
+      "text": "FLIP 呈 spastic 或 inconclusive 時要再做 HRM 或 TBE；FLIP 單獨不能定論。"
+    },
+    {
+      "text": "TSE 黏膜入口要與治療處保持距離；入口與肌切開處重疊會增加漏的風險。"
+    },
+    {
+      "text": "G-POEM 治療胃輕癱的效果比 POEM 治療 achalasia 差，不是更好。"
+    },
+    {
+      "text": "Epiphrenic diverticulum 不是 Zenker's diverticulum；先找背後的動力異常，不是直接切除。"
+    },
+    {
+      "text": "EGJ type 2 與 type 3 看 RIP 位置（RIP 在 LES 上方才是 type 3），不是看 1–3 cm；type II＝Akimoto C、type III＝Akimoto B。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Esophageal motility disorders on high-resolution manometry: Chicago classification version 4.0",
+      "org": "Yadlapati R, et al. Neurogastroenterol Motil 33:e14058",
+      "year": 2021,
+      "url": "https://doi.org/10.1111/nmo.14058"
+    },
+    {
+      "title": "ACG Clinical Guidelines: Diagnosis and Management of Achalasia",
+      "org": "Vaezi MF, et al. Am J Gastroenterol 115:1393–1411",
+      "year": 2020,
+      "url": "https://doi.org/10.14309/ajg.0000000000000731"
+    },
+    {
+      "title": "Per-oral endoscopic myotomy versus laparoscopic Heller's myotomy plus Dor fundoplication in patients with idiopathic achalasia: 5-year follow-up of a multicentre, randomised, open-label, non-inferiority trial",
+      "org": "Hugova K, et al. Lancet Gastroenterol Hepatol 10:431–441",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/S2468-1253(25)00012-3"
+    },
+    {
+      "title": "A Standardized Approach to Performing and Interpreting Functional Lumen Imaging Probe Panometry for Esophageal Motility Disorders: The Dallas Consensus",
+      "org": "Carlson DA, et al. Gastroenterology 168:1114–1127",
+      "year": 2025,
+      "url": "https://doi.org/10.1053/j.gastro.2025.01.234"
+    },
+    {
+      "title": "AGA Clinical Practice Update on Advances in Per-Oral Endoscopic Myotomy (POEM) and Remaining Questions: Expert Review",
+      "org": "Yang D, et al. Gastroenterology 167:1483–1490",
+      "year": 2024,
+      "url": "https://doi.org/10.1053/j.gastro.2024.08.038"
+    },
+    {
+      "title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease",
+      "org": "Katz PO, et al. Am J Gastroenterol 117:27–56",
+      "year": 2022,
+      "url": "https://doi.org/10.14309/ajg.0000000000001538"
+    },
+    {
+      "title": "Updates to the modern diagnosis of GERD: Lyon consensus 2.0",
+      "org": "Gyawali CP, et al. Gut 73:361–371",
+      "year": 2024,
+      "url": "https://doi.org/10.1136/gutjnl-2023-330616"
+    },
+    {
+      "title": "Symptom and function heterogenicity among patients with distal esophageal spasm: studies using combined impedance-manometry",
+      "org": "Tutuian R, et al. Am J Gastroenterol 101:464–469",
+      "year": 2006,
+      "url": "https://doi.org/10.1111/j.1572-0241.2006.00408.x"
+    },
+    {
+      "title": "Chicago Classification update (v4.0): Technical review of high-resolution manometry metrics for EGJ barrier function",
+      "org": "Kahrilas PJ, et al. Neurogastroenterol Motil 33:e14113",
+      "year": 2021,
+      "url": "https://doi.org/10.1111/nmo.14113"
+    },
+    {
+      "title": "Functional Lumen Imaging Probe Panometry Helps Identify Clinically Relevant Esophagogastric Junction Outflow Obstruction per Chicago Classification v4.0",
+      "org": "Carlson DA, et al. Am J Gastroenterol 118:77–86",
+      "year": 2023,
+      "url": "https://doi.org/10.14309/ajg.0000000000001980"
+    },
+    {
+      "title": "2024 Update to SAGES guidelines for the use of peroral endoscopic myotomy (POEM) in the treatment of achalasia",
+      "org": "Calabrese EC, et al. Surg Endosc 39:4027–4037",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s00464-025-11789-z"
+    }
+  ],
+  "remarks": [
+    "POEM 長期成功率：1–2 年 91–98%、3–5 年 82–92% 的數字待查證；5 年 RCT 以較嚴格定義（Eckardt ≤ 3 且未再治療）得到 75%。",
+    "Type I、II：ACG 2020 與 AGA 2024 認為 PD、LHM、POEM 效果相當，依共享決策選擇；只有 type III 明確偏向 POEM。SAGES 2024 對 type I、II 給「POEM＋PPI 或 Heller＋fundoplication 皆可」（條件式、低確定性）。",
+    "POEM 的 CO₂ 相關事件是否計為不良事件，各研究定義不一，沒有統一的發生率。",
+    "Chicago 4.0 沒有比較各疾病的 bolus transit；DES 約半數 bolus transit 正常（Tutuian 2006）。",
+    "Chicago 4.0 對 EGJ 型態：type 1 分離 < 1 cm、RIP 在 EGJ 上緣；type 2 分離 > 1 cm、RIP 在 CD 高度；type 3 完全分離、RIP 在 LES 上方。type 2 與 type 3 看 RIP，不看公分數。",
+    "ACG 2020：achalasia 病人火燒心比例為 27–42%，不能因火燒心就排除。"
+  ]
+}

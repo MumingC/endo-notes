@@ -1,0 +1,652 @@
+{
+  "frame": "切除術式先依侵犯癌疑慮與完整病理需求，再依組織預測、型態、大小、位置選擇。\n• 疑淺層侵犯癌需en bloc（整塊）標本，避免分塊妨礙病理。\n• 良性大型腺瘤與無異生SSL的切法不同；切後評估傷口與局部復發，再按切除結果追蹤。",
+  "abbr": "CSP cold snare polypectomy（冷圈套息肉切除術）｜HSP hot snare polypectomy（熱圈套息肉切除術）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜SSL sessile serrated lesion（無蒂鋸齒狀病變）｜R0 R0 resection / microscopically margin-negative resection（此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫）｜RCT randomized controlled trial（隨機對照試驗）｜SMSA size, morphology, site, access（大小、形態、位置、可接近性之切除難度分級）｜DMI deep mural injury（深層腸壁損傷）｜MP muscularis propria（固有肌層）｜LNPCP large nonpedunculated colorectal polyp（大型無莖大腸直腸息肉）｜ADR adenoma detection rate（腺瘤偵測率）｜GIST gastrointestinal stromal tumor（胃腸道基質瘤）｜CT computed tomography（電腦斷層；本篇指CT angiography（電腦斷層血管攝影））｜ASA American Society of Anesthesiologists physical status classification（美國麻醉學會身體狀態分級）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（29項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "CSP",
+            "cold snare polypectomy",
+            "冷圈套息肉切除術"
+          ],
+          [
+            "HSP",
+            "hot snare polypectomy",
+            "熱圈套息肉切除術"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "SSL",
+            "sessile serrated lesion",
+            "無蒂鋸齒狀病變"
+          ],
+          [
+            "R0",
+            "R0 resection / microscopically margin-negative resection",
+            "此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "SMSA",
+            "size, morphology, site, access",
+            "大小、形態、位置、可接近性之切除難度分級"
+          ],
+          [
+            "DMI",
+            "deep mural injury",
+            "深層腸壁損傷"
+          ],
+          [
+            "MP",
+            "muscularis propria",
+            "固有肌層"
+          ],
+          [
+            "LNPCP",
+            "large nonpedunculated colorectal polyp",
+            "大型無莖大腸直腸息肉"
+          ],
+          [
+            "ADR",
+            "adenoma detection rate",
+            "腺瘤偵測率"
+          ],
+          [
+            "GIST",
+            "gastrointestinal stromal tumor",
+            "胃腸道基質瘤"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "CRC",
+            "colorectal cancer",
+            "大腸直腸癌"
+          ],
+          [
+            "EFTR",
+            "endoscopic full-thickness resection",
+            "內視鏡全層切除術"
+          ],
+          [
+            "EID",
+            "endoscopic intermuscular dissection",
+            "內視鏡肌層間剝離術"
+          ],
+          [
+            "FIT",
+            "fecal immunochemical test",
+            "糞便免疫潛血檢查"
+          ],
+          [
+            "JNET",
+            "Japan NBI Expert Team classification",
+            "日本窄頻影像專家團隊分類"
+          ],
+          [
+            "LST",
+            "laterally spreading tumor",
+            "側向生長型腫瘤"
+          ],
+          [
+            "NICE",
+            "NBI International Colorectal Endoscopic classification",
+            "窄頻影像大腸內視鏡國際分類"
+          ],
+          [
+            "SM",
+            "submucosa",
+            "黏膜下層"
+          ],
+          [
+            "USMSTF",
+            "US Multi-Society Task Force on Colorectal Cancer",
+            "美國大腸癌多學會工作小組"
+          ],
+          [
+            "CEMR",
+            "conventional endoscopic mucosal resection",
+            "傳統內視鏡黏膜切除術"
+          ],
+          [
+            "UEMR",
+            "underwater endoscopic mucosal resection",
+            "水下內視鏡黏膜切除術"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層；本篇指CT angiography（電腦斷層血管攝影）"
+          ],
+          [
+            "ASA",
+            "American Society of Anesthesiologists physical status classification",
+            "美國麻醉學會身體狀態分級"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "大腸息肉／早期癌閱讀路線",
+      "links": [
+        {
+          "href": "notes/colorectal_pathway.html",
+          "text": "總覽：大腸息肉與早期癌完整處置路線"
+        },
+        {
+          "href": "notes/polyp_dx.html",
+          "text": "① 判讀：Paris／LST、NICE／JNET／Kudo與病理類型"
+        },
+        {
+          "href": "notes/polypectomy.html",
+          "text": "② 切除：CSP／EMR／ESD、傷口與復發"
+        },
+        {
+          "href": "notes/t1crc.html",
+          "text": "③ 術後：Haggitt、病理風險、追加治療與追蹤"
+        }
+      ],
+      "points": [
+        {
+          "text": "先辨認與估深度，再選切法；切完看病理，決定追加處置與追蹤。總覽可連續閱讀，分篇保留實圖與技術細節。"
+        }
+      ]
+    },
+    {
+      "h": "選切法：先看癌的疑慮，再看大小",
+      "table": {
+        "head": [
+          "病灶情境",
+          "切法方向",
+          "為什麼"
+        ],
+        "rows": [
+          [
+            "無深層侵犯徵象的非有莖腺瘤",
+            "≤9 mm：cold snare polypectomy（CSP，冷圈套切除）；10–19 mm：hot snare polypectomy（HSP，熱圈套切除）；≥20 mm常用hot endoscopic mucosal resection（EMR，內視鏡黏膜切除）。",
+            "大型良性腺瘤可分塊，但需完整清除及疤痕監測；不是所有大息肉都要ESD。"
+          ],
+          [
+            "無異生sessile serrated lesion（SSL，無蒂鋸齒狀病變）",
+            "CSP／cold EMR，可依大小分塊。",
+            "不能把一般腺瘤10 mm熱切門檻套到所有SSL；懷疑異生區需完整取材評估。"
+          ],
+          [
+            "疑似淺層侵犯癌／需完整病理的病灶",
+            "en bloc（整塊）切除；能完整套除可en bloc EMR，否則評估endoscopic submucosal dissection（ESD，內視鏡黏膜下剝離）等。",
+            "保留可判讀的深度、垂直切緣與其他風險；不要先分塊再補救病理。"
+          ],
+          [
+            "有莖息肉／惡性息肉",
+            "通常HSP；預留足夠莖部標本與可判讀切緣，視出血風險預處理。",
+            "不能把所有有莖癌套用無莖病灶的光學深度決策；術後需看Haggitt及完整病理。"
+          ],
+          [
+            "非有莖病灶明顯深層侵犯徵象／疑T2以上",
+            "轉介完整評估、分期與外科／多專科討論。",
+            "局部切除不能處理區域淋巴結；低信心或複雜大息肉先請專家，勿僅因大小直接轉手術。"
+          ]
+        ],
+        "note": "主要依ESGE 2024；EID／EFTR等進階術式限適當位置及專家中心，不是一般大腸病灶的常規首選。"
+      }
+    },
+    {
+      "h": "依大小選術式（ESGE 2024）",
+      "table": {
+        "head": [
+          "病灶",
+          "建議術式"
+        ],
+        "rows": [
+          [
+            "≤ 5 mm",
+            "CSP（含 1–2 mm 正常邊緣）"
+          ],
+          [
+            "6–9 mm",
+            "CSP（含 1–2 mm 正常邊緣）"
+          ],
+          [
+            "10–19 mm 無莖腺瘤",
+            "HSP（可先黏膜下注射）"
+          ],
+          [
+            "≥ 20 mm 無莖腺瘤",
+            "Hot EMR；UEMR 為替代；特定病例 ESD"
+          ],
+          [
+            "SSL 無異生（任何大小）",
+            "Cold snare／cold EMR（可 piecemeal）"
+          ],
+          [
+            "懷疑淺層侵犯癌",
+            "en bloc：EMR、ESD 或手術"
+          ]
+        ],
+        "note": "Cold biopsy forceps 不完全切除率高，ESGE 2024 建議不要用來切息肉。"
+      },
+      "points": [
+        {
+          "text": "有莖息肉用 HSP。頭 ≥ 20 mm 或莖 ≥ 10 mm 時，先以稀釋 epinephrine 注射和／或機械止血（endoloop、止血夾）處理莖部，再切除（ESGE 2017）。"
+        },
+        {
+          "text": "大型息肉 EMR 與 ESD 都是選項；決定術式時仍要考慮病人年紀、共病與抗血栓藥。"
+        },
+        {
+          "text": "EMR 只切到黏膜與部分黏膜下層，適合黏膜病灶；起源於固有肌層的 GIST 不能用 EMR 完整切除。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "同一病灶依序看白光、影像強化與染色：先辨認型態、邊界及表面，再決定切除方式。"
+        }
+      ]
+    },
+    {
+      "h": "CSP 與 HSP",
+      "table": {
+        "head": [
+          "",
+          "CSP",
+          "HSP"
+        ],
+        "rows": [
+          [
+            "切除原理",
+            "線圈機械性切斷",
+            "線圈通電切開並凝固"
+          ],
+          [
+            "延遲性出血（4–10 mm）",
+            "0.4%",
+            "1.5%"
+          ],
+          [
+            "每顆切除時間",
+            "較短（約 119 秒）",
+            "較長（約 163 秒）"
+          ],
+          [
+            "完整切除率",
+            "相當",
+            "相當"
+          ]
+        ],
+        "note": "數字來自台灣多中心 RCT（Chang 2023，4270 人）。兩者操作都是套住後收緊，沒有「CSP 上提、HSP 下壓」的固定差異。"
+      },
+      "points": [
+        {
+          "text": "CSP 要抓 1–2 mm 正常組織才能完整切除，不會額外增加出血；傷口少量滲血通常自止。"
+        },
+        {
+          "text": "器械：較細、較硬的 wire 與較硬的 sheath 有助切斷；CSP 專用 snare 可能較好，但完整切除更取決於技術（屬專家意見）。"
+        },
+        {
+          "text": "持續 warfarin 的病人（≤ 10 mm 息肉），RCT 中需內視鏡止血的延遲出血 CSP 0% vs HSP 14%（Horiuchi 2014）。"
+        }
+      ]
+    },
+    {
+      "h": "EMR：傳統與水下",
+      "points": [
+        {
+          "text": "傳統 EMR（CEMR）先做黏膜下注射把病灶抬起再套除；水下 EMR（UEMR）把腸腔灌滿水，黏膜自然浮起，不需注射。"
+        },
+        {
+          "text": "10–20 mm 病灶的 RCT：UEMR 的 R0 切除率 69% vs 50%、en bloc 89% vs 75%，不良事件相近（2.8% vs 2.0%）；事後分析顯示黏膜下切除深度相當（Matsueda 2022）。"
+        },
+        {
+          "text": "Non-lifting sign 提示黏膜下纖維化或深層侵犯，是 CEMR 的相對限制，不是絕對禁忌；可改用 UEMR 等方式。"
+        }
+      ]
+    },
+    {
+      "h": "局部復發",
+      "points": [
+        {
+          "text": "EMR 後局部復發約 15%；piecemeal 切除 20%、en bloc 3%。多變項分析中只有 piecemeal 切除是獨立危險因子（Belderbos 2014）。"
+        },
+        {
+          "text": "ESGE 2017 列出與不完全切除或復發「相關」的病灶特徵（非獨立危險因子）：> 40 mm、迴盲瓣位置、曾切除失敗、SMSA level 4。"
+        },
+        {
+          "text": "Hot snare piecemeal EMR 後，ESGE 2024 建議以 snare-tip soft coagulation 燒灼切緣，降低復發。大多數復發在 6 個月內被找到。"
+        }
+      ]
+    },
+    {
+      "h": "傷口評估：Sydney DMI 分類",
+      "table": {
+        "head": [
+          "Type",
+          "所見",
+          "處置"
+        ],
+        "rows": [
+          [
+            "0",
+            "藍色黏膜下層完整",
+            "不需夾閉"
+          ],
+          [
+            "I",
+            "MP 可見、未受傷",
+            "不需夾閉"
+          ],
+          [
+            "II",
+            "局部黏膜下層缺損，無法排除 MP 損傷",
+            "ESGE 2024 建議夾閉"
+          ],
+          [
+            "III",
+            "MP 損傷：傷口或標本見 target sign",
+            "立即夾閉"
+          ],
+          [
+            "IV",
+            "明顯穿孔、無污染",
+            "立即夾閉"
+          ],
+          [
+            "V",
+            "明顯穿孔、有污染",
+            "立即夾閉"
+          ]
+        ],
+        "note": "原始研究（Burgess 2017，802 位病人、911 個 ≥ 20 mm 病灶）：Type III–V 見於 24 位病人（3.0%，以病人為分母），與橫結腸位置、en bloc 切除、高度異生或 SM 癌相關。 原研究 I／II 由操作者決定；ESGE 2024 建議 II 夾閉。詳細定義與 target sign 判讀已拆至 DMI 獨立頁（上方延伸閱讀）。"
+      },
+      "figs": [
+        {
+          "src": "img/dmi_kerrison2025_fig7.webp",
+          "cap": "Sydney DMI 六型原始病例圖：A=0，B=I，C=II，D=II 夾閉後，E=III，F=III 夾閉後，G=IV，H=V。0 是藍色完整黏膜下層；I 是完整肌層露出；II 平面不清；III 肌層已受傷；IV／V 有孔洞，V 合併污染。Kerrison & Burgess 2025，Figure 7，CC BY 4.0；僅轉 WebP，未裁切。"
+        }
+      ]
+    },
+    {
+      "h": "延遲性出血與預防性夾閉",
+      "points": [
+        {
+          "text": "≥ 20 mm 無莖息肉切除後夾閉傷口，可降低出血（3.5% vs 7.1%）；效果只在近端（右側）結腸（3.3% vs 9.6%），遠端無益（CLIP trial）。"
+        },
+        {
+          "text": "ESGE 2024 建議右側結腸 LNPCP 做 EMR 後，預防性夾閉傷口。小息肉不需常規夾閉。"
+        },
+        {
+          "text": "BEST-J score 用來預測胃 ESD 後出血，納入抗血栓藥、洗腎、腫瘤 > 30 mm、下 1/3、多發病灶等 10 項。"
+        },
+        {
+          "text": "持續服用 clopidogrel 做息肉切除，雙盲 RCT 中延遲性出血與安慰劑相近（3.8% vs 3.6%，Chan 2019）。"
+        }
+      ]
+    },
+    {
+      "h": "2025 西班牙 Delphi 共識：延遲性息肉切除後出血的處置",
+      "table": {
+        "head": [
+          "情境",
+          "共識建議（36 條中的重點）"
+        ],
+        "rows": [
+          [
+            "定義",
+            "delayed post-polypectomy bleeding：大腸鏡完成後 30 天內的直腸出血，且需要急診、住院或再介入（內視鏡、血管攝影、手術）。"
+          ],
+          [
+            "血行動力學不穩定",
+            "先急救、依大量出血流程輸血；首選 CT angiography，有活動性出血就做血管栓塞；CT 沒看到活動性出血再做大腸鏡。"
+          ],
+          [
+            "血行動力學穩定",
+            "不建議每位都做大腸鏡；先觀察 6–24 小時看是否自行止血。"
+          ],
+          [
+            "何時做大腸鏡",
+            "每小時都有血便（至少連續 4 小時），或有 ≥ 3 項危險因子：到院時不穩定、血紅素下降 ≥ 2 g/dL、需輸血、正在用抗血栓藥、ASA ≥ III；出血超過 24 小時仍持續者也做。時機：住院期間第一個非緊急時段即可。"
+          ],
+          [
+            "清腸",
+            "病灶在右側、橫結腸或降結腸：口服 polyethylene glycol 清腸（高或低容量皆可）；只限直腸乙狀結腸者可用灌腸後做乙狀結腸鏡。"
+          ],
+          [
+            "止血方式",
+            "有活動性出血才建議內視鏡止血；第一線用機械性止血（止血夾），可單用或合併；救援可加止血粉、熱凝或注射。"
+          ],
+          [
+            "內視鏡失敗",
+            "CT angiography 確認活動性出血後，血管栓塞優先於手術；手術只留給內視鏡與放射介入都失敗者。不建議用傳統血管攝影或紅血球核醫掃描找出血點。"
+          ]
+        ],
+        "note": "多數為弱建議、證據品質很低，演算法尚未外部驗證；作者群為西班牙消化內視鏡學會。延遲出血的「預防」（夾閉、冷切）與本表的「發生後怎麼處置」是兩件事。"
+      },
+      "points": [
+        {
+          "text": "抗血小板藥：次級預防的 aspirin 不停（只有大量持續出血或不穩定時暫停）；初級預防的 aspirin 在急性期停用。雙重抗血小板不常規停用；嚴重時可先停 P2Y12 抑制劑、保留 aspirin，且須先會診心臟科。止血後 5 天內恢復。不建議輸血小板來逆轉抗血小板藥。"
+        },
+        {
+          "text": "抗凝血劑：原則上暫停；輕度出血（Oakland score ≤ 8）且穩定者可考慮不停。只在持續大量出血或不穩定時才逆轉：warfarin 用靜脈 vitamin K＋凝血酶原複合物濃縮劑；直接口服抗凝血劑的逆轉劑先會診血液科。有適應症者要恢復，最晚第 7 天；高血栓風險者止血後最好 72 小時內恢復。"
+        },
+        {
+          "text": "輸血門檻：穩定且有明顯心血管共病者血紅素 ≤ 8–9 g/dL 輸血；無心血管共病者 ≤ 7 g/dL（restrictive strategy）。"
+        }
+      ]
+    },
+    {
+      "h": "品質指標",
+      "points": [
+        {
+          "text": "ACG／ASGE 2024：4–9 mm 息肉以 CSP 切除的比例應 ≥ 90%。其他品質指標見 crc_screen「FIT 陽性者大腸鏡的品質」。"
+        }
+      ]
+    },
+    {
+      "h": "切除後追蹤：局部疤痕與癌症監測分開",
+      "table": {
+        "head": [
+          "情境",
+          "後續"
+        ],
+        "rows": [
+          [
+            "≥20 mm非侵犯癌息肉分塊切除",
+            "ESGE 2020：3–6個月早期複查，該次後再隔12個月監測；USMSTF 2020：約6個月、再隔1年、再隔3年。"
+          ],
+          [
+            "完整切除的一般息肉",
+            "依組織、數量、大小及適用指引排時程；不直接套分塊切除疤痕時程。"
+          ],
+          [
+            "病理證實pT1／非治癒性結果",
+            "轉入T1 CRC病理風險與監測流程，不只追蹤疤痕。"
+          ]
+        ],
+        "note": "這裡的分塊時程不能取代侵犯癌的分期及追加治療評估。"
+      },
+      "links": [
+        {
+          "href": "notes/t1crc.html",
+          "text": "完整術後病理與追蹤分流表"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "CSP 要多抓 1–2 mm 正常組織；因為沒有凝固就「切小一點」反而容易切不乾淨。"
+    },
+    {
+      "text": "CSP 與 HSP 的差別在有沒有通電，不在「上提或下壓」。"
+    },
+    {
+      "text": "不是所有息肉切除後都要夾閉；證據支持的是右側結腸 ≥ 20 mm 病灶。"
+    },
+    {
+      "text": "UEMR 不需黏膜下注射，完整切除率較高，穿孔率沒有比較高。"
+    },
+    {
+      "text": "EMR 後局部復發的最大風險因子是 piecemeal 切除，不是病灶型態或術者經驗。"
+    },
+    {
+      "text": "Sydney DMI Type IV、V 是明顯穿孔，Type III 是 MP 損傷，三者都要立即夾閉。"
+    },
+    {
+      "text": "GIST 起源於固有肌層，不適合 EMR；直腸類癌、食道原位癌可用 EMR 類方法。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Colorectal polypectomy and endoscopic mucosal resection: ESGE Guideline – Update 2024",
+      "org": "Ferlitsch M, et al. Endoscopy 56:516–545",
+      "year": 2024,
+      "url": "https://doi.org/10.1055/a-2304-3219"
+    },
+    {
+      "title": "Colorectal polypectomy and endoscopic mucosal resection (EMR): ESGE Clinical Guideline",
+      "org": "Ferlitsch M, et al. Endoscopy 49:270–297",
+      "year": 2017,
+      "url": "https://doi.org/10.1055/s-0043-102569"
+    },
+    {
+      "title": "Cold versus hot snare polypectomy for small colorectal polyps: a pragmatic randomized controlled trial",
+      "org": "Chang LC, et al. Ann Intern Med 176:311–319",
+      "year": 2023,
+      "url": "https://doi.org/10.7326/M22-2189"
+    },
+    {
+      "title": "Comparison of underwater vs conventional endoscopic mucosal resection of intermediate-size colorectal polyps",
+      "org": "Yamashina T, et al. Gastroenterology 157:451–461",
+      "year": 2019,
+      "url": "https://doi.org/10.1053/j.gastro.2019.04.005"
+    },
+    {
+      "title": "Local recurrence after endoscopic mucosal resection of nonpedunculated colorectal lesions: systematic review and meta-analysis",
+      "org": "Belderbos TDG, et al. Endoscopy 46:388–402",
+      "year": 2014,
+      "url": "https://doi.org/10.1055/s-0034-1364970"
+    },
+    {
+      "title": "Deep mural injury and perforation after colonic endoscopic mucosal resection: a new classification and analysis of risk factors",
+      "org": "Burgess NG, et al. Gut 66:1779–1789",
+      "year": 2017,
+      "url": "https://doi.org/10.1136/gutjnl-2015-309848"
+    },
+    {
+      "title": "Clip closure prevents bleeding after endoscopic resection of large colon polyps in a randomized trial",
+      "org": "Pohl H, et al. Gastroenterology 157:977–984",
+      "year": 2019,
+      "url": "https://doi.org/10.1053/j.gastro.2019.03.019"
+    },
+    {
+      "title": "Prediction model of bleeding after endoscopic submucosal dissection for early gastric cancer: BEST-J score",
+      "org": "Hatta W, et al. Gut 70:476–484",
+      "year": 2021,
+      "url": "https://doi.org/10.1136/gutjnl-2019-319926"
+    },
+    {
+      "title": "Risk of postpolypectomy bleeding with uninterrupted clopidogrel therapy in an industry-independent, double-blind, randomized trial",
+      "org": "Chan FKL, et al. Gastroenterology 156:918–925",
+      "year": 2019,
+      "url": "https://doi.org/10.1053/j.gastro.2018.10.036"
+    },
+    {
+      "title": "Quality indicators for colonoscopy",
+      "org": "Rex DK, et al. Am J Gastroenterol 119:1754–1780",
+      "year": 2024,
+      "url": "https://doi.org/10.14309/ajg.0000000000002972"
+    },
+    {
+      "title": "Removal of small colorectal polyps in anticoagulated patients: a prospective randomized comparison of cold snare and conventional polypectomy",
+      "org": "Horiuchi A, et al. Gastrointest Endosc 79:417–423",
+      "year": 2014,
+      "url": "https://doi.org/10.1016/j.gie.2013.08.040"
+    },
+    {
+      "title": "Depth of the cutting plane with underwater and conventional endoscopic mucosal resection: post-hoc analysis of a randomized study",
+      "org": "Matsueda K, et al. J Gastroenterol Hepatol 37:741–748",
+      "year": 2022,
+      "url": "https://doi.org/10.1111/jgh.15769"
+    },
+    {
+      "title": "Colorectal polypectomy and EMR: ESGE Guideline – Update 2024（§7.4.1、Figures 8–9）",
+      "org": "ESGE",
+      "year": 2024,
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2024_a-2304-3219.pdf"
+    },
+    {
+      "title": "Updates in the endoscopic management of colorectal polyps（Figures 6–7：DMI 實圖）",
+      "org": "Kerrison C, Burgess NG. Indian J Gastroenterol",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s12664-025-01838-9"
+    },
+    {
+      "title": "ESGE 2022：ESD後治癒性與追蹤（Recommendations 25–33）",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2022_a-1811-7025.pdf",
+      "year": 2022,
+      "org": "Pimentel-Nunes et al."
+    },
+    {
+      "title": "ESGE 2020：息肉切除後追蹤",
+      "url": "https://www.esge.com/post-polypectomy-colonoscopy-surveillance-esge-guideline-update-2020",
+      "year": 2020,
+      "org": "Hassan et al."
+    },
+    {
+      "title": "USMSTF 2020：息肉切除後追蹤（不適用於惡性息肉）",
+      "url": "https://www.asge.org/home/resources/publications/guidelines/recommendations-for-follow-up-after-colonoscopy-and-polypectomy-a-consensus-update-by-the-us-multi-society-task-force-on-colorectal-cancer",
+      "year": 2020,
+      "org": "Gupta et al."
+    },
+    {
+      "title": "Delphi consensus statement for the management of delayed post-polypectomy bleeding",
+      "org": "Rodríguez de Santiago E, et al. Ther Adv Gastroenterol 18:17562848251329145",
+      "year": 2025,
+      "url": "https://doi.org/10.1177/17562848251329145"
+    }
+  ],
+  "remarks": [
+    "Dabigatran 切除前停藥天數依腎功能調整。",
+    "DMI Type I、II 的定義依 Burgess 2017；II 型的處置各指引寫法略有差異。"
+  ]
+}

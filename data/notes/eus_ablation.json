@@ -1,0 +1,347 @@
+{
+  "frame": "EUS 導引消融是給「不適合或不願開刀」的小型胰臟病灶的替代治療，尚未取代手術成為指引的標準治療。\n• 先問適應症：小型 insulinoma 不能開刀時最有共識；小型無症狀 NF-pNET 多半先追蹤。\n• 再看方法與成效：酒精注射與 RFA 各有數據，成效依腫瘤是否有功能分別定義，併發症以胰臟炎為主。\n• 肝臟病灶的消融與大腸直腸癌肝寡轉移一併整理在後面。",
+  "abbr": "EUS endoscopic ultrasonography（內視鏡超音波）｜RFA radiofrequency ablation（射頻消融）｜EUS-EI endoscopic ultrasound-guided ethanol injection（內視鏡超音波導引酒精注射）｜pNET pancreatic neuroendocrine tumor（胰臟神經內分泌腫瘤）｜ENETS European Neuroendocrine Tumor Society（歐洲神經內分泌腫瘤學會）｜IPMN intraductal papillary mucinous neoplasm（胰管內乳突黏液性腫瘤）｜MCN mucinous cystic neoplasm（黏液性囊性腫瘤）｜IRE irreversible electroporation（不可逆電穿孔）｜HIFU high-intensity focused ultrasound（高強度聚焦超音波）｜MWA microwave ablation（微波消融）｜NET neuroendocrine tumor（神經內分泌腫瘤）｜NEC neuroendocrine carcinoma（神經內分泌癌）｜WHO World Health Organization（世界衛生組織）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（21項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "RFA",
+            "radiofrequency ablation",
+            "射頻消融"
+          ],
+          [
+            "EUS-EI",
+            "endoscopic ultrasound-guided ethanol injection",
+            "內視鏡超音波導引酒精注射"
+          ],
+          [
+            "pNET",
+            "pancreatic neuroendocrine tumor",
+            "胰臟神經內分泌腫瘤"
+          ],
+          [
+            "ENETS",
+            "European Neuroendocrine Tumor Society",
+            "歐洲神經內分泌腫瘤學會"
+          ],
+          [
+            "IPMN",
+            "intraductal papillary mucinous neoplasm",
+            "胰管內乳突黏液性腫瘤"
+          ],
+          [
+            "MCN",
+            "mucinous cystic neoplasm",
+            "黏液性囊性腫瘤"
+          ],
+          [
+            "IRE",
+            "irreversible electroporation",
+            "不可逆電穿孔"
+          ],
+          [
+            "HIFU",
+            "high-intensity focused ultrasound",
+            "高強度聚焦超音波"
+          ],
+          [
+            "MWA",
+            "microwave ablation",
+            "微波消融"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "ESMO",
+            "European Society for Medical Oncology",
+            "歐洲腫瘤內科學會"
+          ],
+          [
+            "SBRT",
+            "stereotactic body radiation therapy",
+            "立體定位身體放射治療"
+          ],
+          [
+            "EUS-RFA",
+            "endoscopic ultrasound-guided radiofrequency ablation",
+            "內視鏡超音波導引射頻消融"
+          ],
+          [
+            "F-pNET",
+            "functioning pancreatic neuroendocrine tumor",
+            "功能性胰臟神經內分泌腫瘤"
+          ],
+          [
+            "NF-pNET",
+            "nonfunctioning pancreatic neuroendocrine tumor",
+            "非功能性胰臟神經內分泌腫瘤"
+          ],
+          [
+            "WHO",
+            "World Health Organization",
+            "世界衛生組織"
+          ],
+          [
+            "NET",
+            "neuroendocrine tumor",
+            "神經內分泌腫瘤（分化良好）"
+          ],
+          [
+            "NEC",
+            "neuroendocrine carcinoma",
+            "神經內分泌癌（分化不良）"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "EUS-RFA 的適應症與機轉",
+      "points": [
+        {
+          "text": "EUS-RFA 已用於三類胰臟病灶：黏液性囊腫（IPMN、MCN 等）、pNET、胰臟腺癌（多為局部晚期的減積或合併治療）。"
+        },
+        {
+          "text": "RFA 控制腫瘤的機轉：高溫造成 coagulation necrosis；周邊組織的 sublethal damage；釋放腫瘤抗原引發全身免疫反應（abscopal effect）。Compton effect 是 X 光散射的物理現象，與 RFA 無關。"
+        }
+      ]
+    },
+    {
+      "h": "EUS-RFA：治療中的影像",
+      "figs": [
+        {
+          "src": "img/eus_rfa2020.jpg",
+          "cap": "Pancreatic neuroendocrine tumor（pNET，胰臟神經內分泌腫瘤）接受 EUS 導引 radiofrequency ablation（RFA，射頻消融）後的高回音氣泡（黃圈）。氣泡是治療中的影像變化，不等於已證明完全消融，仍需後續評估。Dawod et al. 2020，Figure 2，CC BY-NC-ND 4.0，完整原圖未修改。"
+        }
+      ]
+    },
+    {
+      "h": "誰適合 EUS 消融",
+      "points": [
+        {
+          "text": "ENETS 2016：insulinoma 以手術切除為首選；局部 insulinoma 但不適合手術者，EUS 酒精注射或 CT 導引 RFA 已有成功報告。"
+        },
+        {
+          "text": "ENETS 2016：無症狀、≤ 2 cm 的散發性 NF-pNET，非手術追蹤是安全的選項；這類病人通常不需要積極消融。"
+        },
+        {
+          "text": "高惡性度（G3）或較大的 pNET、可評估切除的胰臟腺癌，不屬於 EUS 消融的適應族群。"
+        }
+      ]
+    },
+    {
+      "h": "pNET 分級（WHO 2019）：G1／G2／G3 怎麼分",
+      "table": {
+        "head": [
+          "分級",
+          "分化",
+          "Ki-67 指數",
+          "核分裂數（每 2 mm²）"
+        ],
+        "rows": [
+          [
+            "NET G1",
+            "分化良好",
+            "< 3%",
+            "< 2"
+          ],
+          [
+            "NET G2",
+            "分化良好",
+            "3–20%",
+            "2–20"
+          ],
+          [
+            "NET G3",
+            "分化良好",
+            "> 20%",
+            "> 20"
+          ],
+          [
+            "NEC（小細胞／大細胞）",
+            "分化不良",
+            "> 20%（常遠高於此）",
+            "> 20"
+          ]
+        ],
+        "note": "Ki-67 與核分裂數不一致時，以較高者定級。G3 NET 與 NEC 的 Ki-67 都 > 20%，區分靠「分化」型態，不靠數字。「low G2」不是 WHO 正式分級：ENETS 2023 胃十二指腸指引把 low G2 寫作 Ki-67 < 10%（type 3 胃 NET 寫 3–10%）。注意 ENETS 2023 非功能性 pNET 指引已不用 G1／low G2 決定追蹤，改以「≤ 1 cm、無症狀、主胰管未擴張」主動追蹤。簡單記：小 + 無症狀 → 可追蹤；G3 不適合追蹤、也不是 EUS 消融對象。各部位 NET 總整理見「消化道 NET 總整理」頁。"
+      },
+      "links": [
+        {
+          "href": "notes/gi_net.html",
+          "text": "消化道 NET 總整理：分級與各部位處置（ENETS 2023）"
+        }
+      ]
+    },
+    {
+      "h": "ENETS 2016：< 2 cm pNET 的追蹤",
+      "table": {
+        "head": [
+          "情況",
+          "處置"
+        ],
+        "rows": [
+          [
+            "G1 或 low G2、無症狀、影像無惡性徵象",
+            "考量病人意願、年齡、共病後可追蹤"
+          ],
+          [
+            "追蹤方式",
+            "每 6–12 個月 CT、MRI 或 EUS"
+          ],
+          [
+            "追蹤中腫瘤長大 0.5 cm，或 > 2 cm",
+            "建議手術"
+          ]
+        ],
+        "note": "有症狀（功能性）或要求治療者，ENETS 2016 的選項是手術；EUS 酒精注射未列為指引建議。"
+      }
+    },
+    {
+      "h": "成效定義與併發症",
+      "table": {
+        "head": [
+          "",
+          "F-pNET（如 insulinoma）",
+          "NF-pNET"
+        ],
+        "rows": [
+          [
+            "成功的定義",
+            "症狀消失（不再低血糖）",
+            "影像上腫瘤消失／無殘存強化"
+          ],
+          [
+            "EUS-EI 成效（數字待查證）",
+            "症狀控制 > 90%",
+            "腫瘤控制約 60–70%"
+          ]
+        ],
+        "note": "2026 年統合分析：insulinoma 臨床成功率 EUS-EI 77%、EUS-RFA 95%；NF-pNET EUS-EI 76%、EUS-RFA 85%。數字依研究而異；兩種方法沒有直接比較的 RCT。"
+      },
+      "points": [
+        {
+          "text": "EUS-EI 主要併發症：腹痛、胰臟炎、胰管狹窄；酒精注射量與術後胰臟炎相關。術後以顯影 CT、MRI 或 EUS 追蹤。"
+        },
+        {
+          "text": "胰臟腫瘤 RFA 的可能併發症：胰臟炎、出血、腫瘤沿針道擴散（tract seeding）、胰臟與消化道壁間的廔管。"
+        }
+      ]
+    },
+    {
+      "h": "肝臟病灶的消融",
+      "table": {
+        "head": [
+          "類別",
+          "方式"
+        ],
+        "rows": [
+          [
+            "熱能（thermal）",
+            "RFA、MWA、HIFU"
+          ],
+          [
+            "非熱能（non-thermal）",
+            "化學注射（fine needle injection，如酒精）、IRE（電場打孔）、histotripsy（超音波空化，機械性破壞）"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "大腸直腸癌寡轉移（ESMO 2023）：轉移 1–5 顆（能完全清除時偶爾更多）、最多 2 個部位、原發腫瘤已控制、所有轉移處都能安全局部治療；舊版 2016 曾寫「偶爾 3 個部位」。無法切除的肝轉移或肝寡轉移，小病灶可考慮熱消融（RFA／MWA）[III, B]；SBRT 為選項之一 [III, B]。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "EUS 消融是不適合開刀者的替代選項；不是指引建議的 G1/G2、< 2 cm pNET 主要治療。"
+    },
+    {
+      "text": "RFA 與酒精消融沒有直接比較的 RCT；「RFA 效果較好、併發症較少」不是定論。"
+    },
+    {
+      "text": "HIFU 是熱能消融；非熱能的是化學注射、IRE、histotripsy。"
+    },
+    {
+      "text": "最適合 EUS 消融的是「有症狀、不能開刀的小型 insulinoma」；小型無症狀 NF-pNET 先追蹤，G3 與胰臟腺癌不適合。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ENETS Consensus Guidelines Update for the Management of Patients with Functional Pancreatic Neuroendocrine Tumors and Non-Functional Pancreatic Neuroendocrine Tumors",
+      "org": "Falconi M, et al. Neuroendocrinology 103:153–171",
+      "year": 2016,
+      "url": "https://doi.org/10.1159/000443171"
+    },
+    {
+      "title": "The 2019 WHO classification of tumours of the digestive system",
+      "org": "Nagtegaal ID, et al. Histopathology 76:182–188",
+      "year": 2020,
+      "url": "https://doi.org/10.1111/his.13975"
+    },
+    {
+      "title": "Clinical efficacy and safety of endoscopic ultrasound-guided ablation therapies for pancreatic neuroendocrine tumors: a systematic review and meta-analysis",
+      "org": "Matsumoto K, et al. Therap Adv Gastroenterol 19:17562848251410769",
+      "year": 2026,
+      "url": "https://doi.org/10.1177/17562848251410769"
+    },
+    {
+      "title": "The safety and efficacy of endoscopic ultrasound-guided ablation therapy for solid pancreatic tumors: a systematic review",
+      "org": "Zhang L, et al. Scand J Gastroenterol 55:1121–1131",
+      "year": 2020,
+      "url": "https://doi.org/10.1080/00365521.2020.1797870"
+    },
+    {
+      "title": "ESMO consensus guidelines for the management of patients with metastatic colorectal cancer",
+      "org": "Van Cutsem E, et al. Ann Oncol 27:1386–1422",
+      "year": 2016,
+      "url": "https://doi.org/10.1093/annonc/mdw235"
+    },
+    {
+      "title": "EUS-guided radiofrequency ablation of a pancreatic neuroendocrine tumor（Figure 2）",
+      "org": "Dawod Q, et al. VideoGIE",
+      "year": 2020,
+      "url": "https://doi.org/10.1016/j.vgie.2020.01.004"
+    },
+    {
+      "title": "Metastatic colorectal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+      "org": "Cervantes A, et al. Ann Oncol 34:10–32",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.annonc.2022.10.003"
+    }
+  ],
+  "remarks": [
+    "ENETS 2016：「每 6–12 個月追蹤」「長大 0.5 cm 或 > 2 cm 建議手術」出自流程圖，未取得原圖核對。",
+    "EUS-EI 臨床成功率：2026 年統合分析為 insulinoma 77%、NF-pNET 76%。",
+    "Sublethal damage 與 abscopal effect 作為 EUS-RFA 機轉只見於綜論。",
+    "寡轉移部位數：ESMO 2016 寫至多 2 個、偶爾 3 個；ESMO 2023 改為最多 2 個部位、1–5 顆。"
+  ]
+}

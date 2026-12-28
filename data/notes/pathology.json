@@ -1,0 +1,162 @@
+{
+  "frame": "這篇以記憶為主，分兩塊。\n• 檢體處理：固定液濃度、穿透速度、組織厚度、脫鈣液選擇，原則都是「固定要快且均勻，處理要少破壞」。\n• 輻射防護：分清楚隨機效應（無閾值、機率性）與確定性效應（有閾值）。",
+  "abbr": "NBF neutral buffered formalin（中性緩衝福馬林）｜EDTA ethylenediaminetetraacetic acid（乙二胺四乙酸）｜ICRP International Commission on Radiological Protection（國際放射防護委員會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（3項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "NBF",
+            "neutral buffered formalin",
+            "中性緩衝福馬林"
+          ],
+          [
+            "EDTA",
+            "ethylenediaminetetraacetic acid",
+            "乙二胺四乙酸"
+          ],
+          [
+            "ICRP",
+            "International Commission on Radiological Protection",
+            "國際放射防護委員會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "固定",
+      "table": {
+        "head": [
+          "項目",
+          "內容"
+        ],
+        "rows": [
+          [
+            "最常用固定液",
+            "10% neutral buffered formalin（約 4% formaldehyde）"
+          ],
+          [
+            "穿透速度",
+            "約 1 mm／小時（Medawar：d = K√t，K ≈ 0.78）"
+          ],
+          [
+            "組織厚度",
+            "≤ 1 cm（待查證）；實務上越薄越好"
+          ],
+          [
+            "固定液量",
+            "至少為組織體積的 15 倍以上"
+          ]
+        ],
+        "note": "穿透深度與時間的平方根成正比，越深越慢：24 小時約只穿透 3–4 mm，所以大標本要切開固定。"
+      },
+      "points": [
+        {
+          "text": "「10% formalin」指把市售福馬林（約 37–40% formaldehyde 水溶液）稀釋成 10%。"
+        },
+        {
+          "text": "所以 10% formalin 的 formaldehyde 濃度約 4%；10% formalin ≠ 10% formaldehyde。"
+        }
+      ]
+    },
+    {
+      "h": "脫鈣",
+      "table": {
+        "head": [
+          "脫鈣液",
+          "速度",
+          "對組織的破壞"
+        ],
+        "rows": [
+          [
+            "強酸（HCl、HNO3）",
+            "快",
+            "大：影響染色、免疫染色與核酸"
+          ],
+          [
+            "EDTA（螯合劑）",
+            "慢",
+            "最小：保留形態與抗原"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "散射輻射的生物效應",
+      "table": {
+        "head": [
+          "項目",
+          "隨機效應（stochastic）",
+          "確定性效應（deterministic，tissue reaction）"
+        ],
+        "rows": [
+          [
+            "閾值",
+            "沒有",
+            "有"
+          ],
+          [
+            "劑量決定的是",
+            "發生機率",
+            "嚴重程度"
+          ],
+          [
+            "例子",
+            "癌症（白血病、甲狀腺癌、乳癌）、遺傳效應",
+            "白內障、皮膚紅斑、脫毛、不孕"
+          ]
+        ],
+        "note": "ICRP 118（2012）把水晶體的閾值下修到約 0.5 Gy，職業眼球劑量限值為每年 20 mSv（5 年平均），且單一年不超過 50 mSv。"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": "福馬林穿透速度約 1 mm／小時，不是每分鐘。"
+    },
+    {
+      "text": "白內障是確定性效應，不是隨機效應。"
+    },
+    {
+      "text": "最少破壞的脫鈣液是 EDTA，不是強酸。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bancroft's Theory and Practice of Histological Techniques, 8th ed.（Fixation、Decalcification 章）",
+      "org": "Suvarna SK, Layton C, Bancroft JD. Elsevier",
+      "year": 2019,
+      "url": "https://shop.elsevier.com/books/bancrofts-theory-and-practice-of-histological-techniques/suvarna/978-0-7020-6864-5"
+    },
+    {
+      "title": "Fixation Guidelines",
+      "org": "Johns Hopkins Pathology, Oncology Tissue Services",
+      "year": 2023,
+      "url": "https://labs.pathology.jhu.edu/otis-tmalab/wp-content/uploads/sites/37/2023/09/Fixation-Guidelines.pdf"
+    },
+    {
+      "title": "The 2007 Recommendations of the International Commission on Radiological Protection (ICRP Publication 103)",
+      "org": "ICRP. Ann ICRP 37(2–4)",
+      "year": 2007,
+      "url": "https://doi.org/10.1016/j.icrp.2007.10.003"
+    },
+    {
+      "title": "ICRP statement on tissue reactions and early and late effects of radiation in normal tissues and organs (ICRP Publication 118)",
+      "org": "Stewart FA, et al. Ann ICRP 41(1–2)",
+      "year": 2012,
+      "url": "https://doi.org/10.1016/j.icrp.2012.02.001"
+    }
+  ],
+  "remarks": [
+    "JHU 固定規範建議組織各方向 ≤ 2 mm；福馬林 24 小時只穿透約 3–4 mm，實務上越薄越好。"
+  ]
+}

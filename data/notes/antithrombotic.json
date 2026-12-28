@@ -1,0 +1,503 @@
+{
+  "frame": "內視鏡前要不要停抗栓藥，由三件事決定：處置的出血風險 × 病人的血栓風險 × 藥物種類。\n• 低出血風險處置：抗血小板與 warfarin 原則上繼續。\n• 高出血風險處置：aspirin 多半繼續；P2Y12 抑制劑、warfarin、DOAC 依血栓風險暫停；高血栓風險者找心臟科一起決定。\n• 各指引的分級與天數不完全相同，要看引用哪一份。",
+  "abbr": "BSG British Society of Gastroenterology（英國胃腸科醫學會）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜ACG American College of Gastroenterology（美國胃腸科醫學會）｜CAG Canadian Association of Gastroenterology（加拿大胃腸科醫學會）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜DAPT dual antiplatelet therapy（雙重抗血小板治療）｜DOAC direct oral anticoagulant（直接口服抗凝血劑）｜LMWH low-molecular-weight heparin（低分子量肝素）｜DES drug-eluting stent（塗藥支架）｜BMS bare-metal stent（裸金屬支架）｜EST endoscopic sphincterotomy（內視鏡括約肌切開術）｜PEG percutaneous endoscopic gastrostomy（經皮內視鏡胃造廔術）｜EUS-TA endoscopic ultrasound-guided tissue acquisition（內視鏡超音波導引組織採檢）｜CSP cold snare polypectomy（冷圈套息肉切除術）｜HSP hot snare polypectomy（熱圈套息肉切除術）｜PPB post-polypectomy bleeding（息肉切除後出血）｜AF atrial fibrillation（心房顫動）｜VTE venous thromboembolism（靜脈血栓栓塞）｜TIA transient ischemic attack（暫時性腦缺血發作）｜ACS acute coronary syndrome（急性冠心症）｜INR international normalized ratio（國際標準化比值）｜CrCl creatinine clearance（肌酸酐清除率）｜FFP fresh frozen plasma（新鮮冷凍血漿）｜PCC prothrombin complex concentrate（凝血酶原複合物濃縮劑）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜RFA radiofrequency ablation（射頻消融）｜APC argon plasma coagulation（氬電漿凝固術）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（34項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "BSG",
+            "British Society of Gastroenterology",
+            "英國胃腸科醫學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "CAG",
+            "Canadian Association of Gastroenterology",
+            "加拿大胃腸科醫學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "DAPT",
+            "dual antiplatelet therapy",
+            "雙重抗血小板治療"
+          ],
+          [
+            "DOAC",
+            "direct oral anticoagulant",
+            "直接口服抗凝血劑"
+          ],
+          [
+            "LMWH",
+            "low-molecular-weight heparin",
+            "低分子量肝素"
+          ],
+          [
+            "DES",
+            "drug-eluting stent",
+            "塗藥支架"
+          ],
+          [
+            "BMS",
+            "bare-metal stent",
+            "裸金屬支架"
+          ],
+          [
+            "EST",
+            "endoscopic sphincterotomy",
+            "內視鏡括約肌切開術"
+          ],
+          [
+            "PEG",
+            "percutaneous endoscopic gastrostomy",
+            "經皮內視鏡胃造廔術"
+          ],
+          [
+            "EUS-TA",
+            "endoscopic ultrasound-guided tissue acquisition",
+            "內視鏡超音波導引組織採檢"
+          ],
+          [
+            "CSP",
+            "cold snare polypectomy",
+            "冷圈套息肉切除術"
+          ],
+          [
+            "HSP",
+            "hot snare polypectomy",
+            "熱圈套息肉切除術"
+          ],
+          [
+            "PPB",
+            "post-polypectomy bleeding",
+            "息肉切除後出血"
+          ],
+          [
+            "AF",
+            "atrial fibrillation",
+            "心房顫動"
+          ],
+          [
+            "VTE",
+            "venous thromboembolism",
+            "靜脈血栓栓塞"
+          ],
+          [
+            "TIA",
+            "transient ischemic attack",
+            "暫時性腦缺血發作"
+          ],
+          [
+            "ACS",
+            "acute coronary syndrome",
+            "急性冠心症"
+          ],
+          [
+            "INR",
+            "international normalized ratio",
+            "國際標準化比值"
+          ],
+          [
+            "CrCl",
+            "creatinine clearance",
+            "肌酸酐清除率"
+          ],
+          [
+            "FFP",
+            "fresh frozen plasma",
+            "新鮮冷凍血漿"
+          ],
+          [
+            "PCC",
+            "prothrombin complex concentrate",
+            "凝血酶原複合物濃縮劑"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "RFA",
+            "radiofrequency ablation",
+            "射頻消融"
+          ],
+          [
+            "APC",
+            "argon plasma coagulation",
+            "氬電漿凝固術"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "GI",
+            "gastrointestinal",
+            "胃腸道"
+          ],
+          [
+            "PLT",
+            "platelet count",
+            "血小板數"
+          ],
+          [
+            "CHF",
+            "congestive heart failure",
+            "鬱血性心衰竭"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "處置的出血風險",
+      "table": {
+        "head": [
+          "分級",
+          "BSG/ESGE 2021",
+          "ACG-CAG 2022（30 天大出血 > 2% 為高風險）"
+        ],
+        "rows": [
+          [
+            "高風險",
+            "息肉切除、ERCP＋EST、壺腹切除、EMR／ESD、狹窄擴張、靜脈曲張治療、PEG、EUS 導引採檢或治療、食道／胃 RFA",
+            "內視鏡止血（APC 除外）、息肉 ≥ 1 cm、pneumatic／bougie 擴張等"
+          ],
+          [
+            "低風險",
+            "診斷性內視鏡 ± 切片、膽胰管支架、不切息肉的器械輔助小腸鏡、食道／腸道／大腸支架、不採檢的 EUS",
+            "息肉 < 1 cm、管腔狹窄的氣球擴張、腸道支架等"
+          ]
+        ],
+        "note": "兩份指引對「氣球擴張」分級不同：BSG/ESGE 列高風險，ACG-CAG 列低／中風險。"
+      },
+      "points": [
+        {
+          "text": "診斷性內視鏡加切片是低出血風險，抗血小板藥不必停。"
+        },
+        {
+          "text": "BSG/ESGE 2021：不取樣的診斷性 EUS 屬低出血風險；EUS 導引採檢或介入治療屬高出血風險。EUS 導引採檢（EUS-TA）在 ASGE 2016 也列高風險。"
+        },
+        {
+          "text": "膠囊內視鏡不是高出血風險處置；PEG 是高風險（ESGE 2021 enteral tube 指引也如此定位）。"
+        },
+        {
+          "text": "只放膽道支架、不做 EST，屬低出血風險，抗血小板藥不必停。"
+        }
+      ]
+    },
+    {
+      "h": "病人的血栓風險",
+      "table": {
+        "head": [
+          "藥物",
+          "高血栓風險（BSG/ESGE 2021）",
+          "低血栓風險"
+        ],
+        "rows": [
+          [
+            "P2Y12 抑制劑",
+            "DES 放置 12 個月內\nBMS 放置 1 個月內",
+            "缺血性心臟病未放支架\n腦血管疾病\n周邊血管疾病"
+          ],
+          [
+            "Warfarin",
+            "二尖瓣或主動脈瓣機械瓣\n機械瓣合併 AF\nAF 合併二尖瓣狹窄\nAF＋3 個月內中風／TIA\nVTE 3 個月內\n曾有 VTE、正服 warfarin 且目標 INR 3.5",
+            "生物瓣\n無高風險因子的 AF\nVTE 超過 3 個月"
+          ]
+        ],
+        "note": "BSG/ESGE 也把「AF＋曾中風／TIA＋CHF、高血壓、年齡 > 75、糖尿病中 ≥ 3 項」列高風險。\n為什麼只有 P2Y12 抑制劑與 warfarin：BSG/ESGE 2021 原文就是兩張分開的表，分別用來決定「P2Y12 抑制劑能不能停」與「warfarin 停藥時要不要肝素橋接」，只有這兩類的處理會因血栓風險高低而不同。Aspirin 幾乎都繼續（只有壺腹切除可個別考慮停），不需分層；DOAC 作用快、半衰期短，不論風險高低都是短暫停藥（最後一劑在術前 3 天）且不橋接（PAUSE 試驗支持；日本 16,977 人研究顯示肝素橋接反而增加出血與血栓栓塞），所以也不分層。服 DOAC 的高血栓風險病人仍存在，只是不改變停藥方式。"
+      },
+      "points": [
+        {
+          "text": "ASGE 2016：二尖瓣位置的機械瓣是最高血栓風險，內視鏡時不宜單純停抗凝血劑。"
+        },
+        {
+          "text": "ACG-CAG 2022：ACS 後 3 個月內、DES 6 個月內（ACS 者 12 個月內）、BMS 1 個月內（ACS 者 2 個月內）、3 個月內 VTE／中風，elective 處置應延後。"
+        },
+        {
+          "text": "近期放冠狀動脈支架、服 DAPT 者屬高血栓風險，處置前要與心臟科討論能否停 P2Y12 抑制劑。"
+        },
+        {
+          "text": "沒有慢性病的健康人屬低血栓風險。"
+        }
+      ]
+    },
+    {
+      "h": "抗血小板藥",
+      "table": {
+        "head": [
+          "比較",
+          "DAPT（雙重抗血小板治療）",
+          "DOAC（直接口服抗凝血劑）"
+        ],
+        "rows": [
+          [
+            "英文全名",
+            "dual antiplatelet therapy",
+            "direct oral anticoagulant"
+          ],
+          [
+            "藥物類別",
+            "抗血小板藥（兩種合用）",
+            "抗凝血劑（單一藥物）"
+          ],
+          [
+            "組成／藥名",
+            "aspirin＋一種 P2Y12 抑制劑：clopidogrel、prasugrel（以上屬 thienopyridines）或 ticagrelor（非 thienopyridine）",
+            "dabigatran（直接抑制凝血酶）；rivaroxaban、apixaban、edoxaban（抑制 Xa 因子）"
+          ],
+          [
+            "作用",
+            "aspirin 抑制環氧化酶-1（cyclooxygenase-1）、P2Y12 抑制劑阻斷血小板上的 P2Y12 型二磷酸腺苷（adenosine diphosphate）受體，兩者都抑制血小板聚集",
+            "直接抑制凝血因子，不作用在血小板"
+          ],
+          [
+            "常見適應症",
+            "冠狀動脈支架（DES／BMS）、ACS",
+            "AF 預防中風、VTE 治療與預防"
+          ],
+          [
+            "高出血風險處置",
+            "繼續 aspirin，暫停 P2Y12 抑制劑（BSG/ESGE 2021 術前 7 天；ASGE 2016 clopidogrel 5 天）；近期支架先與心臟科討論",
+            "依計畫暫停：BSG/ESGE 2021 最後一劑在術前 3 天（dabigatran 且 CrCl 30–50 為 5 天）；ACG-CAG 2022 停 1–2 天（不含當天）"
+          ],
+          [
+            "橋接",
+            "不適用",
+            "不需肝素橋接（warfarin 高血栓風險才需 LMWH 橋接）"
+          ]
+        ],
+        "note": "DAPT 與 DOAC 縮寫相近但完全不同：DAPT＝aspirin＋clopidogrel 等兩種抗血小板藥；DOAC 是抗凝血劑，不含 aspirin 或 clopidogrel，也不屬 thienopyridines。少數病人（如 AF 又放冠狀動脈支架）會同時服 DOAC 與抗血小板藥，需分別依各藥處理。"
+      },
+      "points": [
+        {
+          "text": "常用抗血小板藥是 aspirin 與 thienopyridines（clopidogrel、prasugrel）；DOAC 是抗凝血劑，不屬 thienopyridines。"
+        },
+        {
+          "text": "Aspirin（二級預防）：BSG/ESGE 2021 建議所有處置都繼續，只有壺腹切除可個別考慮停。"
+        },
+        {
+          "text": "DAPT 遇高出血風險處置：繼續 aspirin、暫停 P2Y12 抑制劑（BSG/ESGE 2021、ACG-CAG 2022 一致）。"
+        },
+        {
+          "text": "P2Y12 抑制劑停藥天數：BSG/ESGE 2021 為術前 7 天；ASGE 2016 為 clopidogrel 5 天。5 天或 7 天各有出處，看引用的指引。"
+        },
+        {
+          "text": "停 clopidogrel 只 2 天不足以讓血小板功能恢復（需 5–7 天），此時做 EST 不恰當。"
+        },
+        {
+          "text": "2019 年 Chan 等人的雙盲 RCT：不中斷 clopidogrel 做息肉切除，延遲性 PPB 與停藥組無顯著差異（3.8% vs 3.6%）。"
+        }
+      ]
+    },
+    {
+      "h": "抗凝血劑：warfarin 與 DOAC",
+      "table": {
+        "head": [
+          "藥物",
+          "低出血風險處置",
+          "高出血風險處置"
+        ],
+        "rows": [
+          [
+            "Warfarin",
+            "繼續；確認前一週 INR 未超過治療範圍",
+            "低血栓風險：停 5 天、不橋接，術前 INR < 1.5\n高血栓風險：停藥並以 LMWH 橋接"
+          ],
+          [
+            "DOAC",
+            "BSG/ESGE：當天早上那劑不吃",
+            "最後一劑在術前 3 天；dabigatran 且 CrCl 30–50 者術前 5 天\n不需橋接"
+          ]
+        ],
+        "note": "BSG/ESGE 2021。停藥者依出血與血栓風險，術後 2–3 天內恢復。"
+      },
+      "points": [
+        {
+          "text": "BSG/ESGE 2021：因高出血風險處置而停用 warfarin 者，處置前須確認 INR < 1.5。低出血風險處置原則上繼續 warfarin，確認 INR 未超過治療範圍；不能把 < 1.5 套用到所有診斷性 EUS。"
+        },
+        {
+          "text": "ACG-CAG 2022：elective 內視鏡時 warfarin 建議繼續而非中斷；若因高風險處置而停，不建議常規肝素橋接（機械瓣除外）。"
+        },
+        {
+          "text": "ACG-CAG 2022：DOAC 建議 elective 內視鏡前暫時中斷，而非持續使用；依 PAUSE 研究停 1–2 天（不含檢查當天）。"
+        },
+        {
+          "text": "DOAC 作用快、半衰期短，停藥不需肝素橋接；術後沒有出血疑慮就可恢復。"
+        }
+      ]
+    },
+    {
+      "h": "ERCP 與 EST",
+      "points": [
+        {
+          "text": "ESGE 2020：post-EST 出血危險因子為服用抗凝血劑、PLT < 50,000/mm³、肝硬化、需透析的末期腎病、術中出血、操作者經驗不足。"
+        },
+        {
+          "text": "危險因子不等於禁忌：PLT 10 萬、INR 1.2 的肝硬化、長期洗腎、持續服 aspirin，都可以做 EST。"
+        },
+        {
+          "text": "服 DOAC 者需要做乳頭切開時，可依計畫暫停 DOAC。"
+        },
+        {
+          "text": "ESGE 2020：預期膽道引流不完全時，ERCP 給預防性抗生素。"
+        }
+      ]
+    },
+    {
+      "h": "抗凝病人的小息肉：cold snare",
+      "points": [
+        {
+          "text": "CSP 要連同周邊少量正常組織一起套取，才能完整切除，不會因此增加出血。"
+        },
+        {
+          "text": "台灣多中心 RCT（Chang 2023，4–10 mm 息肉）：CSP 的延遲性出血 0.4%，低於 HSP 的 1.5%。"
+        },
+        {
+          "text": "抗凝病人不停 warfarin 的 RCT（Horiuchi 2014）：需止血的延遲出血 CSP 0% vs HSP 14%。"
+        }
+      ]
+    },
+    {
+      "h": "服抗栓藥時發生急性下消化道出血",
+      "points": [
+        {
+          "text": "ACG 2016：INR 1.5–2.5 仍可做內視鏡止血；INR > 2.5 應在內視鏡前考慮矯正。"
+        },
+        {
+          "text": "大量出血或需內視鏡止血時，血小板維持 ≥ 50 × 10⁹/L（5 萬/μL）。"
+        },
+        {
+          "text": "FFP 不是首選：ACG-CAG 2022 不建議 warfarin 相關 GI 出血常規給 FFP，若要矯正以 prothrombin complex concentrate（PCC，凝血酶原複合物濃縮劑）優先，並合併靜脈 vitamin K。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "DAPT 遇高風險處置是「留 aspirin、停 P2Y12」；不是兩個都停，也不是留 clopidogrel 停 aspirin。"
+    },
+    {
+      "text": "Aspirin 不必為了內視鏡改成 clopidogrel；clopidogrel 才是要停的那一個。"
+    },
+    {
+      "text": "低出血風險處置 warfarin 照吃；「術前停 5 天」只適用高出血風險處置。"
+    },
+    {
+      "text": "高血栓風險者做高風險處置，停 warfarin 期間要 LMWH 橋接；DOAC 則不橋接。"
+    },
+    {
+      "text": "EUS-TA 是高出血風險，但 aspirin 仍可繼續，不需停 7 天。"
+    },
+    {
+      "text": "DES 放置才 3 週，不能自行停 clopidogrel 一週內做 ESD；能延後就延後，並與心臟科討論。"
+    },
+    {
+      "text": "DOAC 停藥以天計（ACG-CAG：1–2 天，不含當天；BSG/ESGE：最後一劑在術前 3 天），不是超過 7 天。"
+    },
+    {
+      "text": "CSP 不是要切得比 HSP 小；要套到足夠的正常組織邊緣。"
+    },
+    {
+      "text": "不是所有內視鏡都要停抗栓藥；診斷性內視鏡加切片照做。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Endoscopy in patients on antiplatelet or anticoagulant therapy: BSG and ESGE guideline update",
+      "org": "Veitch AM, et al. Gut 70:1611–1628",
+      "year": 2021,
+      "url": "https://doi.org/10.1136/gutjnl-2021-325184"
+    },
+    {
+      "title": "ACG-CAG Clinical Practice Guideline: Management of Anticoagulants and Antiplatelets During Acute GI Bleeding and the Periendoscopic Period",
+      "org": "Abraham NS, et al. Am J Gastroenterol 117:542–558",
+      "year": 2022,
+      "url": "https://doi.org/10.14309/ajg.0000000000001627"
+    },
+    {
+      "title": "The management of antithrombotic agents for patients undergoing GI endoscopy (ASGE)",
+      "org": "Acosta RD, et al. Gastrointest Endosc 83:3–16",
+      "year": 2016,
+      "url": "https://doi.org/10.1016/j.gie.2015.09.035"
+    },
+    {
+      "title": "ERCP-related adverse events: ESGE Guideline",
+      "org": "Dumonceau JM, et al. Endoscopy 52:127–149",
+      "year": 2020,
+      "url": "https://doi.org/10.1055/a-1075-4080"
+    },
+    {
+      "title": "Risk of postpolypectomy bleeding with uninterrupted clopidogrel therapy: double-blind RCT",
+      "org": "Chan FKL, et al. Gastroenterology 156:918–925",
+      "year": 2019,
+      "url": "https://doi.org/10.1053/j.gastro.2018.10.036"
+    },
+    {
+      "title": "Cold versus hot snare polypectomy for small colorectal polyps: a pragmatic RCT",
+      "org": "Chang LC, et al. Ann Intern Med 176:311–319",
+      "year": 2023,
+      "url": "https://doi.org/10.7326/M22-2189"
+    },
+    {
+      "title": "Removal of small colorectal polyps in anticoagulated patients: cold snare vs conventional polypectomy",
+      "org": "Horiuchi A, et al. Gastrointest Endosc 79:417–423",
+      "year": 2014,
+      "url": "https://doi.org/10.1016/j.gie.2013.08.040"
+    },
+    {
+      "title": "Management of patients with acute lower gastrointestinal bleeding (ACG)",
+      "org": "Strate LL, Gralnek IM. Am J Gastroenterol 111:459–474",
+      "year": 2016,
+      "url": "https://doi.org/10.1038/ajg.2016.41"
+    }
+  ],
+  "remarks": [
+    "ACG-CAG 2022 把氣球擴張、腸道支架、< 1 cm 息肉列低／中風險，與 BSG/ESGE 2021（擴張列高風險）不同；原表未能重新開啟核對。",
+    "AF 合併陳舊中風者，息肉切除前停 warfarin 是否橋接：BSG/ESGE 2021 分級與 ACG-CAG 2022 都傾向不橋接。",
+    "ERCP 引流不完全時，ESGE 2020 與 ASGE 2015 都建議給預防性抗生素。",
+    "ACG-CAG 2022 認為 ACS 後 3 個月內應延後 elective 處置。",
+    "二尖瓣機械瓣依 ASGE 2016 需橋接；BSG/ESGE 2021 把主動脈瓣機械瓣也列為需橋接的高風險。",
+    "即使大量出血，二級預防的 aspirin 原則上不停（ACG 2016、ACG-CAG 2022、BSG/ESGE 2021）；血小板 5 萬在 ACG 2016 是大量出血時的輸注目標。",
+    "緊急狀況的同意書有醫療法例外規定，未另行查證。"
+  ]
+}

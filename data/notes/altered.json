@@ -1,0 +1,288 @@
+{
+  "frame": "術後解剖改變的 ERCP 有三關：到得了（reach）、插得進（cannulate）、做得了治療（treat）。\n• B-II：先試側視十二指腸鏡，關鍵是找對 afferent loop。\n• Roux-en-Y 等長路徑：多用短版氣囊輔助小腸鏡，器械受管腔與長度限制；胃繞道術後另可腹腔鏡輔助或 EDGE。\n• 小腸鏡 ERCP 失敗或不適合時：EUS-BD 或 PTBD。",
+  "abbr": "ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜B-II Billroth II reconstruction（畢羅氏第二型重建，胃空腸吻合）｜BE-ERCP balloon enteroscopy-assisted endoscopic retrograde cholangiopancreatography（氣囊小腸鏡輔助逆行性膽胰管攝影）｜EUS-BD endoscopic ultrasound-guided biliary drainage（內視鏡超音波導引膽道引流）｜PTBD percutaneous transhepatic biliary drainage（經皮穿肝膽道引流）｜EPBD endoscopic papillary balloon dilation（內視鏡乳頭球囊擴張術）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜CO2 carbon dioxide（二氧化碳）｜EUS-HGS endoscopic ultrasound-guided hepaticogastrostomy（內視鏡超音波導引肝管胃吻合術）｜EDGE endoscopic ultrasound-directed transgastric endoscopic retrograde cholangiopancreatography（EUS 導引經胃 ERCP）｜LAMS lumen-apposing metal stent（管腔貼合型金屬支架）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（13項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "B-II",
+            "Billroth II reconstruction",
+            "畢羅氏第二型重建，胃空腸吻合"
+          ],
+          [
+            "BE-ERCP",
+            "balloon enteroscopy-assisted endoscopic retrograde cholangiopancreatography",
+            "氣囊小腸鏡輔助逆行性膽胰管攝影"
+          ],
+          [
+            "EUS-BD",
+            "endoscopic ultrasound-guided biliary drainage",
+            "內視鏡超音波導引膽道引流"
+          ],
+          [
+            "PTBD",
+            "percutaneous transhepatic biliary drainage",
+            "經皮穿肝膽道引流"
+          ],
+          [
+            "EPBD",
+            "endoscopic papillary balloon dilation",
+            "內視鏡乳頭球囊擴張術"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "CO2",
+            "carbon dioxide",
+            "二氧化碳"
+          ],
+          [
+            "EUS-HGS",
+            "endoscopic ultrasound-guided hepaticogastrostomy",
+            "內視鏡超音波導引肝管胃吻合術"
+          ],
+          [
+            "EDGE",
+            "endoscopic ultrasound-directed transgastric endoscopic retrograde cholangiopancreatography",
+            "EUS 導引經胃 ERCP"
+          ],
+          [
+            "LAMS",
+            "lumen-apposing metal stent",
+            "管腔貼合型金屬支架"
+          ],
+          [
+            "PEP",
+            "post-ERCP pancreatitis",
+            "ERCP後胰臟炎"
+          ],
+          [
+            "WEO",
+            "World Endoscopy Organization",
+            "世界內視鏡組織"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：到達乳頭：術後解剖改變",
+      "points": [
+        {
+          "text": "先解決到得了乳頭或吻合口的問題，再談插管與治療；不能把所有Roux-en-Y手術視為相同解剖。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/pep.html",
+          "text": "上一站：術前／術中：預防PEP"
+        },
+        {
+          "href": "notes/cannulation.html",
+          "text": "下一站：進入膽管：插管與括約肌切開"
+        }
+      ]
+    },
+    {
+      "h": "B-II：辨認與進入 afferent loop",
+      "points": [
+        {
+          "text": "ESGE 2016：B-II 術後 ERCP 宜在轉診中心做，第一選擇是側視十二指腸鏡，失敗再改前視鏡；插管用直式 catheter 或 inverted sphincterotome，取石可用 EPBD 取代切開。"
+        },
+        {
+          "text": "Afferent loop 的線索：管腔內有膽汁，且越往深處膽汁越明顯；打入的氣體會聚在 afferent loop 盲端，可在透視下看出走向。"
+        },
+        {
+          "text": "進入困難時可在腹部施加壓迫（hand compression）協助推進，是常用技巧。"
+        }
+      ]
+    },
+    {
+      "h": "Billroth II：輸入袢與鏡身成袢",
+      "figs": [
+        {
+          "src": "img/billroth2_loops2021.jpg",
+          "cap": "Billroth II 的十二指腸鏡路徑示意：a 簡單 U-loop，b N-loop，c reverse alpha loop 及拉直。這是研究使用的側視鏡情境，不代表每位病人同一開口方向，也不能取代透視與手術紀錄。Yang et al. 2021，Figure 3，CC BY 4.0，未修改。"
+        }
+      ]
+    },
+    {
+      "h": "短版氣囊輔助小腸鏡",
+      "table": {
+        "head": [
+          "項目",
+          "規格／限制"
+        ],
+        "rows": [
+          [
+            "有效長度",
+            "約 150 cm（一般小腸鏡約 200 cm）"
+          ],
+          [
+            "Working channel",
+            "3.2 mm"
+          ],
+          [
+            "可放的膽管塑膠支架",
+            "8.5 Fr 可以；11.5 Fr 不行（一般 BE-ERCP 用的鏡子也放不進 10 Fr）"
+          ],
+          [
+            "導絲並行",
+            "7 Fr 支架旁可再並行一條 0.025 inch 導絲"
+          ],
+          [
+            "輸送器",
+            "長度要配合小腸鏡；COOK stent pusher 的長度不適用（待查證）"
+          ]
+        ],
+        "note": "換算：1 Fr = 1/3 mm。8.5 Fr ≈ 2.8 mm；7 Fr ≈ 2.3 mm 加 0.025 inch ≈ 0.64 mm，合計約 3.0 mm，可通過 3.2 mm 管腔；11.5 Fr ≈ 3.8 mm 放不進。"
+      },
+      "points": [
+        {
+          "text": "提高抵達盲端（papilla 或膽腸吻合處）成功率的方法：短版單／雙氣囊小腸鏡、前視鏡、尖端加透明帽（cap）、必要時腹部壓迫。CO2 用來減少腹脹與穿孔後的氣體問題，不是提高抵達率的方法。"
+        }
+      ]
+    },
+    {
+      "h": "失敗率較高的情況",
+      "points": [
+        {
+          "text": "Roux-en-Y 比 B-II 困難（路徑長、角度多）；Roux-en-Y 部分胃切除是 BE-ERCP 插管失敗的獨立因子。"
+        },
+        {
+          "text": "有把以胰管插管為目的、年齡 > 75 歲列為 BE-ERCP 失敗因子的說法（待查證）；Izawa 2021 反而發現年輕是插管失敗因子。"
+        },
+        {
+          "text": "良性膽管狹窄不列為 BE-ERCP 的失敗因子（待查證）。"
+        }
+      ]
+    },
+    {
+      "h": "小腸鏡 ERCP 失敗或不適合時：替代路徑",
+      "points": [
+        {
+          "text": "惡性腫瘤 Roux-en-Y 術後的膽管阻塞，可不先做小腸鏡 ERCP 而直接 EUS-BD；良性疾病的 Roux-en-Y 術後仍先嘗試氣囊小腸鏡 ERCP（待查證）。"
+        },
+        {
+          "text": "WEO 2025：Roux-en-Y 胃繞道術後，腹腔鏡輔助 ERCP 技術成功率高於小腸鏡輔助；有專業時 EUS 導引經胃 ERCP（EDGE）亦可。十二指腸狹窄到不了乳頭時，改 EUS 導引或經皮路徑。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/eus_bd.html",
+          "text": "EUS 膽道引流：HGS、antegrade、rendezvous"
+        },
+        {
+          "href": "notes/enteroscopy.html",
+          "text": "小腸鏡：適應症、器械與併發症"
+        }
+      ]
+    },
+    {
+      "h": "ESGE 2026：術後解剖的膽道引流",
+      "table": {
+        "head": [
+          "解剖",
+          "良性狹窄",
+          "惡性狹窄"
+        ],
+        "rows": [
+          [
+            "Billroth II",
+            "ERCP（側視或前視鏡加 cap，效果相近）；失敗再依經驗用 EUS 輔助或導引技術（條件式、中等）",
+            "同左"
+          ],
+          [
+            "胰十二指腸切除後",
+            "首選小腸鏡輔助 ERCP；預期多次處置或首次困難時可考慮 EUS-BD",
+            "小腸鏡輔助 ERCP 或 EUS-BD（順行或 EUS-HGS）為第一線；PTBD 第二線"
+          ],
+          [
+            "Roux-en-Y 胃繞道",
+            "首選 EDGE（經 LAMS 進入殘胃做 ERCP），除非小腸鏡 ERCP 經驗特別豐富",
+            "常偏好 EUS-BD；EDGE、小腸鏡 ERCP、PTBD 依解剖與經驗"
+          ],
+          [
+            "胃切除＋Roux-en-Y",
+            "首選小腸鏡輔助 ERCP",
+            "專家中心以 EUS-BD 或 PTBD 為第一線"
+          ],
+          [
+            "Roux-en-Y 肝管空腸吻合",
+            "內視鏡優於經皮（較安全）：小腸鏡 ERCP 或 EUS-BD",
+            "EUS-BD（順行或 EUS-HGS）第一線；PTBD 第二線"
+          ]
+        ],
+        "note": "各項多為條件式、低證據（Billroth II 為中等）。EDGE 通常需分次（建立通道、ERCP、取出 LAMS），20 mm LAMS 可單次完成；之後要取出 LAMS 以免體重回升。"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": "吻合口開口朝上或朝下不能可靠區分 afferent 與 efferent loop；要看膽汁與透視下的走向。"
+    },
+    {
+      "text": "B-II 或術後解剖改變的 ERCP 可以用 hand compression 協助進鏡；常見誤解是因穿孔風險而不宜壓迫。"
+    },
+    {
+      "text": "全程使用 CO2 不會提高抵達盲端的成功率。"
+    },
+    {
+      "text": "短版小腸鏡 channel 是 3.2 mm，長度約 150 cm；11.5 Fr 支架放不進去。"
+    },
+    {
+      "text": "EUS-BD 可用於 Roux-en-Y 術後的惡性膽管阻塞；良性 Roux-en-Y 術後不是主要適應症。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Papillary cannulation and sphincterotomy techniques at ERCP: ESGE Clinical Guideline",
+      "org": "Testoni PA, et al. Endoscopy 48:657–683",
+      "year": 2016,
+      "url": "https://doi.org/10.1055/s-0042-108641"
+    },
+    {
+      "title": "Factors affecting technical difficulty in balloon enteroscopy-assisted ERCP in patients with surgically altered anatomy",
+      "org": "Izawa N, et al. J Clin Med 10:1100",
+      "year": 2021,
+      "url": "https://doi.org/10.3390/jcm10051100"
+    },
+    {
+      "title": "Outcomes and Loop Pattern Analysis of a Road-Map Technique for ERCP with Side-Viewing Duodenoscope in Patients with Billroth II Gastrectomy（Figure 3）",
+      "org": "Yang MJ, et al. J Pers Med 11:404",
+      "year": 2021,
+      "url": "https://doi.org/10.3390/jpm11050404"
+    },
+    {
+      "title": "Biliary stricture management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline",
+      "org": "Lemmers A, et al. Endoscopy 58:1310–1344",
+      "year": 2026,
+      "url": "https://doi.org/10.1055/a-2921-6492"
+    }
+  ],
+  "remarks": [
+    "短版小腸鏡長度（約 150 cm）與 channel（3.2 mm）依廠商規格（如 Olympus SIF-H290S、Fujifilm EI-580BT），未取得規格表原文。",
+    "Hand compression 為 BE-ERCP 常用輔助（Izawa 2021）。"
+  ]
+}

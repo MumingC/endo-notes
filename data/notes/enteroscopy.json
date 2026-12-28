@@ -1,0 +1,346 @@
+{
+  "frame": "深部小腸鏡（DAE）是小腸的「確認＋治療」工具，通常接在膠囊或影像之後。\n• 何時用：最常見是中消化道出血；另有息肉切除、狹窄擴張、異物取出、術後解剖改變的 ERCP。\n• 用哪一種、從哪邊進：DBE、SBE、spiral 各有取捨；途徑依病灶位置決定。\n• 風險：治療性高於診斷性；DBE 特有胰臟炎，電動螺旋已因安全問題下市。",
+  "abbr": "DAE device-assisted enteroscopy（器械輔助式深部小腸鏡）｜BAE balloon-assisted enteroscopy（氣囊輔助小腸鏡）｜DBE double-balloon enteroscopy（雙氣囊小腸鏡）｜SBE single-balloon enteroscopy（單氣囊小腸鏡）｜MSE motorized spiral enteroscopy（電動螺旋小腸鏡）｜SBCE small-bowel capsule endoscopy（小腸膠囊內視鏡）｜ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜GIST gastrointestinal stromal tumor（胃腸道基質瘤）｜PJS Peutz-Jeghers syndrome（黑斑息肉症候群）｜CD Crohn's disease（克隆氏症）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（16項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "DAE",
+            "device-assisted enteroscopy",
+            "器械輔助式深部小腸鏡"
+          ],
+          [
+            "BAE",
+            "balloon-assisted enteroscopy",
+            "氣囊輔助小腸鏡"
+          ],
+          [
+            "DBE",
+            "double-balloon enteroscopy",
+            "雙氣囊小腸鏡"
+          ],
+          [
+            "SBE",
+            "single-balloon enteroscopy",
+            "單氣囊小腸鏡"
+          ],
+          [
+            "MSE",
+            "motorized spiral enteroscopy",
+            "電動螺旋小腸鏡"
+          ],
+          [
+            "SBCE",
+            "small-bowel capsule endoscopy",
+            "小腸膠囊內視鏡"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "GIST",
+            "gastrointestinal stromal tumor",
+            "胃腸道基質瘤"
+          ],
+          [
+            "PJS",
+            "Peutz-Jeghers syndrome",
+            "黑斑息肉症候群"
+          ],
+          [
+            "CD",
+            "Crohn's disease",
+            "克隆氏症"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "MRE",
+            "magnetic resonance enterography",
+            "磁振小腸攝影"
+          ],
+          [
+            "CO2",
+            "carbon dioxide",
+            "二氧化碳"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "適應症",
+      "points": [
+        {
+          "text": "DAE 最常見的適應症是診斷與治療中消化道（小腸）出血；ESGE 2022 建議以 DAE 確認並治療 SBCE 找到的病灶。"
+        },
+        {
+          "text": "DAE 的優點：可依病灶位置選經口或經肛；可在腸道內來回仔細觀察；可經工作通道切片、燒灼、刺青標記。"
+        },
+        {
+          "text": "治療性適應症：小腸血管病灶燒灼、狹窄擴張、經皮空腸造口、術後解剖改變的 ERCP、小腸腫瘤切除（polypectomy、EMR）。"
+        },
+        {
+          "text": "ESGE 2022：無急性腸阻塞的小腸異物，以 DAE 取代手術取出；術後解剖改變的胰膽疾病，以 DAE-ERCP 為第一線（Billroth II 除外，因一般十二指腸鏡常能到達）。"
+        },
+        {
+          "text": "小腸黏膜下腫瘤（如 GIST）不適合以 ESD 切除：小腸壁薄、腫瘤多源自固有肌層，以手術為主。"
+        },
+        {
+          "text": "膠囊不能切片或治療；DAE 可到達遠端小腸，兩者適應症不同、互補。"
+        },
+        {
+          "text": "Deep enteroscopy 的治療用途：血管病灶燒灼、狹窄擴張、異物取出、經皮空腸造口、術後解剖的 ERCP、小腸息肉切除或 EMR。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "小腸局部紅色出血病灶，先想 angioectasia。"
+        },
+        {
+          "text": "黏膜上附著細長蟲體，加上嗜伊紅球增加，支持鉤蟲感染。"
+        }
+      ]
+    },
+    {
+      "h": "進鏡途徑與病灶處理",
+      "points": [
+        {
+          "text": "途徑依先前 SBCE 或影像推估的病灶位置決定；明顯小腸出血、位置未知時，一般優先經口（待查證）。"
+        },
+        {
+          "text": "發現病灶時同時切片或治療，並以標記液（刺青）定位，方便手術或日後再次尋找。"
+        }
+      ]
+    },
+    {
+      "h": "器械比較",
+      "table": {
+        "head": [
+          "器械",
+          "特點",
+          "注意"
+        ],
+        "rows": [
+          [
+            "DBE",
+            "最早發明；插入深度最深",
+            "組裝與到達最深處較費時；需注意 latex 過敏（待查證）"
+          ],
+          [
+            "SBE",
+            "只有一個氣囊，組裝方便，可單人操作",
+            "平均插入深度可能略少；氣囊為不含乳膠的矽膠（Manno 2012）"
+          ],
+          [
+            "手動螺旋（spiral）",
+            "外套管有螺紋，旋轉推進，耗時最短；管徑比 BAE 粗",
+            "經肛較困難；可觀察全小腸"
+          ],
+          [
+            "電動螺旋（MSE）",
+            "馬達旋轉外套管，插入快、全小腸到達率高",
+            "不良事件高於 BAE；2023 年 7 月因一例致死性嚴重食道損傷下市"
+          ]
+        ],
+        "note": "術中小腸鏡（intraoperative enteroscopy）由外科開腹或腹腔鏡協助推進，不屬於 DAE。"
+      }
+    },
+    {
+      "h": "短版小腸鏡與術後解剖改變的 ERCP",
+      "links": [
+        {
+          "href": "notes/altered.html",
+          "text": "術後解剖改變之 ERCP：短版小腸鏡規格（150 cm、3.2 mm、8.5 Fr）與到達技巧"
+        }
+      ],
+      "points": [
+        {
+          "text": "短版氣囊小腸鏡約 150 cm、通道 3.2 mm，最大可過 8.5 Fr（或 7 Fr＋0.025 吋導絲）；11.5 Fr 放不進。提高到達率靠前視鏡、cap、短版小腸鏡，CO2 不提高到達率。完整規格表、換算與術後解剖的 ERCP 策略統一放在術後解剖頁。"
+        }
+      ]
+    },
+    {
+      "h": "併發症",
+      "table": {
+        "head": [
+          "項目",
+          "數據"
+        ],
+        "rows": [
+          [
+            "診斷性 DBE",
+            "0.8%（Mensink 2007，2362 例）"
+          ],
+          [
+            "治療性 DBE",
+            "4.3%"
+          ],
+          [
+            "DBE 後胰臟炎",
+            "約 0.3%；多見於診斷性、經口途徑"
+          ],
+          [
+            "MSE vs BAE（2026 統合分析）",
+            "嚴重不良事件 1.5% vs 0.4%"
+          ]
+        ],
+        "note": "Mensink 2007 收錄四大洲 10 個中心，並非只有歐洲病人。"
+      },
+      "points": [
+        {
+          "text": "BAE 的併發症：腹痛、胰臟炎、黏膜損傷出血、黏膜下撕裂甚至穿孔、感染、鎮靜相關心肺事件。"
+        },
+        {
+          "text": "DBE 胰臟炎與經口途徑、操作時間長、插入深度相關；預防方法是經口時避免在十二指腸充氣氣囊、檢查不超過 2 小時。治療性的胰臟炎率不高於診斷性；穿孔率低於胰臟炎率。"
+        },
+        {
+          "text": "DAE 時間長、多在中度或深度鎮靜下進行，監測除血氧與心電圖外，還需血壓，深度鎮靜建議加上 capnography。"
+        }
+      ]
+    },
+    {
+      "h": "治療：CD 狹窄與 PJS 息肉",
+      "points": [
+        {
+          "text": "CD 小腸狹窄氣球擴張（Global Interventional IBD Group 2020）：適合長度 ≤ 5 cm 的短狹窄；合併瘻管或膿瘍者不適合；要排除惡性，必要時切片。多處狹窄可在同一次逐一擴張。"
+        },
+        {
+          "text": "PJS 小腸息肉治療目的：預防併發症、減少息肉負擔；兒童主要防腸套疊阻塞，成人兼顧惡性化。兒童以 SBCE 或 MRE 篩檢監測。"
+        },
+        {
+          "text": "PJS 息肉以 DAE 切除的門檻：ESGE 2022 為 > 15 mm 或有症狀（2015 版 > 10–15 mm）。蒂部可能把腸壁拉入，切除點應離基底一段距離，避免穿孔。"
+        }
+      ]
+    },
+    {
+      "h": "小腸鏡看圖",
+      "table": {
+        "head": [
+          "線索",
+          "診斷"
+        ],
+        "rows": [
+          [
+            "平坦、鮮紅的小血管性病灶，可伴滲血",
+            "Angioectasia"
+          ],
+          [
+            "迴腸見到並列的第二個開口（憩室開口）",
+            "Meckel's diverticulum"
+          ],
+          [
+            "黏膜上附著細長、帶紅色的蟲體，常合併嗜伊紅血球增加",
+            "鉤蟲感染"
+          ]
+        ]
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": "電動螺旋小腸鏡的不良事件率高於 BAE，已於 2023 年下市。"
+    },
+    {
+      "text": "手動螺旋小腸鏡可以觀察全小腸；它的缺點是管徑粗、經肛較困難。"
+    },
+    {
+      "text": "術中小腸鏡不是 DAE。"
+    },
+    {
+      "text": "DBE 胰臟炎與經口途徑有關，不是經肛；治療性的胰臟炎率不高於診斷性。"
+    },
+    {
+      "text": "短版小腸鏡通道 3.2 mm，放不下 11.5 Fr 支架。"
+    },
+    {
+      "text": "CO2 不提高到達目標的成功率；前視鏡、透明帽、短版小腸鏡才會。"
+    },
+    {
+      "text": "CD 多處狹窄不限只擴張一處。"
+    },
+    {
+      "text": "PJS 息肉切除點不應緊貼基底。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Small-bowel capsule endoscopy and device-assisted enteroscopy for diagnosis and treatment of small-bowel disorders: ESGE Guideline – Update 2022",
+      "org": "Pennazio M, et al. Endoscopy 55:58–95",
+      "year": 2023,
+      "url": "https://doi.org/10.1055/a-1973-3796"
+    },
+    {
+      "title": "Complications of double balloon enteroscopy: a multicenter survey",
+      "org": "Mensink PBF, et al. Endoscopy 39:613–615",
+      "year": 2007,
+      "url": "https://doi.org/10.1055/s-2007-966444"
+    },
+    {
+      "title": "Was motorized spiral enteroscopy too risky? A systematic review and meta-analysis including German registry data",
+      "org": "Steinbrück I, et al. United European Gastroenterol J 14:e70165",
+      "year": 2026,
+      "url": "https://doi.org/10.1002/ueg2.70165"
+    },
+    {
+      "title": "Practical guidelines on endoscopic treatment for Crohn's disease strictures: a consensus statement from the Global Interventional IBD Group",
+      "org": "Shen B, et al. Lancet Gastroenterol Hepatol 5:393–405",
+      "year": 2020,
+      "url": "https://doi.org/10.1016/S2468-1253(19)30366-8"
+    },
+    {
+      "title": "Performance measures for small-bowel endoscopy: an ESGE Quality Improvement Initiative – Update 2025",
+      "org": "Sidhu R, et al. Endoscopy 57:366–389",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2522-1995"
+    },
+    {
+      "title": "Single balloon enteroscopy: technical aspects and clinical applications",
+      "org": "Manno M, et al. World J Gastrointest Endosc 4:28–32",
+      "year": 2012,
+      "url": "https://doi.org/10.4253/wjge.v4.i2.28"
+    }
+  ],
+  "remarks": [
+    "ESGE 2022 的原則是依 SBCE 結果（病灶位置、膠囊通過時間）決定途徑，沒有「出血一律先經口」的原文。",
+    "Mensink 2007 為四大洲 10 個中心、2362 例；併發症診斷性 0.8%、治療性 4.3%，胰臟炎 0.3%／0.2%，未分列穿孔率。",
+    "支架相容性：8.5 Fr 與 7 Fr＋0.025 吋導絲有 Fujifilm 產品規格支持；COOK stent pusher 長度不符待查證。",
+    "Spiral 小腸鏡下市原因依 Steinbrück 2026 為一例致死性嚴重食道損傷；同一統合分析中食道穿孔反而是 BAE 略多（0.02% vs 0%）。",
+    "SBE 氣囊為不含乳膠的矽膠（Manno 2012）。"
+  ]
+}

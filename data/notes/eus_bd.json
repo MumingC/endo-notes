@@ -1,0 +1,308 @@
+{
+  "frame": "介入性 EUS 用穿刺加支架，在腸道與膽道之間建立新通道，處理 ERCP 做不到的膽道阻塞。\n• 何時用：ERCP 失敗、腫瘤造成十二指腸阻塞到不了乳頭、惡性阻塞合併術後解剖改變（如 RYGB；良性 RYGB 術後仍先試小腸鏡 ERCP）。\n• 選術式：十二指腸可通過選 CDS；十二指腸阻塞選 HGS（左肝內膽管需擴張）；乳頭到得了只是插不進可選 rendezvous。\n• 證據多來自統合分析與少數 RCT，要記住「成功率相近、差在併發症與再介入」。胃出口阻塞的 EUS-GE 另有專頁。",
+  "abbr": "EUS-BD endoscopic ultrasound-guided biliary drainage（內視鏡超音波導引膽道引流）｜CDS choledochoduodenostomy（膽管十二指腸吻合術）｜HGS hepaticogastrostomy（肝管胃吻合術）｜EUS-RV endoscopic ultrasound-guided rendezvous（內視鏡超音波導引會師術）｜PTBD percutaneous transhepatic biliary drainage（經皮穿肝膽道引流）｜GOO gastric outlet obstruction（胃出口阻塞）｜EUS-GE endoscopic ultrasound-guided gastroenterostomy（內視鏡超音波導引胃腸吻合術）｜LAMS lumen-apposing metal stent（管腔貼合型金屬支架）｜PEP post-endoscopic retrograde cholangiopancreatography pancreatitis（內視鏡逆行性膽胰管攝影後胰臟炎）｜RCT randomized controlled trial（隨機對照試驗）｜RYGB Roux-en-Y gastric bypass（盧氏Y型胃繞道術）｜JGES Japan Gastroenterological Endoscopy Society（日本消化器內視鏡學會）｜ESCR endosonographically created route（EUS 建立的通道）｜EDGE endoscopic ultrasound-directed transgastric endoscopic retrograde cholangiopancreatography（EUS 導引經胃 ERCP）｜OR odds ratio（勝算比）｜RR risk ratio（風險比）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（20項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "EUS-BD",
+            "endoscopic ultrasound-guided biliary drainage",
+            "內視鏡超音波導引膽道引流"
+          ],
+          [
+            "CDS",
+            "choledochoduodenostomy",
+            "膽管十二指腸吻合術"
+          ],
+          [
+            "HGS",
+            "hepaticogastrostomy",
+            "肝管胃吻合術"
+          ],
+          [
+            "EUS-RV",
+            "endoscopic ultrasound-guided rendezvous",
+            "內視鏡超音波導引會師術"
+          ],
+          [
+            "PTBD",
+            "percutaneous transhepatic biliary drainage",
+            "經皮穿肝膽道引流"
+          ],
+          [
+            "GOO",
+            "gastric outlet obstruction",
+            "胃出口阻塞"
+          ],
+          [
+            "EUS-GE",
+            "endoscopic ultrasound-guided gastroenterostomy",
+            "內視鏡超音波導引胃腸吻合術"
+          ],
+          [
+            "LAMS",
+            "lumen-apposing metal stent",
+            "管腔貼合型金屬支架"
+          ],
+          [
+            "PEP",
+            "post-endoscopic retrograde cholangiopancreatography pancreatitis",
+            "內視鏡逆行性膽胰管攝影後胰臟炎"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "RYGB",
+            "Roux-en-Y gastric bypass",
+            "盧氏Y型胃繞道術"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "EUS-HGS",
+            "endoscopic ultrasound-guided hepaticogastrostomy",
+            "內視鏡超音波導引肝管胃吻合術"
+          ],
+          [
+            "JGES",
+            "Japan Gastroenterological Endoscopy Society",
+            "日本消化器內視鏡學會"
+          ],
+          [
+            "ESCR",
+            "endosonographically created route",
+            "EUS 建立的通道"
+          ],
+          [
+            "EDGE",
+            "endoscopic ultrasound-directed transgastric endoscopic retrograde cholangiopancreatography",
+            "EUS 導引經胃 ERCP"
+          ],
+          [
+            "OR",
+            "odds ratio",
+            "勝算比"
+          ],
+          [
+            "RR",
+            "risk ratio",
+            "風險比"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：ERCP失敗後：EUS膽道引流",
+      "points": [
+        {
+          "text": "這篇只處理膽道引流（EUS-BD）；胃出口阻塞的腸道支架與 EUS-GE 移到專頁。EUS 也可用於診斷取樣，與這裡建立引流通道的介入性 EUS 不同。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/hilar.html",
+          "text": "上一站：惡性阻塞：肝門"
+        },
+        {
+          "href": "notes/gb_drain.html",
+          "text": "下一站：另一個引流目標：膽囊"
+        }
+      ]
+    },
+    {
+      "h": "EUS-BD 術式與適應症",
+      "points": [
+        {
+          "text": "術式：經十二指腸的 CDS、經胃的 HGS，以及經肝內膽管往下的 antegrade stenting、rendezvous。"
+        },
+        {
+          "text": "適應症：ERCP 失敗、腫瘤造成十二指腸阻塞無法到達乳頭、術後解剖改變（如 RYGB）造成 ERCP 困難，以及惡性高位狹窄經 ERCP 或 PTBD 仍引流不足。"
+        },
+        {
+          "text": "良性疾病的 RYGB 術後膽管阻塞，若尚未嘗試小腸鏡輔助 ERCP，不列為 EUS-BD 主要適應症（待查證）。"
+        },
+        {
+          "text": "ESGE 2022：ERCP 失敗的遠端惡性阻塞，有經驗時 EUS-BD 優於 PTBD；肝門阻塞只在左肝管擴張、引流不足時於專家中心考慮 HGS。"
+        },
+        {
+          "text": "施行條件：熟悉介入性 EUS 與 ERCP 的醫師、外科與放射科支援、器械事先備齊，病房醫護也要了解可能的併發症（膽漏、支架移位、腹膜炎）。"
+        }
+      ],
+      "table": {
+        "head": [
+          "情境",
+          "較適合"
+        ],
+        "rows": [
+          [
+            "十二指腸可通過，遠端膽管阻塞",
+            "CDS"
+          ],
+          [
+            "腫瘤造成十二指腸阻塞",
+            "HGS（左肝內膽管需擴張）"
+          ],
+          [
+            "乳頭可到達，只是插管失敗",
+            "也可選 EUS-RV"
+          ]
+        ],
+        "note": "Hedjoudje 2019 統合分析：HGS 與 CDS 的技術與臨床成功率相近；CDS 不良事件較少（20% vs 29%）。"
+      }
+    },
+    {
+      "h": "EUS-BD 與 ERCP、PTBD 比較",
+      "table": {
+        "head": [
+          "比較",
+          "成功率",
+          "其他"
+        ],
+        "rows": [
+          [
+            "Primary EUS-BD vs ERCP\n（遠端惡性阻塞）",
+            "技術與臨床成功率相近",
+            "EUS-BD 無 PEP、支架功能不良與再介入較少、操作時間不較長"
+          ],
+          [
+            "ERCP 失敗後 EUS-BD vs PTBD\n（Giri 2023）",
+            "技術成功率相近",
+            "EUS-BD 臨床成功較高、不良事件與再介入較少、住院較短"
+          ]
+        ],
+        "note": "Paik 2018 RCT（125 人）：EUS-BD 與 ERCP 技術成功率相近，但不良事件（6.3% vs 19.7%）、再介入較少，支架通暢較好。所謂 primary EUS-BD「優於」ERCP，指的是這些次要結果，不是成功率。"
+      },
+      "points": [
+        {
+          "text": "本站補充｜為什麼指引順序是 ERCP → EUS-BD → PTBD：上表兩列回答的是不同問題。第一列（第一線選 EUS-BD 還是 ERCP）成功率相近，ERCP 仍是第一線：ERCP 失敗可在同一次麻醉改做 EUS-BD，EUS-BD 失敗或出事則可能膽汁滲漏、支架移位進腹腔；RCT 多在高量 EUS 中心完成，學習曲線陡；經自然開口引流不必建立新瘻管，長期資料也較完整。EUS-BD 的優勢在沒有 PEP、支架功能不良較少，不在成功率，所以只在十二指腸阻塞、PEP 高風險、術後解剖改變等情境優先。第二列（ERCP 已失敗）才是 EUS-BD 優於 PTBD：屬內引流、沒有外置引流管，臨床成功較高、不良事件與再介入較少、住院較短，且可接在失敗的 ERCP 之後同次完成。PTBD 留給沒有 EUS-BD 經驗、解剖上做不到（如左肝內膽管不擴張），或肝門需多段引流時。"
+        },
+        {
+          "text": "Hedjoudje 統合分析：HGS 與 CDS 成功率相近，CDS 不良事件似乎較少。"
+        }
+      ]
+    },
+    {
+      "h": "2026 JGES 國際共識：EUS-BD 的角色與術式選擇",
+      "points": [
+        {
+          "text": "無法切除的遠端惡性膽道阻塞：EUS-BD 安全有效，但目前仍不是標準的第一線引流；已確立的角色是 ERCP 失敗後的救援。可先考慮 EUS-BD 的情境：合併十二指腸阻塞、post-ERCP pancreatitis（PEP）高風險（胰管不擴張、PEP 病史、預期插管困難）、ERCP 失敗。"
+        },
+        {
+          "text": "共識整理的 5 篇 primary EUS-BD vs ERCP RCT：EUS-BD 技術成功率相同或較高，臨床成功率兩組多 > 90%，不良事件相近或較少，幾乎沒有 PEP，操作時間普遍較短。"
+        },
+        {
+          "text": "CDS 或 HGS：兩者成功率相近（2 篇 RCT 與統合分析），選擇依各國器械、經驗與解剖而定；美國多用 LAMS 做 CDS，韓國、台灣、日本以 HGS 為主。CDS 需要能進十二指腸、膽汁順向流入十二指腸較符合生理；HGS 不受十二指腸阻塞影響、適用範圍較廣，但技術較複雜。"
+        },
+        {
+          "text": "用 LAMS 做 CDS：膽管 < 15 mm 時放置困難；膽管塌陷後遠端凸緣可能貼住膽管壁造成引流不良，可同軸加放 double-pigtail 塑膠支架，減少食物逆流阻塞。"
+        },
+        {
+          "text": "術後解剖改變（如 RYGB）的惡性阻塞：EUS-BD 的技術成功率較高、時間較短；有經驗、能確保安全的中心可當作第一線引流，常用術式是 partially covered metal stent 的 HGS。左肝內膽管不擴張（只有右側擴張）時 EUS-BD 可能做不到，可改氣球小腸鏡輔助 ERCP 或 PTBD。"
+        },
+        {
+          "text": "術後解剖改變的良性疾病（結石、吻合口狹窄）：沒有單一首選，依中心經驗、器械、重建方式決定；有氣球小腸鏡 ERCP 經驗（尤其 short-type 鏡）的中心以小腸鏡 ERCP 為首選。若用 HGS，支架須可移除：選有防移位設計的 fully covered metal stent 或專用塑膠支架，不用 partially covered。"
+        },
+        {
+          "text": "名詞提案：EUS 建立的通道稱為 ESCR，經這條通道做的處置（如 HGS 後順向取石、引流後壞死組織清除）稱 trans-ESCR procedure；連接兩個器官的 EUS-BD 應稱「吻合」（anastomosis），液體積聚引流後積聚會消失才稱「引流」（drainage）。EDGE（經胃胃吻合後做 ERCP）也屬此類。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "EUS-BD 可用於 RYGB 術後病人。"
+    },
+    {
+      "text": "十二指腸被腫瘤堵住時選 HGS；CDS 與 rendezvous 都需要通過十二指腸。"
+    },
+    {
+      "text": "ERCP 失敗後，EUS-BD 與 PTBD 的技術成功率相近。"
+    },
+    {
+      "text": "EUS-BD 與 ERCP 相比操作時間不會較長。"
+    },
+    {
+      "text": "2026 JGES 共識：EUS-BD 對無法切除的遠端惡性阻塞仍不是標準第一線，只用於十二指腸阻塞、PEP 高風險或 ERCP 失敗等選擇性情境。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Therapeutic endoscopic ultrasound: ESGE Guideline",
+      "org": "van der Merwe SW, et al. Endoscopy 54:185–205",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1717-1391"
+    },
+    {
+      "title": "Outcomes of endoscopic ultrasound-guided biliary drainage: a systematic review and meta-analysis",
+      "org": "Hedjoudje A, et al. United European Gastroenterol J 7:60–68",
+      "year": 2019,
+      "url": "https://doi.org/10.1177/2050640618808147"
+    },
+    {
+      "title": "Endoscopic ultrasound-guided versus percutaneous transhepatic biliary drainage after failed ERCP: a systematic review and meta-analysis",
+      "org": "Giri S, et al. Surg Laparosc Endosc Percutan Tech 33:411–419",
+      "year": 2023,
+      "url": "https://doi.org/10.1097/SLE.0000000000001192"
+    },
+    {
+      "title": "EUS-guided biliary drainage versus ERCP for the primary palliation of malignant biliary obstruction: a multicenter randomized clinical trial",
+      "org": "Paik WH, et al. Am J Gastroenterol 113:987–997",
+      "year": 2018,
+      "url": "https://doi.org/10.1038/s41395-018-0122-8"
+    },
+    {
+      "title": "Endoscopic ultrasound-guided biliary drainage for distal malignant obstruction: a systematic review and meta-analysis of randomized trials",
+      "org": "Miller CS, et al. Endosc Int Open 7:E1563–E1573",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0998-8129"
+    },
+    {
+      "title": "Endoscopic ultrasound- versus ERCP-guided primary drainage of inoperable malignant distal biliary obstruction: systematic review and meta-analysis of randomized controlled trials",
+      "org": "Khoury T, et al. Endoscopy 56:955–963",
+      "year": 2024,
+      "url": "https://doi.org/10.1055/a-2340-0697"
+    },
+    {
+      "title": "International consensus statements on endoscopic ultrasound-guided biliary drainage: results from the 1st JGES International in 2025",
+      "org": "Iwashita T, et al. Dig Endosc 38:e70194",
+      "year": 2026,
+      "url": "https://doi.org/10.1111/den.70194"
+    }
+  ],
+  "remarks": [
+    "Giri 2023：EUS-BD 與對照組技術成功率相近，EUS-BD 不良事件較少（OR 0.41）。",
+    "Hedjoudje 2019 的不良事件率 HGS 29%、CDS 20%，作者結論為 CDS「可能較安全」。",
+    "ESGE 2022 建議專家中心可對 RYGB 病人施行 EDGE（EUS 引導經胃 ERCP）。",
+    "遠端惡性阻塞的 primary EUS-BD：2026 JGES 國際共識整理 5 篇 RCT，技術成功率相同或較高、PEP 幾乎為 0、時間較短，但仍不是標準第一線。"
+  ]
+}

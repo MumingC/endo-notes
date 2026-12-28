@@ -1,0 +1,380 @@
+{
+  "frame": "胃出口阻塞（gastric outlet obstruction，GOO）先分良惡性與預期壽命，再選腸道支架、外科胃空腸吻合或 EUS-GE。\n• 惡性、預期壽命 < 6 個月：腸道 SEMS；> 6 個月且體能好：外科 GJ（ASGE 2021）。\n• EUS-GE：成功率與外科相當、再阻塞與再介入比腸道支架少；2026 國際共識改為專家中心優先；ASGE 2021／ESGE 2022 則視為替代選項。\n• LAMS 誤置分四型（Ghandour 2022），以 type I 最多。",
+  "abbr": "ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜EUS endoscopic ultrasonography（內視鏡超音波）｜SEMS self-expandable metal stent（自膨式金屬支架）｜EUS-BD endoscopic ultrasound-guided biliary drainage（內視鏡超音波導引膽道引流）｜EUS-GE endoscopic ultrasound-guided gastroenterostomy（內視鏡超音波導引胃腸吻合）｜GOO gastric outlet obstruction（胃出口阻塞）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（19項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "EUS-BD",
+            "endoscopic ultrasound-guided biliary drainage",
+            "內視鏡超音波導引膽道引流"
+          ],
+          [
+            "EUS-GE",
+            "endoscopic ultrasound-guided gastroenterostomy",
+            "內視鏡超音波導引胃腸吻合"
+          ],
+          [
+            "GOO",
+            "gastric outlet obstruction",
+            "胃出口阻塞"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "OR",
+            "odds ratio",
+            "勝算比"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "EUS-HGS",
+            "endoscopic ultrasound-guided hepaticogastrostomy",
+            "內視鏡超音波導引肝管胃吻合術"
+          ],
+          [
+            "LAMS",
+            "lumen-apposing metal stent",
+            "管腔貼合金屬支架"
+          ],
+          [
+            "CDS",
+            "choledochoduodenostomy",
+            "膽管十二指腸吻合術"
+          ],
+          [
+            "HGS",
+            "hepaticogastrostomy",
+            "肝管胃吻合術"
+          ],
+          [
+            "RR",
+            "risk ratio",
+            "風險比"
+          ],
+          [
+            "EDGE",
+            "endoscopic ultrasound-directed transgastric endoscopic retrograde cholangiopancreatography",
+            "EUS 導引經胃 ERCP"
+          ],
+          [
+            "GJ",
+            "gastrojejunostomy",
+            "胃空腸吻合術"
+          ],
+          [
+            "RYGB",
+            "Roux-en-Y gastric bypass",
+            "盧氏Y型胃繞道術"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "本篇與膽道引流的分工",
+      "links": [
+        {
+          "href": "notes/eus_bd.html",
+          "text": "EUS 膽道引流（EUS-BD）：HGS／CDS"
+        },
+        {
+          "href": "notes/distal_mbo.html",
+          "text": "遠端惡性膽道阻塞合併十二指腸狹窄：選 EUS-HGS"
+        },
+        {
+          "href": "notes/pfc.html",
+          "text": "胰臟液體積聚：EUS 經壁引流"
+        }
+      ],
+      "points": [
+        {
+          "text": "這篇處理胃出口阻塞：腸道支架、外科胃空腸吻合與 EUS 導引胃腸吻合（EUS-GE）。膽道與十二指腸同時阻塞（雙重阻塞）時，膽道那一半讀遠端惡性阻塞與 EUS-BD。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "CT 見胃擴張支持胃出口阻塞與位置，但不能單憑影像確定腫瘤來源。"
+        }
+      ]
+    },
+    {
+      "h": "胃出口阻塞的治療選擇",
+      "points": [
+        {
+          "text": "GOO 多由惡性腫瘤引起，是預後不良指標；良性原因以消化性潰瘍最常見。"
+        },
+        {
+          "text": "ASGE 2021：預期壽命 < 6 個月用腸道 SEMS；> 6 個月且體能狀態好時考慮外科 GJ（再介入較少）。"
+        },
+        {
+          "text": "ASGE 2021：覆膜與非覆膜 SEMS 成功率相近，證據不足以偏好任一種；非覆膜較易阻塞，覆膜較易移位。"
+        },
+        {
+          "text": "腸道 SEMS 最常見的問題是腫瘤長入或長過支架造成再阻塞；多處腸道狹窄或嚴重胃蠕動障礙者不適合放。"
+        }
+      ]
+    },
+    {
+      "h": "EUS-GE",
+      "table": {
+        "head": [
+          "比較對象",
+          "EUS-GE 的表現"
+        ],
+        "rows": [
+          [
+            "外科 GJ",
+            "成功率相當、併發症較少、較快進食"
+          ],
+          [
+            "腸道 SEMS",
+            "再阻塞與再介入較少，支架通暢較久"
+          ]
+        ],
+        "note": "ESGE 2022：有經驗時建議 EUS-GE 作為惡性 GOO 的替代選項（強建議、低品質證據）。ASGE 2021 則認為用 LAMS 做 EUS-GE 屬仿單外使用；目前不是各大指引的第一線。"
+      },
+      "points": [
+        {
+          "text": "ESGE 2022 認為 EUS-GE 可用於 afferent loop syndrome，尤其是惡性或手術風險高者；良性狹窄也不是禁忌。"
+        },
+        {
+          "text": "禁忌：廣泛性胃癌（沒有安全的穿刺位置）、大量惡性或難治性腹水、廣泛腹膜轉移（ESGE 建議，原文待查證；2026 國際共識認為腹水不是絕對禁忌）。"
+        },
+        {
+          "text": "併發症：腹痛、出血、胃或腸穿孔、腹膜炎、支架移位或誤置。"
+        },
+        {
+          "text": "支架誤置（stent misdeployment）分四型，以 type I 最多（63.1%），其次 type II（30.4%）；多數輕中度、可內視鏡處理，約 11% 需手術（Ghandour 2022）。四型的位置與處理見下一節圖表。"
+        }
+      ]
+    },
+    {
+      "h": "EUS-GE 支架誤置四型（Ghandour 2022）",
+      "table": {
+        "head": [
+          "分型",
+          "遠端凸緣",
+          "近端凸緣",
+          "關鍵差異",
+          "原研究人數",
+          "常見處理"
+        ],
+        "rows": [
+          [
+            "Type I",
+            "腹腔",
+            "胃",
+            "空腸沒有被刺破（沒有 enterotomy）",
+            "29（63.1%）",
+            "拔除支架、關閉胃壁破口；情況穩定時再放新的 LAMS"
+          ],
+          [
+            "Type II",
+            "腹腔",
+            "胃",
+            "空腸已被刺破，放置中支架滑出小腸",
+            "14（30.4%）",
+            "關閉胃壁並處理空腸破口；可重放 LAMS，或經原支架橋接全覆膜自膨式金屬支架（fully covered SEMS）"
+          ],
+          [
+            "Type III",
+            "空腸",
+            "腹腔",
+            "胃壁端沒有接上",
+            "1（2.2%）",
+            "內視鏡較難補救，常需手術"
+          ],
+          [
+            "Type IV",
+            "大腸",
+            "胃",
+            "誤穿大腸，形成胃結腸吻合",
+            "2（4.3%）",
+            "拔除支架並關閉胃結腸廔管"
+          ]
+        ],
+        "note": "Ghandour 2022：467 例 EUS-GE 中 46 例誤置（9.85%），73.2% 發生在操作者最初 13 例；輕度 60.9%、中度 23.9%、重度 13.0%、死亡 2.2%，5 例（10.9%）需手術。Type I 比 type II 更常為輕度（75.9% vs 42.9%），但需手術比例相近（10.3% vs 7.1%）。各型定義依多篇開放取用文獻轉述的原分類（Clin Endosc 2025；Through-stent enterography 2025），Ghandour 原文全文未取得，但 2026 國際 EUS-GE 共識全文的描述一致（type IV 約占 4%、type II 需緊急手術者可達 7%、type IV 多待瘻管成熟後再取支架並以 over-the-scope clip 關閉）；Dig Endosc 2026 另提出加 Type V／T 的更新版，本頁用原四型。"
+      },
+      "points": [
+        {
+          "text": "判讀口訣：I 與 II 位置相同（遠端在腹腔、近端在胃），差別只在空腸有沒有破洞；III 反過來（遠端在空腸、近端在腹腔）；IV 是穿錯腸段（大腸）。最常見 I，最少見 III。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "誤置四型怎麼看：看遠端凸緣（distal flange）與近端凸緣（proximal flange）各落在哪裡，四型的位置見下表。",
+          "link": {
+            "text": "看原圖：Ghandour 2022",
+            "href": "https://doi.org/10.1016/j.gie.2021.07.023"
+          }
+        }
+      ]
+    },
+    {
+      "h": "2026 國際 EUS-GE 共識（Vanella 2026，66 位專家，全文）",
+      "points": [
+        {
+          "text": "方法：修正式 Delphi，同意 ≥ 85% 才算共識；25 條草案中 20 條通過（6 條有正式證據分級、14 條為共識性陳述），5 條未通過、不給正式建議。文獻檢索到 2025 年 4 月。"
+        },
+        {
+          "text": "惡性 GOO vs 腸道支架：建議 EUS-GE（強建議、低證據；98% 同意）。兩者技術成功率相近；EUS-GE 臨床成功較高（RR 1.10）、再介入大幅減少（RR 0.18；首篇 RCT 6 個月再介入 4% vs 29%），整體不良事件不增加（RR 0.58），但一旦發生可能較嚴重。理由是繞道吻合口遠離腫瘤，不受腫瘤長入或長過影響。"
+        },
+        {
+          "text": "惡性 GOO vs 外科繞道：傾向 EUS-GE（條件式、低證據）。惡性次族群臨床成功相當（OR 1.14），總不良事件較少（OR 0.25），嚴重不良事件與再介入無明確差異。截止日後發表的 2 篇 RCT（ENDURO、Bang 2025）方向一致：較快恢復固體飲食、住院較短。"
+        },
+        {
+          "text": "舊版 ASGE 2021／ESGE 2022 只把 EUS-GE 當有經驗時的替代選項；2026 共識改為專家中心優先選 EUS-GE。前提：多專科團隊、能立即處理急性不良事件的中心（共識）；操作者先具備 EUS 放 LAMS（如胰臟液體積聚或膽囊引流）與併發症處理經驗，並接受督導訓練；學習曲線約 25–40 例，但不作為正式認證門檻。"
+        },
+        {
+          "text": "腹水：不是技術上的禁忌，但增加難度；中重度腹水可術前先引流（共識，87%）。腹膜轉移：未達共識（80%），需逐例多專科討論，特別排除下游多處阻塞。可能根治手術的病人：多專科評估後仍可考慮 EUS-GE，不是之後手術的禁忌（共識）。"
+        },
+        {
+          "text": "擴充適應症：選擇性良性 GOO 經多專科討論可用（條件式、極低證據；統合 376 人：技術 95.8%、臨床 93.4%、不良事件 11.6%；病因以慢性胰臟炎、消化性潰瘍最多，氣球擴張仍是一般第一線）。RYGB 需內視鏡處置時，EDGE 或其他經胃處置優於其他方式（條件式、低證據）。惡性 afferent limb syndrome 用 LAMS 做 EUS 吻合（條件式、低證據；技術 96%、臨床 95%、不良事件 7%）。"
+        },
+        {
+          "text": "未達共識、沒有正式建議：腹膜轉移、常規氣管插管（67%）、預防性抗生素（80%；許多中心仍給單劑，尤其有腹水時）、非 RYGB 解剖的 EUS 導引經腸 ERCP、EUS 導引結腸腸吻合。"
+        }
+      ],
+      "table": {
+        "head": [
+          "技術與照護",
+          "共識內容"
+        ],
+        "rows": [
+          [
+            "撐開目標空腸",
+            "以腸道導管（鼻空腸管或鼻膽管）越過狹窄、過 Treitz 韌帶後注入液體（共識，100%）"
+          ],
+          [
+            "注入液體",
+            "生理食鹽水（避免低血鈉），可加染劑（如 methylene blue，確認近端凸緣在胃內）或顯影劑"
+          ],
+          [
+            "放 LAMS 方式",
+            "Freehand（不先放導絲，直接用電燒式 LAMS 穿刺）優於先用 19G 針放導絲（後者誤置較多）"
+          ],
+          [
+            "LAMS 直徑",
+            "建議 20 mm（條件式、極低證據；15 mm 再介入較多 10.3% vs 3.5%）；但投票後部分 20 × 10 mm 產品批次被召回，不能據此視為現行標準"
+          ],
+          [
+            "放置後擴張",
+            "不常規氣球擴張（可能移位、穿孔）"
+          ],
+          [
+            "透視",
+            "要在有透視設備的檢查室做"
+          ],
+          [
+            "抗栓藥",
+            "治療性 EUS 屬高出血風險：暫停抗凝血劑，雙重抗血小板暫改為單用 aspirin（出血率 < 5%）"
+          ],
+          [
+            "進食與影像",
+            "當天可開始流質，依耐受進到軟食或固體；術後不需常規影像確認支架位置"
+          ],
+          [
+            "復發阻塞",
+            "少見（支架失能 0–3%），多為下游腸阻塞或胃排空差；LAMS 失能先內視鏡處理"
+          ],
+          [
+            "支架誤置",
+            "最主要的不良事件（統合 1846 人：整體不良事件 13.0%，誤置 4.6%，嚴重 1.2%，死亡 0.3%）；立即給廣效抗生素、多專科評估，依 Ghandour 分型與發現時機處理，腸道受傷考慮手術"
+          ]
+        ],
+        "note": "全文依 Vanella G, et al. Endoscopy 2026（DOI 10.1055/a-2948-2876）。多數技術建議為共識性陳述，證據等級低或極低。"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": "ASGE 對覆膜與非覆膜腸道 SEMS 沒有偏好。"
+    },
+    {
+      "text": "EUS-GE 在 ASGE 2021／ESGE 2022 是替代選項；2026 國際共識已建議惡性 GOO 優先 EUS-GE，引用時註明版本。"
+    },
+    {
+      "text": "Afferent loop syndrome 與良性狹窄都不是 EUS-GE 的禁忌。"
+    },
+    {
+      "text": "EUS-GE 支架誤置最常見的是 type I，不是 type IV；誤置不一定要立即手術。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Therapeutic endoscopic ultrasound: ESGE Guideline",
+      "org": "van der Merwe SW, et al. Endoscopy 54:185–205",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1717-1391"
+    },
+    {
+      "title": "ASGE guideline on the role of endoscopy in the management of benign and malignant gastroduodenal obstruction",
+      "org": "Jue TL, et al. Gastrointest Endosc 93:309–322.e4",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.gie.2020.07.063"
+    },
+    {
+      "title": "Classification, outcomes, and management of misdeployed stents during EUS-guided gastroenterostomy",
+      "org": "Ghandour B, et al. Gastrointest Endosc 95:80–89",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.gie.2021.07.023"
+    },
+    {
+      "title": "Endoscopic ultrasound-guided gastroenterostomy: an international consensus on current and expanding indications, techniques, periprocedural care, and institutional requirements",
+      "org": "Vanella G, et al. Endoscopy (online ahead of print)",
+      "year": 2026,
+      "url": "https://doi.org/10.1055/a-2948-2876"
+    }
+  ],
+  "remarks": [
+    "2026 國際 EUS-GE 共識（全文）：腹水「不是技術禁忌」但增加難度，中重度腹水建議先引流（共識 87%）；腹膜轉移未達共識；惡性 afferent limb syndrome 為條件式建議。",
+    "同一共識（Vanella 2026）：惡性 GOO 強建議 EUS-GE 優於腸道支架（低證據）、條件式建議優於外科繞道。"
+  ]
+}

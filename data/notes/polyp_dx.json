@@ -1,0 +1,789 @@
+{
+  "frame": "大腸息肉判讀的目的是決定怎麼切：先判斷是不是腫瘤，再判斷侵犯深度，最後選術式。\n• 型態（Paris、LST 亞型）提示黏膜下侵犯風險。\n• 表面血管與 pit（NICE、JNET、Kudo）預測組織學與深度：腺瘤 → 內視鏡切除；疑似深層侵犯 → 完整評估／分期與外科討論；最終處置整合病理及病人狀況。",
+  "abbr": "NBI narrow-band imaging（窄頻影像）｜NICE NBI International Colorectal Endoscopic classification（窄頻影像大腸內視鏡國際分類）｜JNET Japan NBI Expert Team classification（日本窄頻影像專家團隊分類）｜IEE image-enhanced endoscopy（影像強化內視鏡）｜M-NBI magnifying narrow-band imaging（放大窄頻影像）｜MCE magnifying chromoendoscopy（放大染色內視鏡）｜HDWL high-definition white light（高解析白光）｜T1a T1a subclassification（本筆記日本大腸癌語境為SM侵犯<1000 µm；屬分期代號，器官間定義不同）｜T1b T1b subclassification（本筆記日本大腸癌語境為SM侵犯≥1000 µm；屬分期代號，器官間定義不同）｜LST laterally spreading tumor（側向生長型腫瘤）｜SSL sessile serrated lesion（無蒂鋸齒狀病變）｜TSA traditional serrated adenoma（傳統鋸齒狀腺瘤）｜SM submucosa（黏膜下層）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜CSP cold snare polypectomy（冷圈套息肉切除術）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（36項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "NBI",
+            "narrow-band imaging",
+            "窄頻影像"
+          ],
+          [
+            "NICE",
+            "NBI International Colorectal Endoscopic classification",
+            "窄頻影像大腸內視鏡國際分類"
+          ],
+          [
+            "JNET",
+            "Japan NBI Expert Team classification",
+            "日本窄頻影像專家團隊分類"
+          ],
+          [
+            "IEE",
+            "image-enhanced endoscopy",
+            "影像強化內視鏡"
+          ],
+          [
+            "M-NBI",
+            "magnifying narrow-band imaging",
+            "放大窄頻影像"
+          ],
+          [
+            "MCE",
+            "magnifying chromoendoscopy",
+            "放大染色內視鏡"
+          ],
+          [
+            "HDWL",
+            "high-definition white light",
+            "高解析白光"
+          ],
+          [
+            "T1a",
+            "T1a subclassification",
+            "本筆記日本大腸癌語境為SM侵犯<1000 µm；屬分期代號，器官間定義不同"
+          ],
+          [
+            "T1b",
+            "T1b subclassification",
+            "本筆記日本大腸癌語境為SM侵犯≥1000 µm；屬分期代號，器官間定義不同"
+          ],
+          [
+            "LST",
+            "laterally spreading tumor",
+            "側向生長型腫瘤"
+          ],
+          [
+            "SSL",
+            "sessile serrated lesion",
+            "無蒂鋸齒狀病變"
+          ],
+          [
+            "TSA",
+            "traditional serrated adenoma",
+            "傳統鋸齒狀腺瘤"
+          ],
+          [
+            "SM",
+            "submucosa",
+            "黏膜下層"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "CSP",
+            "cold snare polypectomy",
+            "冷圈套息肉切除術"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "AI",
+            "artificial intelligence",
+            "人工智慧"
+          ],
+          [
+            "CRC",
+            "colorectal cancer",
+            "大腸直腸癌"
+          ],
+          [
+            "HP",
+            "hyperplastic polyp",
+            "增生性息肉"
+          ],
+          [
+            "LVI",
+            "lymphovascular invasion",
+            "淋巴管／血管侵犯"
+          ],
+          [
+            "NG",
+            "nongranular",
+            "非顆粒型；本篇不是鼻胃管"
+          ],
+          [
+            "PD",
+            "pseudo-depressed",
+            "偽凹陷型；本篇LST亞型代號，不是氣囊擴張"
+          ],
+          [
+            "ECF",
+            "ectopic crypt foci",
+            "異位隱窩灶"
+          ],
+          [
+            "SSA",
+            "sessile serrated adenoma",
+            "無蒂鋸齒狀腺瘤，為SSL的舊稱之一"
+          ],
+          [
+            "SSA/P",
+            "sessile serrated adenoma/polyp",
+            "無蒂鋸齒狀腺瘤／息肉，為SSL的舊稱"
+          ],
+          [
+            "LST-NG",
+            "laterally spreading tumor, nongranular type",
+            "非顆粒型側向生長腫瘤"
+          ],
+          [
+            "LST-G-H",
+            "laterally spreading tumor, granular homogeneous type",
+            "均一顆粒型側向生長腫瘤"
+          ],
+          [
+            "LST-G-NM",
+            "laterally spreading tumor, granular nodular mixed type",
+            "結節混合顆粒型側向生長腫瘤"
+          ],
+          [
+            "LST-NG-FE",
+            "laterally spreading tumor, nongranular flat elevated type",
+            "非顆粒平坦隆起型側向生長腫瘤"
+          ],
+          [
+            "LST-NG-PD",
+            "laterally spreading tumor, nongranular pseudo-depressed type",
+            "非顆粒偽凹陷型側向生長腫瘤"
+          ],
+          [
+            "G-H",
+            "granular homogeneous",
+            "均一顆粒型"
+          ],
+          [
+            "G-NM",
+            "granular nodular mixed",
+            "結節混合顆粒型"
+          ],
+          [
+            "NG-FE",
+            "nongranular flat elevated",
+            "非顆粒平坦隆起型"
+          ],
+          [
+            "NG-PD",
+            "nongranular pseudo-depressed",
+            "非顆粒偽凹陷型"
+          ],
+          [
+            "H&E",
+            "hematoxylin and eosin",
+            "蘇木精－伊紅染色"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "大腸息肉／早期癌閱讀路線",
+      "links": [
+        {
+          "href": "notes/colorectal_pathway.html",
+          "text": "總覽：大腸息肉與早期癌完整處置路線"
+        },
+        {
+          "href": "notes/polyp_dx.html",
+          "text": "① 判讀：Paris／LST、NICE／JNET／Kudo與病理類型"
+        },
+        {
+          "href": "notes/polypectomy.html",
+          "text": "② 切除：CSP／EMR／ESD、傷口與復發"
+        },
+        {
+          "href": "notes/t1crc.html",
+          "text": "③ 術後：Haggitt、病理風險、追加治療與追蹤"
+        }
+      ],
+      "points": [
+        {
+          "text": "先辨認與估深度，再選切法；切完看病理，決定追加處置與追蹤。總覽可連續閱讀，分篇保留實圖與技術細節。"
+        }
+      ]
+    },
+    {
+      "h": "型態描述：Paris 分類",
+      "points": [
+        {
+          "text": "表淺病灶（superficial lesion）以 Paris 分類描述：0-Ip 有莖、0-Isp 亞有莖、0-Is 無莖、0-IIa 平坦隆起、0-IIb 完全平坦、0-IIc 凹陷，可組合（如 0-Is+IIc）。"
+        },
+        {
+          "text": "LST 是長徑 ≥ 10 mm、側向生長的平坦病灶，除了 LST 亞型，也可同時用 Paris 分類描述。"
+        },
+        {
+          "text": "凹陷（IIc）成分是黏膜下侵犯的警訊，即使病灶 < 1 cm 也可能是 SM 深層癌，仍要用 IEE／放大或染色評估深度。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "同一病灶依序看白光、影像強化與染色：先辨認型態、邊界及表面，再決定切除方式。"
+        },
+        {
+          "text": "白光看隆起輪廓，NBI 看血管與表面，染色看表面 pit；看不清楚時不要硬分 Vi 與 Vn。"
+        },
+        {
+          "text": "先描述病灶隆起或凹陷，再看表面與血管；Paris 型態不等於侵犯深度。"
+        },
+        {
+          "text": "放大 NBI 下逐一評估血管口徑、排列及表面結構，讀 JNET 前先確認影像模式。"
+        }
+      ]
+    },
+    {
+      "h": "SSL 長什麼樣：與 LST-G 對照",
+      "figs": [
+        {
+          "src": "img/ssl_murakami2018_fig3.jpg",
+          "maxw": 794,
+          "cap": "SSL 真實大腸鏡｜Murakami 2018 Figure 3，完整 A–F：A／B＝橫結腸 20 mm 平坦隆起病灶，白光見黏液帽，NBI 下黏液帽呈鮮紅色；不是病灶組織本身變紅。C／D＝升結腸 14 mm 病灶，C 為白光，D 放大 NBI 看腺管／隱窩開口內黑點（dark spots inside the crypts）。E／F＝盲腸 10 mm 淡色扁平隆起病灶，F 放大 NBI 的原黃色箭頭指擴張扭曲細血管（varicose microvascular vessels）。原文使用舊稱 SSA/P，本頁稱 sessile serrated lesion（SSL，無蒂鋸齒狀病變）。Murakami T, et al. World J Gastroenterol 2018;24:3250–3259，doi:10.3748/wjg.v24.i29.3250；CC BY-NC 4.0，原圖未修改。"
+        },
+        {
+          "src": "img/ssl_murakami2018_fig4.jpg",
+          "cap": "SSL 的黏液帽與開放型腺窩｜Murakami 2018 Figure 4：橫結腸 18 mm SSL。A 白光、B indigo carmine（靛胭脂）染色可見覆有黏液帽的病灶及原箭頭所示範圍；C crystal violet（結晶紫）放大染色見 type II-open（II-O，開放型）pit，重點是擴大的腺窩開口，與腺瘤的規則管狀／分枝狀 IIIL–IV 對照。Murakami T, et al. World J Gastroenterol 2018;24:3250–3259，doi:10.3748/wjg.v24.i29.3250；CC BY-NC 4.0，原圖未修改。"
+        }
+      ],
+      "table": {
+        "head": [
+          "觀察項目",
+          "典型 SSL（上方文獻實圖）",
+          "LST-G（腺瘤）"
+        ],
+        "rows": [
+          [
+            "顏色",
+            "與背景同色或偏白",
+            "偏紅"
+          ],
+          [
+            "形態",
+            "雲狀、扁平或微隆起，邊界模糊",
+            "顆粒狀隆起、邊界較清楚"
+          ],
+          [
+            "黏液帽",
+            "有，常是找病灶的線索",
+            "無明顯黏液帽"
+          ],
+          [
+            "NBI",
+            "腺管內黑點、擴張扭曲細血管",
+            "規則管狀表面構造及規則血管"
+          ],
+          [
+            "Pit pattern",
+            "II-O（type II-open）",
+            "IIIL–IV：規則管狀／分枝狀"
+          ],
+          [
+            "好發位置",
+            "右側大腸較常見",
+            "不限"
+          ]
+        ],
+        "note": "本表比較典型 SSL 與一個 LST-G 腺瘤病例，並非所有 SSL／LST-G 都有同一外觀。NBI 是 narrow-band imaging（窄頻影像）；NBI 表面構造與染色 pit 分開判讀。"
+      },
+      "points": [
+        {
+          "text": "Sessile serrated lesion（SSL，無蒂鋸齒狀病變）先看黏液帽、淡色雲狀表面與模糊邊界，再以放大 NBI 看腺管內黑點與擴張扭曲細血管、染色看 II-O pit。黏液帽可能被沖洗掉；未見黏液帽不能單獨排除 SSL，顏色也不能單獨確診。"
+        },
+        {
+          "text": "Laterally spreading tumor, granular type（LST-G，顆粒型側向生長腫瘤）指長徑 ≥ 10 mm、往側面生長的顆粒狀病灶；有較大結節時偏向 nodular mixed（結節混合型）。LST-G 是形態描述，adenoma（腺瘤）是組織診斷，兩者不互斥。"
+        },
+        {
+          "text": "LST-G 腺瘤是偏紅顆粒狀隆起、規則管狀 NBI 構造及 IIIL–IV pit，以 hot EMR／ESD 切除；SSL 則看黏液帽、腺管黑點及 II-O pit。"
+        }
+      ]
+    },
+    {
+      "h": "LST 亞型與黏膜下侵犯風險",
+      "table": {
+        "head": [
+          "亞型",
+          "SM 侵犯率",
+          "切除策略"
+        ],
+        "rows": [
+          [
+            "LST-NG-PD",
+            "31.6%",
+            "en bloc（多需 ESD）"
+          ],
+          [
+            "LST-G-NM",
+            "10.5%",
+            "大結節處要 en bloc 切下"
+          ],
+          [
+            "LST-NG-FE",
+            "4.9%",
+            "較大者考慮 ESD"
+          ],
+          [
+            "LST-G-H",
+            "0.5%",
+            "可 piecemeal EMR"
+          ]
+        ],
+        "note": "侵犯率為 Bogie 2018 統合分析的合併盛行率。病灶愈大、位於遠端，SM 侵犯比例愈高。"
+      },
+      "points": [
+        {
+          "text": "LST-NG 的 SM 侵犯常為多灶、不一定在明顯的凹陷或結節處，難以從外觀預測，所以傾向 en bloc（ESD）。"
+        },
+        {
+          "text": "LST-NG 表面平滑、邊界不明顯，需要 indigo carmine 等染色勾勒範圍；黏膜下纖維化較常見，較易出現 non-lifting sign。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/lst_myung2017_fig1.jpg",
+          "maxw": 520,
+          "cap": "LST 四種亞型（真實大腸鏡）｜左欄白光、右欄同一病灶噴 0.4% indigo carmine。A／E：LST-G-H（granular homogeneous，均一顆粒型）——表面布滿大小一致的顆粒；B／F：LST-G-NM（granular nodular mixed，結節混合型）——顆粒間夾雜大結節，大結節處是切除時要整塊拿下的重點；C／G：LST-NG-FE（non-granular flat elevated，平坦隆起型）——表面平滑、無顆粒，染色才勾勒出邊界；D／H：LST-NG-PD（non-granular pseudo-depressed，偽凹陷型）——邊緣微隆、中央相對凹陷，SM 侵犯風險最高。Myung DS, et al. PLoS One 2017;12:e0184205，Fig 1；原圖未修改，CC BY 4.0。"
+        }
+      ]
+    },
+    {
+      "h": "NBI 分類：NICE 與 JNET",
+      "table": {
+        "head": [
+          "分類",
+          "預測組織學",
+          "處置"
+        ],
+        "rows": [
+          [
+            "NICE 1／JNET 1",
+            "增生性息肉、SSL",
+            "直腸乙狀結腸 ≤ 5 mm 且高信心判為增生性者可留置不切；SSL 要切"
+          ],
+          [
+            "NICE 2／JNET 2A",
+            "NICE 2：腺瘤（含高度異生、SM 淺層癌）\nJNET 2A：低度異生",
+            "內視鏡切除"
+          ],
+          [
+            "JNET 2B",
+            "高度異生或 SM 淺層癌（T1a）",
+            "內視鏡 en bloc 切除（EMR／ESD）"
+          ],
+          [
+            "NICE 3／JNET 3",
+            "SM 深層癌（≥ T1b）",
+            "手術"
+          ]
+        ],
+        "note": "NICE 不需放大，NICE 2 涵蓋腺瘤到淺層癌；JNET 需放大，把 2 分成 2A、2B。"
+      },
+      "points": [
+        {
+          "text": "JNET 2B 本身診斷信心不足，常再加做放大染色（MCE）看 pit pattern；JNET 3 的特異度高，判讀為 3 就以手術為主。"
+        },
+        {
+          "text": "NICE 3 或 JNET 3 的 T1 癌（pT1 CRC）宜考慮手術。pT1 CRC 不等於 Stage I：若有淋巴結轉移就是 Stage III。"
+        }
+      ]
+    },
+    {
+      "h": "NICE 1／2／3：真實 NBI 照片怎麼看",
+      "table": {
+        "head": [
+          "圖格／分類",
+          "看哪裡",
+          "判讀界線"
+        ],
+        "rows": [
+          [
+            "A–C：NICE type 1",
+            "相對背景同色或較淡；缺乏包繞白色結構的棕色血管網；表面均勻點狀或均質。",
+            "偏向增生性病灶的光學預測；NICE 1 不能單獨排除 SSL，也不能一律留置。"
+          ],
+          [
+            "D–F：NICE type 2",
+            "棕色血管包繞橢圓、管狀或分枝白色表面結構；比上排更能辨認血管與白色結構的對應。",
+            "涵蓋低／高度異生及淺層黏膜下癌；這三格沒有 JNET 2A／2B 標註，勿自行一對一配型。"
+          ],
+          [
+            "G–I：NICE type 3",
+            "局部血管中斷或缺失，表面結構無定形或消失；對照中排仍可辨認的白色管狀結構。",
+            "提示深層黏膜下侵犯，需完整評估與外科考量；發白、反光或模糊本身不等於無血管／無構造。"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "Narrow-band imaging（NBI，窄頻影像）下的 NBI International Colorectal Endoscopic classification（NICE，國際大腸內視鏡分類）比較 color、vessels、surface pattern（顏色、血管、表面構造）。可用於有或無光學放大的內視鏡；Hattori 2014 Figure 1 是放大 NBI。這是三型病灶對照，未提供正常黏膜獨立圖；顏色仍需與病灶旁背景比較。"
+        },
+        {
+          "text": "Japan NBI Expert Team classification（JNET，日本 NBI 專家團隊分類）另要求放大判讀。不要拿 Hattori 的 NICE 2 圖硬分 JNET 2A／2B，也不要把 NBI 白色表面結構當成 crystal violet 染色的 Kudo pit。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "大腸病灶放大 NBI 真實照片（Hattori 2014，Figure 1）：上排 A–C＝NICE 1，中排 D–F＝NICE 2，下排 G–I＝NICE 3；逐排比較顏色、血管、表面，而非只看息肉大小。圖說未列各格精確腸段及病理，不能自行補成確診標籤。",
+          "link": {
+            "text": "看原圖：Hattori 2014，Figure 1",
+            "href": "https://doi.org/10.4253/wjge.v6.i12.600"
+          }
+        }
+      ]
+    },
+    {
+      "h": "Pit pattern：Kudo 分類",
+      "table": {
+        "head": [
+          "Pit",
+          "代表",
+          "處置"
+        ],
+        "rows": [
+          [
+            "I、II",
+            "正常、增生性",
+            "不需切除或依位置大小"
+          ],
+          [
+            "IIIS、IIIL、IV",
+            "腺瘤（IV 偏絨毛狀）",
+            "內視鏡切除"
+          ],
+          [
+            "VI（輕度不規則）",
+            "黏膜內癌～SM 淺層",
+            "內視鏡 en bloc 切除"
+          ],
+          [
+            "VI 高度不規則、VN",
+            "SM 深層癌",
+            "手術"
+          ]
+        ],
+        "note": "VI／VN 的判讀需要 crystal violet 染色；indigo carmine 只做對比，看輪廓與 pit 大致型態。"
+      },
+      "points": [
+        {
+          "text": "MCE 上的 invasive pattern 是界線清楚區域（demarcated area）內的不規則、扭曲或消失的 pit。"
+        },
+        {
+          "text": "M-NBI 之後加做 MCE，預測 ≥ T1b 的敏感度由 63.1% 升到 77.4%，特異度沒有提升（94.2% vs 93.2%）；附加價值限於 M-NBI 信心低、或 M-NBI 判為 ≥ T1b 的病灶；作者建議這兩類病灶加做 MCE。"
+        },
+        {
+          "text": "判斷深度要靠 IEE／放大觀察；單用 HDWL 不等於 IEE 的診斷力。"
+        }
+      ]
+    },
+    {
+      "h": "病理類型與惡性風險",
+      "table": {
+        "head": [
+          "病理",
+          "癌化比例（Muto 1975）"
+        ],
+        "rows": [
+          [
+            "Tubular adenoma",
+            "4.8%"
+          ],
+          [
+            "Tubulovillous adenoma",
+            "22.5%"
+          ],
+          [
+            "Villous adenoma",
+            "40.7%"
+          ]
+        ],
+        "note": "絨毛成分愈多、病灶愈大、異生程度愈高，癌化風險愈高。"
+      },
+      "points": [
+        {
+          "text": "鋸齒狀病變分三類：hyperplastic polyp、SSL（右側、平坦、mucus cap）、TSA（多在左側、隆起；細胞質嗜酸、有異位隱窩 ectopic crypt foci）。"
+        },
+        {
+          "text": "< 1 cm 的息肉也可能癌化，機率低但不是零，凹陷型尤其要注意。"
+        }
+      ]
+    },
+    {
+      "h": "TSA、SSL 與一般腺瘤的病理對照",
+      "figs": [
+        {
+          "src": "img/polyp_kim2020_fig4.jpg",
+          "cap": "大腸息肉真實病理｜Kim 等 2020 Figure 4，hematoxylin and eosin（H&E，蘇木精－伊紅）染色。左上 A：管狀腺瘤合併高度異生；右上 B：管狀絨毛狀腺瘤合併低度異生；左下 C：無異生 SSL（原圖稱 sessile serrated adenoma）；右下 D：TSA。先比較腺體架構，再看細胞；D 不等於原作者標示「TSA with high-grade dysplasia」。未標明各圖精確腸段。來源：Kim BH 等，J Pathol Transl Med 2020;54:1–19，Figure 4，DOI 10.4132/jptm.2019.09.28；© 2020 The Korean Society of Pathologists/The Korean Society for Cytopathology，CC BY-NC 4.0，完整原圖未修改；點圖放大。"
+        }
+      ],
+      "table": {
+        "head": [
+          "類型（英文／縮寫／中文）",
+          "病理辨認重點",
+          "對照與易混淆處"
+        ],
+        "rows": [
+          [
+            "Tubular／villous adenoma（管狀／絨毛狀腺瘤；conventional adenoma，一般型腺瘤）",
+            "以管狀或指狀絨毛架構為主，伴異生上皮；看核延長、深染、假複層與極性。",
+            "Figure 4 A、B。絨毛形態本身不能區分一般腺瘤與 TSA；不要用「看到絨毛」就選 villous adenoma。"
+          ],
+          [
+            "Hyperplastic polyp（HP，增生性息肉）",
+            "典型鋸齒主要在隱窩上部，基底通常較直、窄且保持成熟排列。",
+            "無典型 SSL 的基底擴張、水平生長與架構扭曲；此 Figure 4 沒有 HP 圖格，不能把 C 當 HP。"
+          ],
+          [
+            "Sessile serrated lesion（SSL，無蒂鋸齒狀病變）",
+            "重點在隱窩基底：擴張、分枝、水平生長，可呈 L 形或倒 T 形，鋸齒可延伸至基底。",
+            "Figure 4 C 看底部擴張。舊稱 sessile serrated adenoma/polyp（SSA/P）；即使沒有細胞異生，仍具癌前潛力。"
+          ],
+          [
+            "Traditional serrated adenoma（TSA，傳統鋸齒狀腺瘤）",
+            "常有外生性絨毛架構、深裂隙狀鋸齒、豐富嗜酸性細胞質與細長鉛筆狀核；ectopic crypt foci（ECF，異位隱窩灶）是重要特徵。",
+            "Figure 4 D 看粉紅細胞質與深凹鋸齒。ECF 是從側邊長出、未延伸至黏膜肌層的小隱窩；不是侵犯癌的 tumor budding（腫瘤出芽）。"
+          ]
+        ],
+        "note": "先辨認病變類型，再評估異生。SSL 與 TSA 都屬鋸齒狀路徑的癌前病變；單靠內視鏡 NICE 1 不能區分 HP 與無異生 SSL，仍需病理。"
+      },
+      "points": [
+        {
+          "text": "病理低倍先看乳突／絨毛狀輪廓與複雜腺體，再於高倍確認嗜酸性細胞質、異位隱窩與核異型。"
+        },
+        {
+          "text": "讀圖順序：先看低倍腺體架構（管狀／絨毛狀、鋸齒位置、基底形狀），再看較高倍的細胞質與核。TSA 的「鋸齒＋嗜酸細胞＋異位隱窩」應整合判斷；任一特徵未在小圖看清，不等於不存在。"
+        },
+        {
+          "text": "Dysplasia（異生）不等於 invasive carcinoma（侵犯癌）。Conventional adenomatous dysplasia（一般腺瘤型異生）可見核深染、擁擠、假複層與極性改變；高度異生還須重視複雜腺體架構，如篩狀或背靠背融合，不能只以核較長或較黑就判高度異生。Figure 4 A／B 是不同病例的高／低度異生參考。"
+        },
+        {
+          "text": "TSA 的異生用語有分類差異：Kim 2020 將 TSA 視為癌前異生性病變，建議以 TSA 命名而不另分異生等級；不能把 TSA 常見的鉛筆狀核，直接當成額外高級別異生的證據。"
+        }
+      ]
+    },
+    {
+      "h": "切除前分類的分工：不要硬做一對一換算",
+      "table": {
+        "head": [
+          "工具",
+          "影像／看什麼",
+          "對切法的用途"
+        ],
+        "rows": [
+          [
+            "Paris／laterally spreading tumor（LST，側向生長型腫瘤）",
+            "白光型態：有莖、隆起、平坦、凹陷；LST看顆粒與大結節／偽凹陷。",
+            "先找到最可疑區；不是病理確診。"
+          ],
+          [
+            "NBI International Colorectal Endoscopic classification（NICE，NBI大腸內視鏡國際分類）",
+            "narrow-band imaging（NBI，窄頻影像）：顏色、血管、表面；可不放大。",
+            "1不能單獨分HP與SSL；2範圍廣，不能全部當低度腺瘤；3提示深層SM侵犯。"
+          ],
+          [
+            "Japan NBI Expert Team classification（JNET，日本NBI專家分類）",
+            "放大NBI的血管與表面：1／2A／2B／3。",
+            "2B涵蓋多種組織與深度，常需補充pit判讀及專家評估；3提示深層侵犯。"
+          ],
+          [
+            "Kudo pit pattern（Kudo腺窩開口分型）",
+            "放大染色內視鏡觀察pit；與NBI看血管不是同一模式。",
+            "IIIL／IV常支持腺瘤；VI依不規則程度風險不同，VN高度懷疑深層侵犯。"
+          ],
+          [
+            "整合結論",
+            "先描述，再估組織與深度；影像品質不足就標不確定。",
+            "不可把NICE 2直接等同JNET 2A，或把任一分類當成已證實LVI／治癒性。"
+          ]
+        ],
+        "note": ""
+      }
+    },
+    {
+      "h": "從判讀到術式",
+      "table": {
+        "head": [
+          "內視鏡預測",
+          "術式"
+        ],
+        "rows": [
+          [
+            "腺瘤 ≤ 9 mm",
+            "CSP（cold snare）"
+          ],
+          [
+            "腺瘤 10–19 mm（無莖）",
+            "Hot snare／hot EMR"
+          ],
+          [
+            "腺瘤 ≥ 20 mm（無莖）",
+            "EMR（可 piecemeal）；需 en bloc 時 ESD"
+          ],
+          [
+            "SSL 無異生（任何大小）",
+            "Cold snare／cold EMR（可 piecemeal）"
+          ],
+          [
+            "高度異生、黏膜內癌、SM 淺層癌",
+            "en bloc 切除：EMR 或 ESD"
+          ],
+          [
+            "SM 深層癌",
+            "手術"
+          ],
+          [
+            "T2 以上",
+            "手術"
+          ]
+        ],
+        "note": "大小界線依ESGE 2024；先決定是否需en bloc標本，再套大小。深層侵犯的轉介方向主要針對非有莖病灶，有莖癌需另看Haggitt與完整病理。"
+      },
+      "points": [
+        {
+          "text": "大型息肉的治療選擇有 EMR 與 ESD；選擇時要考慮病人年紀、共病與身體狀況。"
+        },
+        {
+          "text": "潰瘍性結腸炎合併 dysplasia：ESD 需要病灶邊界清楚、背景黏膜無活動性發炎、無深層侵犯；小而可完整套除的有莖腺瘤用一般切除即可，不需 ESD。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "Kudo VN 表示 SM 深層侵犯，治療以手術為主；不是適合內視鏡治療的表現。"
+    },
+    {
+      "text": "Paris IIc 即使 < 1 cm 也要用 IEE 或染色評估癌化與深度；小不代表安全。"
+    },
+    {
+      "text": "LST 黏膜下侵犯風險：NG-PD > G-NM > NG-FE > G-H；不是 granular 一定比 non-granular 高。"
+    },
+    {
+      "text": "JNET 2B 常需再加 MCE；JNET 3 直接考慮手術、不需常規再做 MCE（依 JNET 原始流程；Matsumura 2023 建議判為 ≥ T1b 者也加做 MCE）。"
+    },
+    {
+      "text": "MCE 看到 irregular pit（VI 高度不規則～VN）才懷疑 T1b；regular pit 不是 invasive pattern。"
+    },
+    {
+      "text": "JNET 2B 對應高度異生／淺層癌，處置是內視鏡 en bloc 切除，不是切片後轉外科。"
+    },
+    {
+      "text": "LST-NG 比 LST-G-H 更易出現 non-lifting sign，multifocal SM 侵犯也較多。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Japan Gastroenterological Endoscopy Society guidelines for colorectal endoscopic submucosal dissection/endoscopic mucosal resection (2nd ed.)",
+      "org": "Tanaka S, et al. Dig Endosc 32:219–239",
+      "year": 2020,
+      "url": "https://doi.org/10.1111/den.13545"
+    },
+    {
+      "title": "Narrow-band imaging (NBI) magnifying endoscopic classification of colorectal tumors proposed by the Japan NBI Expert Team",
+      "org": "Sano Y, et al. Dig Endosc 28:526–533",
+      "year": 2016,
+      "url": "https://doi.org/10.1111/den.12644"
+    },
+    {
+      "title": "Endoscopic prediction of deep submucosal invasive carcinoma: validation of the NICE classification",
+      "org": "Hayashi N, et al. Gastrointest Endosc 78:625–632",
+      "year": 2013,
+      "url": "https://doi.org/10.1016/j.gie.2013.04.185"
+    },
+    {
+      "title": "The Paris endoscopic classification of superficial neoplastic lesions: esophagus, stomach, and colon",
+      "org": "Gastrointest Endosc 58(6 Suppl):S3–S43",
+      "year": 2003,
+      "url": "https://doi.org/10.1016/s0016-5107(03)02159-x"
+    },
+    {
+      "title": "Endoscopic subtypes of colorectal laterally spreading tumors (LSTs) and the risk of submucosal invasion: a meta-analysis",
+      "org": "Bogie RMM, et al. Endoscopy 50:263–282",
+      "year": 2018,
+      "url": "https://doi.org/10.1055/s-0043-121144"
+    },
+    {
+      "title": "Diagnostic value of adding magnifying chromoendoscopy to magnifying NBI endoscopy for colorectal polyps",
+      "org": "Matsumura T, et al. Clin Gastroenterol Hepatol 21:2551–2559",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.cgh.2023.01.028"
+    },
+    {
+      "title": "Colorectal polypectomy and endoscopic mucosal resection: ESGE Guideline – Update 2024",
+      "org": "Ferlitsch M, et al. Endoscopy 56:516–545",
+      "year": 2024,
+      "url": "https://doi.org/10.1055/a-2304-3219"
+    },
+    {
+      "title": "JSCCR guidelines 2019 for the treatment of colorectal cancer",
+      "org": "Hashiguchi Y, et al. Int J Clin Oncol 25:1–42",
+      "year": 2020,
+      "url": "https://doi.org/10.1007/s10147-019-01485-z"
+    },
+    {
+      "title": "The evolution of cancer of the colon and rectum",
+      "org": "Muto T, Bussey HJ, Morson BC. Cancer 36:2251–2270",
+      "year": 1975,
+      "url": "https://doi.org/10.1002/cncr.2820360944"
+    },
+    {
+      "title": "Narrow-band imaging observation of colorectal lesions using NICE classification to avoid discarding significant lesions (Table 1; Figure 1 A–I)",
+      "org": "Hattori S, et al. World J Gastrointest Endosc 6:600–605",
+      "year": 2014,
+      "url": "https://doi.org/10.4253/wjge.v6.i12.600"
+    },
+    {
+      "title": "Standardized Pathology Report for Colorectal Cancer, 2nd Edition（Pre-existing adenoma；Figure 4）",
+      "org": "Kim BH, et al. J Pathol Transl Med 54:1–19",
+      "year": 2020,
+      "url": "https://doi.org/10.4132/jptm.2019.09.28"
+    },
+    {
+      "title": "Serrated lesions of the colorectum: review and recommendations from an expert panel（HP／SSL 病理比較；本輪以 PubMed 圖說摘要核對）",
+      "org": "Rex DK, et al. Am J Gastroenterol",
+      "year": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22710576/"
+    },
+    {
+      "title": "Clinicopathological features of laterally spreading colorectal tumors and their association with advanced histology and invasiveness（Fig 1：LST 四亞型實圖）",
+      "org": "Myung DS, et al. PLoS One 12:e0184205",
+      "year": 2017,
+      "url": "https://doi.org/10.1371/journal.pone.0184205"
+    },
+    {
+      "title": "Endoscopic diagnosis of sessile serrated adenoma/polyp with and without dysplasia/carcinoma（Figures 3–4：SSL 真實內視鏡、NBI 與 II-O pit）",
+      "org": "Murakami T, Sakamoto N, Nagahara A. World J Gastroenterol 24:3250–3259",
+      "year": 2018,
+      "url": "https://doi.org/10.3748/wjg.v24.i29.3250"
+    }
+  ],
+  "remarks": [
+    "SM 浸潤 ≥ 1000 µm 的淋巴結轉移率約 12.5%（JSCCR 2019），不是 20%。",
+    "JGES 第二版：放大染色可用 indigo carmine、crystal violet 等。",
+    "從靜態圖區分 SM 深層癌與 T2 以上不容易。",
+    "Villous adenoma 癌化率最高依 Muto 1975 的經典數據。"
+  ]
+}

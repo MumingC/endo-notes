@@ -1,0 +1,806 @@
+{
+  "frame": "早期食道鱗狀上皮癌：侵犯越深，淋巴結轉移風險越高，能不能用內視鏡切除就看深度。\n• 估深度：以放大 narrow-band imaging（NBI，窄頻影像）的 Japan Esophageal Society（JES，日本食道學會）分類為主，endoscopic ultrasonography（EUS，內視鏡超音波）只是輔助。\n• 決定切不切、用什麼切：看深度、範圍（周徑與長度）和轉移分期。\n• 切完之後：依 endoscopic submucosal dissection（ESD，內視鏡黏膜下剝離術）病理（深度、lymphovascular invasion〔LVI，淋巴管／血管侵犯〕、切緣）決定追蹤或追加治療，並處理狹窄。",
+  "abbr": "ESCC esophageal squamous cell carcinoma（食道鱗狀細胞癌）｜JES Japan Esophageal Society（日本食道學會）｜JGES Japan Gastroenterological Endoscopy Society（日本消化內視鏡學會）｜IPCL intrapapillary capillary loop（上皮乳頭內微血管環）｜NBI narrow-band imaging（窄頻影像）｜EP epithelium（上皮層）｜LPM lamina propria mucosae（黏膜固有層）｜MM muscularis mucosae（黏膜肌層）｜SM submucosa（黏膜下層）｜MP muscularis propria（固有肌層）｜ER endoscopic resection（內視鏡切除術）｜EMR endoscopic mucosal resection（內視鏡黏膜切除術）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜AVA avascular area（無血管區）｜EUS endoscopic ultrasonography（內視鏡超音波）｜RFA radiofrequency ablation（射頻消融）｜HGD high-grade dysplasia（高度異生）｜LVI lymphovascular invasion（淋巴管／血管侵犯）｜Ly lymphatic invasion（淋巴管侵犯）｜V venous invasion（靜脈侵犯）｜CRT chemoradiotherapy（化學放射治療）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜CT computed tomography（電腦斷層）｜PET positron emission tomography（正子攝影）｜LR+ positive likelihood ratio（陽性概似比）｜c clinical（臨床判定前綴）｜p pathological（病理判定前綴）｜LGD low-grade dysplasia（低度異生；日本稱上皮內腫瘤）｜WHO World Health Organization（世界衛生組織（病理分類））",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（35項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ESCC",
+            "esophageal squamous cell carcinoma",
+            "食道鱗狀細胞癌"
+          ],
+          [
+            "JES",
+            "Japan Esophageal Society",
+            "日本食道學會"
+          ],
+          [
+            "JGES",
+            "Japan Gastroenterological Endoscopy Society",
+            "日本消化內視鏡學會"
+          ],
+          [
+            "IPCL",
+            "intrapapillary capillary loop",
+            "上皮乳頭內微血管環"
+          ],
+          [
+            "NBI",
+            "narrow-band imaging",
+            "窄頻影像"
+          ],
+          [
+            "EP",
+            "epithelium",
+            "上皮層"
+          ],
+          [
+            "LPM",
+            "lamina propria mucosae",
+            "黏膜固有層"
+          ],
+          [
+            "MM",
+            "muscularis mucosae",
+            "黏膜肌層"
+          ],
+          [
+            "SM",
+            "submucosa",
+            "黏膜下層"
+          ],
+          [
+            "MP",
+            "muscularis propria",
+            "固有肌層"
+          ],
+          [
+            "ER",
+            "endoscopic resection",
+            "內視鏡切除術"
+          ],
+          [
+            "EMR",
+            "endoscopic mucosal resection",
+            "內視鏡黏膜切除術"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "AVA",
+            "avascular area",
+            "無血管區"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "RFA",
+            "radiofrequency ablation",
+            "射頻消融"
+          ],
+          [
+            "HGD",
+            "high-grade dysplasia",
+            "高度異生"
+          ],
+          [
+            "LVI",
+            "lymphovascular invasion",
+            "淋巴管／血管侵犯"
+          ],
+          [
+            "Ly",
+            "lymphatic invasion",
+            "淋巴管侵犯"
+          ],
+          [
+            "V",
+            "venous invasion",
+            "靜脈侵犯"
+          ],
+          [
+            "CRT",
+            "chemoradiotherapy",
+            "化學放射治療"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "PET",
+            "positron emission tomography",
+            "正子攝影"
+          ],
+          [
+            "LR+",
+            "positive likelihood ratio",
+            "陽性概似比"
+          ],
+          [
+            "c",
+            "clinical",
+            "臨床判定前綴"
+          ],
+          [
+            "p",
+            "pathological",
+            "病理判定前綴"
+          ],
+          [
+            "AI",
+            "artificial intelligence",
+            "人工智慧"
+          ],
+          [
+            "LR",
+            "lactated Ringer's solution",
+            "乳酸林格氏液"
+          ],
+          [
+            "PPV",
+            "positive predictive value",
+            "陽性預測值"
+          ],
+          [
+            "R0",
+            "R0 resection / microscopically margin-negative resection",
+            "此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "SCC",
+            "squamous cell carcinoma",
+            "鱗狀細胞癌"
+          ],
+          [
+            "LGD",
+            "low-grade dysplasia",
+            "低度異生；日本稱上皮內腫瘤"
+          ],
+          [
+            "WHO",
+            "World Health Organization",
+            "世界衛生組織（病理分類）"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "先看這裡：本頁用到的指引與分類",
+      "table": {
+        "head": [
+          "類型",
+          "文件（學會，年份）",
+          "用途",
+          "本頁對應"
+        ],
+        "rows": [
+          [
+            "分類與分期規約",
+            "JES 食道癌分類（Japanese Classification of Esophageal Cancer）第 11 版（日本食道學會，2017）；第 12 版英文版（2024）",
+            "共同語言：深度 EP／LPM／MM／SM1–SM3、肉眼型、Ly／V 病理定義",
+            "定義、深度分層與 JES 放大分類；LVI 小節"
+          ],
+          [
+            "放大內視鏡分類",
+            "JES 放大內視鏡分類（Oyama 2017）",
+            "放大 NBI 看 B1／B2／B3 血管與 AVA，預測深度",
+            "JES 放大分類、原圖、AVA 小節"
+          ],
+          [
+            "內視鏡治療指引",
+            "JGES 食道癌 ESD／EMR 指引（日本消化器內視鏡學會，2020）",
+            "內視鏡切除適應症、術後病理判讀與追加治療、狹窄預防",
+            "深度分層表的切除適應症；治療、併發症、術後各節"
+          ],
+          [
+            "整體診療指引",
+            "JES 食道癌診療指引 2022（日本食道學會；Esophagus 2023 刊出 part 1／2）",
+            "涵蓋診斷、內視鏡治療、手術、化放療的完整診療",
+            "本頁尚未逐條引用；內視鏡治療以 JGES 2020 為主要依據"
+          ],
+          [
+            "歐洲 ESD 指引",
+            "ESGE ESD 指引更新（歐洲消化道內視鏡學會，2022）",
+            "表淺消化道病灶（含食道）的 ESD 適應症",
+            "治療選擇與術後判讀的歐洲觀點"
+          ],
+          [
+            "Barrett 腺癌",
+            "ESGE Barrett 指引（2023）",
+            "Barrett 背景腺癌切除後的治癒與追加治療判斷",
+            "Barrett 腺癌切除後怎麼辦；監測與 EET 見 Barrett 筆記（ACG 2022、AGA 2025）"
+          ]
+        ],
+        "note": "記法：JES 規約是「怎麼描述、怎麼分期」，JES 放大分類是「看血管猜深度」，JGES 2020 是「能不能內視鏡切、切完怎麼辦」。鱗狀細胞癌以日本規約與 JGES 為主，Barrett 腺癌看 ESGE 2023。"
+      }
+    },
+    {
+      "h": "先看懂縮寫：食道壁層次與內視鏡切除",
+      "table": {
+        "head": [
+          "縮寫",
+          "英文原文",
+          "意思／重點"
+        ],
+        "rows": [
+          [
+            "EP",
+            "Epithelium",
+            "上皮層，食道黏膜最表面。"
+          ],
+          [
+            "LPM",
+            "Lamina propria mucosae",
+            "黏膜固有層，在 EP 下方；不是 LPN。"
+          ],
+          [
+            "MM",
+            "Muscularis mucosae",
+            "黏膜肌層；EP、LPM、MM 都屬黏膜層。"
+          ],
+          [
+            "SM",
+            "Submucosa",
+            "黏膜下層，位於 MM 下方。"
+          ],
+          [
+            "MP",
+            "Muscularis propria",
+            "固有肌層，比 SM 更深；不要與 MM 混淆。"
+          ],
+          [
+            "ER",
+            "Endoscopic resection",
+            "內視鏡切除的總稱，包含 EMR 與 ESD。"
+          ],
+          [
+            "EMR",
+            "Endoscopic mucosal resection",
+            "內視鏡黏膜切除術。"
+          ],
+          [
+            "ESD",
+            "Endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術，可取得整塊切除檢體。"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "由淺入深：EP → LPM → MM → SM → MP。侵犯在 EP／LPM／MM 內屬 T1a；進入 SM 為 T1b，侵犯 MP 為 T2。"
+        },
+        {
+          "text": "c＝clinical（臨床判定），p＝pathological（病理判定）。cEP／LPM 表示治療前估計癌限於 EP 或 LPM；pEP／LPM 則是檢體病理確認。"
+        },
+        {
+          "text": "ER 是「切除」而非單純燒灼；RFA（radiofrequency ablation，射頻消融）屬消融，不能與 ER 當同義詞。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/jce11_fig1_3_superficial_depth.jpg",
+          "cap": "表淺食道癌深度分類示意圖（非真實病例）｜由左而右：T1a-EP（M1）、T1a-LPM（M2）、T1a-MM（M3）、T1b-SM1、SM2、SM3；右側標出 epithelium、lamina propria mucosae、muscularis mucosae、muscularis propria（MM 與 MP 之間的空白即 SM）。括號內 M1–M3 是舊稱。SM 依深度分上、中、下三等分為 SM1–SM3；內視鏡切除檢體則以距 MM 下緣 200 µm 內為 SM1、超過為 SM2。Japan Esophageal Society. Japanese Classification of Esophageal Cancer, 11th Edition: part I. Esophagus 2017;14:1–36，Fig. 1-3；原圖未修改，CC BY 4.0。"
+        }
+      ]
+    },
+    {
+      "h": "定義、深度分層與 JES 放大分類（Oyama 2017）",
+      "table": {
+        "head": [
+          "深度（分期）",
+          "JES 放大 NBI 血管型：所見",
+          "內視鏡切除（JGES 2020）"
+        ],
+        "rows": [
+          [
+            "非癌",
+            "A：正常 IPCL，或不規則程度輕微",
+            "—"
+          ],
+          [
+            "EP、LPM（T1a）",
+            "B1：異常血管仍有 loop 結構，低倍下呈點狀",
+            "絕對適應症"
+          ],
+          [
+            "MM、SM1 ≤ 200 µm（T1a-MM、T1b-SM1）",
+            "B2：沒有 loop，拉長、多層或不規則分枝",
+            "相對適應症"
+          ],
+          [
+            "SM2 > 200 µm（T1b-SM2）",
+            "B3：高度擴張，口徑大於 B2 三倍以上，常呈綠色",
+            "原則上不適合，改手術或 CRT"
+          ]
+        ],
+        "note": "SM1／SM2 在 ER 檢體以距黏膜肌層 200 µm 為界（JES 第 11 版）。 輔助判讀：被 B1 包圍的 AVA 不論大小都預測 EP／LPM；被 B2、B3 包圍的中型（0.5–3 mm）、大型（≥ 3 mm）AVA 分別預測 MM／SM1、SM2。"
+      },
+      "points": [
+        {
+          "text": "JES 第 11 版：侵犯限於黏膜層（T1a）稱早期食道癌；限於黏膜下層以內（T1a 與 T1b）稱表淺食道癌（superficial）。兩者都不論淋巴結有無轉移。"
+        },
+        {
+          "text": "跨器官比較：內視鏡可治癒的黏膜下侵犯容許深度，食道 ≤ 200 µm 最淺，胃 < 500 µm，大腸 < 1000 µm 最深。"
+        },
+        {
+          "text": "T1b（尤其 SM2）淋巴結轉移風險高，ESD 不是首選，要和病人討論手術或 CRT。"
+        },
+        {
+          "text": "文件別搞混：JES 第 11 版（Japanese Classification of Esophageal Cancer，日本食道學會的食道癌分類與分期規約，第 12 版為 2022 年新版）是「共同語言」，定義 EP／LPM／MM／SM1–SM3 與肉眼型；JGES 2020（日本消化器內視鏡學會的食道癌 ESD／EMR 指引）是「治療指引」，用這套語言訂出內視鏡切除適應症與術後處置。JES 放大內視鏡分類（Oyama 2017，B1／B2／B3）又是另一份獨立的血管分類。"
+        },
+        {
+          "text": "Oyama 2017 前瞻研究：B1 預測 EP／LPM 的 sensitivity 97.5%、specificity 72.9%（LR+ ≈ 3.6）；B2 sensitivity 75%；B3 sensitivity 55%、PPV 100%。"
+        },
+        {
+          "text": "IPCL 異常用來預測深度，不能取代切片確診，也不能判斷淋巴結轉移；治療前仍要分期。"
+        },
+        {
+          "text": "AI 輔助偵測最有價值的是白光下不明顯的病灶；放大 NBI 已呈典型 type B 血管的影像，靠肉眼就能判斷。"
+        }
+      ]
+    },
+    {
+      "h": "東西方名詞對照：EP／LPM 與 m1／m2、HGD 與原位癌",
+      "table": {
+        "head": [
+          "日本（JES）",
+          "西方（ESGE、WHO／Vienna）",
+          "意思"
+        ],
+        "rows": [
+          [
+            "上皮內腫瘤（intraepithelial neoplasia）",
+            "LGD／低度上皮內腫瘤；ESGE 把 JES A 型描述為 noncancerous／low grade dysplastic",
+            "低度異生，還不算癌"
+          ],
+          [
+            "EP 癌（T1a-EP，原位癌）",
+            "HGD／高度上皮內腫瘤（high grade intraepithelial neoplasia）＝ m1",
+            "同一病灶：日本病理直接稱「癌」，西方多稱 HGD"
+          ],
+          [
+            "LPM",
+            "m2",
+            "侵犯到黏膜固有層"
+          ],
+          [
+            "MM",
+            "m3",
+            "侵犯到黏膜肌層"
+          ],
+          [
+            "SM1（≤ 200 µm）",
+            "sm1",
+            "淺層黏膜下層"
+          ],
+          [
+            "SM2（> 200 µm）",
+            "≥ sm2",
+            "深層黏膜下層"
+          ]
+        ],
+        "note": "ESGE 2022 鱗狀上皮段落不用 EP／LPM／MM，改用 m1／m2／m3／sm1，並以 high grade intraepithelial neoplasia 稱 B1（m1–m2）病灶；「HGD」一詞在 ESGE 只用於 Barrett。報告寫「切片 HGD」時，在日本系統可能就是 T1a-EP，同屬內視鏡治療絕對適應症；「RFA 對 HGD／平坦 T1a 有效」是西方用法。"
+      },
+      "points": [
+        {
+          "text": "黏膜下侵犯界線依組織型不同（ESGE 2022 正文，未寫入正式建議條文）：食道鱗狀細胞癌 200 µm（§5.1，> 200 µm 即 T1b 且與淋巴結轉移相關）；Barrett 腺癌可延伸到 ≤ 500 µm（sm1，§5.2，證據有限）。同頁「Barrett 腺癌切除後怎麼辦」的 500 µm 是腺癌標準，不能套用到鱗癌。對照：胃 500 µm、大腸 1000 µm。"
+        }
+      ]
+    },
+    {
+      "h": "JES 原圖：A、B1、B2、B3 怎麼看",
+      "figs": [
+        {
+          "src": "img/jes_oyama_fig1.jpg",
+          "cap": "Figure 1｜Type A：正常或僅輕度不規則的微血管，對照後續 type B。 Oyama T, et al. Esophagus 2017;14:105–112. doi:10.1007/s10388-016-0527-7。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），原圖未修改。點圖可放大。"
+        },
+        {
+          "src": "img/jes_oyama_fig2.jpg",
+          "cap": "Figure 2｜B1：異常血管仍保留 loop 結構；預測 EP／LPM。 Oyama T, et al. Esophagus 2017;14:105–112. doi:10.1007/s10388-016-0527-7。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），原圖未修改。點圖可放大。"
+        },
+        {
+          "src": "img/jes_oyama_fig3.jpg",
+          "cap": "Figure 3｜B2：loop 消失，血管拉長、分枝不規則（白箭頭／白圈）；預測 MM／SM1。 Oyama T, et al. Esophagus 2017;14:105–112. doi:10.1007/s10388-016-0527-7。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），原圖未修改。點圖可放大。"
+        },
+        {
+          "src": "img/jes_oyama_fig4.jpg",
+          "cap": "Figure 4｜B3：白箭頭所指為明顯粗大的異常血管；預測 SM2 以深。 Oyama T, et al. Esophagus 2017;14:105–112. doi:10.1007/s10388-016-0527-7。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），原圖未修改。點圖可放大。"
+        }
+      ],
+      "points": [
+        {
+          "text": "看圖順序：先辨認異常血管是否保留 loop，再看是否拉長、分枝或高度擴張；這是侵犯深度的預測，最後仍須用切除病理確認。"
+        }
+      ]
+    },
+    {
+      "h": "JES 輔助判讀：AVA（無血管區）",
+      "figs": [
+        {
+          "src": "img/jes_oyama_fig5.jpg",
+          "cap": "Figure 5｜AVA：白色虛線圈出無血管區，a 小、b 中、c 大。 Oyama T, et al. Esophagus 2017;14:105–112. doi:10.1007/s10388-016-0527-7。CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），原圖未修改。點圖可放大。"
+        }
+      ],
+      "points": [
+        {
+          "text": "AVA 要同時看大小與周圍血管型態。被 B1 包圍時，即使 AVA 大，仍偏向 EP／LPM；不要只憑空白區大小判深。"
+        },
+        {
+          "text": "被 B2／B3 包圍的中型 AVA（0.5–3 mm）支持 MM／SM1，大型 AVA（≥ 3 mm）支持 SM2。"
+        }
+      ]
+    },
+    {
+      "h": "術前評估",
+      "points": [
+        {
+          "text": "碘染色（Lugol）：病灶不染色，用來確認範圍、長度與邊緣，並引導切片。"
+        },
+        {
+          "text": "深度以放大 NBI 為主，EUS 只是輔助；EUS 區分 T1a／T1b 的 accuracy 約 75%（待查證），不優於放大內視鏡。"
+        },
+        {
+          "text": "ESGE 2022 不建議內視鏡切除前常規做 EUS、CT、MRI 或 PET-CT。"
+        },
+        {
+          "text": "一種做法是切片為 SCC 或懷疑 MM 以深時，ESD 或 RFA 前先做胸部 CT 排除淋巴結與遠端轉移；但 ESGE 2022 不建議切除前常規做 CT／EUS。"
+        },
+        {
+          "text": "懷疑黏膜下侵犯不等於不能切：ESGE 2022 把 sm1、≤ 20 mm、分化好、無 LVI 的 R0 切除視為低風險（可治癒）。Diagnostic ESD 可取得完整病理再決定。"
+        },
+        {
+          "text": "表面有潰瘍，但放大內視鏡與 EUS 都沒有深部侵犯證據時，仍可先做 diagnostic ESD，不必直接手術。"
+        },
+        {
+          "text": "影像懷疑淋巴結轉移時，選項有食道切除或根治性 CRT。"
+        }
+      ],
+      "table": {
+        "head": [
+          "研究",
+          "方法",
+          "深度判斷準確度",
+          "怎麼解讀"
+        ],
+        "rows": [
+          [
+            "Oyama 2017（JES 分類前瞻驗證，211 例表淺鱗癌）",
+            "放大 NBI 看 B1／B2／B3 血管",
+            "90.5%",
+            "制定分類的專家團隊自行驗證，屬理想條件"
+          ],
+          [
+            "多中心前瞻研究（Ishihara 2022 回顧引述）",
+            "先做白光＋NBI，再加做 EUS",
+            "72.9% → 74.0%（加 EUS 無顯著提升）",
+            "真實情境下非 EUS 判斷約 73%，與 EUS 約 75% 相近；加 EUS 讓深度高估多 6.6%"
+          ],
+          [
+            "常見說法（待查證）",
+            "EUS 區分 T1a／T1b",
+            "約 75%",
+            "對應 Barrett 腫瘤統合分析 74.6%"
+          ]
+        ],
+        "note": "以放大 NBI 為主、不例行加 EUS 的理由：EUS 沒有讓判斷更準，反而容易高估深度（兩篇系統性回顧亦確認），可能讓原本適合內視鏡切除的病人被轉去手術；不是因為 NBI 準確度遠高於 EUS。"
+      }
+    },
+    {
+      "h": "治療選擇：ESD 或 RFA",
+      "table": {
+        "head": [
+          "",
+          "ESD",
+          "RFA"
+        ],
+        "rows": [
+          [
+            "檢體",
+            "整塊切除，可評估深度、切緣、LVI",
+            "沒有檢體"
+          ],
+          [
+            "作用深度",
+            "切到黏膜下層",
+            "燒灼到黏膜層，不達黏膜下層"
+          ],
+          [
+            "學習曲線",
+            "較長",
+            "較短"
+          ],
+          [
+            "> 3/4 周的病灶",
+            "狹窄風險較高，需預防",
+            "狹窄風險較低"
+          ],
+          [
+            "適合",
+            "多數表淺 ESCC（ESGE 2022 首選）；有隆起、疑較深者",
+            "平坦、範圍廣，且高齡或不耐長時間麻醉者（待查證）"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "ESGE 2022 建議 ESD 為多數表淺 ESCC 的首選治療。「RFA 是 T1a SCC 或 HGD 的指引首選」沒有指引支持。"
+        },
+        {
+          "text": "指引原文核對（三份全文）：ESGE 2022 ESD 指引的鱗狀細胞癌正文與證據表（Table 1s）都沒有提 RFA，RFA 只出現在 Barrett（建議 19：切除後燒灼剩下的 Barrett 黏膜）。JGES 2020 在 CQ2（全周表淺鱗癌）的討論中寫明 RFA 在國外用於 Barrett 與表淺鱗癌，但日本未核准；引用一篇中國研究：90 位中度上皮內腫瘤至 cT1a 的病人做 1–4 次 RFA，78 位病灶消失、12 位殘留，消失者之後 3 位復發為黏膜下癌、8 位復發中高度上皮內腫瘤，結論是 RFA 對中度上皮內腫瘤至 cT1a 食道癌「效果不足」（印刷頁 459–460）。JES 2022 食道癌診療指引未提 RFA。所以「RFA 是指引首選」的說法找不到指引依據。"
+        },
+        {
+          "text": "全周病灶：Japan Gastroenterological Endoscopy Society（JGES，日本消化內視鏡學會）2020 對臨床判定 cEP／LPM、長度 ≤ 50 mm 的全周病灶，弱建議 endoscopic resection（ER，內視鏡切除，包含 EMR／ESD），並須做狹窄預防；全周 > 5 cm 者 ESD 後狹窄難治，可轉介外科評估。"
+        },
+        {
+          "text": "大型病灶：en bloc 率較低、狹窄率較高；治療前最重要的第一步是確認侵犯深度。"
+        },
+        {
+          "text": "胃食道交界的隆起型病灶（0-Is）在慢性逆流病人要想到 Barrett 腺癌；cT1N0 可選 diagnostic ESD 或食道切除。RFA 只處理平坦黏膜。"
+        }
+      ]
+    },
+    {
+      "h": "ESD 併發症與狹窄預防",
+      "points": [
+        {
+          "text": "食道 ESD 併發症：術中穿孔、延遲性出血、吸入性肺炎、狹窄。大型病灶最主要的問題是狹窄。"
+        },
+        {
+          "text": "黏膜缺損 > 3/4 周徑時，不預防則狹窄率高。預防用類固醇：局部注射 triamcinolone、口服 prednisolone；近全周或範圍大時，也有主張兩者合併（待查證，指引未明定優於單用）。"
+        },
+        {
+          "text": "狹窄發生後以內視鏡氣球擴張為主，可在擴張後局部注射類固醇；最佳方式尚無定論。"
+        }
+      ]
+    },
+    {
+      "h": "LVI 是什麼？為什麼切乾淨仍可能要追加治療",
+      "table": {
+        "head": [
+          "項目",
+          "意思／判讀"
+        ],
+        "rows": [
+          [
+            "LVI（lymphovascular invasion）",
+            "病理看到癌細胞侵犯淋巴管或血管；中文為淋巴管／血管侵犯。"
+          ],
+          [
+            "Ly、V",
+            "日本病理另列 Ly＝淋巴管侵犯、V＝靜脈侵犯；0 表示未見，1 表示有。"
+          ],
+          [
+            "深度、切緣、LVI",
+            "深度看癌長多深；切緣看局部是否切乾淨；LVI 看是否已進入可能散播的管道。"
+          ],
+          [
+            "LVI 陽性 ≠ 淋巴結轉移已確診",
+            "它是轉移風險指標；淋巴結轉移屬 N 分期，是另一項判斷。"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "R0（切緣陰性）不等於一定治癒：即使局部腫瘤完整切除，LVI 陽性仍屬高風險／非治癒切除，須完整分期並多專科討論追加治療。"
+        },
+        {
+          "text": "JES／IPCL 是內視鏡觀察的血管型態，用來估計深度；LVI 是病理結果，不能看到 B1 就認定 LVI 陰性，也不能把 B3 直接當成 LVI 陽性。"
+        }
+      ]
+    },
+    {
+      "h": "ESD 後病理與追加治療",
+      "table": {
+        "head": [
+          "ESD 病理（R0、en bloc）",
+          "處置"
+        ],
+        "rows": [
+          [
+            "pT1a-EP／LPM，無 LVI",
+            "治癒切除，追蹤"
+          ],
+          [
+            "pT1a-MM 或 pT1b-SM1，無 LVI",
+            "ESGE 2022：分化好、SM1 且 ≤ 20 mm 屬低風險，一般追蹤"
+          ],
+          [
+            "LVI 陽性、SM2、垂直切緣陽性",
+            "非治癒切除：完整分期，多專科討論追加食道切除或 CRT"
+          ]
+        ]
+      },
+      "points": [
+        {
+          "text": "黏膜內癌合併 LVI：追加 CRT 並定期追蹤內視鏡與 CT 是可接受的選項；無法密集追蹤或極度擔心再發者，可說明食道切除。"
+        },
+        {
+          "text": "頭頸癌病人是食道異時性鱗癌的高風險族群，要以碘染色或 NBI 篩檢與追蹤；治療後都要戒菸、酒、檳榔。"
+        },
+        {
+          "text": "食道癌整體五年存活率不到一半；T1a 經內視鏡完整治療，五年存活率可超過八成（待查證）。"
+        }
+      ]
+    },
+    {
+      "h": "Barrett 腺癌切除後怎麼辦（ESGE 2023）",
+      "table": {
+        "head": [
+          "切除後病理",
+          "風險",
+          "處置"
+        ],
+        "rows": [
+          [
+            "pT1a，分化好或中等，無 LVI，R0",
+            "治癒",
+            "追蹤；殘留的 Barrett 黏膜再燒灼"
+          ],
+          [
+            "pT1b ≤ 500 µm，無 LVI，非低分化",
+            "低風險",
+            "可內視鏡治療，在專家中心以內視鏡、EUS、CT／PET-CT 密切追蹤"
+          ],
+          [
+            "> 500 µm、LVI 陽性或低分化",
+            "高風險",
+            "完整分期，多專科討論追加化療、放療或手術"
+          ]
+        ],
+        "note": "此表是 Barrett 背景的食道腺癌（EAC）。鱗狀細胞癌切除後的判讀標準不同，見上節「ESD 後病理與追加治療」。Barrett 的監測與 EET 見 Barrett 筆記。"
+      },
+      "links": [
+        {
+          "href": "notes/barrett.html",
+          "text": "Barrett 筆記：監測間隔、分化不良與 EET"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "依 JES，早期食道癌指 T1a（黏膜內），到黏膜下層者稱表淺癌；有些教材把早期癌定義為「到黏膜下層」，讀文獻時先看用哪個定義。"
+    },
+    {
+      "text": "B1 預測 EP／LPM；B2 預測 MM／SM1（SM1 已屬 T1b）；B3 預測 SM2 以深，不適合 ESD。「可能為 T1b」對 B2、B3 成立，只有 B1 不成立。"
+    },
+    {
+      "text": "B1 的 97.5%／72.9% 是預測 EP／LPM 深度的數字（研究對象全是癌），不是診斷癌的數字；IPCL 異常不能取代切片，也不能省略分期。"
+    },
+    {
+      "text": "EUS 不比放大內視鏡準；懷疑黏膜下侵犯也不代表一定不能內視鏡切除。"
+    },
+    {
+      "text": "切片為 SCC 或 HGD，術前是否先做胸部 CT 說法不一：ESGE 2022 不建議常規做，懷疑較深侵犯時才考慮分期。"
+    },
+    {
+      "text": "RFA 的作用深度不到黏膜下層，也沒有檢體。"
+    },
+    {
+      "text": "懷疑淋巴結轉移時，食道切除不是唯一選擇，根治性 CRT 也是選項。"
+    },
+    {
+      "text": "表淺潰瘍但未見深部侵犯，不需要直接手術。"
+    },
+    {
+      "text": "大型食道病灶 ESD 最常見的問題是狹窄，不是出血與穿孔。"
+    },
+    {
+      "text": "胃的 ESD 黏膜下侵犯容許深度不是三者最深，大腸才是。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Prediction of the invasion depth of superficial squamous cell carcinoma based on microvessel morphology: magnifying endoscopic classification of the Japan Esophageal Society",
+      "org": "Oyama T, et al. Esophagus 14:105–112",
+      "year": 2017,
+      "url": "https://doi.org/10.1007/s10388-016-0527-7"
+    },
+    {
+      "title": "Japanese Classification of Esophageal Cancer, 11th Edition: part I",
+      "org": "Japan Esophageal Society. Esophagus 14:1–36",
+      "year": 2017,
+      "url": "https://doi.org/10.1007/s10388-016-0551-7"
+    },
+    {
+      "title": "Endoscopic submucosal dissection/endoscopic mucosal resection guidelines for esophageal cancer (JGES)",
+      "org": "Ishihara R, et al. Dig Endosc 32:452–493",
+      "year": 2020,
+      "url": "https://doi.org/10.1111/den.13654"
+    },
+    {
+      "title": "Endoscopic submucosal dissection for superficial gastrointestinal lesions: ESGE Guideline – Update 2022",
+      "org": "Pimentel-Nunes P, et al. Endoscopy 54:591–622",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1811-7025"
+    },
+    {
+      "title": "High rate of over-staging of Barrett's neoplasia with endoscopic ultrasound: systemic review and meta-analysis",
+      "org": "Qumseya BJ, et al. Dig Liver Dis 50:438–445",
+      "year": 2018,
+      "url": "https://doi.org/10.1016/j.dld.2018.02.005"
+    },
+    {
+      "title": "Multi-institutional questionnaire on treatment strategies for superficial entire circumferential esophageal squamous cell carcinoma",
+      "org": "Kadota T, et al. DEN Open 3:e206",
+      "year": 2023,
+      "url": "https://doi.org/10.1002/deo2.206"
+    },
+    {
+      "title": "Japanese Classification of Esophageal Cancer, 12th Edition: Part I（Ly／V 病理定義）",
+      "org": "Japan Esophageal Society. Esophagus",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s10388-024-01054-y"
+    },
+    {
+      "title": "JES 原圖重用授權：Creative Commons Attribution 4.0",
+      "org": "Oyama T, et al. 原圖 Figures 1–5；未修改",
+      "year": 2017,
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "Japanese Classification of Esophageal Cancer, 11th Edition: part I（Fig. 1-3 深度分類圖）",
+      "org": "Japan Esophageal Society. Esophagus 14:1–36",
+      "year": 2017,
+      "url": "https://doi.org/10.1007/s10388-016-0551-7"
+    },
+    {
+      "title": "Current status of endoscopic detection, characterization and staging of superficial esophageal squamous cell carcinoma",
+      "org": "Ishihara R, Muto M. Jpn J Clin Oncol 52:799–805",
+      "year": 2022,
+      "url": "https://doi.org/10.1093/jjco/hyac064"
+    },
+    {
+      "title": "Diagnosis and management of Barrett esophagus: ESGE Guideline",
+      "org": "Weusten BLAM, et al. Endoscopy 55:1124–1146",
+      "year": 2023,
+      "url": "https://doi.org/10.1055/a-2176-2440"
+    },
+    {
+      "title": "Esophageal cancer practice guidelines 2022 edited by the Japan Esophageal Society: part 1",
+      "org": "Kitagawa Y, et al. Esophagus 20:343–372",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s10388-023-00993-2"
+    },
+    {
+      "title": "Esophageal cancer practice guidelines 2022 edited by the Japan Esophageal Society: part 2",
+      "org": "Kitagawa Y, et al. Esophagus 20:373–389",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s10388-023-00994-1"
+    }
+  ],
+  "remarks": [
+    "放大內視鏡 LR+ ≈ 3.6 只是小到中度的提升；Oyama 2017 的受試者全是癌，97.5%／72.9% 是 B1 區分 EP／LPM 與較深病灶的數字，不是區分癌與非癌。",
+    "EUS 準確度：Barrett 腫瘤 pooled accuracy 74.6%（Qumseya 2018）；表淺食道癌 sensitivity／specificity 約 85%（Thosani 2012），研究間異質性大。",
+    "JGES 2020 建議 > 3/4 周缺損使用類固醇預防（局部或口服），未明定合併優於單用。",
+    "T1a SCC 合併 LVI「高達 50% 有淋巴結轉移」的數字未查證；JGES 2020 對 LVI 陽性者建議追加治療（手術或 CRT）。"
+  ]
+}

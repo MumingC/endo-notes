@@ -1,0 +1,391 @@
+{
+  "frame": "胰臟囊腫的處置靠兩個問題：是不是 mucinous（有惡性潛能），以及有沒有高風險特徵。\n• 先看影像型態與有無「增強」的結節（CT/MRI、EUS、CE-EUS）。\n• 不確定時以 EUS-FNA 抽囊液：CEA、glucose、string test、amylase、cytology 判斷種類。\n• 再依絕對／相對手術適應症決定手術或追蹤。",
+  "abbr": "IPMN intraductal papillary mucinous neoplasm（胰管內乳突黏液性腫瘤）｜MCN mucinous cystic neoplasm（黏液性囊性腫瘤）｜SCN serous cystic neoplasm（漿液性囊性腫瘤）｜MPD main pancreatic duct（主胰管）｜EUS-FNA endoscopic ultrasound-guided fine-needle aspiration（內視鏡超音波導引細針抽吸）｜CE-EUS contrast-enhanced endoscopic ultrasonography（對比增強內視鏡超音波）｜CEA carcinoembryonic antigen（癌胚抗原）｜HGD high-grade dysplasia（高度異生）｜PDAC pancreatic ductal adenocarcinoma（胰管腺癌）｜CTC circulating tumor cell（循環腫瘤細胞）｜GPC1 glypican-1（磷脂醯肌醇蛋白聚醣1）｜AGA American Gastroenterological Association（美國胃腸科醫學會）｜MRCP magnetic resonance cholangiopancreatography（磁振膽胰管攝影）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（20項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "IPMN",
+            "intraductal papillary mucinous neoplasm",
+            "胰管內乳突黏液性腫瘤"
+          ],
+          [
+            "MCN",
+            "mucinous cystic neoplasm",
+            "黏液性囊性腫瘤"
+          ],
+          [
+            "SCN",
+            "serous cystic neoplasm",
+            "漿液性囊性腫瘤"
+          ],
+          [
+            "MPD",
+            "main pancreatic duct",
+            "主胰管"
+          ],
+          [
+            "EUS-FNA",
+            "endoscopic ultrasound-guided fine-needle aspiration",
+            "內視鏡超音波導引細針抽吸"
+          ],
+          [
+            "CE-EUS",
+            "contrast-enhanced endoscopic ultrasonography",
+            "對比增強內視鏡超音波"
+          ],
+          [
+            "CEA",
+            "carcinoembryonic antigen",
+            "癌胚抗原"
+          ],
+          [
+            "HGD",
+            "high-grade dysplasia",
+            "高度異生"
+          ],
+          [
+            "PDAC",
+            "pancreatic ductal adenocarcinoma",
+            "胰管腺癌"
+          ],
+          [
+            "CTC",
+            "circulating tumor cell",
+            "循環腫瘤細胞"
+          ],
+          [
+            "GPC1",
+            "glypican-1",
+            "磷脂醯肌醇蛋白聚醣1"
+          ],
+          [
+            "BD",
+            "branch duct",
+            "分支胰管；本篇不是腫瘤出芽分級"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "HRS",
+            "high-risk stigmata",
+            "高風險徵象"
+          ],
+          [
+            "KRAS",
+            "KRAS proto-oncogene, GTPase",
+            "KRAS原癌基因；屬基因符號"
+          ],
+          [
+            "MD",
+            "main duct",
+            "主胰管型"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "MRCP",
+            "magnetic resonance cholangiopancreatography",
+            "磁振膽胰管攝影"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "囊液分析：分辨 mucinous 與 non-mucinous",
+      "table": {
+        "head": [
+          "指標",
+          "偏 mucinous（IPMN／MCN）",
+          "偏 non-mucinous"
+        ],
+        "rows": [
+          [
+            "CEA",
+            "≥ 192 ng/mL",
+            "< 5 ng/mL：SCN 或偽囊腫"
+          ],
+          [
+            "Glucose",
+            "< 50 mg/dL",
+            "接近血糖值"
+          ],
+          [
+            "String test（黏稠度）",
+            "陽性，可拉成長絲",
+            "陰性"
+          ],
+          [
+            "Amylase",
+            "IPMN 與胰管相通，可偏高",
+            "偽囊腫很高；< 250 U/L 幾乎排除偽囊腫"
+          ],
+          [
+            "Cytology",
+            "specificity 高、sensitivity 低",
+            "—"
+          ]
+        ],
+        "note": "CEA 切點 192 ng/mL 出自 Brugge 2004（準確度 79%）；glucose 切點 50 mg/dL 出自 Mohan 2022 統合分析（sensitivity 約 90%、specificity 約 85%）；CEA < 5 與 amylase < 250 出自 van der Waaij 2005。CEA 不能分辨 IPMN 與 MCN，也不能判斷良惡性。"
+      },
+      "points": [
+        {
+          "text": "EUS-FNA 結合 cytology、CEA 與生化，比單看 EUS 型態更能分辨囊腫種類（European 2018）。"
+        },
+        {
+          "text": "分辨 mucinous 與 non-mucinous：cytology sensitivity 54%、specificity 93%（Thornton 2013）；European 2018 引用的統合分析為 42%／99%。"
+        },
+        {
+          "text": "分辨 IPMN 良惡性（HGD 或癌）：cytology sensitivity 64.8%、specificity 90.6%（Suzuki 2014）。Cytology 陰性不能排除惡性。"
+        },
+        {
+          "text": "Brugge 2004：CEA 的準確度 79%，高於 EUS 型態（51%）與 cytology（59%）；沒有任何檢查組合優於單獨 CEA。"
+        },
+        {
+          "text": "SCN 囊液：CEA、CA19-9 低，黏稠度低，amylase 低。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "蜂巢狀小囊、低 CEA 等共同支持 SCN。"
+        },
+        {
+          "text": "B-mode 類似囊內結節、顯影後卻不增強 → mucus clot，不是有血流的 mural nodule。"
+        },
+        {
+          "text": "魚嘴狀乳頭（fish-mouth papilla）合併主胰管擴張，考慮 main-duct IPMN。"
+        }
+      ]
+    },
+    {
+      "h": "影像特徵",
+      "points": [
+        {
+          "text": "SCN 典型為微小囊腫聚集的蜂巢狀（honeycomb），沒有增強結節。SCN 是良性，診斷明確且無症狀者追蹤 1 年，之後依症狀追蹤（European 2018）。"
+        },
+        {
+          "text": "CE-EUS 判讀囊內結節：會增強的是 mural nodule（有血流的腫瘤）；不增強的是 mucus clot。"
+        },
+        {
+          "text": "Main-duct IPMN 在十二指腸鏡下可見魚嘴狀乳頭（fish-mouth papilla）：乳頭開口擴大、有黏液流出，合併主胰管擴張。"
+        },
+        {
+          "text": "Kyoto 2024 國際指引把 EUS 影像與 EUS-FNA cytology 結果也納入高風險特徵（HRS）與 worrisome features 的判定。"
+        }
+      ]
+    },
+    {
+      "h": "IPMN 手術適應症（European 2018）",
+      "table": {
+        "head": [
+          "絕對適應症",
+          "相對適應症"
+        ],
+        "rows": [
+          [
+            "黃疸（腫瘤造成）",
+            "囊腫生長 ≥ 5 mm／年"
+          ],
+          [
+            "Enhancing mural nodule ≥ 5 mm",
+            "Enhancing mural nodule < 5 mm"
+          ],
+          [
+            "實質腫塊",
+            "血清 CA19-9 > 37 U/mL（無黃疸時）"
+          ],
+          [
+            "Cytology 陽性（HGD 或癌）",
+            "MPD 5–9.9 mm"
+          ],
+          [
+            "MPD ≥ 10 mm",
+            "囊腫 ≥ 40 mm"
+          ],
+          [
+            "—",
+            "新發糖尿病；IPMN 造成的急性胰臟炎"
+          ]
+        ],
+        "note": "絕對適應症：適合手術者應切除。相對適應症：可考慮手術；未手術者每 6 個月追蹤。MCN ≥ 40 mm、有症狀或有 mural nodule，也建議切除。"
+      },
+      "points": [
+        {
+          "text": "Main-duct IPMN 惡性比例高：MPD ≥ 10 mm 為絕對、5–9.9 mm 為相對手術適應症，適合手術者原則上切除。"
+        },
+        {
+          "text": "Mucinous 囊腫（CEA 高）合併反覆胰臟炎，屬有症狀的相對適應症，可考慮手術。"
+        }
+      ]
+    },
+    {
+      "h": "Liquid biopsy",
+      "points": [
+        {
+          "text": "Liquid biopsy 是從體液（血液、胰液）取得腫瘤訊息：胰液可驗 KRAS 突變；血液可驗 CTC 追蹤術後復發、驗 GPC1 陽性 exosome。"
+        },
+        {
+          "text": "Melo 2015：血中 GPC1 陽性 exosome 能把 PDAC 與健康者、良性胰臟疾病分開；5 位 IPMN 病人的值也高於良性胰臟疾病組。"
+        },
+        {
+          "text": "石蠟包埋組織（paraffin block）驗 KRAS 屬組織檢測，不是 liquid biopsy。"
+        }
+      ]
+    },
+    {
+      "h": "2026 AGA：高齡者胰臟囊腫何時停止追蹤",
+      "points": [
+        {
+          "text": "AGA 2026 clinical practice update（專家意見，未做系統性回顧，無證據等級）：重點在高齡或共病多的病人，權衡追蹤的好處與傷害，透過 shared decision-making 決定是否停止追蹤。"
+        },
+        {
+          "text": "任何年齡，共病多（age-adjusted Charlson comorbidity index ≥ 3–5）且偶然發現的囊腫（尤其低風險）：不建議常規追蹤，因胰臟癌造成的死亡少、介入風險高。"
+        },
+        {
+          "text": "「穩定 5 年」的定義：沒有每年長 ≥ 3 mm 或 2 年長 ≥ 6 mm，也沒有 worrisome features 或 HRS（依 International Association of Pancreatology 定義）。"
+        },
+        {
+          "text": "手術切除後：殘餘胰臟病理無 HGD 或癌者，照上述年齡規則追蹤，穩定 5 年可討論停止；病理有 HGD 者，只要仍可接受補全胰臟切除，以 MRI/MRCP 每 6 個月追蹤 2 年、之後每年；病理為癌者依腫瘤科指引。HGD 或癌切除後殘餘胰臟穩定 5 年，可與腫瘤團隊討論停止。"
+        }
+      ],
+      "table": {
+        "head": [
+          "族群",
+          "囊腫條件（穩定 5 年、無 worrisome features／HRS）",
+          "建議"
+        ],
+        "rows": [
+          [
+            "> 65 歲",
+            "≤ 15 mm",
+            "詳細討論後考慮停止追蹤"
+          ],
+          [
+            "> 75 歲",
+            "< 30 mm",
+            "討論持續追蹤的價值；病人了解小幅殘餘風險後可停止"
+          ],
+          [
+            "追蹤中出現足以排除手術的共病",
+            "即使曾有 worrisome features／HRS，只要沒有 HGD 或癌的證據",
+            "討論停止追蹤"
+          ]
+        ],
+        "note": "出自 AGA 2026 摘要中的 best practice advice 1–6（Das 2026）；同篇另有高齡者肝細胞癌追蹤建議，與本頁無關未列。全文未取得。"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": "囊液 glucose 低（< 50 mg/dL）才偏 mucinous。"
+    },
+    {
+      "text": "IPMN 囊液 cytology 對惡性的 sensitivity 低，陰性不能排除惡性。"
+    },
+    {
+      "text": "典型 SCN 幾乎不會惡性化；診斷明確又沒有症狀時，不需手術。"
+    },
+    {
+      "text": "CE-EUS 下不增強的囊內結節是黏液塊，不是 mural nodule。"
+    },
+    {
+      "text": "Cytology 沒有惡性細胞不代表良性、可以不追蹤；重抽囊液也不會改變有症狀 mucinous 囊腫的處置。"
+    },
+    {
+      "text": "魚嘴狀乳頭＋主胰管擴張是 main-duct IPMN，處置是手術；不是乳頭腫瘤或慢性胰臟炎，也不是放胰管支架。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "European evidence-based guidelines on pancreatic cystic neoplasms",
+      "org": "European Study Group on Cystic Tumours of the Pancreas. Gut 67:789–804",
+      "year": 2018,
+      "url": "https://doi.org/10.1136/gutjnl-2018-316027"
+    },
+    {
+      "title": "International evidence-based Kyoto guidelines for the management of intraductal papillary mucinous neoplasm of the pancreas",
+      "org": "Ohtsuka T, et al. Pancreatology 24:255–270",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.pan.2023.12.009"
+    },
+    {
+      "title": "Diagnosis of pancreatic cystic neoplasms: a report of the cooperative pancreatic cyst study",
+      "org": "Brugge WR, et al. Gastroenterology 126:1330–1336",
+      "year": 2004,
+      "url": "https://doi.org/10.1053/j.gastro.2004.02.013"
+    },
+    {
+      "title": "Cyst fluid analysis in the differential diagnosis of pancreatic cystic lesions: a pooled analysis",
+      "org": "van der Waaij LA, et al. Gastrointest Endosc 62:383–389",
+      "year": 2005,
+      "url": "https://doi.org/10.1016/s0016-5107(05)01581-6"
+    },
+    {
+      "title": "Intracystic glucose levels in differentiating mucinous from nonmucinous pancreatic cysts: systematic review and meta-analysis",
+      "org": "Mohan BP, et al. J Clin Gastroenterol 56:e131–e136",
+      "year": 2022,
+      "url": "https://doi.org/10.1097/MCG.0000000000001507"
+    },
+    {
+      "title": "EUS-guided FNA for the diagnosis of pancreatic cystic neoplasms: a meta-analysis",
+      "org": "Thornton GD, et al. Pancreatology 13:48–57",
+      "year": 2013,
+      "url": "https://doi.org/10.1016/j.pan.2012.11.313"
+    },
+    {
+      "title": "Diagnostic yield of EUS-FNA-based cytology distinguishing malignant and benign IPMNs: a systematic review and meta-analysis",
+      "org": "Suzuki R, et al. Pancreatology 14:380–384",
+      "year": 2014,
+      "url": "https://doi.org/10.1016/j.pan.2014.07.006"
+    },
+    {
+      "title": "Glypican-1 identifies cancer exosomes and detects early pancreatic cancer",
+      "org": "Melo SA, et al. Nature 523:177–182",
+      "year": 2015,
+      "url": "https://doi.org/10.1038/nature14581"
+    },
+    {
+      "title": "AGA clinical practice update on surveillance of pancreatic cystic lesions and hepatocellular carcinoma in older adults: expert review",
+      "org": "Das KK, et al. Clin Gastroenterol Hepatol (online ahead of print)",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.cgh.2026.08.005"
+    }
+  ],
+  "remarks": [
+    "European 2018 支持合併判讀 cytology、CEA 與生化；但 Brugge 2004 中沒有任何組合的準確度高於單獨 CEA（79%）。",
+    "Cytology 的 specificity／sensitivity：Thornton 2013 為 93%／54%，European 2018 引用的統合分析為 99%／42%。IPMN 囊液 cytology 惡性診斷率不高。",
+    "相對適應症在指引是「可考慮手術或每 6 個月追蹤」。"
+  ]
+}

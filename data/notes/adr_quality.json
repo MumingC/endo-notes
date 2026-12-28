@@ -1,0 +1,508 @@
+{
+  "frame": "大腸鏡品質的核心是「看得到、看得仔細、找得到」，最終以 ADR 衡量，因為 ADR 越高，PCCRC 越少。\n• 看得到：清腸品質（評分工具、給藥法、藥物選擇、高風險族群）。\n• 看得仔細：盲腸到達率、withdrawal time、輔助工具與 IEE。\n• 找得到：ADR 的定義與基準值；CADe 的證據目前只到偵測率，還沒到 PCCRC。",
+  "abbr": "ADR adenoma detection rate（腺瘤偵測率）｜PCCRC post-colonoscopy colorectal cancer（大腸鏡後大腸直腸癌）｜FIT fecal immunochemical test（糞便免疫潛血檢查）｜WT withdrawal time（退鏡時間）｜APC adenomas per colonoscopy（每次大腸鏡的腺瘤數；本篇不是氬電漿凝固）｜AMR adenoma miss rate（腺瘤漏診率）｜CADe computer-aided detection（電腦輔助偵測）｜AI artificial intelligence（人工智慧）｜IEE image-enhanced endoscopy（影像強化內視鏡）｜HD high-definition（高解析度）｜SSL sessile serrated lesion（無蒂鋸齒狀病變）｜SSLDR sessile serrated lesion detection rate（無蒂鋸齒狀病變偵測率）｜RCT randomized controlled trial（隨機對照試驗）｜BBPS Boston Bowel Preparation Scale（波士頓清腸品質評分量表）｜OBPS Ottawa Bowel Preparation Scale（渥太華清腸品質評分量表）｜PEG polyethylene glycol（聚乙二醇清腸劑；本篇不是經皮內視鏡胃造廔）｜PEG-ELS polyethylene glycol electrolyte lavage solution（聚乙二醇電解質清腸液）｜NaP sodium phosphate（磷酸鈉）｜OSP oral sodium phosphate（口服磷酸鈉）｜TCA tricyclic antidepressant（三環抗憂鬱劑）｜ACG American College of Gastroenterology（美國胃腸科醫學會）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜USMSTF US Multi-Society Task Force on Colorectal Cancer（美國大腸癌多學會工作小組）｜PEUGIC post-endoscopy upper gastrointestinal cancer（內視鏡後上消化道癌（胃鏡未發現、3 年內確診的上消化道癌））｜KPI key performance indicator（關鍵績效指標）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（26項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "ADR",
+            "adenoma detection rate",
+            "腺瘤偵測率"
+          ],
+          [
+            "PCCRC",
+            "post-colonoscopy colorectal cancer",
+            "大腸鏡後大腸直腸癌"
+          ],
+          [
+            "FIT",
+            "fecal immunochemical test",
+            "糞便免疫潛血檢查"
+          ],
+          [
+            "WT",
+            "withdrawal time",
+            "退鏡時間"
+          ],
+          [
+            "APC",
+            "adenomas per colonoscopy",
+            "每次大腸鏡的腺瘤數；本篇不是氬電漿凝固"
+          ],
+          [
+            "AMR",
+            "adenoma miss rate",
+            "腺瘤漏診率"
+          ],
+          [
+            "CADe",
+            "computer-aided detection",
+            "電腦輔助偵測"
+          ],
+          [
+            "AI",
+            "artificial intelligence",
+            "人工智慧"
+          ],
+          [
+            "IEE",
+            "image-enhanced endoscopy",
+            "影像強化內視鏡"
+          ],
+          [
+            "HD",
+            "high-definition",
+            "高解析度"
+          ],
+          [
+            "SSL",
+            "sessile serrated lesion",
+            "無蒂鋸齒狀病變"
+          ],
+          [
+            "SSLDR",
+            "sessile serrated lesion detection rate",
+            "無蒂鋸齒狀病變偵測率"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "BBPS",
+            "Boston Bowel Preparation Scale",
+            "波士頓清腸品質評分量表"
+          ],
+          [
+            "OBPS",
+            "Ottawa Bowel Preparation Scale",
+            "渥太華清腸品質評分量表"
+          ],
+          [
+            "PEG",
+            "polyethylene glycol",
+            "聚乙二醇清腸劑；本篇不是經皮內視鏡胃造廔"
+          ],
+          [
+            "PEG-ELS",
+            "polyethylene glycol electrolyte lavage solution",
+            "聚乙二醇電解質清腸液"
+          ],
+          [
+            "NaP",
+            "sodium phosphate",
+            "磷酸鈉"
+          ],
+          [
+            "OSP",
+            "oral sodium phosphate",
+            "口服磷酸鈉"
+          ],
+          [
+            "TCA",
+            "tricyclic antidepressant",
+            "三環抗憂鬱劑"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "USMSTF",
+            "US Multi-Society Task Force on Colorectal Cancer",
+            "美國大腸癌多學會工作小組"
+          ],
+          [
+            "PEUGIC",
+            "post-endoscopy upper gastrointestinal cancer",
+            "內視鏡後上消化道癌（胃鏡未發現、3 年內確診的上消化道癌）"
+          ],
+          [
+            "KPI",
+            "key performance indicator",
+            "關鍵績效指標"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "ADR：最重要的品質指標",
+      "points": [
+        {
+          "text": "ADR = 接受大腸鏡者中，至少發現一顆經病理證實之腺瘤的比例。是目前最廣為接受、最具臨床意義的大腸鏡品質指標。"
+        },
+        {
+          "text": "ADR 與 PCCRC 的發生率與死亡率呈負相關：ADR 每增加 1%，PCCRC 風險下降約 3%、致死性 PCCRC 下降約 5%（Corley 2014）。"
+        },
+        {
+          "text": "Kaiser 後續研究（Schottinger 2022）得到相同結果，且這個關係延伸到 ADR > 40%（Rex 2024 引述）。"
+        },
+        {
+          "text": "個別醫師 ADR 提升後，其病人的 interval cancer 與死亡風險較低（Kaminski 2017，觀察性世代研究）。這是支持「提升 ADR 有益」最直接的證據，但不是隨機試驗。"
+        }
+      ]
+    },
+    {
+      "h": "Boston 清腸評分：0–3 實際影像",
+      "figs": [
+        {
+          "src": "img/bbps_2024_fig1.jpg",
+          "cap": "Boston Bowel Preparation Scale（BBPS，波士頓清腸評分）各腸段實例：a=0，固體糞便擋住；b=1，仍有部分黏膜看不清；c=2，少量殘留但黏膜可看清；d=3，黏膜清楚且無殘留。評分在沖洗與吸引後做；三段各 0–3 分，不是整條大腸只給一個 0–3。Scientific Reports 2024，Figure 1，CC BY 4.0，未修改。"
+        }
+      ]
+    },
+    {
+      "h": "ACG／ASGE 2024 品質指標基準值",
+      "table": {
+        "head": [
+          "指標",
+          "目標"
+        ],
+        "rows": [
+          [
+            "ADR（≥ 45 歲篩檢、追蹤、診斷性；不含 FIT 陽性）",
+            "≥ 35%（男 40%、女 30%）"
+          ],
+          [
+            "ADR（FIT 等糞便檢查陽性者）",
+            "≥ 50%"
+          ],
+          [
+            "清腸適當率",
+            "≥ 90%"
+          ],
+          [
+            "盲腸到達率（附照片記錄）",
+            "≥ 95%"
+          ],
+          [
+            "Withdrawal time（無切片、無切除的正常檢查）",
+            "平均 ≥ 8 分鐘"
+          ],
+          [
+            "4–9 mm 病灶以 cold snare 切除",
+            "≥ 90%"
+          ],
+          [
+            "Sessile Serrated Lesion Detection Rate（SSLDR，無蒂鋸齒狀病變偵測率）",
+            "≥ 6%"
+          ]
+        ],
+        "note": "Insertion time（進鏡到盲腸的時間）不是品質指標。"
+      },
+      "points": [
+        {
+          "text": "Sessile Serrated Lesion（SSL，無蒂鋸齒狀病變）的偵測率，英文為 Sessile Serrated Lesion Detection Rate（SSLDR）：符合統計條件的檢查中，至少切除一顆並經病理確認為 SSL 的大腸鏡檢查數 ÷ 同一統計族群的檢查總數 × 100%。一次找到多顆仍只計一次；例如100次符合條件的檢查中有6次找到SSL，偵測率為6%。此2024指標以≥45歲、符合條件的篩檢／監測／症狀診斷大腸鏡為統計對象；統計時須沿用指引的納入／排除條件，不能把任意族群的比例直接與品質門檻比較。"
+        },
+        {
+          "text": "篩檢起始年齡下修到 45 歲後，ADR 改以 ≥ 45 歲計算，但基準值沒有下修：45–49 歲的腺瘤盛行率只比 50–54 歲略低。"
+        },
+        {
+          "text": "FIT 陽性者腺瘤盛行率高，ADR 目標要另外訂（≥ 50%），且不與一般 ADR 混算；訂 35% 太低。"
+        },
+        {
+          "text": "台灣篩檢計畫：FIT 篩檢已證實可降低大腸癌死亡率；本土研究顯示 FIT 的糞便血紅素濃度越高，日後發生大腸鏡間隔癌的風險越高。"
+        }
+      ]
+    },
+    {
+      "h": "提升 ADR 的方法",
+      "points": [
+        {
+          "text": "良好清腸、精進退鏡技術（清洗、抽吸、轉動、反覆觀察皺褶後方）、HD 內視鏡與 IEE、前端加裝 mucosa exposure 工具（cap、Endocuff 等），都可提升 ADR。"
+        },
+        {
+          "text": "隨機試驗：withdrawal time 9 分鐘的偵測率高於 6 分鐘；2024 指標把 WT 下限由 6 分鐘提高到 8 分鐘。"
+        },
+        {
+          "text": "右側大腸做第二次觀察（second look）可增加偵測；定期監測並回饋個別醫師的 ADR 與 WT，是品質改善的主要手段。"
+        }
+      ]
+    },
+    {
+      "h": "清腸品質評分",
+      "table": {
+        "head": [
+          "量表",
+          "評分方式",
+          "評分時機"
+        ],
+        "rows": [
+          [
+            "Boston Bowel Preparation Scale（BBPS，波士頓清腸品質評分量表）",
+            "右、橫、左三段各 0–3 分，總分 0–9，分數越高越乾淨",
+            "清洗、抽吸後"
+          ],
+          [
+            "Ottawa Bowel Preparation Scale（OBPS，渥太華清腸品質評分量表）",
+            "三段各 0–4 分＋全大腸液體量 0–2 分，總分 0–14，分數越高越差",
+            "清洗、抽吸前（依需要的清洗程度評分）"
+          ],
+          [
+            "Aronchick",
+            "依黏膜被糞便或液體覆蓋的比例，分 excellent 到 inadequate",
+            "清洗、抽吸前"
+          ]
+        ],
+        "note": "BBPS 的「適當」是總分 ≥ 6 且每段 ≥ 2；總分 9、每段 3 是最佳，不是適當的門檻。"
+      },
+      "points": [
+        {
+          "text": "清腸品質與 interval cancer 呈負相關；報告要記錄清腸品質，並據此建議下次檢查時間（清腸不適當時要提早重做）。"
+        }
+      ]
+    },
+    {
+      "h": "清腸給藥法與藥物",
+      "points": [
+        {
+          "text": "Split dose：前一晚喝一半，檢查當天早上喝另一半；是 ESGE 2019 與 US MSTF 2025 建議的標準。"
+        },
+        {
+          "text": "Same-day dose：全部在檢查當天喝；ESGE 2019 與 US MSTF 2025 認為下午檢查時可替代 split dose。"
+        },
+        {
+          "text": "最後一劑在檢查前 5 小時內開始，至少在檢查前 2 小時喝完（ESGE 2019）。"
+        },
+        {
+          "text": "PEG 類（高或低容量）與經驗證的非 PEG 類皆可常規使用；腎功能不佳、心衰竭、肝硬化、電解質異常者選 PEG。低容量 PEG＋bisacodyl 與高容量 PEG 效果相當、耐受性較好。"
+        },
+        {
+          "text": "口服磷酸鈉（NaP／OSP）可造成急性磷酸鹽腎病變與電解質異常，腎功能受損、電解質不平衡、心臟病者不應使用，也不是優先選項。"
+        },
+        {
+          "text": "清腸不良的危險因子：住院、便秘、使用 opioid 或 TCA、糖尿病、肥胖、中風、Parkinson's、肝硬化、腹部手術史、男性。"
+        }
+      ]
+    },
+    {
+      "h": "AI／CADe 的證據",
+      "table": {
+        "head": [
+          "結果",
+          "RCT 統合分析（至 2024）"
+        ],
+        "rows": [
+          [
+            "ADR、APC",
+            "上升（ADR 約 37% → 45%）"
+          ],
+          [
+            "AMR",
+            "下降"
+          ],
+          [
+            "Advanced neoplasia",
+            "每次檢查的數目無差異；偵測率僅小幅上升"
+          ],
+          [
+            "PCCRC",
+            "尚無證據"
+          ],
+          [
+            "代價",
+            "多切除非腫瘤性息肉、WT 略增"
+          ]
+        ],
+        "note": "增加的主要是小腺瘤；AMR 下降來自 tandem 設計的 RCT。部分真實世界（非隨機）研究則未見 ADR 顯著提升。"
+      },
+      "points": [
+        {
+          "text": "CADe 提醒「畫面上出現的」病灶，無法補足沒有暴露出來的黏膜；退鏡與黏膜暴露技巧的差異仍要靠訓練與回饋。"
+        },
+        {
+          "text": "CADe 對經驗較少的醫師可能幫助較大，但研究結果不一致。"
+        }
+      ]
+    },
+    {
+      "h": "2025 英國共識：降低 PEUGIC 的胃鏡 KPI",
+      "table": {
+        "head": [
+          "主要 KPI",
+          "最低標準"
+        ],
+        "rows": [
+          [
+            "【機構】監測 PEUGIC 率",
+            "≤ 7%"
+          ],
+          [
+            "【機構】排程不過滿",
+            "每節 < 10 點（英國 1 點約 15 分鐘，一次診斷性胃鏡算 1 點）"
+          ],
+          [
+            "【機構】外部認證",
+            "所有機構"
+          ],
+          [
+            "【機構】癌前病變監測排在專屬時段、由受過訓練者執行",
+            "> 90% 的監測胃鏡"
+          ],
+          [
+            "【醫師】檢查時間",
+            "≥ 7 分鐘"
+          ],
+          [
+            "【醫師】早期上消化道腫瘤辨識訓練",
+            "所有醫師"
+          ],
+          [
+            "【醫師】記錄黏膜可見度，不佳時用黏膜清潔劑",
+            "> 90% 的診斷性胃鏡"
+          ],
+          [
+            "【醫師】提供靜脈鎮靜",
+            "未訂標準（所有適合的病人都應提供）"
+          ],
+          [
+            "【醫師】癌相關或癌前病變依建議數目切片",
+            "> 90%"
+          ],
+          [
+            "【醫師】年胃鏡量",
+            "> 100 例／年"
+          ]
+        ],
+        "note": "次要 KPI：癌前病變偵測率、高風險者用影像強化、重要部位拍照（> 90%）、腫瘤偵測率、AI。證據多為低至中等，參與者全部來自英國，刊於 United European Gastroenterology Journal。"
+      },
+      "points": [
+        {
+          "text": "PEUGIC 定義：上消化道癌確診前 3 年內做過一次沒找到癌的胃鏡。英格蘭全國約 8.5%，各機構差到 3 倍；舊的英國目標是 < 10%，此共識以第 25 百分位訂出新基準 ≤ 7%。"
+        },
+        {
+          "text": "檢查時間 ≥ 7 分鐘的依據：平均檢查時間超過 7 分鐘的醫師，上消化道癌偵測率較高。這是胃鏡的品質指標，和大腸鏡的退鏡時間分開記。"
+        },
+        {
+          "text": "黏膜清潔：simethicone 能明顯改善視野；已先給 simethicone 時再加 N-acetylcysteine 不再改善可見度。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "ADR 基準值是 ≥ 35%（FIT 陽性 ≥ 50%）；不是 5%，也不是 25%。ADR 30% 與 25% 的 PCCRC 風險不同。"
+    },
+    {
+      "text": "篩檢年齡下修到 45 歲，ADR 基準值不下修。"
+    },
+    {
+      "text": "Insertion time 不是品質指標；withdrawal time 才是。"
+    },
+    {
+      "text": "BBPS 適當清腸是總分 ≥ 6 且每段 ≥ 2；不是總分 ≥ 9 且每段 ≥ 3。"
+    },
+    {
+      "text": "BBPS 在清洗後評分；OBPS 與 Aronchick 在清洗前評分。"
+    },
+    {
+      "text": "清腸首選 split dose 的 PEG 或經驗證製劑；NaP 不是優先選項，腎、心、電解質問題者禁用。"
+    },
+    {
+      "text": "女性不是清腸不良的危險因子；男性才是。"
+    },
+    {
+      "text": "CADe 已證實提升 ADR 與 APC；尚未證實能減少 PCCRC，對 advanced neoplasia 的幫助也不是最大。"
+    },
+    {
+      "text": "台灣大腸癌篩檢現行（2025 起）對象是 45–74 歲，以及 40–44 歲有家族史者，每 2 年一次 FIT；不是 40–79 歲。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Quality indicators for colonoscopy",
+      "org": "Rex DK, et al. Am J Gastroenterol 119:1754–1780",
+      "year": 2024,
+      "url": "https://doi.org/10.14309/ajg.0000000000002972"
+    },
+    {
+      "title": "Adenoma detection rate and risk of colorectal cancer and death",
+      "org": "Corley DA, et al. N Engl J Med 370:1298–1306",
+      "year": 2014,
+      "url": "https://doi.org/10.1056/NEJMoa1309086"
+    },
+    {
+      "title": "Association of physician adenoma detection rates with postcolonoscopy colorectal cancer",
+      "org": "Schottinger JE, et al. JAMA 327:2114–2122",
+      "year": 2022,
+      "url": "https://doi.org/10.1001/jama.2022.6644"
+    },
+    {
+      "title": "Increased rate of adenoma detection associates with reduced risk of colorectal cancer and death",
+      "org": "Kaminski MF, et al. Gastroenterology 153:98–105",
+      "year": 2017,
+      "url": "https://doi.org/10.1053/j.gastro.2017.04.006"
+    },
+    {
+      "title": "Bowel preparation for colonoscopy: ESGE guideline – update 2019",
+      "org": "Hassan C, et al. Endoscopy 51:775–794",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0959-0505"
+    },
+    {
+      "title": "Optimizing bowel preparation quality for colonoscopy: consensus recommendations by the US Multi-Society Task Force on Colorectal Cancer",
+      "org": "Jacobson BC, et al. Gastrointest Endosc 101:702–732",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.gie.2025.02.010"
+    },
+    {
+      "title": "Optimizing adequacy of bowel cleansing for colonoscopy: recommendations from the US Multi-Society Task Force on Colorectal Cancer",
+      "org": "Johnson DA, et al. Gastroenterology 147:903–924",
+      "year": 2014,
+      "url": "https://doi.org/10.1053/j.gastro.2014.07.002"
+    },
+    {
+      "title": "The Boston bowel preparation scale: a valid and reliable instrument for colonoscopy-oriented research",
+      "org": "Lai EJ, et al. Gastrointest Endosc 69:620–625",
+      "year": 2009,
+      "url": "https://doi.org/10.1016/j.gie.2008.05.057"
+    },
+    {
+      "title": "Artificial intelligence-assisted colonoscopy for polyp detection: a systematic review and meta-analysis",
+      "org": "Soleymanjahi S, et al. Ann Intern Med 177:1652–1663",
+      "year": 2024,
+      "url": "https://doi.org/10.7326/ANNALS-24-00981"
+    },
+    {
+      "title": "Boston bowel preparation scale score 6 has more missed lesions compared with 7–9（Figure 1）",
+      "org": "Scientific Reports",
+      "year": 2024,
+      "url": "https://doi.org/10.1038/s41598-024-52244-8"
+    },
+    {
+      "title": "Consensus on upper gastrointestinal endoscopy key performance indicators to reduce post endoscopy upper gastrointestinal cancer",
+      "org": "Kamran U, et al. United European Gastroenterol J 13:1438–1445",
+      "year": 2025,
+      "url": "https://doi.org/10.1002/ueg2.70001"
+    }
+  ],
+  "remarks": [
+    "低容量 PEG＋bisacodyl 與高容量 PEG 效果相當（非劣性），優點在耐受性。",
+    "指引只定義「適當」為 BBPS 總分 ≥ 6 且每段 ≥ 2，沒有「6–7 分 = 良好」的正式分級。",
+    "Same-day 清腸：ESGE 2019 為最後一劑在 5 小時內開始、至少 2 小時前完成；US MSTF 2025 認為 same-day 用於上午檢查效果較差，只建議作為下午檢查的替代。",
+    "AI：Soleymanjahi 2024 統合分析顯示 advanced neoplasia 偵測率小幅上升（RR 1.16），每次檢查的數目無差異。",
+    "清腸不良危險因子清單取自 US MSTF 2014，未逐條核對。"
+  ]
+}

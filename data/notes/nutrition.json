@@ -1,0 +1,154 @@
+{
+  "frame": "選擇腸道營養途徑，先問兩個問題：要餵多久（< 4 週或 > 4 週）、胃排空正常嗎？\n• 短期走鼻孔（鼻胃管或鼻腸管），長期改經皮（PEG 或空腸途徑）。\n• 胃排空正常走胃，胃排空異常或吸入風險高才走空腸。\n• 腸道能用就不用全靜脈營養。",
+  "abbr": "NG nasogastric tube（鼻胃管）｜PEG percutaneous endoscopic gastrostomy（經皮內視鏡胃造廔術）｜PEJ percutaneous endoscopic jejunostomy（經皮內視鏡空腸造廔術）｜PEG-J percutaneous endoscopic gastrostomy with jejunal extension（經皮內視鏡胃造廔加空腸延伸管）｜TPN total parenteral nutrition（全靜脈營養）｜EN enteral nutrition（腸道營養）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（8項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "NG",
+            "nasogastric tube",
+            "鼻胃管"
+          ],
+          [
+            "PEG",
+            "percutaneous endoscopic gastrostomy",
+            "經皮內視鏡胃造廔術"
+          ],
+          [
+            "PEJ",
+            "percutaneous endoscopic jejunostomy",
+            "經皮內視鏡空腸造廔術"
+          ],
+          [
+            "PEG-J",
+            "percutaneous endoscopic gastrostomy with jejunal extension",
+            "經皮內視鏡胃造廔加空腸延伸管"
+          ],
+          [
+            "TPN",
+            "total parenteral nutrition",
+            "全靜脈營養"
+          ],
+          [
+            "EN",
+            "enteral nutrition",
+            "腸道營養"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "途徑選擇",
+      "table": {
+        "head": [
+          "",
+          "胃排空正常",
+          "胃排空異常／吸入風險高"
+        ],
+        "rows": [
+          [
+            "短期（< 4 週）",
+            "鼻胃管（NG）",
+            "鼻腸管（nasoenteric）"
+          ],
+          [
+            "長期（> 4 週）",
+            "PEG",
+            "PEJ 或 PEG-J"
+          ]
+        ],
+        "note": "ESGE 2021：預期 EN < 4 週用經鼻管；> 4 週考慮經皮途徑。胃是首選；只有胃排空障礙、胃餵食不耐受、吸入風險高或胃部解剖改變時才走空腸。"
+      },
+      "points": [
+        {
+          "text": "需要長期空腸灌食時優先 PEJ；不能做 PEJ 時，以 PEG-J 作為空腸途徑。"
+        },
+        {
+          "text": "腸道功能正常時，TPN 不是首選。"
+        }
+      ]
+    },
+    {
+      "h": "PEG 的適應症與禁忌",
+      "points": [
+        {
+          "text": "適應症：神經疾病（中風、巴金森症）或頭頸部腫瘤（如鼻咽癌）造成吞嚥困難，需要長期管灌。"
+        },
+        {
+          "text": "ESGE 2021：血行動力或呼吸不穩定是經皮途徑的相對禁忌；預期餘命 < 30 天、晚期失智者不建議放 PEG。"
+        },
+        {
+          "text": "PEG 屬高出血風險處置，抗血小板與抗凝血劑要依指引調整。"
+        }
+      ]
+    },
+    {
+      "h": "PEG 預防性抗生素",
+      "points": [
+        {
+          "text": "ESGE 2021：放 PEG 前給單劑靜脈 beta-lactam（過敏者用替代藥），降低傷口感染。"
+        },
+        {
+          "text": "時機：術前 30–60 分鐘給第一劑（ASGE 2015 以 cefazolin 於術前約 30 分鐘為例）；不需術後連續給數天。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "胃排空異常的短期餵食用鼻腸管，不是鼻胃管。"
+    },
+    {
+      "text": "胃排空正常的長期餵食用 PEG，不需要走空腸。"
+    },
+    {
+      "text": "急性心肌梗塞合併休克只是短期需要管灌，且血行動力不穩定，不是 PEG 適應症。"
+    },
+    {
+      "text": "PEG 需要預防性抗生素，而且是術前單劑，不是術前 2–4 小時或術後連續 3 天。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Endoscopic management of enteral tubes in adult patients – Part 1: Definitions and indications (ESGE)",
+      "org": "Arvanitakis M, et al. Endoscopy 53:81–92",
+      "year": 2021,
+      "url": "https://doi.org/10.1055/a-1303-7449"
+    },
+    {
+      "title": "Endoscopic management of enteral tubes in adult patients – Part 2: Peri- and post-procedural management (ESGE)",
+      "org": "Gkolfakis P, et al. Endoscopy 53:178–195",
+      "year": 2021,
+      "url": "https://doi.org/10.1055/a-1331-8080"
+    },
+    {
+      "title": "Antibiotic prophylaxis for GI endoscopy (ASGE)",
+      "org": "Khashab MA, et al. Gastrointest Endosc 81:81–89",
+      "year": 2015,
+      "url": "https://doi.org/10.1016/j.gie.2014.08.008"
+    }
+  ],
+  "remarks": [
+    "ESGE 2021 只寫「單劑靜脈 beta-lactam」，沒有寫時間；術前 30–60 分鐘與一般外科預防性抗生素的給藥時機一致。"
+  ]
+}

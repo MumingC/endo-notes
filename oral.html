@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>口試準備：判讀與操作</title>
+<style>
+/* Same tokens as the main page. One reading column; step lists are numbered because order is the answer. */
+:root{
+  --page:#f9f9f7; --surface:#fcfcfb; --ink:#0b0b0b; --ink2:#52514e; --muted:#898781;
+  --grid:#e1e0d9; --base:#c3c2b7; --ring:rgba(11,11,11,.10);
+  --accent:#2a78d6; --chip:#eef3fb; --chip-ink:#1c5cab; --warn-bg:#fff4dc; --warn-ink:#7a4d00;
+  --tbd-bg:#fde8e6; --tbd-ink:#a2231a;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --page:#0d0d0d; --surface:#1a1a19; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --chip:#1d2a3c; --chip-ink:#9ec5f4; --warn-bg:#3a2c0c; --warn-ink:#fab219;
+  --tbd-bg:#3b1512; --tbd-ink:#ff8f84; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --page:#0d0d0d; --surface:#1a1a19; --ink:#ffffff; --ink2:#c3c2b7; --muted:#898781;
+  --grid:#2c2c2a; --base:#383835; --ring:rgba(255,255,255,.10);
+  --accent:#3987e5; --chip:#1d2a3c; --chip-ink:#9ec5f4; --warn-bg:#3a2c0c; --warn-ink:#fab219;
+  --tbd-bg:#3b1512; --tbd-ink:#ff8f84; color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:12px}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.75 -apple-system,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  padding:env(safe-area-inset-top,0px) 16px env(safe-area-inset-bottom,0px)}
+main{max-width:820px;margin:0 auto;padding-block:20px 56px}
+a{color:var(--accent)}
+.back{font-size:14px}
+h1{font-size:26px;line-height:1.3;margin:12px 0 4px;text-wrap:balance}
+.lead{color:var(--ink2);margin:0 0 14px}
+h2{font-size:21px;margin:40px 0 6px;padding-top:16px;border-top:2px solid var(--grid);text-wrap:balance}
+h3{font-size:18px;margin:28px 0 6px;text-wrap:balance}
+h4{font-size:15px;margin:18px 0 4px;color:var(--ink2)}
+p,li{max-width:72ch}
+ul,ol{padding-left:22px}
+li{margin:3px 0}
+.toc{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:10px 14px;font-size:14px}
+.toc ol{margin:4px 0}
+.say{background:var(--chip);color:var(--chip-ink);border-radius:10px;padding:10px 14px;font-size:15px}
+.say b{color:inherit}
+.steps>li{margin:7px 0}
+.src{font-size:11px;color:var(--muted);white-space:nowrap}
+.tbd{display:inline-block;font-size:12px;padding:0 7px;border-radius:999px;background:var(--tbd-bg);color:var(--tbd-ink);font-weight:700;white-space:nowrap}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:8px;padding:8px 12px;font-size:14px}
+.tw{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--grid);padding:6px 8px;text-align:left;vertical-align:top}
+th{color:var(--ink2);font-weight:600;font-size:13px}
+figure{margin:14px 0;background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:10px}
+figure img{display:block;max-width:100%;height:auto;border-radius:6px;background:#fff}
+figcaption{font-size:13px;color:var(--ink2);margin-top:6px}
+.qid{display:inline-block;font-size:12px;padding:0 7px;border-radius:999px;background:var(--chip);color:var(--chip-ink);font-weight:600}
+.refs{font-size:13px;color:var(--ink2)}
+.refs li{margin:4px 0;word-break:break-word}
+a.term{color:inherit;text-decoration:underline dotted var(--accent);text-underline-offset:3px}
+.terms tr:target td{background:var(--chip)}
+.terms td:first-child{width:34%}
+.terms .en{font-size:12px;color:var(--ink2)}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="index.html#themes">← 回筆記</a>
+<h1>口試準備：判讀與操作</h1>
+<p class="lead">2026 消化系內視鏡專科醫師甄審口試：EGC、Barrett、大腸息肉的影像判讀，以及開機裝鏡、卸鏡、清潔消毒的口述步驟。每項事實後面的 <span class="src">[S#]</span> 對應頁尾出處；<span class="tbd">待確認</span> 表示沒讀到原文或只見二手資料，口試時不要當定論。EGC 與 Barrett 段落裡虛線底線的名詞可以點，會跳到「名詞速查」。</p>
+<nav class="toc" aria-label="目錄"><b>目錄</b>
+<ol>
+  <li><a href="#egc">早期胃癌（EGC）</a></li>
+  <li><a href="#be">Barrett's esophagus</a></li>
+  <li><a href="#polyp">大腸息肉</a></li>
+  <li><a href="#setup">開機與裝 scope</a></li>
+  <li><a href="#teardown">卸 scope（床邊前置清洗）</a></li>
+  <li><a href="#reprocess">清潔與消毒</a></li>
+  <li><a href="#terms">名詞速查（EGC、Barrett）</a></li>
+  <li><a href="#tbd">待確認清單</a>・<a href="#refs">出處</a></li>
+</ol>
+相關子頁：<a href="paris.html">Paris classification</a>、<a href="nice.html">NICE 與 JNET</a>、<a href="kudo.html">Kudo pit pattern</a>、<a href="rdi.html">RDI 紅色雙色成像</a>。相關筆記見主頁的早期胃癌、Barrett、息肉判讀、清洗消毒各考點。點圖片可放大。
+</nav>
+
+<!-- ============ 判讀 ============ -->
+<h2 id="egc">一、早期胃癌（EGC）</h2>
+<p class="say"><b>口述順序</b>：白光看位置、大小、肉眼型（Paris）→ 放大 <a class="term" href="#t-nbi" title="窄頻影像">NBI</a> 找 <a class="term" href="#t-dl" title="病灶與周圍背景黏膜之間的分界線；放大 NBI 判斷胃癌的第一步">demarcation line</a>，看微血管與表面結構（<a class="term" href="#t-vs" title="Yao 的分類：分別評微血管（V）與微表面（S）型態為 regular／irregular／absent">VS</a>／MESDA-G）→ 判斷深度（有無 <a class="term" href="#t-sm" title="黏膜下層。胃癌 SM1＝侵犯距黏膜肌層 &lt;500 µm（pT1b1）；SM2＝≥500 µm">SM</a> 深部侵犯徵象）→ 依組織型、大小、潰瘍決定 <a class="term" href="#t-emr" title="內視鏡黏膜切除術／內視鏡黏膜下剝離術">ESD</a> 適應症 → 切除後依 <a class="term" href="#t-ecura" title="內視鏡切除治癒性。依病理分 A／B／C-1／C-2，決定只要追蹤還是追加手術（見上表）">eCura</a> 決定追蹤或追加手術。</p>
+
+<h3>Paris 分類（superficial = type 0）<span class="src">[S1]</span></h3>
+<p>形態示意圖與 LST 對應見 <a href="paris.html">Paris 子頁</a>。</p>
+<div class="tw"><table>
+<thead><tr><th>類型</th><th>英文</th><th>判讀重點</th></tr></thead>
+<tbody>
+<tr><td>0-Ip</td><td>pedunculated</td><td>有蒂</td></tr>
+<tr><td>0-Is</td><td>sessile</td><td>無蒂隆起，高度超過閉合切片鉗（約 2.5 mm）</td></tr>
+<tr><td>0-IIa</td><td>slightly elevated</td><td>輕微隆起，低於閉合切片鉗高度</td></tr>
+<tr><td>0-IIb</td><td>completely flat</td><td>完全平坦</td></tr>
+<tr><td>0-IIc</td><td>slightly depressed</td><td>輕微凹陷，沒有潰瘍</td></tr>
+<tr><td>0-III</td><td>excavated</td><td>明確潰瘍</td></tr>
+</tbody></table></div>
+<ul>
+  <li>2.5 mm 指的是高度，適用於柱狀上皮（胃、大腸、Barrett）；食道鱗狀上皮另以約 1.2 mm 為界 <span class="src">[S1]</span></li>
+  <li>混合型：凹陷病灶邊緣隆起寫 0-IIc+IIa；隆起病灶頂端凹陷寫 0-IIa+IIc，後者 <a class="term" href="#t-sm" title="黏膜下層。胃癌 SM1＝侵犯距黏膜肌層 &lt;500 µm（pT1b1）；SM2＝≥500 µm">SM</a> 侵犯風險最高（胃 0-IIa+IIc 約 65%）<span class="src">[S1]</span></li>
+  <li><a class="term" href="#t-sm" title="黏膜下層。胃癌 SM1＝侵犯距黏膜肌層 &lt;500 µm（pT1b1）；SM2＝≥500 µm">SM</a> 侵犯切點：胃 500 µm、大腸 1000 µm <span class="src">[S1]</span></li>
+</ul>
+
+<h3>放大 NBI 診斷</h3>
+<ul>
+  <li><b><a class="term" href="#t-vs" title="Yao 的分類：分別評微血管（V）與微表面（S）型態為 regular／irregular／absent">VS</a> classification</b>（Yao）：分別評 microvascular（V）與 microsurface（S）pattern 為 regular／irregular／absent；<b>有 <a class="term" href="#t-dl" title="病灶與周圍背景黏膜之間的分界線；放大 NBI 判斷胃癌的第一步">demarcation line</a> 且其內 V 和／或 S 不規則 → 癌</b>，也用來界定側向範圍 <span class="src">[S3][S5]</span></li>
+  <li><b>MESDA-G</b>（<a href="notes/gastric_early.html">詳見早期胃癌筆記第 3 節</a>）：可疑病灶 → 有無 DL？無 → 非癌；有 → DL 內有 irregular microvascular 和／或 irregular microsurface pattern → 癌 <span class="src">[S4][S5]</span> <span class="tbd">原文全文待確認</span></li>
+  <li><b>分化型 vs 未分化型</b>：corkscrew pattern 多見於未分化型；fine network pattern 多見於分化型 <span class="src">[S6]</span>。<a class="term" href="#t-wos" title="白色不透明物質，見於腸型腫瘤；irregular WOS 偏向癌，未分化型沒有 WOS">WOS</a> 見於腸型腫瘤，irregular <a class="term" href="#t-wos" title="白色不透明物質，見於腸型腫瘤；irregular WOS 偏向癌，未分化型沒有 WOS">WOS</a> 偏向癌；未分化型沒有 <a class="term" href="#t-wos" title="白色不透明物質，見於腸型腫瘤；irregular WOS 偏向癌，未分化型沒有 WOS">WOS</a> <span class="src">[S5]</span></li>
+  <li><b><a class="term" href="#t-lbc" title="上皮邊緣的淡藍色脊線，代表腸上皮化生，不是癌的徵象">LBC</a></b>（light blue crest）代表腸上皮化生，不是癌的徵象 <span class="src">[S5]</span></li>
+</ul>
+
+<h3>深度：SM 深部侵犯徵象</h3>
+<ul>
+  <li>白光：表面不規則、明顯邊緣隆起；集中皺襞 clubbing、abrupt cutting、fusion（黏膜內癌則為 smooth tapering）<span class="src">[S8]</span></li>
+  <li><b>Non-extension sign</b>：充氣時病灶撐不開，提示大量 <a class="term" href="#t-sm" title="黏膜下層。胃癌 SM1＝侵犯距黏膜肌層 &lt;500 µm（pT1b1）；SM2＝≥500 µm">SM</a> 侵犯 <span class="src">[S7]</span></li>
+  <li>EUS 並未明顯優於白光判斷</li>
+</ul>
+
+<h3>ESD 適應症（JGCA 2021 第 6 版，皆為 cT1a）<span class="src">[S10]</span></h3>
+<div class="tw"><table>
+<thead><tr><th>分類</th><th>條件</th></tr></thead>
+<tbody>
+<tr><td>Absolute（<a class="term" href="#t-emr" title="內視鏡黏膜切除術／內視鏡黏膜下剝離術">EMR</a> 或 <a class="term" href="#t-emr" title="內視鏡黏膜切除術／內視鏡黏膜下剝離術">ESD</a>）</td><td>分化型、<a class="term" href="#t-ul" title="病灶內沒有（UL0）／有（UL1）潰瘍或潰瘍瘢痕。分化型 UL1 的 ESD 絕對適應症限 ≤3 cm，UL0 不限大小（見上表）">UL0</a>、≤2 cm</td></tr>
+<tr><td>Absolute（限 <a class="term" href="#t-emr" title="內視鏡黏膜切除術／內視鏡黏膜下剝離術">ESD</a>）</td><td>分化型 <a class="term" href="#t-ul" title="病灶內沒有（UL0）／有（UL1）潰瘍或潰瘍瘢痕。分化型 UL1 的 ESD 絕對適應症限 ≤3 cm，UL0 不限大小（見上表）">UL0</a> &gt;2 cm；分化型 <a class="term" href="#t-ul" title="病灶內沒有（UL0）／有（UL1）潰瘍或潰瘍瘢痕。分化型 UL1 的 ESD 絕對適應症限 ≤3 cm，UL0 不限大小（見上表）">UL1</a> ≤3 cm；<b>未分化型 <a class="term" href="#t-ul" title="病灶內沒有（UL0）／有（UL1）潰瘍或潰瘍瘢痕。分化型 UL1 的 ESD 絕對適應症限 ≤3 cm，UL0 不限大小（見上表）">UL0</a> ≤2 cm</b></td></tr>
+<tr><td>Expanded</td><td>曾達 <a class="term" href="#t-ecura" title="內視鏡切除治癒性。依病理分 A／B／C-1／C-2，決定只要追蹤還是追加手術（見上表）">eCura</a> C-1 後原處局部復發的 <a class="term" href="#t-t1" title="c＝術前內視鏡或影像判斷，p＝切除後病理判斷。T1a＝癌局限在黏膜層（M）；T1b＝侵犯到黏膜下層（SM）；pT1b1＝SM1">cT1a</a></td></tr>
+</tbody></table></div>
+<p class="note">JGCA 第 5 版把「2 cm、未分化型、無 SM 侵犯」列為 expanded indication；第 6 版已改列 absolute（限 <a class="term" href="#t-emr" title="內視鏡黏膜切除術／內視鏡黏膜下剝離術">ESD</a>）。回答時說明版本差異。</p>
+
+<h3>根治度 eCura（前提：en bloc、HM0、VM0、Ly0、V0）<span class="src">[S10]</span></h3>
+<div class="tw"><table>
+<thead><tr><th>等級</th><th>條件</th><th>處置</th></tr></thead>
+<tbody>
+<tr><td><a class="term" href="#t-ecura" title="內視鏡切除治癒性。依病理分 A／B／C-1／C-2，決定只要追蹤還是追加手術（見上表）">eCura</a> A</td><td>分化型 <a class="term" href="#t-t1" title="c＝術前內視鏡或影像判斷，p＝切除後病理判斷。T1a＝癌局限在黏膜層（M）；T1b＝侵犯到黏膜下層（SM）；pT1b1＝SM1">pT1a</a> <a class="term" href="#t-ul" title="病灶內沒有（UL0）／有（UL1）潰瘍或潰瘍瘢痕。分化型 UL1 的 ESD 絕對適應症限 ≤3 cm，UL0 不限大小（見上表）">UL0</a> 不限大小；分化型 <a class="term" href="#t-t1" title="c＝術前內視鏡或影像判斷，p＝切除後病理判斷。T1a＝癌局限在黏膜層（M）；T1b＝侵犯到黏膜下層（SM）；pT1b1＝SM1">pT1a</a> <a class="term" href="#t-ul" title="病灶內沒有（UL0）／有（UL1）潰瘍或潰瘍瘢痕。分化型 UL1 的 ESD 絕對適應症限 ≤3 cm，UL0 不限大小（見上表）">UL1</a> ≤3 cm；未分化型 <a class="term" href="#t-t1" title="c＝術前內視鏡或影像判斷，p＝切除後病理判斷。T1a＝癌局限在黏膜層（M）；T1b＝侵犯到黏膜下層（SM）；pT1b1＝SM1">pT1a</a> <a class="term" href="#t-ul" title="病灶內沒有（UL0）／有（UL1）潰瘍或潰瘍瘢痕。分化型 UL1 的 ESD 絕對適應症限 ≤3 cm，UL0 不限大小（見上表）">UL0</a> ≤2 cm</td><td>每年胃鏡</td></tr>
+<tr><td><a class="term" href="#t-ecura" title="內視鏡切除治癒性。依病理分 A／B／C-1／C-2，決定只要追蹤還是追加手術（見上表）">eCura</a> B</td><td>分化型 <a class="term" href="#t-t1" title="c＝術前內視鏡或影像判斷，p＝切除後病理判斷。T1a＝癌局限在黏膜層（M）；T1b＝侵犯到黏膜下層（SM）；pT1b1＝SM1">pT1b1</a>（<a class="term" href="#t-sm" title="黏膜下層。胃癌 SM1＝侵犯距黏膜肌層 &lt;500 µm（pT1b1）；SM2＝≥500 µm">SM</a> &lt;500 µm）≤3 cm</td><td>胃鏡加腹部超音波或 CT 追轉移；頻率原文為 annual or biannual <span class="tbd">biannual 定義待確認</span></td></tr>
+<tr><td><a class="term" href="#t-ecura" title="內視鏡切除治癒性。依病理分 A／B／C-1／C-2，決定只要追蹤還是追加手術（見上表）">eCura</a> C-1</td><td>分化型，其餘符合 A／B，只是非 <a class="term" href="#t-enbloc" title="病灶一次整塊切下，病理才能完整評估水平與垂直切緣">en bloc</a> 或 <a class="term" href="#t-hm" title="水平（側向）切緣陰性／陽性">HM</a> 陽性</td><td>再 <a class="term" href="#t-emr" title="內視鏡黏膜切除術／內視鏡黏膜下剝離術">ESD</a>、手術、觀察或燒灼擇一</td></tr>
+<tr><td><a class="term" href="#t-ecura" title="內視鏡切除治癒性。依病理分 A／B／C-1／C-2，決定只要追蹤還是追加手術（見上表）">eCura</a> C-2</td><td>其他（<a class="term" href="#t-vm" title="垂直（深部）切緣陰性／陽性">VM+</a>、<a class="term" href="#t-ly" title="淋巴管侵犯陰性／陽性">Ly+</a>／<a class="term" href="#t-v" title="靜脈侵犯陰性／陽性">V+</a>、<a class="term" href="#t-sm" title="黏膜下層。胃癌 SM1＝侵犯距黏膜肌層 &lt;500 µm（pT1b1）；SM2＝≥500 µm">SM2</a> 等）</td><td>標準為胃切除加淋巴結廓清</td></tr>
+</tbody></table></div>
+<p><a class="term" href="#t-ecura" title="內視鏡切除治癒性。依病理分 A／B／C-1／C-2，決定只要追蹤還是追加手術（見上表）">eCura</a> A、B 都要驗 <i>H. pylori</i>，陽性就除菌 <span class="src">[S10]</span>。</p>
+
+<h3>影像判讀重點</h3>
+<ul>
+  <li>放大 NBI 先找 demarcation line，再看界內的微血管與微表面：界線清楚而且界內不規則，才懷疑癌；只有發紅或邊界不清，多半是發炎。</li>
+  <li>微表面消失、血管呈彼此不相連的螺旋狀，提示未分化型；這是提示，仍以病理為準。</li>
+  <li>能不能做內視鏡切除，看分化、大小、深度與有無潰瘍，不由單一血管型態決定；未分化型合併潰瘍不屬 ESD 適應症。</li>
+</ul>
+
+<h2 id="be">二、Barrett's esophagus</h2>
+<p class="say"><b>口述順序</b>：先定 landmark（<a class="term" href="#t-gej" title="食道胃交界。內視鏡上定為胃皺襞的近端邊緣，BE 的長度從這裡往上量">GEJ</a>＝胃皺襞近端；記錄 <a class="term" href="#t-hiatus" title="橫膈食道裂孔，內視鏡下膈腳壓痕的位置。GEJ 明顯高於它，代表有 hiatal hernia">hiatus</a> 與 <a class="term" href="#t-scj" title="鱗狀上皮與柱狀上皮的交界，也就是內視鏡下看到的 Z-line。SCJ 高於 GEJ 時，中間那段就是柱狀上皮化的食道">SCJ</a>）→ 用 <a class="term" href="#t-prague" title="C＝全周柱狀上皮的長度，M＝最長舌狀延伸的長度，都從 GEJ 往上量，例如 C2M5">Prague C&amp;M</a> 記長度 → <a class="term" href="#t-hd" title="高解析度白光內視鏡">HD</a> 白光加 <a class="term" href="#t-nbi2" title="窄頻影像">NBI</a> 仔細看，可見病灶以 Paris 描述並先切 → <a class="term" href="#t-seattle" title="四象限隨機切片：NDBE 每 ≤2 cm 一組，LGD 每 1 cm 一組；看得到的病灶另做 targeted biopsy">Seattle</a> 隨機切片 → 依病理決定監測或 <a class="term" href="#t-eet" title="內視鏡根除治療：先切除看得到的病灶，再燒灼殘餘的 BE（首選 RFA）">EET</a>。</p>
+<ul>
+  <li><b>定義</b>（ACG 2022）：管狀食道柱狀上皮 ≥1 cm，切片證實腸上皮化生 <span class="src">[S12]</span></li>
+  <li><b><a class="term" href="#t-gej" title="食道胃交界。內視鏡上定為胃皺襞的近端邊緣，BE 的長度從這裡往上量">GEJ</a></b>：胃皺襞的近端邊緣；不規則 <a class="term" href="#t-zline" title="SCJ 在內視鏡下呈鋸齒狀的那條線。不規則 Z-line（&lt;1 cm）不常規切片">Z-line</a>（&lt;1 cm）不常規切片 <span class="src">[S12][S14]</span></li>
+  <li><b><a class="term" href="#t-prague" title="C＝全周柱狀上皮的長度，M＝最長舌狀延伸的長度，都從 GEJ 往上量，例如 C2M5">Prague C&amp;M</a></b>：C＝全周柱狀上皮長度、M＝最長舌狀延伸，都從 <a class="term" href="#t-gej" title="食道胃交界。內視鏡上定為胃皺襞的近端邊緣，BE 的長度從這裡往上量">GEJ</a> 往上量，例如 C2M5 <span class="src">[S13]</span>；&lt;1 cm 時判讀一致性很差 <span class="src">[S13]</span></li>
+  <li><b><a class="term" href="#t-seattle" title="四象限隨機切片：NDBE 每 ≤2 cm 一組，LGD 每 1 cm 一組；看得到的病灶另做 targeted biopsy">Seattle protocol</a></b>：<a class="term" href="#t-ndbe" title="沒有異生（dysplasia）的 Barrett 食道">NDBE</a> 監測每 ≤2 cm 四象限切片；<a class="term" href="#t-lgd" title="低度異生；需第二位 GI 病理專家確認">LGD</a> 監測每 1 cm 四象限；可見病灶另做 targeted biopsy <span class="src">[S12]</span></li>
+  <li>ESGE 2023：每 cm BE 至少觀察 1 分鐘，先切可見異常，再每 2 cm 四象限 <span class="src">[S14]</span></li>
+  <li>任何程度 dysplasia 都要第二位 GI 病理專家確認 <span class="src">[S12]</span></li>
+</ul>
+<h3>監測與處置（ACG 2022）<span class="src">[S12]</span></h3>
+<div class="tw"><table>
+<thead><tr><th>狀態</th><th>建議</th></tr></thead>
+<tbody>
+<tr><td><a class="term" href="#t-ndbe" title="沒有異生（dysplasia）的 Barrett 食道">NDBE</a> &lt;3 cm</td><td>每 5 年</td></tr>
+<tr><td><a class="term" href="#t-ndbe" title="沒有異生（dysplasia）的 Barrett 食道">NDBE</a> ≥3 cm</td><td>每 3 年</td></tr>
+<tr><td><a class="term" href="#t-ind" title="病理無法確定有沒有異生，常因發炎干擾判讀；先加強 PPI 再複檢">Indefinite for dysplasia</a></td><td><a class="term" href="#t-ppi" title="氫離子幫浦阻斷劑，一天兩次">PPI</a> 加到 BID，6 個月內複檢；仍 <a class="term" href="#t-ind" title="病理無法確定有沒有異生，常因發炎干擾判讀；先加強 PPI 再複檢">IND</a> 則每年</td></tr>
+<tr><td><a class="term" href="#t-lgd" title="低度異生；需第二位 GI 病理專家確認">LGD</a>（專家確認）</td><td>建議 <a class="term" href="#t-eet" title="內視鏡根除治療：先切除看得到的病灶，再燒灼殘餘的 BE（首選 RFA）">EET</a>（conditional）；選擇監測者 6 個月、12 個月，之後每年</td></tr>
+<tr><td><a class="term" href="#t-hgd" title="高度異生">HGD</a>／<a class="term" href="#t-imc" title="黏膜內癌（侵犯未超過黏膜層）">IMC</a></td><td>建議 <a class="term" href="#t-eet" title="內視鏡根除治療：先切除看得到的病灶，再燒灼殘餘的 BE（首選 RFA）">EET</a>（strong），優於食道切除</td></tr>
+<tr><td>可見病灶</td><td>先 <a class="term" href="#t-er" title="內視鏡切除（EMR 或 ESD）">endoscopic resection</a>，再燒灼殘餘 BE（首選 <a class="term" href="#t-rfa" title="射頻燒灼">RFA</a>）</td></tr>
+</tbody></table></div>
+<p><a class="term" href="#t-eet" title="內視鏡根除治療：先切除看得到的病灶，再燒灼殘餘的 BE（首選 RFA）">EET</a> 後監測：原 <a class="term" href="#t-hgd" title="高度異生">HGD</a>／<a class="term" href="#t-imc" title="黏膜內癌（侵犯未超過黏膜層）">IMC</a> 在完全清除後 3、6、12 個月，之後每年；原 <a class="term" href="#t-lgd" title="低度異生；需第二位 GI 病理專家確認">LGD</a> 在 1 年、3 年，之後每 2 年 <span class="src">[S12]</span>。ESGE 2023 不同處：<a class="term" href="#t-ndbe" title="沒有異生（dysplasia）的 Barrett 食道">NDBE</a> 3–&lt;10 cm 每 3 年、≥10 cm 轉 expert center，75 歲以上可考慮停止監測 <span class="src">[S14]</span>。</p>
+<h3>影像判讀重點</h3>
+<ul>
+  <li>Barrett 段的可見病灶先切除，取得分期，再處理剩下的 Barrett 黏膜。</li>
+  <li>Barrett 段內的隆起、凹陷、潰瘍或顏色改變，都要另做 targeted biopsy，不能只靠隨機切片。</li>
+</ul>
+
+<h2 id="polyp">三、大腸息肉</h2>
+<p class="say"><b>口述順序</b>：大小、位置、Paris 型（LST 分亞型）→ NBI 非放大用 NICE、放大用 JNET（2B 再加 pit pattern）→ 判斷可內視鏡切除或需手術 → 選切除方式 → 依病理定 surveillance。</p>
+<h3>LST 亞型的黏膜下侵犯風險 <span class="src">[S15]</span></h3>
+<div class="tw"><table>
+<thead><tr><th>亞型</th><th>SMI</th></tr></thead>
+<tbody>
+<tr><td>NG-PD（non-granular pseudo-depressed）</td><td>31.6%</td></tr>
+<tr><td>G-NM（granular nodular mixed）</td><td>10.5%</td></tr>
+<tr><td>NG-FE（non-granular flat elevated）</td><td>4.9%</td></tr>
+<tr><td>G-H（granular homogeneous）</td><td>0.5%</td></tr>
+</tbody></table></div>
+<p>高風險亞型或有結節、凹陷處 → 優先 en bloc 切除 <span class="src">[S15]</span>。凹陷型（0-IIc）即使小也常有 SM 侵犯（6–10 mm 約 44%）<span class="src">[S1]</span>。</p>
+<h3>NICE（非放大 NBI）<span class="src">[S16][S17][S18]</span></h3>
+<p>詳細版見 <a href="nice.html">NICE 與 JNET 子頁</a>；pit pattern 見 <a href="kudo.html">Kudo 子頁</a>。</p>
+<div class="tw"><table>
+<thead><tr><th></th><th>Type 1</th><th>Type 2</th><th>Type 3</th></tr></thead>
+<tbody>
+<tr><td>顏色</td><td>與背景相同或較淡</td><td>比背景偏棕</td><td>棕到深棕，夾雜白區</td></tr>
+<tr><td>血管</td><td>無或零星</td><td>棕色血管圍繞白色結構</td><td>局部中斷或消失</td></tr>
+<tr><td>表面</td><td>均勻深色或白點</td><td>卵圓、管狀、分枝白色結構</td><td>amorphous 或消失</td></tr>
+<tr><td>病理</td><td>Hyperplastic／SSP</td><td>Adenoma</td><td>Deep SM invasive cancer</td></tr>
+</tbody></table></div>
+<h3>JNET（放大 NBI）<span class="src">[S19][S20]</span></h3>
+<div class="tw"><table>
+<thead><tr><th>Type</th><th>Vessel</th><th>Surface</th><th>最可能組織</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>看不到</td><td>規則深色或白點</td><td>HP／SSP</td></tr>
+<tr><td>2A</td><td>口徑、分布規則</td><td>規則</td><td>Low-grade intramucosal neoplasia</td></tr>
+<tr><td>2B</td><td>口徑不一、分布不規則</td><td>不規則或模糊</td><td>High-grade／淺層 SM 癌</td></tr>
+<tr><td>3</td><td>loose vessel area、粗血管中斷</td><td>amorphous</td><td>Deep SM invasive cancer</td></tr>
+</tbody></table></div>
+<p>2B 準確度較差，要加做 pit pattern 判讀 <span class="src">[S20]</span>。「2A → 內視鏡切除、3 → 手術」是依組織推得的原則 <span class="tbd">原文待確認</span>。Kudo：I、II 非腫瘤；III–V 腫瘤；VN 最可能是 SM massive 癌，不宜 EMR <span class="src">[S21][S29]</span>。</p>
+<h3>切除方式 <span class="src">[S22][S23][S24]</span></h3>
+<ul>
+  <li>≤9 mm：cold snare polypectomy；不用 cold／hot biopsy forceps</li>
+  <li>10–19 mm 非有蒂：cold 或 hot snare（ESGE 2024 建議 hot snare）</li>
+  <li>有蒂：hot snare；頭 ≥20 mm 或蒂 ≥10 mm 先打稀釋腎上腺素和／或機械止血</li>
+  <li>≥20 mm 非有蒂：conventional EMR（underwater EMR 可替代）；ESD 限選擇性個案；piecemeal 後切緣用 snare-tip soft coagulation</li>
+  <li>懷疑淺層侵犯癌：en bloc（EMR、ESD、EID、EFTR 或手術）</li>
+</ul>
+<p>USMSTF 2020 polypectomy 的條文只見二手報導 <span class="tbd">待確認</span>。T1 癌內視鏡切除後追加手術：VM 陽性、SM ≥1000 µm、LVI 陽性、低分化／印戒／黏液癌、budding BD2/3（JSCCR 2019）<span class="src">[S25]</span>。</p>
+<h3>切除後監測（USMSTF 2020）<span class="src">[S26]</span></h3>
+<div class="tw"><table>
+<thead><tr><th>基線發現</th><th>間隔</th></tr></thead>
+<tbody>
+<tr><td>1–2 顆 tubular adenoma &lt;10 mm</td><td>7–10 年</td></tr>
+<tr><td>3–4 顆 &lt;10 mm</td><td>3–5 年</td></tr>
+<tr><td>5–10 顆 &lt;10 mm；adenoma ≥10 mm；villous；HGD</td><td>3 年</td></tr>
+<tr><td>&gt;10 顆 adenoma</td><td>1 年</td></tr>
+<tr><td>piecemeal 切除 ≥20 mm</td><td>6 個月</td></tr>
+<tr><td>HP &lt;10 mm</td><td>10 年</td></tr>
+<tr><td>1–2 顆 SSP &lt;10 mm</td><td>5–10 年</td></tr>
+<tr><td>SSP ≥10 mm、SSP 帶 dysplasia、TSA</td><td>3 年</td></tr>
+</tbody></table></div>
+<p>ESGE 2020 不同處：1–4 顆 &lt;10 mm LGD adenoma 不需監測、回到篩檢；≥5 顆或 ≥10 mm 或 HGD 3 年；piecemeal ≥20 mm 3–6 個月複檢 <span class="src">[S27]</span>。台灣沒有找到正式監測指引 <span class="tbd">待確認</span>。</p>
+<h3>影像判讀重點</h3>
+<ul>
+  <li>先用 NICE／JNET 估深度；JNET 2B 是灰色地帶，再加放大染色看 pit。Vi 多數可內視鏡 en bloc 切除，高度不規則或 Vn 要考慮深部侵犯。</li>
+  <li>大小不能代替深度：有凹陷成分（IIc）的病灶，再小也要先評估深度，再選切除方式。</li>
+  <li>LST-NG 的黏膜下纖維化較常見，較易抬舉不良；做過切片或深部侵犯也會造成 non-lifting sign。</li>
+  <li>表面規則的腺瘤 → hot EMR／ESD；deep submucosal cancer 或 T2 以上 → 手術。</li>
+</ul>
+
+<!-- ============ 操作 ============ -->
+<h2 id="setup">四、開機與裝 scope（使用前準備與檢查）</h2>
+<p class="say"><b>一分鐘口述</b>：備齊設備、穿 PPE → 確認 scope 已再處理、取下防水蓋 → 外觀與 angulation 檢查 → 檢查並裝上 valve → 主機關著時接光源、水瓶、影像線、吸引 → 開機、white balance、看影像 → 測 air、water、suction、器械孔道 → 有異常就換備用鏡。</p>
+<ol class="steps">
+  <li><b>準備</b>：影像處理器、光源、螢幕、水瓶、吸引器、mouthpiece（上消化道）、附件、lint-free cloth；PPE（護目鏡、口罩、防水衣、手套）<span class="src">[P1]</span></li>
+  <li><b>確認已再處理</b>（貯存期限依院內規定、無破損），取下 connector 上的 water-resistant cap <span class="src">[P1][P2][P3]</span></li>
+  <li><b>外觀</b>：control section、connector 無損；insertion tube 全長摸過，無凹陷、膨起、破洞；bending section 交接處不鬆；鏡頭、light guide、air/water nozzle 無刮痕髒污 <span class="src">[P1]</span></li>
+  <li><b>Angulation</b>：各方向轉到底順暢、放開能回直；鎖定功能正常 <span class="src">[P1]</span></li>
+  <li><b>Valve</b>：air/water、suction valve 孔不堵、無變形破裂；裝上 suction、air/water、biopsy valve，不需潤滑 <span class="src">[P1]</span></li>
+  <li><b>接主機</b>（周邊設備都在 OFF）：connector 插入光源；水瓶接 air/water supply；接影像線；接吸引管 <span class="src">[P1]</span></li>
+  <li><b>水瓶只用無菌水</b>；水瓶與管路至少每天 HLD／滅菌或更換 <span class="src">[P1][P6][P7]</span></li>
+  <li><b>開機看影像</b>：開主機、光源、螢幕；對手掌確認影像清楚無雜訊 <span class="src">[P1]</span></li>
+  <li><b>White balance</b>：主機前面板按鍵執行 <span class="src">[P4]</span>；對白色目標（white cap）再按鍵的實際步驟依機型手冊 <span class="tbd">按鍵步驟待確認</span></li>
+  <li><b>測 air</b>：前端浸水，不按 valve 不應冒泡；堵住頂孔應持續冒泡 <span class="src">[P1]</span></li>
+  <li><b>測 water</b>：壓到底，水流過整個鏡面，放開即停、valve 回彈 <span class="src">[P1]</span></li>
+  <li><b>測 suction</b>：前端浸水按 suction 應持續吸水，放開即停；確認 biopsy valve 不漏 <span class="src">[P1]</span></li>
+  <li><b>測器械孔道</b>與 remote switch <span class="src">[P1]</span></li>
+  <li><b>任何異常就不用</b>，改用備用 scope 並送修 <span class="src">[P1]</span></li>
+  <li>病人端核對（身分、同意書、time-out、鎮靜監測）<span class="tbd">出處待確認</span></li>
+</ol>
+
+<h2 id="teardown">五、卸 scope（檢查結束與床邊前置清洗）</h2>
+<p class="say"><b>口述</b>：退鏡前吸淨氣體分泌物、解鎖 → 床邊立刻擦外管 → 前端浸清潔液大量吸到清澈、最後吸空氣 → 用 cleaning adapter 沖 air/water channel → 關機、拔吸引管、水瓶、影像線，從光源拔下（小心燙）→ 需要時蓋防水蓋 → 放密閉、標示生物危害的容器送清洗室 → 在原廠時限內開始人工清洗。</p>
+<ol class="steps">
+  <li><b>退鏡前</b>：吸淨空氣、血、黏液；angulation 解鎖；上消化道取下 mouthpiece <span class="src">[P1]</span></li>
+  <li><b>床邊立即前置清洗</b>，scope 還接著主機、趁污物未乾 <span class="src">[P6][P7][P8]</span></li>
+  <li><b>擦外管</b>：從 control section 往前端擦整條 insertion tube。疾管署、多學會用酵素清潔劑；Olympus 手冊用清水並建議與院內感控討論 <span class="src">[P9][P2]</span></li>
+  <li><b>吸 suction／biopsy channel</b>：前端浸清潔液大量吸引到清澈，最後吸空氣（Olympus：吸水 ≥30 秒、吸空氣 ≥10 秒）<span class="src">[P7][P9][P2]</span></li>
+  <li><b>沖 air/water channel</b>：換上 AW channel cleaning adapter，先送水再送氣 <span class="src">[P2][P9]</span></li>
+  <li><b>拆離</b>：關主機與光源，拔吸引管、水瓶、影像線，從光源拔下；light guide 剛拔下極燙 <span class="src">[P2][P3]</span></li>
+  <li><b>防水蓋</b>：有獨立電子接點的機型，浸入任何液體前要蓋上乾的 water-resistant cap <span class="src">[P3][P8]</span>；一體式 connector 機型依 IFU <span class="tbd">待確認</span></li>
+  <li><b>運送</b>：密閉、防漏、標示生物危害的容器，立即送清洗室 <span class="src">[P7][P8]</span></li>
+  <li><b>時限</b>：前置清洗到人工清洗不超過原廠時限（Olympus 60 分鐘），逾時先 presoak；記錄結束與開始清洗時間 <span class="src">[P2][P5][P8]</span></li>
+</ol>
+
+<h2 id="reprocess">六、清潔與消毒（reprocessing）</h2>
+<p class="say"><b>疾管署七步驟</b>：前置清洗 → 測漏 → 人工刷洗（含沖洗）→ 目視檢測 → 消毒（含消毒後沖洗）→ 貯存（含酒精沖洗與壓縮空氣乾燥）→ 文件保存 <span class="src">[P9]</span></p>
+<ol class="steps">
+  <li><b>前置清洗</b>：床邊執行，見第五節 <span class="src">[P6][P7][P9]</span></li>
+  <li><b>測漏</b>：每次都做，在人工清洗前。乾的狀態接上 leak tester 加壓後整支浸入清水（不加清潔劑），轉動 angulation ≥30 秒看有無氣泡；先出水再拆 tester。漏氣就停用送修 <span class="src">[P2][P8][P9]</span></li>
+  <li><b>人工刷洗</b>：拆下所有零件，整支浸入原廠相容的低泡中性（酵素）清潔劑，所有管腔灌滿；液面下操作；用合適刷子刷所有 channel 直到刷頭無污物，valve、孔口另刷；清潔劑每支 scope 重新配製、用後即丟；刷洗後清水沖洗並吹乾 <span class="src">[P6][P8][P9]</span></li>
+  <li><b>目視檢測</b>：確認乾淨、無損壞，不乾淨就重刷；可用 ATP 等快速監測 <span class="src">[P8][P9]</span></li>
+  <li><b>高層次消毒</b>：首選 AER（2021 多學會 strong recommendation）<span class="src">[P7]</span>；手工則整支完全浸泡、所有 channel 灌滿不留氣泡、加蓋計時 <span class="src">[P8][P9]</span>。時間依產品標示，疾管署通則：
+    <ul>
+      <li>OPA 0.55%：最短 5 分鐘</li>
+      <li>戊二醛 ≥2%：20–90 分鐘（多個組織支持 20°C、20 分鐘）</li>
+      <li>過氧化氫 6–7.5%：20°C、至少 20 分鐘</li>
+      <li>過醋酸：20–30 分鐘</li>
+      <li>次氯酸鈉不可用於內視鏡 <span class="src">[P9][P6]</span></li>
+    </ul>
+    可重複使用的消毒液每天測最低有效濃度（MEC），不足即丟棄；補液不能延長使用期限 <span class="src">[P6][P7]</span></li>
+  <li><b>消毒後沖洗</b>：無菌水或過濾水徹底沖洗內外，沖洗水用過即丟 <span class="src">[P6][P9]</span></li>
+  <li><b>酒精沖洗與乾燥</b>：疾管署 75% 酒精（多學會與 SGNA 70–90%，Olympus 70%）；channel 用過濾、壓力受控的空氣吹乾，2021 多學會建議至少 10 分鐘 <span class="src">[P9][P6][P7][P8]</span></li>
+  <li><b>貯存</b>：專屬、通風、乾淨的貯存櫃，門保持關閉；<b>垂直懸掛、不盤繞、不碰櫃底</b>；valve 與附件拆開分別存放；儲存區與清洗室動線分開 <span class="src">[P6][P7][P8][P9]</span></li>
+  <li><b>文件保存與追溯</b>：每次記錄病人、scope 與 AER 序號、日期、執行人員；另存 MEC、設備測試、訓練紀錄 <span class="src">[P6][P7][P8][P9]</span>；保存年限 <span class="tbd">待確認</span></li>
+</ol>
+<h3>環境與人員</h3>
+<ul>
+  <li>上、下消化道內視鏡用不同機器或分開時段清洗 <span class="src">[P9]</span>；清洗與貯存分區、動線不交錯 <span class="src">[P7][P9]</span>（另有「噪音 &lt;50 分貝」的說法 <span class="tbd">出處待確認</span>）</li>
+  <li>清洗人員穿戴口罩、髮帽、護目鏡或面罩、防水隔離衣、手套，並經訓練與能力評估 <span class="src">[P9][P6]</span></li>
+</ul>
+<h3>Hang time（各來源不一致）</h3>
+<div class="tw"><table>
+<thead><tr><th>來源</th><th>立場</th></tr></thead>
+<tbody>
+<tr><td>多學會 2016</td><td>資料不足；21 天內重用看來安全 <span class="src">[P6]</span></td></tr>
+<tr><td>多學會 2021</td><td>不訂天數，由各單位風險評估自訂 <span class="src">[P7]</span></td></tr>
+<tr><td>SGNA 2018</td><td>7 天 <span class="src">[P8]</span></td></tr>
+<tr><td>疾管署、Olympus</td><td>未訂天數 <span class="src">[P9][P2]</span></td></tr>
+<tr><td>ESGE–ESGENA 2018</td><td><span class="tbd">原文待確認</span></td></tr>
+</tbody></table></div>
+<p class="say"><b>建議答法</b>：目前指引沒有一致天數；SGNA 主張 7 天，美國 2021 多學會指引要求各單位依風險自訂；超過院內期限或有疑慮，使用前重新處理。</p>
+<p class="note">台灣消化系內視鏡醫學會 2019 年訂定、2023 年更新的再處理指引（JMII 2024）只讀到摘要 <span class="src">[P10]</span>。口試若以學會版為標準答案，考前請讀原文核對 AER、乾燥時間與 hang time。</p>
+
+<h2 id="terms">名詞速查</h2>
+<h3 id="terms-egc">早期胃癌</h3>
+<div class="tw"><table class="terms">
+<thead><tr><th>名詞</th><th>意思</th></tr></thead>
+<tbody>
+<tr id="t-ul"><td><b>UL0／UL1</b><br><span class="en">ulceration</span></td><td>病灶內沒有（UL0）／有（UL1）潰瘍或潰瘍瘢痕。分化型 UL1 的 ESD 絕對適應症限 ≤3 cm，UL0 不限大小（見上表） <span class="src">[S10]</span></td></tr>
+<tr id="t-t1"><td><b>cT1a／pT1a／pT1b1</b><br><span class="en">clinical／pathological T stage</span></td><td>c＝術前內視鏡或影像判斷，p＝切除後病理判斷。T1a＝癌局限在黏膜層（M）；T1b＝侵犯到黏膜下層（SM）；pT1b1＝SM1 <span class="src">[S10]</span></td></tr>
+<tr id="t-sm"><td><b>SM／SM1／SM2</b><br><span class="en">submucosa／submucosal invasion</span></td><td>黏膜下層。胃癌 SM1＝侵犯距黏膜肌層 &lt;500 µm（pT1b1）；SM2＝≥500 µm <span class="src">[S10]</span></td></tr>
+<tr id="t-enbloc"><td><b>en bloc</b><br><span class="en">en bloc resection</span></td><td>病灶一次整塊切下，病理才能完整評估水平與垂直切緣 <span class="src">[S10]</span></td></tr>
+<tr id="t-hm"><td><b>HM0／HM1</b><br><span class="en">horizontal margin</span></td><td>水平（側向）切緣陰性／陽性 <span class="src">[S10]</span></td></tr>
+<tr id="t-vm"><td><b>VM0／VM1</b><br><span class="en">vertical margin</span></td><td>垂直（深部）切緣陰性／陽性 <span class="src">[S10]</span></td></tr>
+<tr id="t-ly"><td><b>Ly0／Ly1</b><br><span class="en">lymphatic invasion</span></td><td>淋巴管侵犯陰性／陽性 <span class="src">[S10]</span></td></tr>
+<tr id="t-v"><td><b>V0／V1</b><br><span class="en">venous invasion</span></td><td>靜脈侵犯陰性／陽性 <span class="src">[S10]</span></td></tr>
+<tr id="t-ecura"><td><b>eCura</b><br><span class="en">endoscopic curability</span></td><td>內視鏡切除治癒性。依病理分 A／B／C-1／C-2，決定只要追蹤還是追加手術（見上表） <span class="src">[S10]</span></td></tr>
+<tr id="t-dl"><td><b>DL</b><br><span class="en">demarcation line</span></td><td>病灶與周圍背景黏膜之間的分界線；放大 NBI 判斷胃癌的第一步 <span class="src">[S3][S5]</span></td></tr>
+<tr id="t-vs"><td><b>VS</b><br><span class="en">vessel plus surface classification</span></td><td>Yao 的分類：分別評微血管（V）與微表面（S）型態為 regular／irregular／absent <span class="src">[S3]</span></td></tr>
+<tr id="t-wos"><td><b>WOS</b><br><span class="en">white opaque substance</span></td><td>白色不透明物質，見於腸型腫瘤；irregular WOS 偏向癌，未分化型沒有 WOS <span class="src">[S5]</span></td></tr>
+<tr id="t-lbc"><td><b>LBC</b><br><span class="en">light blue crest</span></td><td>上皮邊緣的淡藍色脊線，代表腸上皮化生，不是癌的徵象 <span class="src">[S5]</span></td></tr>
+<tr id="t-emr"><td><b>EMR／ESD</b><br><span class="en">endoscopic mucosal resection／endoscopic submucosal dissection</span></td><td>內視鏡黏膜切除術／內視鏡黏膜下剝離術</td></tr>
+<tr id="t-nbi"><td><b>NBI</b><br><span class="en">narrow-band imaging</span></td><td>窄頻影像</td></tr>
+</tbody></table></div>
+<p class="refs"><a href="#egc">↑ 回 EGC</a></p>
+<h3 id="terms-be">Barrett's esophagus</h3>
+<div class="tw"><table class="terms">
+<thead><tr><th>名詞</th><th>意思</th></tr></thead>
+<tbody>
+<tr id="t-gej"><td><b>GEJ</b><br><span class="en">gastroesophageal junction</span></td><td>食道胃交界。內視鏡上定為胃皺襞的近端邊緣，BE 的長度從這裡往上量 <span class="src">[S12]</span></td></tr>
+<tr id="t-scj"><td><b>SCJ</b><br><span class="en">squamocolumnar junction</span></td><td>鱗狀上皮與柱狀上皮的交界，也就是內視鏡下看到的 Z-line。SCJ 高於 GEJ 時，中間那段就是柱狀上皮化的食道 <span class="src">[S12]</span></td></tr>
+<tr id="t-zline"><td><b>Z-line</b></td><td>SCJ 在內視鏡下呈鋸齒狀的那條線。不規則 Z-line（&lt;1 cm）不常規切片 <span class="src">[S12][S14]</span></td></tr>
+<tr id="t-hiatus"><td><b>hiatus</b><br><span class="en">diaphragmatic hiatus</span></td><td>橫膈食道裂孔，內視鏡下膈腳壓痕的位置。GEJ 明顯高於它，代表有 hiatal hernia</td></tr>
+<tr id="t-prague"><td><b>Prague C&amp;M</b><br><span class="en">circumferential／maximum extent</span></td><td>C＝全周柱狀上皮的長度，M＝最長舌狀延伸的長度，都從 GEJ 往上量，例如 C2M5 <span class="src">[S13]</span></td></tr>
+<tr id="t-seattle"><td><b>Seattle protocol</b></td><td>四象限隨機切片：NDBE 每 ≤2 cm 一組，LGD 每 1 cm 一組；看得到的病灶另做 targeted biopsy <span class="src">[S12]</span></td></tr>
+<tr id="t-hd"><td><b>HD</b><br><span class="en">high-definition</span></td><td>高解析度白光內視鏡 <span class="src">[S12]</span></td></tr>
+<tr id="t-ndbe"><td><b>NDBE</b><br><span class="en">nondysplastic Barrett's esophagus</span></td><td>沒有異生（dysplasia）的 Barrett 食道 <span class="src">[S12]</span></td></tr>
+<tr id="t-ind"><td><b>IND</b><br><span class="en">indefinite for dysplasia</span></td><td>病理無法確定有沒有異生，常因發炎干擾判讀；先加強 PPI 再複檢 <span class="src">[S12]</span></td></tr>
+<tr id="t-lgd"><td><b>LGD</b><br><span class="en">low-grade dysplasia</span></td><td>低度異生；需第二位 GI 病理專家確認 <span class="src">[S12]</span></td></tr>
+<tr id="t-hgd"><td><b>HGD</b><br><span class="en">high-grade dysplasia</span></td><td>高度異生 <span class="src">[S12]</span></td></tr>
+<tr id="t-imc"><td><b>IMC</b><br><span class="en">intramucosal carcinoma</span></td><td>黏膜內癌（侵犯未超過黏膜層） <span class="src">[S12]</span></td></tr>
+<tr id="t-eet"><td><b>EET</b><br><span class="en">endoscopic eradication therapy</span></td><td>內視鏡根除治療：先切除看得到的病灶，再燒灼殘餘的 BE（首選 RFA） <span class="src">[S12]</span></td></tr>
+<tr id="t-er"><td><b>ER</b><br><span class="en">endoscopic resection</span></td><td>內視鏡切除（EMR 或 ESD） <span class="src">[S12]</span></td></tr>
+<tr id="t-rfa"><td><b>RFA</b><br><span class="en">radiofrequency ablation</span></td><td>射頻燒灼 <span class="src">[S12]</span></td></tr>
+<tr id="t-ppi"><td><b>PPI BID</b><br><span class="en">proton pump inhibitor, twice daily</span></td><td>氫離子幫浦阻斷劑，一天兩次</td></tr>
+<tr id="t-nbi2"><td><b>NBI</b><br><span class="en">narrow-band imaging</span></td><td>窄頻影像</td></tr>
+</tbody></table></div>
+<p class="refs"><a href="#be">↑ 回 Barrett</a></p>
+
+<h2 id="tbd">待確認清單</h2>
+<ul>
+  <li>判讀：Paris 2005 update、JGES 2021 原文、eCura B 的 biannual 定義、MESDA-G 原文、Kudo 各型形態描述、USMSTF 2020 polypectomy 全文、JNET 治療對應、JSCCR 2022 是否修訂、台灣息肉切除後監測指引</li>
+  <li>操作：white balance 實際按鍵、病人端核對的出處、「噪音 &lt;50 分貝」、ESGE hang time 時數、台灣學會 2023 再處理指引全文、疾管署文件年份與紀錄保存年限、一體式 connector 是否需防水蓋</li>
+</ul>
+
+<h2 id="refs">出處</h2>
+<h4>判讀</h4>
+<ol class="refs">
+  <li>[S1] Paris Workshop. The Paris endoscopic classification of superficial neoplastic lesions. Gastrointest Endosc 2003;58(6 Suppl):S3–43. <a href="https://doi.org/10.1016/s0016-5107(03)02159-x" target="_blank" rel="noopener">doi</a></li>
+  <li>[S3] Yao K, et al. Magnifying endoscopy for diagnosing and delineating early gastric cancer. Endoscopy 2009;41:462–7. <a href="https://pubmed.ncbi.nlm.nih.gov/19418401/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S4] Muto M, et al. MESDA-G. Dig Endosc 2016;28:379–93. <a href="https://pubmed.ncbi.nlm.nih.gov/26896760/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S5] Miyaoka M, Yao K, et al. Diagnosis of early gastric cancer using image enhanced endoscopy. Transl Gastroenterol Hepatol 2020;5:50. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7530321/" target="_blank" rel="noopener">PMC</a></li>
+  <li>[S6] Nakayoshi T, et al. ME-NBI vascular pattern and histopathology of EGC. Endoscopy 2004;36:1080–4. <a href="https://pubmed.ncbi.nlm.nih.gov/15578298/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S7] Nagahama T, et al. The non-extension sign. Gastric Cancer 2017;20:304–13. <a href="https://pubmed.ncbi.nlm.nih.gov/27165641/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S8] Choi J, et al. Endoscopic prediction of tumor invasion depth in EGC. Gastrointest Endosc 2011;73:917–27. <a href="https://pubmed.ncbi.nlm.nih.gov/21316050/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S10] Japanese Gastric Cancer Association. Japanese Gastric Cancer Treatment Guidelines 2021 (6th ed). Gastric Cancer 2023;26:1–25. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9813208/" target="_blank" rel="noopener">PMC</a></li>
+  <li>[S12] Shaheen NJ, et al. ACG Clinical Guideline: Barrett's Esophagus. Am J Gastroenterol 2022;117:559–87. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/" target="_blank" rel="noopener">PMC</a></li>
+  <li>[S13] Sharma P, et al. The Prague C &amp; M criteria. Gastroenterology 2006;131:1392–9. <a href="https://pubmed.ncbi.nlm.nih.gov/17101315/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S14] Weusten BLAM, et al. Barrett esophagus: ESGE Guideline. Endoscopy 2023;55:1124–46. <a href="https://pubmed.ncbi.nlm.nih.gov/37813356/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S15] Bogie RMM, et al. LST subtypes and submucosal invasion: meta-analysis. Endoscopy 2018;50:263–82. <a href="https://pubmed.ncbi.nlm.nih.gov/29179230/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S16] Hewett DG, et al. NICE classification. Gastroenterology 2012;143:599–607. <a href="https://pubmed.ncbi.nlm.nih.gov/22609383/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S17] Hayashi N, et al. Validation of NICE type 3. Gastrointest Endosc 2013;78:625–32. <a href="https://pubmed.ncbi.nlm.nih.gov/23910062/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S18] NICE 分類表（轉載）. VideoGIE 2017;2:185–7. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5991804/" target="_blank" rel="noopener">PMC</a></li>
+  <li>[S19] Sano Y, et al. JNET classification. Dig Endosc 2016;28:526–33. <a href="https://pubmed.ncbi.nlm.nih.gov/26927367/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S20] Diagnostic yield of the JNET classification. United European Gastroenterol J 2019;7:914–23. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6683640/" target="_blank" rel="noopener">PMC</a></li>
+  <li>[S21] Kudo S, et al. Diagnosis of colorectal tumorous lesions by magnifying endoscopy. Gastrointest Endosc 1996;44:8–14. <a href="https://pubmed.ncbi.nlm.nih.gov/8836710/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S22] Kaltenbach T, et al. Endoscopic removal of colorectal lesions: USMSTF. Gastrointest Endosc 2020;91:486–519. <a href="https://pubmed.ncbi.nlm.nih.gov/32067745/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S23] Ferlitsch M, et al. Colorectal polypectomy and EMR: ESGE Guideline. Endoscopy 2017;49:270–97. <a href="https://pubmed.ncbi.nlm.nih.gov/28212588/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S24] Ferlitsch M, et al. ESGE Guideline – Update 2024. Endoscopy 2024;56:516–45. <a href="https://pubmed.ncbi.nlm.nih.gov/38670139/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S25] Hashiguchi Y, et al. JSCCR guidelines 2019. Int J Clin Oncol 2020;25:1–42. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6946738/" target="_blank" rel="noopener">PMC</a></li>
+  <li>[S26] Gupta S, et al. Follow-up after colonoscopy and polypectomy: USMSTF 2020. Gastrointest Endosc 2020;91:463–85. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7389642/" target="_blank" rel="noopener">PMC</a></li>
+  <li>[S27] Hassan C, et al. Post-polypectomy surveillance: ESGE Guideline – Update 2020. Endoscopy 2020;52:687–700. <a href="https://pubmed.ncbi.nlm.nih.gov/32572858/" target="_blank" rel="noopener">PubMed</a></li>
+  <li>[S29] Kudo S. Endoscopic mucosal resection（日文，僅讀摘要）. Nihon Geka Gakkai Zasshi 1999;100:776–81. <a href="https://pubmed.ncbi.nlm.nih.gov/10666722/" target="_blank" rel="noopener">PubMed</a></li>
+</ol>
+<h4>操作</h4>
+<ol class="refs">
+  <li>[P1] Olympus. EVIS EXERA II GIF/CF/PCF 180 series Operation Manual, Ch.3 Preparation and Inspection（第三方轉載）. <a href="https://cdn.shopify.com/s/files/1/0579/5374/7139/files/Olympus_Colonoscope_CF-H180AL.pdf" target="_blank" rel="noopener">PDF</a></li>
+  <li>[P2] Olympus. TJF-Q190V Reprocessing Manual（precleaning、leak test、storage 通則）. <a href="https://medical.olympuscanada.com/sites/default/files/us/files/pdf/TJF-190_REPROCESSING%20MANUAL_OAI_RC8415_0100.pdf" target="_blank" rel="noopener">PDF</a></li>
+  <li>[P3] Olympus. TJF-Q180V Reprocessing Manual（water-resistant cap）. <a href="https://medical.olympusamerica.com/sites/default/files/pdf/TJF-Q180V_ReprocessingManual.pdf" target="_blank" rel="noopener">PDF</a></li>
+  <li>[P4] Olympus. CV-190 Video System Center 型錄. <a href="https://content.olympusamerica.com/sites/default/files/us/files/pdf/OAIGI0312BRO8800_CV190.pdf" target="_blank" rel="noopener">PDF</a></li>
+  <li>[P5] Olympus. Delays in Endoscope Reprocessing（whitepaper）. <a href="https://content.olympusamerica.com/sites/default/files/us/files/pdf/Whitepaper---Delays-in-Endoscope-Reprocessing-FINAL-APPROVED-single-page-version.pdf" target="_blank" rel="noopener">PDF</a></li>
+  <li>[P6] Petersen BT, et al. Multisociety guideline on reprocessing flexible GI endoscopes: 2016 update. Gastrointest Endosc 2017;85:282–94. <a href="https://www.sgna.org/Portals/0/MS_guideline_reprocessing_GI_endoscopes.pdf" target="_blank" rel="noopener">PDF</a></li>
+  <li>[P7] Day LW, et al. Multisociety guideline on reprocessing flexible GI endoscopes and accessories（ASGE 2021；卷期頁待核）. <a href="https://www.asge.org/docs/default-source/default-document-library/multisociety-guideline-reprocessing-gi-endoscopes.pdf" target="_blank" rel="noopener">PDF</a></li>
+  <li>[P8] SGNA. Standards of Infection Prevention in Reprocessing Flexible GI Endoscopes, 2018. <a href="https://www.sgna.org/Portals/0/SGNA%20Standards%20of%20infection%20prevention%20in%20reprocessing_FINAL.pdf" target="_blank" rel="noopener">PDF</a></li>
+  <li>[P9] 衛生福利部疾病管制署。侵入性醫療感染管制作業建議，第三章〈醫療器材之消毒與滅菌〉、第四章〈內視鏡〉（年份待確認）. <a href="https://www.cdc.gov.tw/Uploads/8503f131-f933-4fde-a5c9-a1697e8d425a.pdf" target="_blank" rel="noopener">PDF</a></li>
+  <li>[P10] Chang WK, et al. Recommendations and guidelines for endoscope reprocessing: position statement of Digestive Endoscopic Society of Taiwan. J Microbiol Immunol Infect 2024;57:211–24. <a href="https://doi.org/10.1016/j.jmii.2023.12.001" target="_blank" rel="noopener">doi</a></li>
+</ol>
+<p><a class="back" href="index.html#themes">← 回筆記</a></p>
+</main>
+<script src="lightbox.js"></script>
+</body>
+</html>

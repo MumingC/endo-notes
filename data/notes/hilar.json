@@ -1,0 +1,682 @@
+{
+  "frame": "惡性肝門阻塞先看三件事：狹窄延伸到哪、能不能切、要怎麼引流。\n• 分型與可切除性：Bismuth-Corlette 看延伸到哪一側；血管、萎縮與次級膽管侵犯決定能否手術。\n• 取組織：肝門狹窄以 ERCP 的 brush＋biopsy 為主（ESGE 2025）。\n• 引流：ASGE 2021 依「能否切除、餘命、診斷是否確立」選路徑、單／雙側與支架種類。",
+  "abbr": "MHO malignant hilar obstruction（惡性肝門阻塞）｜CCA cholangiocarcinoma（膽管癌）｜PTBD percutaneous transhepatic biliary drainage（經皮穿肝膽道引流）｜EBD endoscopic biliary drainage（內視鏡膽道引流）｜SEMS self-expandable metal stent（自膨式金屬支架）｜PS plastic stent（塑膠支架）｜SIS stent-in-stent（支架內支架）｜SBS side-by-side / stent-by-stent（並排支架）｜RFA radiofrequency ablation（射頻消融）｜EUS-TA endoscopic ultrasound-guided tissue acquisition（內視鏡超音波導引組織採檢）｜EUS-HGS endoscopic ultrasound-guided hepaticogastrostomy（內視鏡超音波導引肝管胃吻合術）｜PSC primary sclerosing cholangitis（原發性硬化性膽管炎）｜IgG4-SC immunoglobulin G4-related sclerosing cholangitis（免疫球蛋白G4相關硬化性膽管炎）｜LHD left hepatic duct（左肝管）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）｜ERBD endoscopic retrograde biliary drainage（內視鏡逆行性膽道引流）｜ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜EUS-BD endoscopic ultrasound-guided biliary drainage（內視鏡超音波導引膽道引流）｜MRCP magnetic resonance cholangiopancreatography（磁振膽胰管攝影）｜NGS next-generation sequencing（次世代定序）｜PTCD percutaneous transhepatic cholangial drainage（經皮穿肝膽管引流）｜R0 R0 resection / microscopically margin-negative resection（此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫）｜RCT randomized controlled trial（隨機對照試驗）｜MRI magnetic resonance imaging（磁振造影）｜FISH fluorescence in situ hybridization（螢光原位雜交）｜PDT photodynamic therapy（光動力治療）｜IDH1 isocitrate dehydrogenase 1（異檸檬酸去氫酶1基因）｜FGFR2 fibroblast growth factor receptor 2（纖維母細胞生長因子受體2基因）｜MSKCC Memorial Sloan Kettering Cancer Center（紀念斯隆凱特琳癌症中心；亦用於其提出的肝門膽管癌分期名稱）｜MPS multiple plastic stents（多支塑膠支架）｜uSEMS uncovered self-expandable metal stent（未覆膜自膨式金屬支架）｜FCSEMS fully covered self-expandable metal stent（全覆膜自膨式金屬支架）｜MRC magnetic resonance cholangiography（磁振膽道攝影）｜RA right anterior sectoral duct（右前葉膽管）｜RP right posterior sectoral duct（右後葉膽管）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（36項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "MHO",
+            "malignant hilar obstruction",
+            "惡性肝門阻塞"
+          ],
+          [
+            "CCA",
+            "cholangiocarcinoma",
+            "膽管癌"
+          ],
+          [
+            "PTBD",
+            "percutaneous transhepatic biliary drainage",
+            "經皮穿肝膽道引流"
+          ],
+          [
+            "EBD",
+            "endoscopic biliary drainage",
+            "內視鏡膽道引流"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "PS",
+            "plastic stent",
+            "塑膠支架"
+          ],
+          [
+            "SIS",
+            "stent-in-stent",
+            "支架內支架"
+          ],
+          [
+            "SBS",
+            "side-by-side / stent-by-stent",
+            "並排支架"
+          ],
+          [
+            "RFA",
+            "radiofrequency ablation",
+            "射頻消融"
+          ],
+          [
+            "EUS-TA",
+            "endoscopic ultrasound-guided tissue acquisition",
+            "內視鏡超音波導引組織採檢"
+          ],
+          [
+            "EUS-HGS",
+            "endoscopic ultrasound-guided hepaticogastrostomy",
+            "內視鏡超音波導引肝管胃吻合術"
+          ],
+          [
+            "PSC",
+            "primary sclerosing cholangitis",
+            "原發性硬化性膽管炎"
+          ],
+          [
+            "IgG4-SC",
+            "immunoglobulin G4-related sclerosing cholangitis",
+            "免疫球蛋白G4相關硬化性膽管炎"
+          ],
+          [
+            "LHD",
+            "left hepatic duct",
+            "左肝管"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "ERBD",
+            "endoscopic retrograde biliary drainage",
+            "內視鏡逆行性膽道引流"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EUS-BD",
+            "endoscopic ultrasound-guided biliary drainage",
+            "內視鏡超音波導引膽道引流"
+          ],
+          [
+            "MRCP",
+            "magnetic resonance cholangiopancreatography",
+            "磁振膽胰管攝影"
+          ],
+          [
+            "NGS",
+            "next-generation sequencing",
+            "次世代定序"
+          ],
+          [
+            "PTCD",
+            "percutaneous transhepatic cholangial drainage",
+            "經皮穿肝膽管引流"
+          ],
+          [
+            "R0",
+            "R0 resection / microscopically margin-negative resection",
+            "此處為病理切緣陰性的切除；R0是殘留腫瘤分類代號，非術式英文縮寫"
+          ],
+          [
+            "RCT",
+            "randomized controlled trial",
+            "隨機對照試驗"
+          ],
+          [
+            "MRI",
+            "magnetic resonance imaging",
+            "磁振造影"
+          ],
+          [
+            "FISH",
+            "fluorescence in situ hybridization",
+            "螢光原位雜交"
+          ],
+          [
+            "PDT",
+            "photodynamic therapy",
+            "光動力治療"
+          ],
+          [
+            "IDH1",
+            "isocitrate dehydrogenase 1",
+            "異檸檬酸去氫酶1基因"
+          ],
+          [
+            "FGFR2",
+            "fibroblast growth factor receptor 2",
+            "纖維母細胞生長因子受體2基因"
+          ],
+          [
+            "MSKCC",
+            "Memorial Sloan Kettering Cancer Center",
+            "紀念斯隆凱特琳癌症中心；亦用於其提出的肝門膽管癌分期名稱"
+          ],
+          [
+            "MPS",
+            "multiple plastic stents",
+            "多支塑膠支架"
+          ],
+          [
+            "uSEMS",
+            "uncovered self-expandable metal stent",
+            "未覆膜自膨式金屬支架"
+          ],
+          [
+            "FCSEMS",
+            "fully covered self-expandable metal stent",
+            "全覆膜自膨式金屬支架"
+          ],
+          [
+            "MRC",
+            "magnetic resonance cholangiography",
+            "磁振膽道攝影"
+          ],
+          [
+            "RA",
+            "right anterior sectoral duct",
+            "右前葉膽管"
+          ],
+          [
+            "RP",
+            "right posterior sectoral duct",
+            "右後葉膽管"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "本篇在ERCP流程的位置：惡性阻塞：肝門",
+      "points": [
+        {
+          "text": "這篇負責Bismuth-Corlette、可切除性、應引流哪些肝段及置放策略。分型描述範圍，不能只靠型號決定手術或用哪一支架。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/ercp_pathway.html",
+          "text": "先讀總覽：ERCP從適應症到支架追蹤"
+        },
+        {
+          "href": "notes/distal_mbo.html",
+          "text": "上一站：惡性阻塞：遠端"
+        },
+        {
+          "href": "notes/eus_bd.html",
+          "text": "下一站：ERCP失敗後：EUS膽道引流"
+        }
+      ]
+    },
+    {
+      "h": "Bismuth-Corlette 分型",
+      "table": {
+        "head": [
+          "分型",
+          "範圍"
+        ],
+        "rows": [
+          [
+            "I",
+            "肝總管，在左右肝管匯合處以下"
+          ],
+          [
+            "II",
+            "侵犯匯合處"
+          ],
+          [
+            "IIIa",
+            "匯合處＋延伸到右肝管"
+          ],
+          [
+            "IIIb",
+            "匯合處＋延伸到左肝管"
+          ],
+          [
+            "IV",
+            "延伸到左右兩側肝管，或多處（multicentric）"
+          ]
+        ],
+        "note": "記法：IIIa 用右肝切除（right hepatectomy）處理，IIIb 用左肝切除（Bismuth 1992）。"
+      },
+      "points": [
+        {
+          "text": "IIIa 時右側受侵、左側相對保留，引流目標通常放在左肝管；IIIb 則反過來。"
+        }
+      ]
+    },
+    {
+      "h": "真實膽管攝影：Bismuth II、IIIa、IIIb 怎麼看",
+      "points": [
+        {
+          "text": "判讀步驟：① 找匯合處是否被侵犯（I 型沒有，II 型以上有）；② 數狹窄上方有幾個互不相通的膽管系統：II 型左右各一（2 個），IIIa 右前、右後、左（3 個），IIIb 右、左內側、左外側；③ 被切成多段的是哪一側：右側為 IIIa、左側為 IIIb，兩側都切開為 IV。"
+        },
+        {
+          "text": "ERCP 只顯影打得到的分支；某側沒顯影時，要分清楚是被阻斷還是顯影劑沒打過去，MRCP 可補足。"
+        },
+        {
+          "text": "影像來源與授權見 docs/visual-review-image-attribution.md；均為出版商網頁尺寸，未加標註。"
+        }
+      ],
+      "figs": [
+        {
+          "src": "img/hilar_boskoski2021_fig5.webp",
+          "cap": "ERCP 真實影像：Bismuth II vs IIIa。A：II 型，匯合處被切開，左右肝管各自不相通；B：兩支塑膠支架（左、右各一）。C：IIIa 型，匯合處加上右側二級分支（右前、右後）也被切開；D：三支 SEMS 分別放進左、右前、右後。看圖重點：數一數狹窄上方有幾個「互不相通的膽管系統」，II 型兩個、IIIa 三個。來源：Boškoski I, et al. J Pers Med 2021;11:78（CC BY） Fig. 5。"
+        },
+        {
+          "src": "img/hilar_tringali2019_fig2.webp",
+          "cap": "Bismuth II 的 ERCP：1、2 為被腫瘤隔開的右、左肝管系統，各需一支支架才能引流整個肝臟。來源：Tringali A, et al. Gastroenterol Res Pract 2019:5161350（CC BY） Fig. 2（出版商網頁尺寸，解析度有限）。",
+          "maxw": 560
+        },
+        {
+          "src": "img/hilar_tringali2019_fig3.webp",
+          "cap": "Bismuth IIIa 的 MRCP：1、2 是右側被切開的兩個肝段系統（右前、右後），3 是左肝管；匯合處與右側二級分支都受侵犯，要三支支架才能完整引流。MRCP 不需打顯影劑，阻塞上方各分支都看得到。來源：Tringali A, et al. Gastroenterol Res Pract 2019:5161350（CC BY） Fig. 3。",
+          "maxw": 560
+        },
+        {
+          "src": "img/hilar_tringali2019_fig5.webp",
+          "cap": "Bismuth IIIa 的 ERCP 置放：(a) 只放右前（RA，right anterior sectoral duct）一支、(b) 再加左側共兩支，都只能部分引流；(c) 三支（加右後 RP，right posterior sectoral duct）才完整引流。綠線是支架位置示意。來源：Tringali A, et al. Gastroenterol Res Pract 2019:5161350（CC BY） Fig. 5。",
+          "maxw": 560
+        },
+        {
+          "src": "img/hilar_tringali2019_fig8.webp",
+          "cap": "Bismuth IIIa (a) 緩和治療放三支未覆膜金屬支架（uSEMS）並排 side-by-side (b)。對照 ESGE 2026：切片證實、不可切除、專家中心、預期可完整引流時才選 uSEMS。來源：Tringali A, et al. Gastroenterol Res Pract 2019:5161350（CC BY） Fig. 8。",
+          "maxw": 560
+        },
+        {
+          "src": "img/hilar_tringali2019_fig7.webp",
+          "cap": "顯影了卻沒引流的左肝管 (a)，之後以經皮引流（PTBD）補足才完整引流 (b)。這就是「只顯影打算引流的分支」的理由：顯影而未引流的膽管容易膽管炎。來源：Tringali A, et al. Gastroenterol Res Pract 2019:5161350（CC BY） Fig. 7。",
+          "maxw": 560
+        },
+        {
+          "src": "img/hilar_boskoski2021_fig7.webp",
+          "cap": "同一病例 MRCP 與 ERCP 對照。上排：IIIa，先以磁振膽道攝影（MRC）看清分支，ERCP 確認後放三條導絲、三支塑膠支架，完整引流。下排：II 型，ERCP 只顯影左肝管、只放一支塑膠支架，引流不完整。注意原圖格字母與原文圖說的 D／E 標示不一致，以排列位置閱讀。來源：Boškoski I, et al. J Pers Med 2021;11:78（CC BY） Fig. 7。"
+        },
+        {
+          "src": "img/hilar_mahajan2015_fig7.webp",
+          "cap": "Bismuth IIIb（目前找到可用的真實影像只有 MRCP，沒有標 IIIb 的 ERCP）：A 冠狀 CT 腫瘤由總肝管延伸到左肝管；B–D T2 影像見左側膽管擴張；E MRCP 見左側肝段膽管被隔開（箭頭）。與 IIIa 相反：被切開的是左側，保留右側。原圖為網頁縮圖，解析度有限。來源：Mahajan MS, et al. Indian J Radiol Imaging 2015;25:184（CC BY-NC-SA） Fig. 7。",
+          "maxw": 560
+        }
+      ]
+    },
+    {
+      "h": "可切除性與預後",
+      "points": [
+        {
+          "text": "Jarnagin等在Memorial Sloan Kettering Cancer Center（MSKCC，紀念斯隆凱特琳癌症中心）的2001年研究 不可切除的局部條件：雙側腫瘤延伸到次級膽管；門靜脈主幹在分叉前被包覆或阻塞；一側肝葉萎縮＋對側門靜脈分支受侵；一側萎縮＋對側次級膽管受侵；一側次級膽管受侵＋對側門靜脈分支受侵。"
+        },
+        {
+          "text": "雙側肝動脈受侵同樣不適合手術（待查證；Jarnagin 2001 原表未列）。"
+        },
+        {
+          "text": "R0 resection（顯微鏡下切緣陰性的切除）後早期復發的獨立因子：分化不良、淋巴結轉移；也有把 T3／T4 列入的說法（待查證），性別不是。"
+        },
+        {
+          "text": "預後差：多數病人診斷時已無法 R0 切除，整體 5 年存活遠低於 50%。影像高度懷疑惡性時，沒有細胞學證據也可直接手術。"
+        },
+        {
+          "text": "Fluorescence in situ hybridization（FISH，螢光原位雜交）與next-generation sequencing（NGS，次世代定序） 可提高惡性診斷的敏感度；NGS 可找可標靶的變異（如 FGFR2 融合、IDH1 突變，多見於肝內型膽管癌）。"
+        }
+      ],
+      "table": {
+        "head": [
+          "本節詞彙",
+          "英文原文",
+          "中文與讀法"
+        ],
+        "rows": [
+          [
+            "MSKCC",
+            "Memorial Sloan Kettering Cancer Center",
+            "紀念斯隆凱特琳癌症中心；Jarnagin是研究作者姓名，不是另一種術式縮寫。"
+          ],
+          [
+            "R0 resection",
+            "Microscopically margin-negative resection",
+            "顯微鏡下切緣陰性的切除；不代表已保證無復發或沒有微小轉移。"
+          ],
+          [
+            "T3／T4",
+            "Primary tumor T categories",
+            "原發腫瘤T分類代號；需看腫瘤部位與採用的分期系統／版本，不能直接等同Bismuth-Corlette III／IV。"
+          ],
+          [
+            "Secondary bile ducts",
+            "Secondary bile ducts / second-order bile ducts",
+            "次級／第二級膽管；重點是腫瘤是否延伸到左右肝管往肝內方向的分支。"
+          ],
+          [
+            "Portal vein／portal vein branch",
+            "Portal vein / portal vein branch",
+            "門靜脈／門靜脈分支；須區分主幹與左、右分支，以及受侵的側別。"
+          ],
+          [
+            "Lobar atrophy／contralateral",
+            "Lobar atrophy / contralateral",
+            "肝葉萎縮／對側；例如一側肝葉萎縮合併對側血管受侵，兩個異常不在同一側。"
+          ],
+          [
+            "Encasement／occlusion",
+            "Encasement / occlusion",
+            "包繞／阻塞；不是只說腫瘤靠近血管。"
+          ],
+          [
+            "FISH",
+            "Fluorescence in situ hybridization",
+            "螢光原位雜交；用探針檢測細胞中的染色體／基因異常。"
+          ],
+          [
+            "NGS",
+            "Next-generation sequencing",
+            "次世代定序；可檢測多種基因變異。"
+          ],
+          [
+            "FGFR2 fusion",
+            "Fibroblast growth factor receptor 2 fusion",
+            "纖維母細胞生長因子受體2基因融合；fusion是融合，不是泛稱所有突變。"
+          ],
+          [
+            "IDH1 mutation",
+            "Isocitrate dehydrogenase 1 mutation",
+            "異檸檬酸去氫酶1基因突變；IDH1是基因名稱。"
+          ]
+        ],
+        "note": "本表補英文與概念；下方 2001 年研究的條件保留原來源語境，並非本輪更新為最新手術可切除性標準。分子檢測協助診斷／尋找治療標的，不能單憑檢出某變異決定是否可切除。"
+      }
+    },
+    {
+      "h": "診斷取樣（ESGE 2025）：肝門部分",
+      "points": [
+        {
+          "text": "肝門狹窄：技術可行時 brush cytology 加透視下膽管切片一起做；ERCP 取樣不足、且無法根治切除或影像有可及的管外病灶時，才考慮 EUS-TA。初步評估以 MRI／MRCP 為主，CA19-9 等腫瘤標記不能單獨區分良惡性。遠端狹窄取樣、cholangioscopy 與 PSC／IgG4-SC／CCA 鑑別統一在膽道狹窄診斷。"
+        }
+      ],
+      "links": [
+        {
+          "href": "notes/stricture_dx.html",
+          "text": "膽道狹窄診斷：依位置選取樣路徑、PSC／IgG4-SC／CCA 鑑別"
+        }
+      ]
+    },
+    {
+      "h": "引流策略（ASGE 2021）",
+      "table": {
+        "head": [
+          "情境",
+          "建議"
+        ],
+        "rows": [
+          [
+            "可能切除或移植，術前引流",
+            "Recommendation 3a：相較EBD，不建議常規以PTBD作第一線術前引流（條件式建議、低品質證據）"
+          ],
+          [
+            "不可切除，緩和引流",
+            "Recommendation 3b：EBD或PTBD皆可，依病人偏好、疾病特徵與當地專業能力（條件式建議、低品質證據）"
+          ],
+          [
+            "單側 vs 雙側",
+            "沒有肝萎縮時建議雙側"
+          ],
+          [
+            "引流範圍",
+            "目標 > 50% 有功能（非萎縮）的肝體積"
+          ],
+          [
+            "支架種類",
+            "SEMS或PS皆可；餘命短（<3個月）或高度重視避免重複處置 → 建議SEMS（Recommendation 1）"
+          ],
+          [
+            "引流策略尚未確立\n（診斷或可切除性未定）",
+            "先放 PS"
+          ]
+        ],
+        "note": "ASGE 2021 明言未處理 EUS-BD（not specifically addressed），只建議未來做 EUS-BD vs PTBD 的 RCT；對 SIS 與 SBS 也不做偏好建議。 查閱位置：Recommendation 1在第224頁（PDF第3頁），引流技術原則Table 2在第225頁（PDF第4頁），Recommendation 3a／3b在第229頁（PDF第8頁）。原文支架條件為「或」，不是必須同時滿足兩項。 有效引流目標 > 50% 肝體積出自 Vienne 2010；引流萎縮肝段沒有幫助，反而增加膽管炎。"
+      },
+      "points": [
+        {
+          "text": "為什麼「策略未定先放塑膠」（ASGE 2021 原文理由）：① 第一次 ERCP 時常還不知道哪一側最該引流、也未能確認可否切除，先放塑膠支架，等決定後需要時再換 SEMS；② 需要再處置時，更換塑膠支架遠比處理阻塞的 SEMS 容易，雙側 SEMS 尤甚（Iwasaki 多變項分析：塑膠支架再處置成功率較高）；③ 轉診病人在首次 ERCP 時，病理、可切除性與單側／多段引流策略常未定；④ 可能肝移植者避免 uncovered SEMS（uSEMS，無覆膜金屬支架），手術時難以取出。"
+        },
+        {
+          "text": "SEMS 證據的限制：RCT 中塑膠支架組沒有定期更換、等阻塞才處理；臨床上塑膠支架會定期換，因此 SEMS 的存活優勢可能被高估，這是 ASGE 只給條件式建議、不給強建議的原因之一。"
+        },
+        {
+          "text": "診斷未明、CA19-9 高的肝門處膽道狹窄合併膽管炎，以雙側塑膠支架 ERBD 引流（待查證）。"
+        },
+        {
+          "text": "原文短摘｜Recommendation 3a，印刷第229頁（PDF第8頁）：“suggests against routine use of PTBD as first-line therapy”。適用於惡性肝門阻塞需要術前引流者，並非所有肝門阻塞都禁止PTBD，也不是每一位可手術病人都必須先引流。"
+        },
+        {
+          "text": "術語與證據：percutaneous transhepatic biliary drainage（PTBD，經皮穿肝膽道引流）與endoscopic biliary drainage（EBD，內視鏡膽道引流）。Recommendation 3a／3b均為conditional recommendation（條件式建議）、low quality of evidence（低品質證據）。"
+        },
+        {
+          "text": "Recommendation 3b（同頁）：不可切除、接受緩和引流者可選EBD或PTBD，綜合病人偏好、疾病特徵與當地專業能力。不能把術前引流的優先順序直接套到緩和治療。"
+        },
+        {
+          "text": "ESGE 2022：EUS-HGS 只在不可切除的肝門阻塞、左肝管擴張、且 ERCP／PTBD 引流不足時，於高量專家中心考慮。"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-role-of-endoscopy-in-the-management-of-malignant-hilar-obstruction",
+          "text": "ASGE官方指引頁：Malignant hilar obstruction（2021）"
+        },
+        {
+          "href": "https://www.asge.org/docs/default-source/default-document-library/piis0016510720351142.pdf#page=8",
+          "text": "ASGE官方全文PDF：第229頁（PDF第8頁），Recommendation 3a／3b"
+        },
+        {
+          "href": "https://doi.org/10.1016/j.gie.2020.12.035",
+          "text": "期刊原文與DOI：Gastrointestinal Endoscopy 2021;94:222–234.e22"
+        }
+      ],
+      "refs": [
+        {
+          "text": "ASGE 2021 惡性肝門阻塞（MHO，malignant hilar obstruction）建議總覽：Stent type：不可切除者，存活短或想避免重複處置建議 SEMS；最佳引流策略未確立建議塑膠支架（PS，plastic stent）；其他情況兩者皆可。Drainage strategy：不可切除者建議雙側優於單側。Drainage modality：可能手術者不以 percutaneous transhepatic biliary drainage（PTBD，經皮穿肝膽道引流）為常規第一線；不可切除／緩和者 endoscopic biliary drainage（EBD，內視鏡膽道引流）或 PTBD 皆可。",
+          "link": {
+            "text": "看原文：ASGE 2021（Qumseya）",
+            "href": "https://doi.org/10.1016/j.gie.2020.12.035"
+          }
+        }
+      ]
+    },
+    {
+      "h": "ESGE 2026：惡性肝門阻塞的引流與支架",
+      "table": {
+        "head": [
+          "問題",
+          "ESGE 2026 建議（強度／證據）",
+          "與 ASGE 2021 對照"
+        ],
+        "rows": [
+          [
+            "由誰處理",
+            "高量中心、肝膽多專科團隊（強建議、中等）",
+            "—"
+          ],
+          [
+            "是否常規術前引流",
+            "不常規；適應症與路徑由多專科討論（條件式、低）",
+            "與 ASGE 一致"
+          ],
+          [
+            "的術前引流路徑",
+            "ERCP 優於 PTBD（強建議、中等；Coelen RCT：PTBD 組死亡 41% vs 11% 而提前終止；PTBD 植入轉移較多）",
+            "與 ASGE 一致：可手術者不以 PTBD 為優先"
+          ],
+          [
+            "姑息引流：Bismuth I–II",
+            "ERCP（條件式、極低）",
+            "—"
+          ],
+          [
+            "姑息引流：Bismuth III–IV",
+            "ERCP，或 ERCP 合併 EUS-BD，優於一開始就做 PTBD；部分病例仍需 PTBD 補足（條件式、極低）",
+            "2018 版原寫 PTBD 或 ERCP＋PTBD；ASGE 2021 對無法手術者寫依經驗皆可，ESGE 2026 改為偏向內視鏡"
+          ],
+          [
+            "引流範圍（Bismuth II–IV）",
+            "> 50%、理想 ≥ 70% 有功能、未萎縮的肝體積；不足時以 EUS-BD／PTBD 補充（條件式、低）。不要插入萎縮肝段（膽管炎增加）",
+            "不是 30%"
+          ],
+          [
+            "肝門支架種類",
+            "已證實惡性肝門阻塞的緩和引流：多支塑膠支架（MPSs）或 uSEMS 皆可，依情況權衡（條件式、中等）。ESGE 2026 圖 1 的權衡條件：引流策略未定、非專家中心 → MPSs；切片證實、不可切除、專家中心、預期可完整引流 → uSEMS，減少再處置。這裡的 MPSs 是每支各放進不同肝段膽管、分段引流，不是良性狹窄「同一處並排加支撐開疤痕」的 MPS。不可切除者整體仍以 uSEMS 為主：三篇統合分析顯示較少失能、再處置，存活較好。6 mm 細徑 FCSEMS vs 7 Fr 塑膠的 RCT（50 人）：再阻塞時間 190 vs 96 天、再處置 16% vs 40%，但移位 48% vs 16%；尚無 FCSEMS vs uSEMS 的 RCT。肝門不用 FCSEMS 為主，因覆膜會蓋住其他分支開口",
+            "與 ASGE「策略未定先塑膠」一致；差別在偏向金屬的條件：ASGE 看病人（存活 < 3 個月或重視避免重複處置），ESGE 看診斷與醫院能力（切片證實、不可切除、專家中心、可完整引流），且明寫 uSEMS。ESGE 的理由：uSEMS 是不可逆的處置，初次引流不理想就難以再用內視鏡優化；SEMS-in-SEMS 難修正，uSEMS 長期可能更早、更常需要 PTBD；支持 uSEMS 的研究多只看第一次失能、塑膠組未定期更換"
+          ]
+        ],
+        "note": "依 ESGE 2026 全文（Lemmers 2026）核對建議與證據等級。"
+      }
+    },
+    {
+      "h": "置放技術與再阻塞",
+      "points": [
+        {
+          "text": "雙側技術成功率較低；第二支放不上時，若單側已引流 > 50% 有功能肝體積，單側引流可以接受（待查證，ASGE 2021 未明文）。"
+        },
+        {
+          "text": "限制顯影劑注射，只顯影打算引流的分支；有注入顯影劑的分支都要引流，避免顯影萎縮肝段的擴張膽管。"
+        },
+        {
+          "text": "放金屬支架：近端跨過狹窄、不要壓住分支膽管；遠端在內視鏡下以黃色標記（yellow marker）確認位置後穩定釋放。"
+        },
+        {
+          "text": "未包膜 SEMS 再阻塞：膽泥或結石 → 球囊清除；腫瘤長入 → 再放金屬支架或膽道內 RFA；支架通暢仍有膽管炎 → 找先前未引流的分支。"
+        }
+      ]
+    },
+    {
+      "h": "局部治療：膽道內 RFA",
+      "points": [
+        {
+          "text": "ASGE 2021 認為經支架做 RFA 或 PDT 可在三級中心或研究情境下考慮，不是放支架前的常規步驟。"
+        },
+        {
+          "text": "膽道內 RFA 可能延長 Bismuth I、II 的存活（待查證；ASGE 2021 只列為三級中心或研究情境可考慮）。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "肝門狹窄的膽管攝影，先辨識左右肝管，再想預計引流區。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "IIIa 延伸到右肝管、IIIb 延伸到左肝管；把左右對調是常見錯誤。"
+    },
+    {
+      "text": "SEMS 的建議對象是餘命短（< 3 個月）或高度重視避免重複處置的人。"
+    },
+    {
+      "text": "引流目標是 > 50% 有功能肝體積，不是 30%。"
+    },
+    {
+      "text": "可能切除者術前引流優先內視鏡；不是首選 PTBD。"
+    },
+    {
+      "text": "診斷或可切除性未定時先放 PS；不是一診斷就放雙側全包膜 SEMS。"
+    },
+    {
+      "text": "SIS 與 SBS 目前沒有誰較優的結論。"
+    },
+    {
+      "text": "肝門狹窄的組織取樣以 ERCP brush＋透視下切片為主；EUS-TA 只在 ERCP 取樣不足、且無法根治切除或有管外病灶時使用（可能切除者還有種植風險）。"
+    },
+    {
+      "text": "肝門惡性狹窄的第一線不是雙側 FCSEMS，也不是 EUS-HGS；PTBD 不因腹腔轉移風險而被禁止。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ASGE guideline on the role of endoscopy in the management of malignant hilar obstruction",
+      "org": "Qumseya BJ, et al. Gastrointest Endosc 94:222–234.e22",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.gie.2020.12.035"
+    },
+    {
+      "title": "Diagnostic work-up of bile duct strictures: ESGE Guideline",
+      "org": "Facciorusso A, et al. Endoscopy 57:166–185",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2481-7048"
+    },
+    {
+      "title": "Therapeutic endoscopic ultrasound: ESGE Guideline",
+      "org": "van der Merwe SW, et al. Endoscopy 54:185–205",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1717-1391"
+    },
+    {
+      "title": "Management strategies in resection for hilar cholangiocarcinoma",
+      "org": "Bismuth H, et al. Ann Surg 215:31–38",
+      "year": 1992,
+      "url": "https://doi.org/10.1097/00000658-199201000-00005"
+    },
+    {
+      "title": "Staging, resectability, and outcome in 225 patients with hilar cholangiocarcinoma",
+      "org": "Jarnagin WR, et al. Ann Surg 234:507–517",
+      "year": 2001,
+      "url": "https://doi.org/10.1097/00000658-200110000-00010"
+    },
+    {
+      "title": "Predictive factors of early recurrence after R0 resection of hilar cholangiocarcinoma",
+      "org": "Hu HJ, et al. Cancer Med 8:1567–1575",
+      "year": 2019,
+      "url": "https://doi.org/10.1002/cam4.2052"
+    },
+    {
+      "title": "Prediction of drainage effectiveness during endoscopic stenting of malignant hilar strictures: the role of liver volume assessment",
+      "org": "Vienne A, et al. Gastrointest Endosc 72:728–735",
+      "year": 2010,
+      "url": "https://doi.org/10.1016/j.gie.2010.06.040"
+    },
+    {
+      "title": "Biliary stricture management: European Society of Gastrointestinal Endoscopy (ESGE) Guideline",
+      "org": "Lemmers A, et al. Endoscopy 58:1310–1344",
+      "year": 2026,
+      "url": "https://doi.org/10.1055/a-2921-6492"
+    },
+    {
+      "title": "Endoscopic stenting in hilar cholangiocarcinoma: when, how, and how much to drain?",
+      "org": "Tringali A, Boškoski I, Costamagna G. Gastroenterol Res Pract 2019:5161350",
+      "year": 2019,
+      "url": "https://doi.org/10.1155/2019/5161350"
+    },
+    {
+      "title": "Personalized endoscopy in complex malignant hilar biliary strictures",
+      "org": "Boškoski I, Schepis T, Tringali A, et al. J Pers Med 11:78",
+      "year": 2021,
+      "url": "https://doi.org/10.3390/jpm11020078"
+    },
+    {
+      "title": "Hilar cholangiocarcinoma: cross sectional evaluation of disease spectrum",
+      "org": "Mahajan MS, Moorthy S, Karumathil SP, et al. Indian J Radiol Imaging 25:184–192",
+      "year": 2015,
+      "url": "https://doi.org/10.4103/0971-3026.155871"
+    }
+  ],
+  "remarks": [
+    "Hu 2019：R0 切除後 12 個月內復發的獨立因子為淋巴結轉移、分化不良、術後 CA19-9、NLR、年齡。",
+    "「約 73% 診斷時無法 R0 切除」未核對到出處。",
+    "ESGE 2025 初步影像以 MRI／MRCP 為主；ASGE 2021 要求術前以影像規劃肝門引流。",
+    "無法手術的肝門 Bismuth III–IV：ESGE 2026 偏向 ERCP（或合併 EUS-BD）優於一開始 PTBD（條件式、極低證據）；ASGE 2021 則可依醫院經驗選擇。肝外惡性阻塞內視鏡優於經皮（強建議、中等證據）。"
+  ]
+}

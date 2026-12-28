@@ -1,0 +1,756 @@
+{
+  "frame": "Endoscopic retrograde cholangiopancreatography（ERCP，內視鏡逆行性膽胰管攝影）先問治療目標，再選進入路徑與工具。\n閱讀主線：適應症 → 術前準備與PEP預防 → 到達／插管 → 取石或狹窄處理 → 引流與支架計畫 → 術後併發症。\n先分膽管、胰管、膽囊與胃出口；同樣叫「支架」，用途與後續處置可能完全不同。",
+  "abbr": "ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜EUS endoscopic ultrasonography（內視鏡超音波）｜MRCP magnetic resonance cholangiopancreatography（磁振膽胰管攝影）｜PEP post-ERCP pancreatitis（ERCP後胰臟炎）｜NSAID nonsteroidal anti-inflammatory drug（非類固醇抗發炎藥）｜EST endoscopic sphincterotomy（內視鏡括約肌切開術）｜EPBD endoscopic papillary balloon dilation（內視鏡乳頭球囊擴張術）｜EPLBD endoscopic papillary large balloon dilation（內視鏡乳頭大球囊擴張術）｜ESLBD endoscopic sphincterotomy with large balloon dilation（內視鏡括約肌切開合併大球囊擴張）｜CBD common bile duct（總膽管）｜MPD main pancreatic duct（主胰管）｜SEMS self-expandable metal stent（自膨式金屬支架）｜FCSEMS fully covered self-expandable metal stent（全覆膜自膨式金屬支架）｜PS plastic stent（塑膠支架）｜EUS-BD endoscopic ultrasound-guided biliary drainage（內視鏡超音波導引膽道引流）｜PTBD percutaneous transhepatic biliary drainage（經皮穿肝膽道引流）｜EUS-GBD endoscopic ultrasound-guided gallbladder drainage（內視鏡超音波導引膽囊引流）｜EUS-GE endoscopic ultrasound-guided gastroenterostomy（內視鏡超音波導引胃腸吻合）｜GOO gastric outlet obstruction（胃出口阻塞）｜ASGE American Society for Gastrointestinal Endoscopy（美國消化內視鏡學會）｜ESGE European Society of Gastrointestinal Endoscopy（歐洲消化內視鏡學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（39項）",
+      "glossary": true,
+      "collapsible": true,
+      "table": {
+        "head": [
+          "縮寫",
+          "英文原文",
+          "中文"
+        ],
+        "rows": [
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "MRCP",
+            "magnetic resonance cholangiopancreatography",
+            "磁振膽胰管攝影"
+          ],
+          [
+            "PEP",
+            "post-ERCP pancreatitis",
+            "ERCP後胰臟炎"
+          ],
+          [
+            "NSAID",
+            "nonsteroidal anti-inflammatory drug",
+            "非類固醇抗發炎藥"
+          ],
+          [
+            "EST",
+            "endoscopic sphincterotomy",
+            "內視鏡括約肌切開術"
+          ],
+          [
+            "EPBD",
+            "endoscopic papillary balloon dilation",
+            "內視鏡乳頭球囊擴張術"
+          ],
+          [
+            "EPLBD",
+            "endoscopic papillary large balloon dilation",
+            "內視鏡乳頭大球囊擴張術"
+          ],
+          [
+            "ESLBD",
+            "endoscopic sphincterotomy with large balloon dilation",
+            "內視鏡括約肌切開合併大球囊擴張"
+          ],
+          [
+            "CBD",
+            "common bile duct",
+            "總膽管"
+          ],
+          [
+            "MPD",
+            "main pancreatic duct",
+            "主胰管"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "FCSEMS",
+            "fully covered self-expandable metal stent",
+            "全覆膜自膨式金屬支架"
+          ],
+          [
+            "PS",
+            "plastic stent",
+            "塑膠支架"
+          ],
+          [
+            "EUS-BD",
+            "endoscopic ultrasound-guided biliary drainage",
+            "內視鏡超音波導引膽道引流"
+          ],
+          [
+            "PTBD",
+            "percutaneous transhepatic biliary drainage",
+            "經皮穿肝膽道引流"
+          ],
+          [
+            "EUS-GBD",
+            "endoscopic ultrasound-guided gallbladder drainage",
+            "內視鏡超音波導引膽囊引流"
+          ],
+          [
+            "EUS-GE",
+            "endoscopic ultrasound-guided gastroenterostomy",
+            "內視鏡超音波導引胃腸吻合"
+          ],
+          [
+            "GOO",
+            "gastric outlet obstruction",
+            "胃出口阻塞"
+          ],
+          [
+            "ASGE",
+            "American Society for Gastrointestinal Endoscopy",
+            "美國消化內視鏡學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "TPS",
+            "transpancreatic sphincterotomy",
+            "經胰管括約肌切開術"
+          ],
+          [
+            "WEO",
+            "World Endoscopy Organization",
+            "世界內視鏡組織"
+          ],
+          [
+            "PGW",
+            "pancreatic guidewire-assisted cannulation",
+            "胰管導線輔助插管"
+          ],
+          [
+            "NKF",
+            "needle-knife fistulotomy",
+            "針刀瘻管切開術"
+          ],
+          [
+            "ESWL",
+            "extracorporeal shock wave lithotripsy",
+            "體外震波碎石術"
+          ],
+          [
+            "CCA",
+            "cholangiocarcinoma",
+            "膽管癌"
+          ],
+          [
+            "PSC",
+            "primary sclerosing cholangitis",
+            "原發性硬化性膽管炎"
+          ],
+          [
+            "IgG4-SC",
+            "immunoglobulin G4-related sclerosing cholangitis",
+            "免疫球蛋白G4相關硬化性膽管炎"
+          ],
+          [
+            "IgG4",
+            "immunoglobulin G4",
+            "免疫球蛋白G4"
+          ],
+          [
+            "uSEMS",
+            "uncovered self-expandable metal stent",
+            "未覆膜自膨式金屬支架"
+          ],
+          [
+            "PTGBD",
+            "percutaneous transhepatic gallbladder drainage",
+            "經皮穿肝膽囊引流"
+          ],
+          [
+            "LDLT",
+            "living donor liver transplantation",
+            "活體肝移植"
+          ],
+          [
+            "MPS",
+            "multiple plastic stents",
+            "多支塑膠支架"
+          ],
+          [
+            "CDS",
+            "choledochoduodenostomy",
+            "膽管十二指腸吻合術"
+          ],
+          [
+            "HGS",
+            "hepaticogastrostomy",
+            "肝管胃吻合術"
+          ],
+          [
+            "B-II",
+            "Billroth II reconstruction",
+            "畢羅氏第二型重建，胃空腸吻合"
+          ],
+          [
+            "JGES",
+            "Japan Gastroenterological Endoscopy Society",
+            "日本消化器內視鏡學會"
+          ],
+          [
+            "ETGBD",
+            "endoscopic transpapillary gallbladder drainage",
+            "內視鏡經乳頭膽囊引流"
+          ]
+        ],
+        "note": "重要術式在下方原表也直接展開，不必只依賴這張速查表。"
+      }
+    },
+    {
+      "h": "先選閱讀路線：一個問題對應一篇主筆記（14 篇）",
+      "table": {
+        "head": [
+          "#",
+          "現在要解決什麼？",
+          "這篇負責（點上方同號連結）"
+        ],
+        "rows": [
+          [
+            "1",
+            "術前怎麼降低 PEP？",
+            "風險因子、rectal NSAID、輸液、預防性胰管支架（含內滑）"
+          ],
+          [
+            "2",
+            "到不了乳頭或吻合口？",
+            "B-II、Roux-en-Y、短版小腸鏡規格、ESGE 2026 依解剖分流"
+          ],
+          [
+            "3",
+            "到了乳頭但插不進膽管？括約肌怎麼切？",
+            "5-5-1、PGW／TPS／NKF、WEO 2025 切口大小"
+          ],
+          [
+            "4",
+            "要不要 ERCP？結石怎麼取？",
+            "適應症、膽管炎時機、EST／EPBD／EPLBD、碎石、暫時支架"
+          ],
+          [
+            "5",
+            "狹窄是什麼病、怎麼取樣？",
+            "依位置選取樣、cholangioscopy、PSC／IgG4-SC／CCA 鑑別"
+          ],
+          [
+            "6",
+            "支架怎麼選？良性或病因未明？",
+            "SEMS 種類、MPS vs FCSEMS、病因未明不放 uSEMS、放支架前 EST"
+          ],
+          [
+            "7",
+            "肝移植後狹窄？",
+            "吻合處 vs 非吻合處、LDLT、指引原文查核"
+          ],
+          [
+            "8",
+            "遠端惡性阻塞要不要先引流？",
+            "術前引流條件、10 mm SEMS、新輔助治療、雙重阻塞"
+          ],
+          [
+            "9",
+            "肝門阻塞引流哪裡？",
+            "Bismuth-Corlette、真實膽管攝影、> 50% 肝體積、塑膠 vs uSEMS"
+          ],
+          [
+            "10",
+            "ERCP 失敗怎麼辦？",
+            "EUS-BD：CDS／HGS／rendezvous、vs PTBD、JGES 2026"
+          ],
+          [
+            "11",
+            "要引流的其實是膽囊？",
+            "PTGBD／ETGBD／EUS-GBD 比較"
+          ],
+          [
+            "12",
+            "目標是主胰管（慢性胰臟炎）？",
+            "胰管結石、ESWL、胰管狹窄、pancreas divisum"
+          ],
+          [
+            "13",
+            "乳頭本身長腫瘤？",
+            "切片與 EUS 分期、內視鏡乳頭切除適應與禁忌、追蹤"
+          ],
+          [
+            "14",
+            "術後出血、穿孔？品質指標？",
+            "Stapfer 分型、出血危險因子、ASGE 2026 基準發生率與品質指標"
+          ]
+        ],
+        "note": "每個主題只在一篇主筆記完整寫一次，其他頁只留一句話加連結。胃出口阻塞（EUS-GE）不屬 ERCP，另見胃出口阻塞專頁。"
+      },
+      "links": [
+        {
+          "href": "notes/pep.html",
+          "text": "1｜術前／術中：預防PEP"
+        },
+        {
+          "href": "notes/altered.html",
+          "text": "2｜到達乳頭：術後解剖改變"
+        },
+        {
+          "href": "notes/cannulation.html",
+          "text": "3｜進入膽管：插管與括約肌切開"
+        },
+        {
+          "href": "notes/cbd_stone.html",
+          "text": "4｜治療分支A：膽管結石"
+        },
+        {
+          "href": "notes/stricture_dx.html",
+          "text": "5｜治療分支B：狹窄定位與取樣"
+        },
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "6｜狹窄治療：支架種類與良性狹窄"
+        },
+        {
+          "href": "notes/lt_stricture.html",
+          "text": "7｜良性特殊病因：肝移植後狹窄"
+        },
+        {
+          "href": "notes/distal_mbo.html",
+          "text": "8｜惡性阻塞：遠端"
+        },
+        {
+          "href": "notes/hilar.html",
+          "text": "9｜惡性阻塞：肝門"
+        },
+        {
+          "href": "notes/eus_bd.html",
+          "text": "10｜ERCP失敗後：EUS膽道引流"
+        },
+        {
+          "href": "notes/gb_drain.html",
+          "text": "11｜另一個引流目標：膽囊"
+        },
+        {
+          "href": "notes/chronic_panc.html",
+          "text": "12｜另一條管道：慢性胰臟炎與主胰管"
+        },
+        {
+          "href": "notes/ampullary.html",
+          "text": "13｜乳頭本身的病灶：壺腹腫瘤"
+        },
+        {
+          "href": "notes/ercp_cx.html",
+          "text": "14｜術後：不良事件與品質指標"
+        },
+        {
+          "href": "notes/eus_ge.html",
+          "text": "延伸：胃出口阻塞（腸道支架／EUS-GE）"
+        }
+      ]
+    },
+    {
+      "h": "第一步：是否需要治療性ERCP？",
+      "table": {
+        "head": [
+          "情境",
+          "先問什麼／怎麼銜接"
+        ],
+        "rows": [
+          [
+            "只懷疑膽管結石，尚未確定",
+            "依臨床風險分層；endoscopic ultrasonography（EUS，內視鏡超音波）或magnetic resonance cholangiopancreatography（MRCP，磁振膽胰管攝影）可協助確認，避免不必要的診斷性ERCP。"
+          ],
+          [
+            "已確定需處理的膽管結石／膽道阻塞",
+            "先評估病人能否耐受、是否有感染及急迫引流需求，再規劃取石或引流；不是每個病例都要同一時間內完成複雜取石。"
+          ],
+          [
+            "膽源性胰臟炎但沒有膽管炎、膽道阻塞／殘留膽管石證據",
+            "不能只因「胰臟炎」就做緊急ERCP；依ASGE2019情境評估。"
+          ],
+          [
+            "不明膽道狹窄",
+            "確認位置、影像與可能病因，規劃取樣及引流；病理陰性也不等於已排除惡性。"
+          ],
+          [
+            "膽漏／胰管阻塞／急性膽囊炎",
+            "目標不同，先確定要處理哪個管道或器官，轉相應分支。"
+          ],
+          [
+            "壺腹腫瘤（腺瘤或疑早期癌）",
+            "先切片與 EUS 分期，再判斷能否內視鏡乳頭切除；侵犯性癌、可手術者轉外科（壺腹腫瘤頁）。"
+          ]
+        ],
+        "note": "此頁為閱讀與決策框架，不是所有適應症或急症時限的完整清單。個別指引版本與條件仍在分篇。"
+      },
+      "links": [
+        {
+          "href": "notes/cbd_stone.html",
+          "text": "膽管結石：ERCP 適應症與膽管炎時機"
+        },
+        {
+          "href": "notes/ampullary.html",
+          "text": "壺腹腫瘤：評估與內視鏡乳頭切除"
+        }
+      ]
+    },
+    {
+      "h": "第二步：術前準備與預防，不能等到插管失敗才想",
+      "table": {
+        "head": [
+          "檢查項目",
+          "閱讀目的"
+        ],
+        "rows": [
+          [
+            "解剖與目標",
+            "原生解剖或術後重建？要到乳頭還是吻合口？是否能使用預定器械？"
+          ],
+          [
+            "出血／麻醉與用藥",
+            "評估抗血栓藥、凝血、共病與鎮靜；是否需要切開，會影響出血風險與處置計畫。"
+          ],
+          [
+            "Post-ERCP pancreatitis（PEP，ERCP後胰臟炎）預防",
+            "檢查nonsteroidal anti-inflammatory drug（NSAID，非類固醇抗發炎藥）禁忌、胰管操作風險、是否需要預防性胰管支架與適當補液；詳細依PEP預防分篇，不自行套用所有人同一補液策略。"
+          ],
+          [
+            "感染與引流",
+            "是否已有膽管炎、預期能否充分引流？已有感染的治療與一般預防性抗生素不是同一問題，不把抗生素視為所有ERCP例行使用。"
+          ]
+        ],
+        "note": ""
+      },
+      "links": [
+        {
+          "href": "notes/antithrombotic.html",
+          "text": "抗血栓藥與內視鏡風險"
+        },
+        {
+          "href": "notes/sedation.html",
+          "text": "鎮靜與麻醉風險"
+        },
+        {
+          "href": "notes/pep.html",
+          "text": "PEP預防方法與條件"
+        }
+      ]
+    },
+    {
+      "h": "第三步：分清到達、插管與治療三種困難",
+      "table": {
+        "head": [
+          "卡在哪一步？",
+          "對應處理方向",
+          "讀哪篇"
+        ],
+        "rows": [
+          [
+            "到不了乳頭／吻合口",
+            "術後重建、輸入袢、鏡身路徑及器械可及性。",
+            "術後解剖"
+          ],
+          [
+            "到乳頭了，但進不了目標膽管",
+            "標準插管、胰管導線、經胰管切開或針刀等專家技術；也須同步顧PEP風險，避免反覆無效操作。",
+            "困難插管＋PEP預防"
+          ],
+          [
+            "已進膽管，但取不出石或引流不完整",
+            "開口大小、碎石、狹窄或支架及應引流區域；不能把所有取石失敗都稱困難插管。",
+            "膽管結石／膽道支架選擇／肝門阻塞"
+          ]
+        ],
+        "note": ""
+      },
+      "links": [
+        {
+          "href": "notes/altered.html",
+          "text": "術後解剖：reach／cannulate／treat"
+        },
+        {
+          "href": "notes/cannulation.html",
+          "text": "困難插管的定義與技術"
+        }
+      ]
+    },
+    {
+      "h": "治療分支A：開口、取石與碎石是三件事",
+      "table": {
+        "head": [
+          "步驟／術式",
+          "英文原文與目的"
+        ],
+        "rows": [
+          [
+            "EST／EPBD",
+            "Endoscopic Sphincterotomy（內視鏡括約肌切開術）／Endoscopic Papillary Balloon Dilation（內視鏡乳頭球囊擴張術）：處理乳頭開口。"
+          ],
+          [
+            "EPLBD／ESLBD",
+            "Endoscopic Papillary Large Balloon Dilation（乳頭大球囊擴張）／Endoscopic Sphincterotomy with Large Balloon Dilation（括約肌切開合併大球囊擴張）：前者是擴張，後者明確包含切開。"
+          ],
+          [
+            "取石",
+            "以適當氣球／網籃取出結石；安全性取決於開口、結石、膽管解剖與狹窄，不能遇到阻力就硬拉。"
+          ],
+          [
+            "碎石",
+            "機械碎石或膽道鏡導引水電擊／雷射處理結石本身；不是EPLBD的另一個名字。"
+          ],
+          [
+            "當次無法安全清石",
+            "可能需要先引流，再安排後續清石；紀錄仍有殘石與支架計畫，不將暫時引流寫成已清石。"
+          ]
+        ],
+        "note": ""
+      },
+      "links": [
+        {
+          "href": "notes/cbd_stone.html",
+          "text": "完整取石分篇：大小、壓力、碎石與Mirizzi"
+        }
+      ]
+    },
+    {
+      "h": "治療分支B：狹窄先定位／取樣，再按需要引流與選支架",
+      "table": {
+        "head": [
+          "問題",
+          "重點",
+          "主筆記"
+        ],
+        "rows": [
+          [
+            "遠端、肝門，還是移植吻合口？",
+            "位置及可能病因改變取樣與引流策略。",
+            "膽道狹窄診斷／肝門阻塞／肝移植後膽道狹窄"
+          ],
+          [
+            "要如何取得診斷？",
+            "EUS取樣、ERCP刷檢／鉗夾切片或膽道鏡各有適用情境；不要把遠端取樣策略直接套到肝門。",
+            "膽道狹窄診斷"
+          ],
+          [
+            "要引流哪個區域？",
+            "肝門不能只問單支或雙支；須依解剖、萎縮、治療計畫與可引流肝段整合。",
+            "肝門阻塞"
+          ],
+          [
+            "選什麼支架？",
+            "Self-expandable metal stent（SEMS，自膨式金屬支架）、全覆膜FCSEMS、未覆膜或塑膠支架須依良惡性、診斷確定性、位置及日後取出需求選擇；金屬不等於一定較適合。",
+            "膽道支架選擇"
+          ],
+          [
+            "遠端惡性阻塞要不要先引流？",
+            "可在 1–2 週內手術、沒有膽管炎者不常規術前引流；需要引流或姑息時放 10 mm SEMS。",
+            "遠端惡性膽道阻塞"
+          ],
+          [
+            "病理未明但感染需處理？",
+            "不能為了等待完整病理而延誤必要引流；取樣與引流計畫一起安排。",
+            "膽道狹窄診斷／膽道支架選擇"
+          ]
+        ],
+        "note": ""
+      },
+      "links": [
+        {
+          "href": "notes/stricture_dx.html",
+          "text": "不明狹窄：定位與取樣"
+        },
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "支架：種類、良性狹窄與病因未明"
+        },
+        {
+          "href": "notes/distal_mbo.html",
+          "text": "遠端惡性阻塞：術前引流與支架"
+        },
+        {
+          "href": "notes/hilar.html",
+          "text": "肝門阻塞：解剖與引流範圍"
+        },
+        {
+          "href": "notes/lt_stricture.html",
+          "text": "肝移植後膽道狹窄"
+        }
+      ]
+    },
+    {
+      "h": "替代路徑與特殊器官：同樣叫引流，目標不一樣",
+      "table": {
+        "head": [
+          "術式／目標",
+          "英文與區分"
+        ],
+        "rows": [
+          [
+            "EUS-BD／PTBD：膽道",
+            "Endoscopic Ultrasound-guided Biliary Drainage（內視鏡超音波導引膽道引流）／Percutaneous Transhepatic Biliary Drainage（經皮穿肝膽道引流）。ERCP失敗後依阻塞位置、解剖與當地專業選擇；ESGE2022偏好EUS-BD的建議有「惡性遠端阻塞及有專業能力」等適用條件，不能泛化到所有失敗病例。"
+          ],
+          [
+            "EUS-GBD：膽囊",
+            "Endoscopic Ultrasound-guided Gallbladder Drainage（內視鏡超音波導引膽囊引流）；主要是膽囊炎處理分支，不與膽管阻塞引流直接互換。"
+          ],
+          [
+            "EUS-GE：胃出口",
+            "Endoscopic Ultrasound-guided Gastroenterostomy（內視鏡超音波導引胃腸吻合）；處理gastric outlet obstruction（GOO，胃出口阻塞），不是膽道支架。細節見胃出口阻塞專頁。"
+          ],
+          [
+            "主胰管阻塞／慢性胰臟炎",
+            "main pancreatic duct（MPD，主胰管）治療另有疼痛、結石與狹窄評估；不直接套用common bile duct（CBD，總膽管）取石／支架策略。"
+          ]
+        ],
+        "note": ""
+      },
+      "links": [
+        {
+          "href": "notes/eus_bd.html",
+          "text": "EUS膽道引流：HGS／CDS／rendezvous"
+        },
+        {
+          "href": "notes/eus_ge.html",
+          "text": "胃出口阻塞：腸道支架與EUS-GE"
+        },
+        {
+          "href": "notes/gb_drain.html",
+          "text": "膽囊引流三條路"
+        },
+        {
+          "href": "notes/chronic_panc.html",
+          "text": "慢性胰臟炎：胰管結石與狹窄"
+        }
+      ]
+    },
+    {
+      "h": "結束時與術後：必須留下可執行的支架與回診計畫",
+      "table": {
+        "head": [
+          "要記錄／追蹤什麼？",
+          "為什麼"
+        ],
+        "rows": [
+          [
+            "治療完成度",
+            "已清石？仍有殘石？取樣是否足夠／待報告？引流區域是否達到目標？這些是不同終點。"
+          ],
+          [
+            "支架位置、種類與用途",
+            "預防性胰管支架、暫時膽道引流、良性狹窄治療、惡性緩解的目的不同，不能共用一個取出時間。"
+          ],
+          [
+            "取出／更換／確認排出",
+            "寫明由誰、用什麼方式、何時安排確認、取出或更換；不是所有支架都可永久不管，也不是所有金屬支架都能取出。具體間隔依用途、產品與指引分篇。"
+          ],
+          [
+            "腹痛、發燒、出血或循環不穩",
+            "評估PEP、膽管炎、出血、穿孔、膽囊炎或支架相關問題；依臨床、檢驗與影像判斷，不以單一症狀下診斷。"
+          ]
+        ],
+        "note": ""
+      },
+      "links": [
+        {
+          "href": "notes/ercp_cx.html",
+          "text": "術後不良事件與品質指標"
+        },
+        {
+          "href": "notes/pep.html",
+          "text": "PEP預防：與治療分開"
+        },
+        {
+          "href": "notes/biliary_stent.html",
+          "text": "膽道支架併發症與後續"
+        }
+      ]
+    },
+    {
+      "h": "三個流程練習（教學假設）",
+      "points": [
+        {
+          "text": "膽源性胰臟炎，但無膽管炎／膽道阻塞證據：先問有沒有ERCP適應症，不直接跳到選EST或EPLBD。"
+        },
+        {
+          "text": "乳頭可到達，但導絲反覆進胰管：屬插管問題，先讀困難插管並同步處理PEP預防；還不到選碎石方法的時候。"
+        },
+        {
+          "text": "肝門狹窄且病因未明：先定位、取樣及引流策略，再選支架；不能只因「惡性可能高」就直接放不可取出的未覆膜支架。"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Endoscopic management of common bile duct stones: European Society of Gastrointestinal Endoscopy (ESGE) guideline",
+      "org": "Manes G, et al. Endoscopy 51:472–491",
+      "year": 2019,
+      "url": "https://doi.org/10.1055/a-0862-0346"
+    },
+    {
+      "title": "ASGE guideline on the role of endoscopy in the evaluation and management of choledocholithiasis",
+      "org": "ASGE Standards of Practice Committee; Buxbaum JL, et al. Gastrointest Endosc 89:1075–1105",
+      "year": 2019,
+      "url": "https://doi.org/10.1016/j.gie.2018.10.001"
+    },
+    {
+      "title": "ERCP-related adverse events: ESGE Guideline",
+      "org": "Dumonceau JM, et al. Endoscopy 52:127–149",
+      "year": 2020,
+      "url": "https://doi.org/10.1055/a-1075-4080"
+    },
+    {
+      "title": "Papillary cannulation and sphincterotomy techniques at ERCP: ESGE Clinical Guideline",
+      "org": "Testoni PA, et al. Endoscopy 48:657–683",
+      "year": 2016,
+      "url": "https://doi.org/10.1055/s-0042-108641"
+    },
+    {
+      "title": "Diagnostic work-up of bile duct strictures: ESGE Guideline",
+      "org": "Facciorusso A, et al. Endoscopy 57:166–185",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2481-7048"
+    },
+    {
+      "title": "Endoscopic biliary stenting: indications, choice of stents, and results: ESGE Clinical Guideline – Updated October 2017",
+      "org": "Dumonceau JM, et al. Endoscopy 50:910–930",
+      "year": 2018,
+      "url": "https://doi.org/10.1055/a-0659-9864"
+    },
+    {
+      "title": "ASGE guideline on the role of endoscopy in the management of malignant hilar obstruction",
+      "org": "Qumseya BJ, et al. Gastrointest Endosc 94:222–234.e22",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.gie.2020.12.035"
+    },
+    {
+      "title": "Therapeutic endoscopic ultrasound: ESGE Guideline",
+      "org": "van der Merwe SW, et al. Endoscopy 54:185–205",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1717-1391"
+    },
+    {
+      "title": "American Society for Gastrointestinal Endoscopy guideline on the role of endoscopy in the management of chronic pancreatitis: summary and recommendations",
+      "org": "Sheth SG, et al. Gastrointest Endosc 100:584–594",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.gie.2024.05.016"
+    }
+  ],
+  "traps": [
+    {
+      "text": "困難插管、困難結石、術後解剖到達困難是三種問題；開口、碎石、引流也不是同一技術。"
+    },
+    {
+      "text": "預防性胰管支架與膽道治療支架分開；原文全名要看器官與用途，不能只記縮寫。"
+    }
+  ]
+}

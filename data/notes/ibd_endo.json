@@ -1,0 +1,594 @@
+{
+  "frame": "IBD 的內視鏡角色分四塊：診斷鑑別、評估嚴重度與治療目標、處理狹窄、監測癌前病變。\n• 診斷：靠潰瘍型態與分布區分 CD、UC、腸結核與 Behçet。\n• 評估：UC 用 Mayo／UCEIS，CD 術後用 Rutgeerts；治療目標依 STRIDE-II。\n• 狹窄：先分發炎性或纖維性，再選藥物、氣球擴張或手術。\n• 監測：依風險分層，用高畫質加染色內視鏡找可見病灶，能切就切。",
+  "abbr": "IBD inflammatory bowel disease（發炎性腸道疾病）｜UC ulcerative colitis（潰瘍性結腸炎）｜CD Crohn's disease（克隆氏症）｜UCEIS Ulcerative Colitis Endoscopic Index of Severity（潰瘍性結腸炎內視鏡嚴重度指數）｜PICaSSO Paddington International Virtual Chromoendoscopy Score（帕丁頓國際虛擬染色內視鏡評分）｜STRIDE Selecting Therapeutic Targets in Inflammatory Bowel Disease（發炎性腸道疾病治療目標共識）｜CAC colitis-associated cancer（結腸炎相關癌症）｜PSC primary sclerosing cholangitis（原發性硬化性膽管炎）｜EBD endoscopic balloon dilation（內視鏡球囊擴張；本篇不是膽道引流）｜SEMS self-expandable metal stent（自膨式金屬支架）｜MRE magnetic resonance enterography（磁振小腸攝影）｜VEO-IBD very early onset inflammatory bowel disease（極早發性發炎性腸道疾病）｜RDI red dichromatic imaging（紅色雙色影像）｜ITB intestinal tuberculosis（腸結核）｜ICV ileocecal valve（迴盲瓣）｜BSG British Society of Gastroenterology（英國胃腸病學會）｜JGES Japan Gastroenterological Endoscopy Society（日本消化器內視鏡學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（32項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "IBD",
+            "inflammatory bowel disease",
+            "發炎性腸道疾病"
+          ],
+          [
+            "UC",
+            "ulcerative colitis",
+            "潰瘍性結腸炎"
+          ],
+          [
+            "CD",
+            "Crohn's disease",
+            "克隆氏症"
+          ],
+          [
+            "UCEIS",
+            "Ulcerative Colitis Endoscopic Index of Severity",
+            "潰瘍性結腸炎內視鏡嚴重度指數"
+          ],
+          [
+            "PICaSSO",
+            "Paddington International Virtual Chromoendoscopy Score",
+            "帕丁頓國際虛擬染色內視鏡評分"
+          ],
+          [
+            "STRIDE",
+            "Selecting Therapeutic Targets in Inflammatory Bowel Disease",
+            "發炎性腸道疾病治療目標共識"
+          ],
+          [
+            "CAC",
+            "colitis-associated cancer",
+            "結腸炎相關癌症"
+          ],
+          [
+            "PSC",
+            "primary sclerosing cholangitis",
+            "原發性硬化性膽管炎"
+          ],
+          [
+            "EBD",
+            "endoscopic balloon dilation",
+            "內視鏡球囊擴張；本篇不是膽道引流"
+          ],
+          [
+            "SEMS",
+            "self-expandable metal stent",
+            "自膨式金屬支架"
+          ],
+          [
+            "MRE",
+            "magnetic resonance enterography",
+            "磁振小腸攝影"
+          ],
+          [
+            "VEO-IBD",
+            "very early onset inflammatory bowel disease",
+            "極早發性發炎性腸道疾病"
+          ],
+          [
+            "RDI",
+            "red dichromatic imaging",
+            "紅色雙色影像"
+          ],
+          [
+            "ITB",
+            "intestinal tuberculosis",
+            "腸結核"
+          ],
+          [
+            "ICV",
+            "ileocecal valve",
+            "迴盲瓣"
+          ],
+          [
+            "AGA",
+            "American Gastroenterological Association",
+            "美國胃腸學會"
+          ],
+          [
+            "AI",
+            "artificial intelligence",
+            "人工智慧"
+          ],
+          [
+            "APC",
+            "argon plasma coagulation",
+            "氬電漿凝固術"
+          ],
+          [
+            "CRC",
+            "colorectal cancer",
+            "大腸直腸癌"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "NASPGHAN",
+            "North American Society for Pediatric Gastroenterology, Hepatology and Nutrition",
+            "北美兒童胃腸肝臟及營養學會"
+          ],
+          [
+            "PCR",
+            "polymerase chain reaction",
+            "聚合酶連鎖反應"
+          ],
+          [
+            "TB",
+            "tuberculosis",
+            "結核病"
+          ],
+          [
+            "CRP",
+            "C-reactive protein",
+            "C反應蛋白"
+          ],
+          [
+            "ECCO",
+            "European Crohn's and Colitis Organisation",
+            "歐洲克隆氏症與結腸炎組織"
+          ],
+          [
+            "SES-CD",
+            "Simple Endoscopic Score for Crohn's Disease",
+            "克隆氏症簡易內視鏡評分"
+          ],
+          [
+            "CTLA4",
+            "cytotoxic T-lymphocyte associated protein 4",
+            "細胞毒性T淋巴球相關蛋白4基因"
+          ],
+          [
+            "XIAP",
+            "X-linked inhibitor of apoptosis",
+            "X染色體連鎖凋亡抑制蛋白"
+          ],
+          [
+            "LRBA",
+            "lipopolysaccharide responsive beige-like anchor protein",
+            "脂多醣反應性beige樣錨定蛋白"
+          ],
+          [
+            "IL10RB",
+            "interleukin 10 receptor subunit beta",
+            "介白素10受體β次單元"
+          ],
+          [
+            "BSG",
+            "British Society of Gastroenterology",
+            "英國胃腸病學會"
+          ],
+          [
+            "JGES",
+            "Japan Gastroenterological Endoscopy Society",
+            "日本消化器內視鏡學會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "內視鏡鑑別：CD、腸結核、Behçet、UC",
+      "table": {
+        "head": [
+          "疾病",
+          "潰瘍型態",
+          "分布"
+        ],
+        "rows": [
+          [
+            "CD",
+            "縱向潰瘍（longitudinal ulcer）、鵝卵石樣、口瘡樣潰瘍（aphthous ulcer）",
+            "跳躍性；迴腸末端最常見，可侵犯全消化道"
+          ],
+          [
+            "ITB",
+            "橫向／環狀潰瘍；迴盲瓣變形、張開（patulous ICV）",
+            "迴盲部最常見"
+          ],
+          [
+            "Intestinal Behçet",
+            "少數（多 ≤ 5 個）圓形、深、邊界清楚的 punched-out 潰瘍",
+            "迴盲部局部"
+          ],
+          [
+            "UC",
+            "瀰漫性發紅、細顆粒、血管紋路消失、自發性出血",
+            "由直腸往近端連續"
+          ]
+        ],
+        "note": "Fecal calprotectin 正常不支持活動性 IBD。"
+      },
+      "points": [
+        {
+          "text": "口瘡樣潰瘍（aphthous ulcer）：< 5 mm 的淺小潰瘍，白色或黃色纖維素底、周圍一圈紅暈，周邊黏膜正常；是 CD 最早期的黏膜病灶，常位於淋巴濾泡（迴腸末端 Peyer's patch）上，進展後融合成縱向潰瘍、鵝卵石樣。非 CD 專一，需鑑別 NSAID 腸病變、Behçet's disease、感染（如 Yersinia）、腸結核及清腸藥造成的變化。"
+        },
+        {
+          "text": "胃的竹節狀外觀（bamboo joint-like appearance）：賁門至胃體小彎皺襞上橫向的裂隙狀糜爛，是 CD 的上消化道特徵。"
+        },
+        {
+          "text": "ITB 切片抗酸染色敏感度低，需合併 TB 培養、PCR 與乾酪性肉芽腫判讀。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "迴盲瓣擴張（patulous valve）合併周圍潰瘍支持腸結核；不是見潰瘍就歸為 Crohn disease。"
+        },
+        {
+          "text": "深而邊界清楚的 punched-out 潰瘍要想到 Behçet，須配合全身表現。"
+        },
+        {
+          "text": "胃竇病灶的少見鑑別包括 gastric TB，須病理與微生物確認。"
+        }
+      ]
+    },
+    {
+      "h": "評分系統",
+      "table": {
+        "head": [
+          "評分",
+          "用途",
+          "組成"
+        ],
+        "rows": [
+          [
+            "Mayo score",
+            "UC 疾病活性（0–12）",
+            "排便次數、直腸出血、內視鏡表現、physician global assessment"
+          ],
+          [
+            "UCEIS",
+            "UC 內視鏡嚴重度（0–8）",
+            "Vascular pattern、bleeding、erosions and ulcers 三項"
+          ],
+          [
+            "Rutgeerts score",
+            "CD 迴結腸切除術後新末端迴腸復發（i0–i4）",
+            "i2 以上預測臨床復發，最常用"
+          ],
+          [
+            "SES-CD",
+            "CD 內視鏡活性",
+            "潰瘍大小、潰瘍面積、受侵面積、狹窄"
+          ],
+          [
+            "Lewis score",
+            "膠囊評估小腸發炎",
+            "絨毛水腫、潰瘍、狹窄"
+          ]
+        ],
+        "note": "UCEIS 沒有「狹窄」這一項。Harvey-Bradshaw Index 是 CD 的臨床症狀指數，不是內視鏡評分。"
+      },
+      "points": [
+        {
+          "text": "PICaSSO：以虛擬染色內視鏡評估 UC 黏膜與血管結構，與組織學分數相關性高；國際多中心研究的整體觀察者一致性 κ = 0.88。"
+        },
+        {
+          "text": "AI 判讀：深度學習可評估 Mayo 與 UCEIS、監測治療後緩解；區分 CD 與 UC 的準確度低於區分 IBD 與正常腸道。"
+        }
+      ]
+    },
+    {
+      "h": "STRIDE-II 治療目標",
+      "table": {
+        "head": [
+          "時程",
+          "目標"
+        ],
+        "rows": [
+          [
+            "短期",
+            "症狀改善（clinical response）"
+          ],
+          [
+            "中期",
+            "臨床緩解；CRP 正常化、fecal calprotectin 降到可接受範圍"
+          ],
+          [
+            "長期",
+            "臨床緩解＋內視鏡癒合、生活品質恢復、無失能；兒童恢復正常生長"
+          ]
+        ],
+        "note": "UC 的組織學癒合、CD 的透壁癒合（transmural healing）都不是正式目標，而是評估緩解深度的輔助指標。"
+      }
+    },
+    {
+      "h": "新影像技術",
+      "points": [
+        {
+          "text": "RDI：以綠（520–550 nm）、琥珀（595–610 nm）、紅（620–640 nm）三種光成像，加強濃血與稀血的對比、凸顯出血點。"
+        },
+        {
+          "text": "RDI 強化的是較深層血管（不是淺層微血管），可評估 UC 發炎程度。"
+        },
+        {
+          "text": "Endocytoscopy：接觸式超高倍放大（約 520 倍），需表面染色（methylene blue、crystal violet），可即時評估 IBD 的組織學癒合。"
+        },
+        {
+          "text": "膠囊在 CD：可提高小腸 CD 診斷率、評估範圍；Lewis score 可預測發作；術後也可用來監測復發。已知 CD 先用 patency capsule 測試。"
+        }
+      ]
+    },
+    {
+      "h": "IBD 狹窄",
+      "points": [
+        {
+          "text": "CD 約三分之一在病程中發生狹窄，好發迴腸；UC 狹窄少見，出現時要先排除惡性。"
+        },
+        {
+          "text": "先以 MRE 分辨發炎性或纖維性狹窄：發炎性先藥物治療；纖維性考慮 EBD 或手術。"
+        },
+        {
+          "text": "EBD 適合短（≤ 5 cm）、直、無瘻管或膿瘍的狹窄；多處狹窄可在同次處理多處，並需切片排除惡性。"
+        },
+        {
+          "text": "Endoscopic stricturotomy 適用於吻合口等短段纖維性狹窄。Surgical strictureplasty 的長期效益優於 EBD（回溯性資料）。"
+        },
+        {
+          "text": "支架：uncovered SEMS 不用於良性 CD 狹窄（無法取出）；fully covered 支架證據有限，stenting 一般是最後才考慮的內視鏡治療（待查證）。"
+        },
+        {
+          "text": "ProtDilat RCT（Loras 2022）：80 位以纖維化為主、< 10 cm 的 CD 狹窄，隨機分配 EBD 或 20 mm fully covered 金屬支架；1 年內不需再介入：EBD 80% vs 支架 51%（勝算比 3.9），嚴重併發症相近（各 1 例穿孔）。7 年追蹤（2026）：EBD 仍是避免手術的獨立保護因子（風險比 0.26）。記法：CD 狹窄先擴張，擴張失敗才考慮支架，而且只用 fully covered。"
+        }
+      ]
+    },
+    {
+      "h": "Colitis-associated cancer 與監測",
+      "points": [
+        {
+          "text": "CAC 特色：發生年齡較一般大腸癌輕；常為多發、扁平，周圍常有 dysplasia，比一般大腸癌難偵測。"
+        },
+        {
+          "text": "CAC 基因變異順序不同：p53 突變較早、APC 突變較晚。"
+        },
+        {
+          "text": "危險因子：病程長、發炎嚴重、侵犯範圍廣、合併 PSC、家族史。IBD 的 CRC 風險仍高於一般人，但近 40 年差距逐漸縮小。"
+        },
+        {
+          "text": "症狀出現 8 年後開始監測（ECCO 2023）；只有直腸炎型 UC 不需額外監測；合併 PSC 從診斷起每年做。"
+        },
+        {
+          "text": "有效偵測方法：高畫質內視鏡、全大腸染色內視鏡加標靶切片、依風險分層決定間隔。"
+        },
+        {
+          "text": "隨機切片沒有被淘汰：沒做染色內視鏡時，AGA 2021 仍建議每 10 cm 4 塊；SCENIC 2022 對 PSC、曾有 neoplasia、活動性發炎、管狀或疤痕化大腸者加做。"
+        },
+        {
+          "text": "可見病灶描述用 5 個 S：shape、size、site、surface（pit pattern）、surrounding mucosa（周邊發炎或其他病灶）。"
+        },
+        {
+          "text": "可見、邊界清楚的 dysplasia 多能內視鏡完整切除，多數不需大腸切除。原因：切除技術進步、病理判讀一致性不高、多為可見病灶、發炎控制後偽陽性減少。"
+        },
+        {
+          "text": "不適合 ESD 的情況：病灶在活動性發炎黏膜上、Kudo Vn（疑深層黏膜下侵犯）、邊界不清；小型帶蒂腺瘤用一般息肉切除即可，不需 ESD。"
+        }
+      ]
+    },
+    {
+      "h": "2025 BSG：IBD 大腸直腸癌監測重點（取代 2010 版）",
+      "table": {
+        "head": [
+          "風險分層（最佳化藥物治療後）",
+          "BSG 2025 建議"
+        ],
+        "rows": [
+          [
+            "持續重度發炎（內視鏡或組織），或模型估計 5 年進展性腫瘤風險高",
+            "考慮大腸切除"
+          ],
+          [
+            "持續中度發炎、曾有 dysplasia、合併 PSC、大腸狹窄，或模型估計中風險",
+            "每年監測"
+          ],
+          [
+            "持續輕度發炎、廣泛病變（UC 超過脾彎；CD 侵犯 > 50% 大腸或 ≥ 3 段）、發炎後息肉，或模型估計低風險",
+            "每 3 年"
+          ],
+          [
+            "一等親 CRC 家族史",
+            "每 3 年"
+          ],
+          [
+            "以上皆無（風險接近一般族群）",
+            "每 10 年再評估，並參加一般族群 CRC 篩檢"
+          ]
+        ],
+        "note": "British Society of Gastroenterology 2025 指引（系統性回顧與證據分級，73 條陳述，適用 16 歲以上大腸 IBD；見來源）。每次監測後重新評估風險；連續兩次品質良好、無內視鏡或組織發炎的大腸鏡是降級的重要依據。"
+      },
+      "points": [
+        {
+          "text": "起點與對象：症狀出現後 8 年做基準評估；PSC 相關大腸炎從診斷起就納入（並每年）。CD 未侵犯直腸以上大腸、單純小腸 CD、或內視鏡確認只限直腸的 UC，不納入監測，改參加一般族群篩檢。監測本身被認為可能降低 CRC 發生與死亡（觀察性證據）。"
+        },
+        {
+          "text": "檢查方式：做白光檢查時應用高畫質而非標準畫質（強建議）；網絡統合分析顯示高畫質 dye-based chromoendoscopy 比高畫質白光略多找到 dysplasia（低確定性、差距小），因此建議優先使用；虛擬染色（窄頻影像、i-scan 等）證據不足，無法給正式建議。現有通用 AI 偵測／判讀系統未以 IBD 資料訓練，不建議用於 IBD 腫瘤偵測。"
+        },
+        {
+          "text": "隨機切片：每段大腸都要切片評估組織學發炎程度與範圍；額外的每 10 cm 四象限非標靶切片，即使已用染色，仍建議用於 PSC、5 年內曾有（可見或不可見）dysplasia、預計做部分大腸切除、保留直腸，以及 pouch 的直腸袖口。"
+        },
+        {
+          "text": "可見病灶切除：發炎段以外的腺瘤或鋸齒狀病灶，依一般息肉切除後指引處理。發炎段內邊界清楚、無侵犯徵象者考慮內視鏡切除，最好整塊切除；≥ 2 cm 非隆起型需進階切除（如 ESD）以達 R0；切除後不必常規切周邊黏膜。潰瘍或凹陷、邊界不清、表面結構不規則、牽拉感或周圍活動性發炎，代表不易整塊切除，應拍照並交多專科團隊討論；若仍考慮內視鏡切除，避免先切片以免造成黏膜下纖維化。"
+        },
+        {
+          "text": "切除後追蹤：發炎段內 dysplasia 完整切除後，以內視鏡監測為主（統合分析 CRC 約每 100 人年 0.2）。整塊切除、< 2 cm 隆起型低度 dysplasia：每年追蹤 5 年；高度 dysplasia 或高風險低度 dysplasia（≥ 2 cm 隆起型、非隆起型、多發、非整塊切除）：3–6 個月後再每年 5 年。所有 dysplasia 病人（即使已切除）都應在多專科團隊會議討論，並由兩位病理醫師判讀。"
+        },
+        {
+          "text": "看不見的 dysplasia（隨機切片發現）：3–6 個月內由有經驗的 IBD 內視鏡醫師以染色內視鏡加分段／mapping 切片重做，目的是找出可切除的可見病灶；單一處低度若複查未再出現，可 3–6 個月後再每年監測 5 年。Indefinite for dysplasia：先加強治療降發炎，3–6 個月內複查。"
+        },
+        {
+          "text": "手術時機：可見但無法內視鏡處理、高風險的不可見或多發 dysplasia、因嚴重偽息肉或狹窄無法有效監測，或合併 PSC、無法控制的發炎等風險時，與病人討論大腸切除。只做部分切除而保留直腸者，3–6 個月後再每年監測 5 年。"
+        },
+        {
+          "text": "化學預防：單用非 sulfasalazine 的 mesalazine 治療 UC 時可能有預防作用；不建議只為預防癌症而使用 thiopurine。"
+        },
+        {
+          "text": "與既有內容的關係：BSG 2025 與 ECCO 2023 一樣從症狀 8 年開始、PSC 從診斷起；比 AGA 2021／SCENIC 更明確地把 dye-based chromoendoscopy 列為首選、並把隨機切片限縮到特定高風險族群。"
+        }
+      ]
+    },
+    {
+      "h": "2025 JGES：IBD 內視鏡診斷與治療指引（目前僅讀摘要）",
+      "points": [
+        {
+          "text": "日本消化器內視鏡學會的 IBD 內視鏡指引（Dig Endosc 2025）涵蓋上消化道內視鏡、小腸鏡與大腸鏡在 CD 與 UC 的確診、鑑別、組織診斷、治療選擇與療效判定，目的是讓內視鏡更安全、更有效率且個別化。全文未取得，個別建議尚未核對，本頁不列細節。"
+        }
+      ]
+    },
+    {
+      "h": "兒童 VEO-IBD",
+      "points": [
+        {
+          "text": "定義：6 歲前發病。NASPGHAN 建議診斷時同時做胃鏡與大腸鏡。"
+        },
+        {
+          "text": "可能為單基因免疫缺陷（如 IL10RB、XIAP、LRBA、CTLA4）。"
+        },
+        {
+          "text": "所有 VEO-IBD 都應做免疫功能評估，並可考慮全外顯子定序。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "UCEIS 只有血管、出血、糜爛潰瘍三項，沒有狹窄。"
+    },
+    {
+      "text": "Mayo score 不含腹痛、發燒、貧血。"
+    },
+    {
+      "text": "STRIDE-II 的長期目標是臨床緩解＋內視鏡癒合；組織學癒合不是正式目標。"
+    },
+    {
+      "text": "只有直腸炎型 UC 不需要 8 年後開始監測。"
+    },
+    {
+      "text": "UC 產生狹窄的機會低於 CD。"
+    },
+    {
+      "text": "Fibrostenotic CD 狹窄不放 uncovered SEMS。"
+    },
+    {
+      "text": "多處 CD 狹窄不必限制只擴張一處。"
+    },
+    {
+      "text": "VEO-IBD 即使沒有明顯感染病史，也要做免疫功能評估。"
+    },
+    {
+      "text": "CAC 比一般大腸癌更難偵測（多扁平、在發炎背景中）。"
+    },
+    {
+      "text": "深度學習已能協助區分 CD、腸結核等迴盲部病灶（待查證）。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "STRIDE-II: an update on the Selecting Therapeutic Targets in IBD initiative of the IOIBD",
+      "org": "Turner D, et al. Gastroenterology 160:1570–1583",
+      "year": 2021,
+      "url": "https://doi.org/10.1053/j.gastro.2020.12.031"
+    },
+    {
+      "title": "ECCO Guidelines on Inflammatory Bowel Disease and Malignancies",
+      "org": "Gordon H, et al. J Crohns Colitis 17:827–854",
+      "year": 2023,
+      "url": "https://doi.org/10.1093/ecco-jcc/jjac187"
+    },
+    {
+      "title": "AGA Clinical Practice Update on Endoscopic Surveillance and Management of Colorectal Dysplasia in IBD: Expert Review",
+      "org": "Murthy SK, et al. Gastroenterology 161:1043–1051",
+      "year": 2021,
+      "url": "https://doi.org/10.1053/j.gastro.2021.05.063"
+    },
+    {
+      "title": "Developing an instrument to assess the endoscopic severity of ulcerative colitis: the UCEIS",
+      "org": "Travis SPL, et al. Gut 61:535–542",
+      "year": 2012,
+      "url": "https://doi.org/10.1136/gutjnl-2011-300486"
+    },
+    {
+      "title": "Reliability and initial validation of the Ulcerative Colitis Endoscopic Index of Severity",
+      "org": "Travis SPL, et al. Gastroenterology 145:987–995",
+      "year": 2013,
+      "url": "https://doi.org/10.1053/j.gastro.2013.07.024"
+    },
+    {
+      "title": "An international multicenter real-life prospective study of electronic chromoendoscopy score PICaSSO in ulcerative colitis",
+      "org": "Iacucci M, et al. Gastroenterology 160:1558–1569",
+      "year": 2021,
+      "url": "https://doi.org/10.1053/j.gastro.2020.12.024"
+    },
+    {
+      "title": "Practical guidelines on endoscopic treatment for Crohn's disease strictures: Global Interventional IBD Group",
+      "org": "Shen B, et al. Lancet Gastroenterol Hepatol 5:393–405",
+      "year": 2020,
+      "url": "https://doi.org/10.1016/S2468-1253(19)30366-8"
+    },
+    {
+      "title": "NASPGHAN position paper on the evaluation and management for patients with very early-onset IBD",
+      "org": "Kelsen JR, et al. J Pediatr Gastroenterol Nutr 70:389–403",
+      "year": 2020,
+      "url": "https://doi.org/10.1097/MPG.0000000000002567"
+    },
+    {
+      "title": "Small-bowel capsule endoscopy and device-assisted enteroscopy: ESGE Guideline – Update 2022",
+      "org": "Pennazio M, et al. Endoscopy 55:58–95",
+      "year": 2023,
+      "url": "https://doi.org/10.1055/a-1973-3796"
+    },
+    {
+      "title": "SCENIC international consensus statement on surveillance and management of dysplasia in IBD",
+      "org": "Laine L, et al. Gastroenterology 148:639–651",
+      "year": 2015,
+      "url": "https://doi.org/10.1053/j.gastro.2015.01.031"
+    },
+    {
+      "title": "British Society of Gastroenterology guidelines on colorectal surveillance in inflammatory bowel disease",
+      "org": "East JE, et al. Gut 75(3)",
+      "year": 2025,
+      "url": "https://doi.org/10.1136/gutjnl-2025-335023"
+    },
+    {
+      "title": "Guidelines for endoscopic diagnosis and treatment of inflammatory bowel diseases（僅讀摘要）",
+      "org": "Matsumoto T, et al. Dig Endosc 37:319–351",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/den.15002"
+    },
+    {
+      "title": "Self-expandable metal stents versus endoscopic balloon dilation for the treatment of strictures in Crohn's disease (ProtDilat study): an open-label, multicentre, randomised trial",
+      "org": "Loras C, et al. Lancet Gastroenterol Hepatol 7:332–341",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/S2468-1253(21)00386-1"
+    },
+    {
+      "title": "Self-expandable metal stents versus endoscopic balloon dilatation for the treatment of strictures in Crohn's disease: a retrospective long-term follow-up of the ProtDilat study",
+      "org": "Loras C, et al. J Crohns Colitis 20(9)",
+      "year": 2026,
+      "url": "https://doi.org/10.1093/ecco-jcc/jjag112"
+    }
+  ],
+  "remarks": [
+    "5 S 清單（shape、size、site、surface、surrounding）出自 AGA 2021 clinical practice update。",
+    "PICaSSO 研究摘要只報整體 κ = 0.88；「深度學習除 bleeding 外各項 κ > 0.75」未核對原始研究。",
+    "STRIDE-II 中 CD 的透壁癒合不是正式目標，只是評估緩解深度的輔助指標。",
+    "UC 纖維化以黏膜下層為主，CD 為透壁。",
+    "Global Interventional IBD Group 2020 認為支架是新興選項。",
+    "隨機切片沒有被淘汰：AGA 2021 在未做染色內視鏡時仍建議每 10 cm 4 塊；SCENIC 2022 更新與 BSG 2025 都對高風險族群（PSC、近期曾有 dysplasia 等）保留。",
+    "Fecal calprotectin 正常可降低活動性 IBD 的可能，但不是 Behçet 的診斷依據。"
+  ]
+}

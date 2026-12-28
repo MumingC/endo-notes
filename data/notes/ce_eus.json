@@ -1,0 +1,670 @@
+{
+  "frame": "Endoscopic ultrasonography（EUS，內視鏡超音波）先用灰階影像看位置、壁層與回音，再視需要加對比增強看灌流。\n• 入門：從腔內往外數「亮、暗、亮、暗、亮」五層，找病灶與哪一層連續。\n• 鑑別：合併起源層、回音、形狀與血流；單一層次不能確診。\n• 進階：contrast-enhanced endoscopic ultrasonography（CE-EUS，對比增強內視鏡超音波）比較病灶與背景的增強，輔助鑑別與取樣。",
+  "abbr": "EUS endoscopic ultrasonography（內視鏡超音波）｜MM muscularis mucosae（黏膜肌層）｜SM submucosa（黏膜下層）｜MP muscularis propria（固有肌層）｜CE-EUS contrast-enhanced endoscopic ultrasonography（對比增強內視鏡超音波）｜MI mechanical index（機械指數）｜PDAC pancreatic ductal adenocarcinoma（胰管腺癌）｜NET neuroendocrine tumor（神經內分泌腫瘤）｜AIP autoimmune pancreatitis（自體免疫性胰臟炎）｜MDCT multidetector computed tomography（多偵測器電腦斷層）｜SEL subepithelial lesion（上皮下病灶）｜GIST gastrointestinal stromal tumor（胃腸道基質瘤）｜HCC hepatocellular carcinoma（肝細胞癌）｜CCC cholangiocellular carcinoma（膽管細胞癌）｜FNH focal nodular hyperplasia（局部結節性增生）｜APHE arterial phase hyperenhancement（動脈期高增強）｜FNB fine-needle biopsy（細針切片）｜SCN serous cystic neoplasm（漿液性囊性腫瘤）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（29項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "EUS",
+            "endoscopic ultrasonography",
+            "內視鏡超音波"
+          ],
+          [
+            "MM",
+            "muscularis mucosae",
+            "黏膜肌層"
+          ],
+          [
+            "SM",
+            "submucosa",
+            "黏膜下層"
+          ],
+          [
+            "MP",
+            "muscularis propria",
+            "固有肌層"
+          ],
+          [
+            "CE-EUS",
+            "contrast-enhanced endoscopic ultrasonography",
+            "對比增強內視鏡超音波"
+          ],
+          [
+            "MI",
+            "mechanical index",
+            "機械指數"
+          ],
+          [
+            "PDAC",
+            "pancreatic ductal adenocarcinoma",
+            "胰管腺癌"
+          ],
+          [
+            "NET",
+            "neuroendocrine tumor",
+            "神經內分泌腫瘤"
+          ],
+          [
+            "AIP",
+            "autoimmune pancreatitis",
+            "自體免疫性胰臟炎"
+          ],
+          [
+            "MDCT",
+            "multidetector computed tomography",
+            "多偵測器電腦斷層"
+          ],
+          [
+            "SEL",
+            "subepithelial lesion",
+            "上皮下病灶"
+          ],
+          [
+            "GIST",
+            "gastrointestinal stromal tumor",
+            "胃腸道基質瘤"
+          ],
+          [
+            "HCC",
+            "hepatocellular carcinoma",
+            "肝細胞癌"
+          ],
+          [
+            "CCC",
+            "cholangiocellular carcinoma",
+            "膽管細胞癌"
+          ],
+          [
+            "FNH",
+            "focal nodular hyperplasia",
+            "局部結節性增生"
+          ],
+          [
+            "APHE",
+            "arterial phase hyperenhancement",
+            "動脈期高增強"
+          ],
+          [
+            "FNB",
+            "fine-needle biopsy",
+            "細針切片"
+          ],
+          [
+            "SCN",
+            "serous cystic neoplasm",
+            "漿液性囊性腫瘤"
+          ],
+          [
+            "CEH-EUS",
+            "contrast-enhanced harmonic endoscopic ultrasonography",
+            "對比增強諧波內視鏡超音波"
+          ],
+          [
+            "CEA",
+            "carcinoembryonic antigen",
+            "癌胚抗原"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "AFP",
+            "alpha-fetoprotein",
+            "甲型胎兒蛋白"
+          ],
+          [
+            "HBsAg",
+            "hepatitis B surface antigen",
+            "B型肝炎表面抗原"
+          ],
+          [
+            "SMA",
+            "smooth muscle actin",
+            "平滑肌肌動蛋白"
+          ],
+          [
+            "CEUS",
+            "contrast-enhanced ultrasonography",
+            "對比增強超音波"
+          ],
+          [
+            "EFSUMB",
+            "European Federation of Societies for Ultrasound in Medicine and Biology",
+            "歐洲醫學生物超音波學會聯盟"
+          ],
+          [
+            "WFUMB",
+            "World Federation for Ultrasound in Medicine and Biology",
+            "世界醫學生物超音波聯盟"
+          ],
+          [
+            "CD117",
+            "cluster of differentiation 117",
+            "分化群117，KIT相關免疫標記"
+          ],
+          [
+            "S100",
+            "S100 protein family",
+            "S100蛋白家族；是命名代號，非術式英文縮寫"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "EUS 入門：先看灰階回音，再看血流",
+      "table": {
+        "head": [
+          "用語",
+          "畫面意思",
+          "常見例子／限制"
+        ],
+        "rows": [
+          [
+            "Hyperechoic（高回音）",
+            "相對參考組織較亮",
+            "脂肪瘤常偏亮；亮不等於良性"
+          ],
+          [
+            "Hypoechoic（低回音）",
+            "相對參考組織較暗，但仍有內部回音",
+            "肌層與許多實質腫瘤偏暗；暗不等於惡性"
+          ],
+          [
+            "Anechoic（無回音）",
+            "內部近乎黑色、缺少回音",
+            "液體或血管均可如此；囊腫與靜脈曲張要再分辨"
+          ],
+          [
+            "Homogeneous／heterogeneous（均質／異質）",
+            "病灶內部回音是否一致",
+            "與亮暗程度是不同維度，需分開描述"
+          ]
+        ],
+        "note": "這是 B-mode（brightness mode，亮度模式）的組織回音，不是打顯影劑後的增強程度。"
+      },
+      "points": [
+        {
+          "text": "EUS 把超音波探頭放在消化道腔內，靠近壁層與周圍器官。先確定掃描部位：食道、胃或十二指腸的壁層，與胃外的胰臟、肝臟等器官，是不同的定位問題。五層法用於消化道壁，不是把胰臟也分成五層。"
+        },
+        {
+          "text": "看腔內隆起先分壁內病灶與 extrinsic compression（壁外壓迫）。若壁層仍完整，只是被外側結構向內推，應先考慮壁外來源；不能看到隆起就當成黏膜下腫瘤。"
+        }
+      ]
+    },
+    {
+      "h": "消化道壁五層：由腔內往外數",
+      "table": {
+        "head": [
+          "EUS 層次",
+          "典型回音",
+          "主要解剖對應"
+        ],
+        "rows": [
+          [
+            "第 1 層",
+            "亮／高回音",
+            "表淺黏膜與腔內介面的回音"
+          ],
+          [
+            "第 2 層",
+            "暗／低回音",
+            "較深黏膜，包含 muscularis mucosae（MM，黏膜肌層）"
+          ],
+          [
+            "第 3 層",
+            "亮／高回音",
+            "Submucosa（SM，黏膜下層），並含相鄰介面回音"
+          ],
+          [
+            "第 4 層",
+            "暗／低回音",
+            "Muscularis propria（MP，固有肌層），主要為環肌與縱肌"
+          ],
+          [
+            "第 5 層",
+            "亮／高回音",
+            "外層介面：漿膜／漿膜下結締組織；食道等無漿膜部位對應外膜及周圍介面"
+          ]
+        ],
+        "note": "口訣：亮 → 暗 → 亮 → 暗 → 亮。這是典型超音波五層模式，包含組織與介面回音，不是五個獨立的病理解剖層。"
+      },
+      "points": [
+        {
+          "text": "看圖時先找黑色液體腔，再找下方連續的弧形胃壁；數字印在哪裡不是起源層，真正的位置看箭頭尖端。沿箭頭 1 → 2 → 3 → 4 → 5 向壁外追蹤；尤其先認出第 3 層亮帶與第 4 層暗帶，再回找內側黏膜。"
+        },
+        {
+          "text": "「第幾層」一律從 lumen（消化道腔）往外數，不是從螢幕上緣往下數。先找到探頭、液體／水囊與真正黏膜接觸面；探頭或水囊的反射同心圓、重複回音，不是胃壁的第 1、2、3 層。"
+        },
+        {
+          "text": "找起源層時，從病灶旁較正常的壁層一路追到病灶，觀察哪一帶與病灶連續、增厚或被取代，再看其他層是否被推開。不能把病灶蓋到的所有層都叫起源層，也不能只看病灶離探頭多遠。"
+        },
+        {
+          "text": "第 2 層的 MM 是薄的黏膜肌層；第 4 層的 MP 是較厚的固有肌層，兩者都可偏暗，但並非同一層。高頻探頭可能顯示更多細分層；頻率、部位、壓迫與掃描角度也會改變顯示。看不清時應記錄無法可靠判層，不能硬套五條線。"
+        }
+      ],
+      "refs": [
+        {
+          "text": "正常胃壁五層（灰階、高頻探頭 EUS）：由腔內往外 1 亮（表淺黏膜／介面）、2 暗（深層黏膜）、3 亮（黏膜下層）、4 暗（固有肌層）、5 亮（漿膜下層／漿膜與外側介面）。中央探頭的同心圓不是胃壁五層。",
+          "link": {
+            "text": "看原圖：Yoshinaga 2012，Figure 11",
+            "href": "https://doi.org/10.4253/wjge.v4.i6.218"
+          }
+        }
+      ]
+    },
+    {
+      "h": "依起源層整理常見病灶",
+      "table": {
+        "head": [
+          "典型層次",
+          "常見病灶與英文全名",
+          "典型回音／下一步"
+        ],
+        "rows": [
+          [
+            "第 1–2 層：黏膜",
+            "上皮性腫瘤主要從黏膜開始；不是所有病灶都屬上皮下病灶",
+            "觀察黏膜增厚、層次是否破壞；侵犯較深層不等於起源在深層"
+          ],
+          [
+            "第 2–3 層",
+            "Neuroendocrine tumor（NET，神經內分泌腫瘤）；granular cell tumor（顆粒細胞瘤）等",
+            "多為低回音；可跨層或向深部侵犯，需依部位及病理鑑別"
+          ],
+          [
+            "第 3 層",
+            "Lipoma（脂肪瘤）",
+            "典型為均質高回音；與第 4 層低回音的肌源性病灶對照"
+          ],
+          [
+            "第 3 層",
+            "Cyst（囊腫）／varix（靜脈曲張）",
+            "均可無回音；先看管狀連續性與 Doppler（都卜勒）血流，血管性病灶不可貿然切片"
+          ],
+          [
+            "第 2–3 層，可延伸第 4 層",
+            "Ectopic pancreas（異位胰臟）",
+            "低或混合回音，可見小導管、跨層分布；不一定只在單層"
+          ],
+          [
+            "第 2 或第 4 層",
+            "Leiomyoma（平滑肌瘤）",
+            "多為均質低回音，食道較常見；層次與外觀仍可能重疊"
+          ],
+          [
+            "多在第 4 層",
+            "Gastrointestinal stromal tumor（GIST，胃腸道基質瘤）／schwannoma（神經鞘瘤）",
+            "通常低回音，與平滑肌瘤可重疊；第 4 層低回音不能直接確診 GIST"
+          ],
+          [
+            "第 5 層以外／壁外",
+            "鄰近器官、淋巴結、囊腫或其他腫塊造成外壓",
+            "追蹤是否與壁外結構連續，避免誤當壁內腫瘤"
+          ]
+        ],
+        "note": "這是常見鑑別方向，非互斥或完整清單。Subepithelial lesion（SEL，上皮下病灶）不等於只在第 3 層；第 2、3、4 層來源都可能表現為表面黏膜完整的隆起。"
+      },
+      "points": [
+        {
+          "text": "固定描述順序：部位 → 壁內／壁外 → 起源層 → 大小 → 高／低／無回音 → 均質性、邊界與內部囊性區 → 血流及周圍淋巴結。若需區分組織型，依情境安排取樣；EUS 外觀不能可靠區分所有 SEL。組織取得方法見「SEL」筆記。"
+        },
+        {
+          "text": "無回音區先排血管：用 color Doppler（彩色都卜勒）／power Doppler（能量都卜勒）及多切面觀察。未顯示血流也不絕對排除血管，低流速、設定與角度都可影響；可疑血管性病灶先暫停穿刺。"
+        }
+      ]
+    },
+    {
+      "h": "病灶判讀練習：先定位，再談診斷",
+      "points": [
+        {
+          "text": "胃鏡隆起對照灰階 EUS：先找病灶旁壁層，再比較回音；第 3 層均質高回音是 lipoma 的典型方向。探頭周圍的同心圓不是胃壁五層。"
+        },
+        {
+          "text": "多個黑色圓形／管狀結構可能是靜脈曲張：「黑色不一定是囊腫」，要多切面追蹤並用都卜勒確認血流後才決定處置。"
+        },
+        {
+          "text": "低回音病灶在對比模式有增強，不代表就是 GIST；平滑肌瘤也可能增強，組織型要靠病理。"
+        },
+        {
+          "text": "正常五層請先看上方 Yoshinaga Figure 11 與五層對照表，再用下面幾種情形練習病灶鑑別；SEL 的完整整理見 SEL 筆記。"
+        }
+      ]
+    },
+    {
+      "h": "何時才加 CE-EUS？回音與增強分開看",
+      "points": [
+        {
+          "text": "灰階先回答「在哪裡、從哪層來、內部長怎樣」；CE-EUS 再回答「注射微泡後灌流如何」。Hypoechoic（低回音）與 hypoenhancement（低增強）不是同義詞：例如 GIST 在灰階可低回音，在對比增強卻可高增強。"
+        },
+        {
+          "text": "對比增強要和同器官、同時間相的背景比較，並交代注射後時間；不能只憑截圖亮暗就定高／低增強。它可輔助鑑別與選擇取樣區域，不能單獨取代病理或當成惡性度證明。下方再依序學微泡原理與各器官的增強型態。"
+        }
+      ]
+    },
+    {
+      "h": "CE-EUS 依器官分流：每個器官問的問題不同",
+      "table": {
+        "head": [
+          "器官",
+          "主要問題",
+          "鑑別與典型增強",
+          "看哪一節"
+        ],
+        "rows": [
+          [
+            "胃等消化道壁的上皮下病灶（SEL）",
+            "是什麼組織型？風險高不高？",
+            "GIST 傾向高增強；平滑肌瘤傾向低或等增強，兩者可重疊。確診靠 CD117／DOG1、SMA、S100 染色。GIST 風險看腫瘤內不規則血管與無增強區，不是看增強高低。",
+            "上皮下病灶（SEL）與 GIST"
+          ],
+          [
+            "胰臟實質病灶",
+            "是不是胰臟癌（PDAC）？",
+            "PDAC 低增強、不均質；NET 高增強、多均質；AIP 等或高增強；局部慢性胰臟炎等或低增強。高增強強烈提示不是 PDAC。",
+            "胰臟實質病灶"
+          ],
+          [
+            "胰臟囊腫",
+            "囊內結節是真的壁結節嗎？",
+            "有增強＝有血流的壁結節（mural nodule，高風險）；不增強＝黏液塊或沉積物。",
+            "胰臟囊腫內的結節"
+          ],
+          [
+            "膽囊",
+            "是 sludge／瘜肉，還是膽囊癌？",
+            "Sludge 完全不增強；膽囊癌有增強、不均質（斑紋狀）、灌流缺損、不規則血管。",
+            "膽囊病灶"
+          ],
+          [
+            "肝臟",
+            "是哪一種肝腫瘤？",
+            "看動脈相與門脈／晚期相：HCC 動脈相高增強、晚而輕的廓清；膽管癌與轉移早而明顯廓清；血管瘤周邊結節狀、向心填滿不廓清。",
+            "肝腫瘤的增強型態"
+          ]
+        ],
+        "note": "記憶方向相反：胰臟實質的「低增強」是 PDAC 警訊；胃壁病灶的「高增強」只是偏向 GIST，警訊要看不規則血管與無增強區。各器官細節見下方對應小節；增強型態都只是輔助，確診仍靠組織。"
+      }
+    },
+    {
+      "h": "顯影劑與成像原理",
+      "table": {
+        "head": [
+          "",
+          "SonoVue",
+          "Sonazoid"
+        ],
+        "rows": [
+          [
+            "氣體",
+            "sulfur hexafluoride",
+            "perfluorobutane"
+          ],
+          [
+            "外殼",
+            "phospholipid",
+            "lipid（phospholipid）"
+          ],
+          [
+            "分布",
+            "純血池（blood pool）",
+            "血池，之後被 Kupffer 細胞吞噬"
+          ],
+          [
+            "Kupffer 相（post-vascular phase）",
+            "無",
+            "有，打藥約 10 分鐘後"
+          ]
+        ],
+        "note": "兩者都是第二代顯影劑：氣體難溶、微泡穩定，只在血管內，不滲入組織間隙。"
+      },
+      "points": [
+        {
+          "text": "微泡包在殼內；受超音波振盪時產生 harmonic 訊號，強度遠高於組織，因此可看到微血管與實質灌注。"
+        },
+        {
+          "text": "MI 代表超音波對微泡的作用強度：低 MI 時微泡非線性振盪，產生 harmonic；MI 越高越容易把微泡打破。CE-EUS 用低 MI（約 0.2）。"
+        },
+        {
+          "text": "Contrast mode 把組織訊號濾掉，提高的是顯影劑對組織的對比，不是空間解析度；所以機器常以 B-mode 與 contrast mode 雙畫面對照。"
+        }
+      ]
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "CE-EUS 病灶中央不增強、周邊增強，配合 CT 與臨床 → 肝膿瘍。"
+        },
+        {
+          "text": "胰臟囊腫內結節不增強，較像黏液塊；不能當成有血流的癌化證據。"
+        }
+      ]
+    },
+    {
+      "h": "上皮下病灶（SEL）與 GIST",
+      "points": [
+        {
+          "text": "EUS 上 GIST 的高風險特徵：不規則腔外邊界、cystic spaces、echogenic foci、heterogeneity，另外看大小與潰瘍。"
+        },
+        {
+          "text": "CE-EUS 高增強傾向支持 GIST、低增強傾向支持 leiomyoma，但兩者可重疊，確診仍靠組織與免疫染色；它也不是 GIST 惡性度的指標，提示高風險的是腫瘤內不規則血管與無增強區。"
+        },
+        {
+          "text": "胃 SEL 免疫染色 SMA 陽性、CD117 與 S100 陰性 → leiomyoma；CD117（或 DOG1）陽性支持 GIST，S100 陽性支持 schwannoma。CE-EUS 增強型態只能輔助：平滑肌瘤也可能有增強，與「GIST 高增強、平滑肌瘤低增強」的傾向重疊。"
+        }
+      ]
+    },
+    {
+      "h": "胰臟實質病灶",
+      "table": {
+        "head": [
+          "病灶",
+          "CE-EUS 典型表現"
+        ],
+        "rows": [
+          [
+            "PDAC",
+            "低增強（乏血管）、不均質，可見不規則血管"
+          ],
+          [
+            "NET",
+            "高增強，多為均質"
+          ],
+          [
+            "AIP",
+            "等增強（iso）或高增強"
+          ],
+          [
+            "Focal 慢性胰臟炎",
+            "等增強或低增強"
+          ]
+        ],
+        "note": "Kitano 2012（277 例）：以低增強診斷 PDAC，sensitivity 95.1%、specificity 89.0%。高增強強烈提示不是 PDAC。"
+      },
+      "points": [
+        {
+          "text": "對 EUS 已發現的 ≤ 2 cm 實質病灶，CEH-EUS 以低增強診斷 ductal carcinoma 的 sensitivity 91.2%、specificity 94.4%，鑑別能力優於 MDCT（Kitano 2012）。"
+        }
+      ]
+    },
+    {
+      "h": "胰臟囊腫內的結節",
+      "points": [
+        {
+          "text": "囊內結節看有沒有增強：有增強＝有血流的 mural nodule；不增強＝mucus clot 或沉積物。"
+        },
+        {
+          "text": "微小囊腫聚集成蜂巢狀（honeycomb），沒有增強結節，加上囊液 CEA 很低，符合 SCN，追蹤即可。"
+        },
+        {
+          "text": "不增強的結節不算 mural nodule；囊腫要不要手術，仍看囊液性質與症狀（見胰臟囊腫筆記）。"
+        }
+      ]
+    },
+    {
+      "h": "膽囊病灶",
+      "table": {
+        "head": [
+          "",
+          "良性（sludge、瘜肉）",
+          "膽囊癌"
+        ],
+        "rows": [
+          [
+            "有無增強",
+            "sludge 完全不增強",
+            "有增強"
+          ],
+          [
+            "增強型態",
+            "均質",
+            "不均質（斑紋狀 brindled）、灌流缺損（perfusion defect）、不規則血管"
+          ]
+        ],
+        "note": "Sludge 沒有血管，CE-EUS 下完全不增強，與有血流的腫瘤最容易分開。"
+      }
+    },
+    {
+      "h": "肝腫瘤的增強型態",
+      "table": {
+        "head": [
+          "病灶",
+          "動脈相",
+          "門脈／晚期相"
+        ],
+        "rows": [
+          [
+            "HCC",
+            "高增強（APHE）",
+            "晚而輕度的廓清（> 60 秒）"
+          ],
+          [
+            "CCC",
+            "周邊環狀或不均質增強",
+            "早（< 60 秒）而明顯的廓清"
+          ],
+          [
+            "轉移",
+            "環狀或不均質增強",
+            "早而明顯的廓清；Kupffer 相呈缺損"
+          ],
+          [
+            "Hemangioma",
+            "周邊結節狀增強",
+            "向心性逐漸填滿，不廓清"
+          ],
+          [
+            "FNH",
+            "由中心向外（輪輻狀）高增強",
+            "不廓清"
+          ],
+          [
+            "膿瘍",
+            "壁（邊緣）增強",
+            "中央始終不增強"
+          ]
+        ],
+        "note": "依 WFUMB/EFSUMB 2020 肝臟 CEUS 指引。Kupffer 相只有 Sonazoid 有：正常肝臟仍增強，惡性病灶缺少 Kupffer 細胞而呈黑色缺損。"
+      },
+      "points": [
+        {
+          "text": "HBsAg 陰性、AFP 正常不能排除 HCC；增強型態加上組織病理才能定論。"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": "Kupffer 相是 Sonazoid 的特性；SonoVue 是純血池顯影劑，沒有 Kupffer 相。"
+    },
+    {
+      "text": "MI 太高會打破微泡，不是讓訊號更好。"
+    },
+    {
+      "text": "Contrast mode 濾掉組織訊號是為了提高對比，不代表解析度提高。"
+    },
+    {
+      "text": "CE-EUS 下最典型的低增強胰臟病灶是 PDAC；NET 是高增強。"
+    },
+    {
+      "text": "膽囊癌是不均質增強；均質增強反而偏良性。"
+    },
+    {
+      "text": "CE-EUS 高增強是 GIST 的診斷特徵，不是 GIST 的高風險特徵。"
+    },
+    {
+      "text": "胰臟囊腫內不增強的結節是黏液塊，不是 mural nodule。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guidelines and Good Clinical Practice Recommendations for Contrast-Enhanced Ultrasound (CEUS) in the Liver – Update 2020 (WFUMB with EFSUMB, AFSUMB, AIUM, FLAUS)",
+      "org": "Dietrich CF, et al. Ultrasound Med Biol 46:2579–2604",
+      "year": 2020,
+      "url": "https://doi.org/10.1016/j.ultrasmedbio.2020.04.030"
+    },
+    {
+      "title": "Characterization of small solid tumors in the pancreas: the value of contrast-enhanced harmonic endoscopic ultrasonography",
+      "org": "Kitano M, et al. Am J Gastroenterol 107:303–310",
+      "year": 2012,
+      "url": "https://doi.org/10.1038/ajg.2011.354"
+    },
+    {
+      "title": "Contrast-enhanced harmonic endoscopic ultrasonography of solid pancreatic lesions",
+      "org": "Kwek BEA, et al. Endosc Ultrasound 2:142–147",
+      "year": 2013,
+      "url": "https://doi.org/10.7178/eus.06.005"
+    },
+    {
+      "title": "The usefulness of endoscopic ultrasound in the diagnosis of gallbladder lesions",
+      "org": "Tamura T, Ashida R, Kitano M. Front Med 9:957557",
+      "year": 2022,
+      "url": "https://doi.org/10.3389/fmed.2022.957557"
+    },
+    {
+      "title": "Endosonographic features predictive of benign and malignant gastrointestinal stromal cell tumours",
+      "org": "Palazzo L, et al. Gut 46:88–92",
+      "year": 2000,
+      "url": "https://doi.org/10.1136/gut.46.1.88"
+    },
+    {
+      "title": "European evidence-based guidelines on pancreatic cystic neoplasms",
+      "org": "European Study Group on Cystic Tumours of the Pancreas. Gut 67:789–804",
+      "year": 2018,
+      "url": "https://doi.org/10.1136/gutjnl-2018-316027"
+    },
+    {
+      "title": "Endoscopic management of subepithelial lesions including neuroendocrine neoplasms: ESGE Guideline",
+      "org": "Deprez PH, et al. Endoscopy 54:412–429",
+      "year": 2022,
+      "url": "https://doi.org/10.1055/a-1751-5742"
+    },
+    {
+      "title": "Endoscopic ultrasound using ultrasound probes for the diagnosis of early esophageal and gastric cancers（p. 224、Figure 11：正常胃壁五層）",
+      "org": "Yoshinaga S, Oda I, Nonaka S, Kushima R, Saito Y. World J Gastrointest Endosc 4:218–226",
+      "year": 2012,
+      "url": "https://doi.org/10.4253/wjge.v4.i6.218"
+    }
+  ],
+  "remarks": [
+    "Contrast mode 會抑制組織訊號以提高對比，不等於空間解析度提高。",
+    "淋巴瘤的 CE-EUS 型態文獻較少，本頁未列入表格。",
+    "Sludge 不增強有文獻支持；但沒有研究明確比較 CE-EUS 在膽囊病灶何種用途最有效。",
+    "GIST 高風險特徵中，Palazzo 2000 以不規則腔外邊界與 cystic spaces 為獨立預測因子；echogenic foci、heterogeneity 來自其他研究與綜述。"
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "frame": "胃鏡與大腸鏡都找不到出血點時，就要考慮小腸出血。\n• 先分出血型態：看得到血（overt）或只有潛血／缺鐵（occult）。\n• 穩定者先做膠囊（越早越好，48 小時內），再依膠囊結果決定小腸鏡的進鏡方向與治療。\n• 不穩定的大量出血先做血管攝影或核醫掃描。\n• 台灣 TASID 2026 共識：胃鏡大腸鏡全陰性者不例行重做；膠囊陰性但仍高度懷疑時，可接 CTE 或 DAE；angioectasia 治療後再出血率高，難治者可用 octreotide 或 thalidomide，荷爾蒙療法無效。",
+  "abbr": "OGIB obscure gastrointestinal bleeding（不明原因消化道出血）｜DAE device-assisted enteroscopy（器械輔助式深部小腸鏡）｜SBE single-balloon enteroscopy（單氣囊小腸鏡）｜CTE computed tomography enterography（電腦斷層小腸攝影）｜Tc-RBC technetium-99m-labeled red blood cell scintigraphy（鎝99m標記紅血球掃描）｜NSAID nonsteroidal anti-inflammatory drug（非類固醇抗發炎藥）｜GIST gastrointestinal stromal tumor（胃腸道基質瘤）｜ESD endoscopic submucosal dissection（內視鏡黏膜下剝離術）｜ERCP endoscopic retrograde cholangiopancreatography（內視鏡逆行性膽胰管攝影）｜TASID Taiwan Association for the Study of Intestinal Diseases（台灣腸道學會）",
+  "sections": [
+    {
+      "h": "本頁縮寫原文與中文（15項）",
+      "collapsible": true,
+      "glossary": true,
+      "table": {
+        "head": [
+          "縮寫／代號",
+          "英文原文",
+          "中文／本篇語境"
+        ],
+        "rows": [
+          [
+            "OGIB",
+            "obscure gastrointestinal bleeding",
+            "不明原因消化道出血"
+          ],
+          [
+            "DAE",
+            "device-assisted enteroscopy",
+            "器械輔助式深部小腸鏡"
+          ],
+          [
+            "SBE",
+            "single-balloon enteroscopy",
+            "單氣囊小腸鏡"
+          ],
+          [
+            "CTE",
+            "computed tomography enterography",
+            "電腦斷層小腸攝影"
+          ],
+          [
+            "Tc-RBC",
+            "technetium-99m-labeled red blood cell scintigraphy",
+            "鎝99m標記紅血球掃描"
+          ],
+          [
+            "NSAID",
+            "nonsteroidal anti-inflammatory drug",
+            "非類固醇抗發炎藥"
+          ],
+          [
+            "GIST",
+            "gastrointestinal stromal tumor",
+            "胃腸道基質瘤"
+          ],
+          [
+            "ESD",
+            "endoscopic submucosal dissection",
+            "內視鏡黏膜下剝離術"
+          ],
+          [
+            "ERCP",
+            "endoscopic retrograde cholangiopancreatography",
+            "內視鏡逆行性膽胰管攝影"
+          ],
+          [
+            "ACG",
+            "American College of Gastroenterology",
+            "美國胃腸科醫學會"
+          ],
+          [
+            "ESGE",
+            "European Society of Gastrointestinal Endoscopy",
+            "歐洲消化內視鏡學會"
+          ],
+          [
+            "CT",
+            "computed tomography",
+            "電腦斷層"
+          ],
+          [
+            "fps",
+            "frames per second",
+            "每秒影格數"
+          ],
+          [
+            "GI",
+            "gastrointestinal",
+            "胃腸道"
+          ],
+          [
+            "TASID",
+            "Taiwan Association for the Study of Intestinal Diseases",
+            "台灣腸道學會"
+          ]
+        ],
+        "note": "同一縮寫在不同科別可能有不同意思，依本頁語境解讀；分型、產品或分期代號不硬造英文全名。"
+      }
+    },
+    {
+      "h": "名詞與出血型態",
+      "table": {
+        "head": [
+          "名詞",
+          "定義"
+        ],
+        "rows": [
+          [
+            "Small bowel bleeding（中消化道出血）",
+            "胃鏡與大腸鏡正常，出血源在 Vater 壺腹（ampulla of Vater）到迴盲瓣之間"
+          ],
+          [
+            "Overt bleeding",
+            "看得到出血：黑便、血便、吐血"
+          ],
+          [
+            "Occult bleeding",
+            "看不到出血，只有糞便潛血陽性或缺鐵性貧血"
+          ],
+          [
+            "OGIB",
+            "整條消化道（含小腸）都檢查過仍找不到出血源才使用"
+          ]
+        ],
+        "note": "ACG 2015 建議以「small bowel bleeding」取代過去的 OGIB 用法。 TASID 2026：胃鏡、大腸鏡正常而尚未做小腸檢查前，稱 suspected small bowel bleeding；找到 Vater 壺腹以下、迴盲瓣以上的出血源，才稱 small bowel bleeding。小腸出血約占所有消化道出血 5–10%。"
+      }
+    },
+    {
+      "h": "影像判讀重點",
+      "points": [
+        {
+          "text": "先描述部位、型態、顏色、表面與血管，再對照病史及其他檢查；單一徵象不能確診。"
+        },
+        {
+          "text": "膠囊見小腸腫塊時，把表面外觀與病理一起讀，勿單憑出血判斷組織型。"
+        },
+        {
+          "text": "空腸潰瘍性腫塊要想到 adenocarcinoma；腫瘤也是小腸出血的病因。"
+        }
+      ]
+    },
+    {
+      "h": "常見病因",
+      "table": {
+        "head": [
+          "族群",
+          "常見原因"
+        ],
+        "rows": [
+          [
+            "成人（尤其 > 40 歲）",
+            "Angioectasia（最常見）、NSAID 腸病變、腫瘤"
+          ],
+          [
+            "年輕人（< 40 歲）",
+            "腫瘤、Meckel's diverticulum、Crohn's disease"
+          ]
+        ],
+        "note": "ACG 2015：Dieulafoy lesion 在兩個年齡層都可見；年輕族群另含 polyposis syndrome。"
+      },
+      "points": [
+        {
+          "text": "Angioectasia：鮮紅、扁平、邊界清楚的血管性病灶，可能正在滲血；多見於高齡、洗腎、心臟瓣膜疾病。"
+        },
+        {
+          "text": "NSAID 腸病變：糜爛、潰瘍，以及特有的 diaphragm-like stricture（環狀薄膜狀狹窄）。"
+        },
+        {
+          "text": "Meckel's diverticulum：多在迴盲瓣近端 100 cm 內的迴腸（口訣 2 feet），內視鏡見到並列的第二個開口；年輕人大量無痛性血便。"
+        },
+        {
+          "text": "其他：hemangioma（紅紫色結節狀息肉）、PJ 型 hamartoma 等息肉也可造成反覆出血。"
+        }
+      ]
+    },
+    {
+      "h": "檢查順序（ESGE 2022、ACG 2015）",
+      "points": [
+        {
+          "text": "胃鏡與大腸鏡排除後，穩定病人首選小腸膠囊內視鏡，先於其他內視鏡與影像檢查。"
+        },
+        {
+          "text": "Overt bleeding 時膠囊越早做越好，理想在出血後 48 小時內，診斷率與後續治療率最高。"
+        },
+        {
+          "text": "持續大量出血或血行動力不穩定：Tc-RBC scan 或血管攝影（必要時栓塞）。懷疑阻塞時先做 CTE。"
+        },
+        {
+          "text": "膠囊發現病灶後，以 DAE 確認、切片與治療；膠囊不能切片也不能治療。"
+        }
+      ]
+    },
+    {
+      "h": "膠囊內視鏡的使用細節",
+      "points": [
+        {
+          "text": "心律調節器、植入式去顫器不是禁忌症，目前研究未見明顯干擾。"
+        },
+        {
+          "text": "有狹窄或滯留風險者（如已知 Crohn's disease）先吞 patency capsule 測試。"
+        },
+        {
+          "text": "ESGE 2025：閱片速度單畫面 ≤ 10 fps、雙畫面或多畫面 ≤ 20 fps，太快會漏看病灶。"
+        },
+        {
+          "text": "ESGE 2025 膠囊品質指標：適當清腸 ≥ 80%、不完整檢查 < 20%、病灶偵測率 ≥ 30%（目標 ≥ 50%）、明顯出血 48 小時內做膠囊 ≥ 75%（目標 ≥ 90%）。"
+        }
+      ]
+    },
+    {
+      "h": "深部小腸鏡（DAE）",
+      "points": [
+        {
+          "text": "最常見適應症是診斷與治療小腸（中消化道）出血；也用於腫瘤切片、狹窄擴張、異物取出、術後解剖改變的 ERCP。"
+        },
+        {
+          "text": "進鏡方向依膠囊病灶位置決定；位置不明的明顯出血，優先由口側（antegrade）進行，診斷率較高。"
+        },
+        {
+          "text": "發現病灶時當場做必要的切片或止血；需手術或再次進鏡者，以內視鏡標記液（tattoo）定位。"
+        },
+        {
+          "text": "ESGE 2022：小腸異物、無急性阻塞者，DAE 可替代手術取出；術後解剖改變（如 Roux-en-Y）的膽胰疾病可用 DAE-ERCP。"
+        },
+        {
+          "text": "疑 GIST 的小腸上皮下腫瘤應手術切除，不是小腸鏡 ESD 的適應症。"
+        }
+      ]
+    },
+    {
+      "h": "2026 TASID：台灣小腸出血實務共識",
+      "table": {
+        "head": [
+          "主題",
+          "TASID 2026 共識重點"
+        ],
+        "rows": [
+          [
+            "病因與年齡",
+            "< 40 歲較常見發炎性腸道疾病（inflammatory bowel disease）與 Meckel's diverticulum；> 40 歲以 angioectasia 與 NSAID 潰瘍為主；腫瘤與 Dieulafoy lesion 兩個年齡層都可見。膠囊診斷的出血約 50–60% 為 angioectasia"
+          ],
+          [
+            "重做胃鏡、大腸鏡",
+            "全陰性者不例行重做；大腸鏡清腸不佳或沒進到迴腸末端時才考慮重做"
+          ],
+          [
+            "穩定病人首選",
+            "小腸膠囊內視鏡；明顯出血後越早越好（理想 48 小時內），診斷率與後續治療率較高"
+          ],
+          [
+            "橫斷面影像",
+            "CT、CTE、磁振小腸攝影（magnetic resonance enterography）、CT 血管攝影都可考慮；膠囊陰性者做 CTE，因 CTE 較能找出腸壁型腫塊；小腸鋇劑攝影診斷率低，不建議"
+          ],
+          [
+            "急性大量明顯出血",
+            "不穩定者可緊急做數位減影血管攝影（兼診斷與栓塞）；需出血速率約 0.5–1 mL/min 才看得到，反覆栓塞有腸缺血風險"
+          ],
+          [
+            "Meckel scan",
+            "年輕病人可考慮 Tc-99m pertechnetate 掃描；兒童敏感度約 85–90%，成人 < 60%"
+          ],
+          [
+            "Patency capsule",
+            "有阻塞症狀者吞膠囊前可考慮；Crohn's disease、小腸腫瘤、長期 NSAID、腹部放療者滯留風險較高"
+          ],
+          [
+            "膠囊不可行時",
+            "DAE 和／或 CTE 可作為第一線替代"
+          ],
+          [
+            "膠囊陽性後",
+            "以 push enteroscopy 或 DAE 確認、切片與治療；膠囊陰性但臨床高度懷疑者，DAE 仍有額外診斷率"
+          ],
+          [
+            "Angioectasia 藥物治療",
+            "內視鏡（如 argon plasma coagulation）止血後再出血率高（統合分析約 45%）；藥物留給內視鏡等介入後仍難治者，以減少輸血、住院與內視鏡次數"
+          ],
+          [
+            "荷爾蒙療法",
+            "持續 estrogen-progestogen 不能預防小腸 angioectasia 再出血，不建議"
+          ],
+          [
+            "Somatostatin analogue、thalidomide",
+            "可減少 angioectasia 出血次數，但要注意副作用（thalidomide：嗜中性球低下、心搏過緩、深部靜脈栓塞、神經病變）"
+          ],
+          [
+            "缺鐵性貧血",
+            "依嚴重度補鐵和／或輸血"
+          ]
+        ],
+        "note": "Kuo CJ, et al. J Chin Med Assoc 2026;89:204–211（全文）。28 位專家、13 家醫學中心，> 80% 同意即達共識，證據等級依 Oxford 2011 分級（多為 2a–2b、B 級；荷爾蒙療法與 somatostatin analogue／thalidomide 兩條為 1a、A 級）。"
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": "血便或黑便是 overt bleeding；occult 指只有潛血陽性或缺鐵性貧血。"
+    },
+    {
+      "text": "成人小腸出血最常見是 angioectasia，不是腫瘤或 Crohn's disease。"
+    },
+    {
+      "text": "病因不明的明顯小腸出血，DAE 先由口側進行，不是肛側。"
+    },
+    {
+      "text": "心律調節器不是膠囊的絕對禁忌。"
+    },
+    {
+      "text": "膠囊不能切片、不能治療；與深部小腸鏡的適應症不同。"
+    },
+    {
+      "text": "小腸 angioectasia 再出血不能靠荷爾蒙療法預防；難治者用 octreotide 或 thalidomide（TASID 2026）。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Small-bowel capsule endoscopy and device-assisted enteroscopy for diagnosis and treatment of small-bowel disorders: ESGE Guideline – Update 2022",
+      "org": "Pennazio M, et al. Endoscopy 55:58–95",
+      "year": 2023,
+      "url": "https://doi.org/10.1055/a-1973-3796"
+    },
+    {
+      "title": "Performance measures for small-bowel endoscopy: ESGE Quality Improvement Initiative – Update 2025",
+      "org": "Sidhu R, et al. Endoscopy 57:366–389",
+      "year": 2025,
+      "url": "https://doi.org/10.1055/a-2522-1995"
+    },
+    {
+      "title": "ACG Clinical Guideline: Diagnosis and Management of Small Bowel Bleeding",
+      "org": "Gerson LB, et al. Am J Gastroenterol 110:1265–1287",
+      "year": 2015,
+      "url": "https://doi.org/10.1038/ajg.2015.246"
+    },
+    {
+      "title": "Taiwan practical consensus for evaluation and management of small-bowel bleeding",
+      "org": "Kuo CJ, et al. J Chin Med Assoc 89:204–211",
+      "year": 2026,
+      "url": "https://doi.org/10.1097/JCMA.0000000000001345"
+    }
+  ],
+  "remarks": [
+    "膠囊未定位時深部小腸鏡一般先經口（ACG 2015）；ESGE 2022 建議依膠囊病灶位置選擇路徑。",
+    "ESGE 2025 品質指標：偵測率目標值 > 50%，最低標準 ≥ 30%；時間指標為 48 小時內 ≥ 75%，目標 ≥ 90%。"
+  ]
+}
